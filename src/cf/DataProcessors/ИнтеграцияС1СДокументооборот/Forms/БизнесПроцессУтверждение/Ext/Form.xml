@@ -11,17 +11,17 @@
 				<DefaultButton>true</DefaultButton>
 				<CommandName>Form.Command.СтартоватьИЗакрыть</CommandName>
 				<ButtonImportance>Main</ButtonImportance>
-				<ExtendedTooltip name="ФормаСтартоватьИЗакрытьExtendedTooltip" id="41"/>
+				<ExtendedTooltip name="ФормаСтартоватьИЗакрытьРасширеннаяПодсказка" id="41"/>
 			</Button>
 			<Button name="ФормаЗаписать" id="26">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.Command.Записать</CommandName>
-				<ExtendedTooltip name="ФормаЗаписатьExtendedTooltip" id="42"/>
+				<ExtendedTooltip name="ФормаЗаписатьРасширеннаяПодсказка" id="42"/>
 			</Button>
 			<Button name="ФормаЗаполнитьПоШаблону" id="30">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.Command.ЗаполнитьПоШаблону</CommandName>
-				<ExtendedTooltip name="ФормаЗаполнитьПоШаблонуExtendedTooltip" id="43"/>
+				<ExtendedTooltip name="ФормаЗаполнитьПоШаблонуРасширеннаяПодсказка" id="43"/>
 			</Button>
 			<ButtonGroup name="ГруппаУправлениеПроцессом" id="147">
 				<Title>
@@ -70,7 +70,7 @@
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<Hiperlink>true</Hiperlink>
 			<ContextMenu name="ГлавнаяЗадачаПредставлениеКонтекстноеМеню" id="29"/>
-			<ExtendedTooltip name="ГлавнаяЗадачаПредставлениеExtendedTooltip" id="44"/>
+			<ExtendedTooltip name="ГлавнаяЗадачаПредставлениеРасширеннаяПодсказка" id="44"/>
 			<Events>
 				<Event name="Click">ГлавнаяЗадачаПредставлениеНажатие</Event>
 			</Events>
@@ -86,7 +86,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаНаименованиеExtendedTooltip" id="45"/>
+			<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="45"/>
 			<ChildItems>
 				<InputField name="ВидПроцессаПредставление" id="152">
 					<DataPath>ВидПроцесса</DataPath>
@@ -128,7 +128,7 @@
 						</v8:item>
 					</InputHint>
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="2"/>
-					<ExtendedTooltip name="НаименованиеExtendedTooltip" id="46"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="46"/>
 				</InputField>
 				<InputField name="ВажностьПредставление" id="15">
 					<DataPath>Важность</DataPath>
@@ -149,7 +149,7 @@
 						</v8:item>
 					</InputHint>
 					<ContextMenu name="ВажностьПредставлениеКонтекстноеМеню" id="16"/>
-					<ExtendedTooltip name="ВажностьПредставлениеExtendedTooltip" id="47"/>
+					<ExtendedTooltip name="ВажностьПредставлениеРасширеннаяПодсказка" id="47"/>
 					<Events>
 						<Event name="AutoComplete">ВажностьАвтоПодбор</Event>
 						<Event name="StartChoice">ВажностьНачалоВыбора</Event>
@@ -353,7 +353,7 @@
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MultiLine>true</MultiLine>
 							<ContextMenu name="ОписаниеКонтекстноеМеню" id="128"/>
-							<ExtendedTooltip name="ОписаниеExtendedTooltip" id="129"/>
+							<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="129"/>
 						</InputField>
 						<LabelField name="ПредметПредставление" id="130">
 							<DataPath>Предмет</DataPath>
@@ -368,7 +368,7 @@
 							<HorizontalStretch>true</HorizontalStretch>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="ПредметПредставлениеКонтекстноеМеню" id="131"/>
-							<ExtendedTooltip name="ПредметПредставлениеExtendedTooltip" id="132"/>
+							<ExtendedTooltip name="ПредметПредставлениеРасширеннаяПодсказка" id="132"/>
 							<Events>
 								<Event name="Click">ПредметНажатие</Event>
 							</Events>
@@ -388,7 +388,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>NormalSeparation</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаОтступExtendedTooltip" id="49"/>
+			<ExtendedTooltip name="ГруппаОтступРасширеннаяПодсказка" id="49"/>
 			<ChildItems>
 				<InputField name="ИсполнительПредставление" id="8">
 					<DataPath>Исполнитель</DataPath>
@@ -402,7 +402,7 @@
 					<ChoiceButton>true</ChoiceButton>
 					<AutoMarkIncomplete>true</AutoMarkIncomplete>
 					<ContextMenu name="ИсполнительПредставлениеКонтекстноеМеню" id="9"/>
-					<ExtendedTooltip name="ИсполнительПредставлениеExtendedTooltip" id="51"/>
+					<ExtendedTooltip name="ИсполнительПредставлениеРасширеннаяПодсказка" id="51"/>
 					<Events>
 						<Event name="AutoComplete">УчастникБизнесПроцессаАвтоПодбор</Event>
 						<Event name="StartChoice">ИсполнительНачалоВыбора</Event>
@@ -421,7 +421,7 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаСрокExtendedTooltip" id="52"/>
+					<ExtendedTooltip name="ГруппаСрокРасширеннаяПодсказка" id="52"/>
 					<ChildItems>
 						<InputField name="СрокДата" id="11">
 							<DataPath>Срок</DataPath>
@@ -433,7 +433,7 @@
 								</v8:item>
 							</EditFormat>
 							<ContextMenu name="СрокДатаКонтекстноеМеню" id="12"/>
-							<ExtendedTooltip name="СрокДатаExtendedTooltip" id="53"/>
+							<ExtendedTooltip name="СрокДатаРасширеннаяПодсказка" id="53"/>
 							<Events>
 								<Event name="OnChange">СрокДатаПриИзменении</Event>
 							</Events>
@@ -450,7 +450,7 @@
 								</v8:item>
 							</EditFormat>
 							<ContextMenu name="СрокВремяКонтекстноеМеню" id="14"/>
-							<ExtendedTooltip name="СрокВремяExtendedTooltip" id="54"/>
+							<ExtendedTooltip name="СрокВремяРасширеннаяПодсказка" id="54"/>
 						</InputField>
 					</ChildItems>
 				</UsualGroup>
@@ -464,7 +464,7 @@
 					</Title>
 					<ChoiceButton>true</ChoiceButton>
 					<ContextMenu name="АвторПредставлениеКонтекстноеМеню" id="18"/>
-					<ExtendedTooltip name="АвторПредставлениеExtendedTooltip" id="55"/>
+					<ExtendedTooltip name="АвторПредставлениеРасширеннаяПодсказка" id="55"/>
 					<Events>
 						<Event name="AutoComplete">АвторАвтоПодбор</Event>
 						<Event name="StartChoice">АвторПредставлениеНачалоВыбора</Event>
@@ -491,7 +491,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>NormalSeparation</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаИнфоExtendedTooltip" id="57"/>
+			<ExtendedTooltip name="ГруппаИнфоРасширеннаяПодсказка" id="57"/>
 			<ChildItems>
 				<LabelField name="ДатаНачала" id="22">
 					<DataPath>ДатаНачала</DataPath>
@@ -502,7 +502,7 @@
 						</v8:item>
 					</Title>
 					<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="23"/>
-					<ExtendedTooltip name="ДатаНачалаExtendedTooltip" id="58"/>
+					<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="58"/>
 				</LabelField>
 				<LabelField name="ДатаЗавершения" id="24">
 					<DataPath>ДатаЗавершения</DataPath>
@@ -513,7 +513,7 @@
 						</v8:item>
 					</Title>
 					<ContextMenu name="ДатаЗавершенияКонтекстноеМеню" id="25"/>
-					<ExtendedTooltip name="ДатаЗавершенияExtendedTooltip" id="59"/>
+					<ExtendedTooltip name="ДатаЗавершенияРасширеннаяПодсказка" id="59"/>
 				</LabelField>
 				<UsualGroup name="ГруппаСостояние" id="36">
 					<Title>
@@ -592,22 +592,22 @@
 					<v8:content>Группа повтор утверждения</v8:content>
 				</v8:item>
 			</Title>
-			<ExtendedTooltip name="ГруппаПовторУтвержденияExtendedTooltip" id="63"/>
+			<ExtendedTooltip name="ГруппаПовторУтвержденияРасширеннаяПодсказка" id="63"/>
 			<ChildItems>
 				<Button name="ОК" id="32">
 					<Type>CommandBarButton</Type>
 					<CommandName>Form.Command.ОК</CommandName>
-					<ExtendedTooltip name="ОКExtendedTooltip" id="64"/>
+					<ExtendedTooltip name="ОКРасширеннаяПодсказка" id="64"/>
 				</Button>
 				<Button name="Отмена" id="33">
 					<Type>CommandBarButton</Type>
 					<CommandName>Form.Command.Отмена</CommandName>
-					<ExtendedTooltip name="ОтменаExtendedTooltip" id="65"/>
+					<ExtendedTooltip name="ОтменаРасширеннаяПодсказка" id="65"/>
 				</Button>
 				<Button name="Справка" id="34">
 					<Type>CommandBarButton</Type>
 					<CommandName>Form.StandardCommand.Help</CommandName>
-					<ExtendedTooltip name="СправкаExtendedTooltip" id="66"/>
+					<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="66"/>
 				</Button>
 			</ChildItems>
 		</CommandBar>

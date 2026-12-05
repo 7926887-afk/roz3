@@ -288,6 +288,93 @@
 											<PagesRepresentation>None</PagesRepresentation>
 											<ExtendedTooltip name="СтраницыНастроекРасширеннаяПодсказка" id="37"/>
 											<ChildItems>
+												<Page name="СтраницаМониторСостояния" id="19478">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Монитор состояния</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Страница монитор состояния</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Vertical</Group>
+													<ExtendedTooltip name="СтраницаМониторСостоянияРасширеннаяПодсказка" id="19479"/>
+													<ChildItems>
+														<UsualGroup name="ГруппаМониторВертикальная" id="19480">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа монитор вертикальная</v8:content>
+																</v8:item>
+															</Title>
+															<Width>46</Width>
+															<Group>Vertical</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ShowAsCard>true</ShowAsCard>
+															<ExtendedTooltip name="ГруппаМониторВертикальнаяРасширеннаяПодсказка" id="19481"/>
+															<ChildItems>
+																<UsualGroup name="ГруппаМонитор" id="19482">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа монитор</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTipRepresentation>ShowAuto</ToolTipRepresentation>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаМониторРасширеннаяПодсказка" id="19483">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>При запуске РМК осуществляется проверка настроек и оборудования.</v8:content>
+																			</v8:item>
+																		</Title>
+																	</ExtendedTooltip>
+																	<ChildItems>
+																		<CheckBoxField name="НастройкиРМКИспользоватьМонитор" id="19484">
+																			<DataPath>НастройкиРМК.ИспользоватьМонитор</DataPath>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Монитор состояния</v8:content>
+																				</v8:item>
+																			</Title>
+																			<TitleLocation>Right</TitleLocation>
+																			<ToolTipRepresentation>ShowAuto</ToolTipRepresentation>
+																			<ContextMenu name="НастройкиРМКИспользоватьМониторКонтекстноеМеню" id="19485"/>
+																			<ExtendedTooltip name="НастройкиРМКИспользоватьМониторРасширеннаяПодсказка" id="19486"/>
+																		</CheckBoxField>
+																	</ChildItems>
+																</UsualGroup>
+																<UsualGroup name="ГруппаСкрыватьМонитор" id="19488">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа скрывать монитор</v8:content>
+																		</v8:item>
+																	</Title>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаСкрыватьМониторРасширеннаяПодсказка" id="19489"/>
+																	<ChildItems>
+																		<CheckBoxField name="НастройкиРМКСкрыватьМониторПриАктуальномСостоянии" id="19490">
+																			<DataPath>НастройкиРМК.СкрыватьМониторПриАктуальномСостоянии</DataPath>
+																			<TitleLocation>Right</TitleLocation>
+																			<ContextMenu name="НастройкиРМКСкрыватьМониторПриАктуальномСостоянииКонтекстноеМеню" id="19491"/>
+																			<ExtendedTooltip name="НастройкиРМКСкрыватьМониторПриАктуальномСостоянииРасширеннаяПодсказка" id="19492"/>
+																		</CheckBoxField>
+																	</ChildItems>
+																</UsualGroup>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</Page>
 												<Page name="СтраницаПродажи" id="66">
 													<Title>
 														<v8:item>
@@ -1554,6 +1641,59 @@
 																						</Title>
 																					</ExtendedTooltip>
 																				</InputField>
+																				<UsualGroup name="ГруппаТаймаут" id="20211">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа таймаут</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<Group>AlwaysHorizontal</Group>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаТаймаутРасширеннаяПодсказка" id="20212">
+																						<AutoMaxWidth>false</AutoMaxWidth>
+																						<MaxWidth>42</MaxWidth>
+																						<Title formatted="false">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>Время до запроса повторной авторизации при простое.</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<InputField name="НастройкиРМКТаймаутАвторизация" id="20213">
+																							<DataPath>НастройкиРМК.ТаймаутАвторизация</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Таймаут повторной авторизации</v8:content>
+																								</v8:item>
+																							</Title>
+																							<TitleLocation>Top</TitleLocation>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<Width>22</Width>
+																							<AutoMaxWidth>false</AutoMaxWidth>
+																							<MaxWidth>21</MaxWidth>
+																							<HorizontalStretch>true</HorizontalStretch>
+																							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																							<ContextMenu name="НастройкиРМКТаймаутАвторизацияКонтекстноеМеню" id="20214"/>
+																							<ExtendedTooltip name="НастройкиРМКТаймаутАвторизацияРасширеннаяПодсказка" id="20215">
+																								<MaxWidth>42</MaxWidth>
+																							</ExtendedTooltip>
+																						</InputField>
+																						<LabelDecoration name="ИзмерениеТаймаута" id="20217">
+																							<Title formatted="false">
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>мин.</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ContextMenu name="ИзмерениеТаймаутаКонтекстноеМеню" id="20218"/>
+																							<ExtendedTooltip name="ИзмерениеТаймаутаРасширеннаяПодсказка" id="20219"/>
+																						</LabelDecoration>
+																					</ChildItems>
+																				</UsualGroup>
 																				<UsualGroup name="ГруппаИспользоватьКассиров" id="548">
 																					<Title>
 																						<v8:item>
@@ -1633,6 +1773,14 @@
 																						<CommandName>Form.Command.СоздатьКассираДляВхода</CommandName>
 																						<ExtendedTooltip name="КассирыДляВходаСоздатьКассираДляВходаРасширеннаяПодсказка" id="1852"/>
 																					</Button>
+																					<Button name="ПоказатьКодСотрудника" id="20220">
+																						<Type>CommandBarButton</Type>
+																						<Visible>false</Visible>
+																						<CommandName>Form.Command.ПоказатьКодСотрудника</CommandName>
+																						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+																						<ButtonImportance>Supplementary</ButtonImportance>
+																						<ExtendedTooltip name="ПоказатьКодСотрудникаРасширеннаяПодсказка" id="20221"/>
+																					</Button>
 																				</ChildItems>
 																			</AutoCommandBar>
 																			<ExtendedTooltip name="КассирыДляВходаРасширеннаяПодсказка" id="553"/>
@@ -1705,6 +1853,163 @@
 																</Page>
 															</ChildItems>
 														</Pages>
+													</ChildItems>
+												</Page>
+												<Page name="СтраницаПодтвержденияДействий" id="18242">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Страница подтверждения действий</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="СтраницаПодтвержденияДействийРасширеннаяПодсказка" id="18243"/>
+													<ChildItems>
+														<UsualGroup name="ГруппаНастройкиПодтверждения" id="18244">
+															<Group>Vertical</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаНастройкиПодтвержденияРасширеннаяПодсказка" id="18245"/>
+															<ChildItems>
+																<Table name="НастройкиПодтверждения" id="18246">
+																	<Representation>List</Representation>
+																	<ChangeRowSet>false</ChangeRowSet>
+																	<ChangeRowOrder>false</ChangeRowOrder>
+																	<HeightInTableRows>4</HeightInTableRows>
+																	<SelectionMode>SingleRow</SelectionMode>
+																	<VerticalStretch>false</VerticalStretch>
+																	<DataPath>НастройкиПодтверждения</DataPath>
+																	<CommandSet>
+																		<ExcludedCommand>Add</ExcludedCommand>
+																		<ExcludedCommand>CancelSearch</ExcludedCommand>
+																		<ExcludedCommand>ClearTableMarksAppearance</ExcludedCommand>
+																		<ExcludedCommand>Copy</ExcludedCommand>
+																		<ExcludedCommand>Delete</ExcludedCommand>
+																		<ExcludedCommand>Find</ExcludedCommand>
+																		<ExcludedCommand>FindByCurrentValue</ExcludedCommand>
+																		<ExcludedCommand>MoveDown</ExcludedCommand>
+																		<ExcludedCommand>MoveUp</ExcludedCommand>
+																		<ExcludedCommand>OutputList</ExcludedCommand>
+																		<ExcludedCommand>SearchEverywhere</ExcludedCommand>
+																		<ExcludedCommand>SearchHistory</ExcludedCommand>
+																		<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+																		<ExcludedCommand>SortListAsc</ExcludedCommand>
+																		<ExcludedCommand>SortListDesc</ExcludedCommand>
+																	</CommandSet>
+																	<SearchStringLocation>None</SearchStringLocation>
+																	<ViewStatusLocation>None</ViewStatusLocation>
+																	<ShowCommandBar>auto</ShowCommandBar>
+																	<RowFilter xsi:nil="true"/>
+																	<ContextMenu name="НастройкиПодтвержденияКонтекстноеМеню" id="18247"/>
+																	<AutoCommandBar name="НастройкиПодтвержденияКоманднаяПанель" id="18248">
+																		<Autofill>false</Autofill>
+																	</AutoCommandBar>
+																	<ExtendedTooltip name="НастройкиПодтвержденияРасширеннаяПодсказка" id="18249"/>
+																	<SearchStringAddition name="НастройкиПодтвержденияСтрокаПоиска" id="18250">
+																		<AdditionSource>
+																			<Item>НастройкиПодтверждения</Item>
+																			<Type>SearchStringRepresentation</Type>
+																		</AdditionSource>
+																		<ContextMenu name="НастройкиПодтвержденияСтрокаПоискаКонтекстноеМеню" id="18251"/>
+																		<ExtendedTooltip name="НастройкиПодтвержденияСтрокаПоискаРасширеннаяПодсказка" id="18252"/>
+																	</SearchStringAddition>
+																	<ViewStatusAddition name="НастройкиПодтвержденияСостояниеПросмотра" id="18253">
+																		<AdditionSource>
+																			<Item>НастройкиПодтверждения</Item>
+																			<Type>ViewStatusRepresentation</Type>
+																		</AdditionSource>
+																		<ContextMenu name="НастройкиПодтвержденияСостояниеПросмотраКонтекстноеМеню" id="18254"/>
+																		<ExtendedTooltip name="НастройкиПодтвержденияСостояниеПросмотраРасширеннаяПодсказка" id="18255"/>
+																	</ViewStatusAddition>
+																	<SearchControlAddition name="НастройкиПодтвержденияУправлениеПоиском" id="18256">
+																		<AdditionSource>
+																			<Item>НастройкиПодтверждения</Item>
+																			<Type>SearchControl</Type>
+																		</AdditionSource>
+																		<ContextMenu name="НастройкиПодтвержденияУправлениеПоискомКонтекстноеМеню" id="18257"/>
+																		<ExtendedTooltip name="НастройкиПодтвержденияУправлениеПоискомРасширеннаяПодсказка" id="18258"/>
+																	</SearchControlAddition>
+																	<Events>
+																		<Event name="Selection">НастройкиПодтвержденияВыбор</Event>
+																	</Events>
+																	<ChildItems>
+																		<LabelField name="НастройкиПодтвержденияПредставлениеСобытия" id="18267">
+																			<DataPath>НастройкиПодтверждения.ПредставлениеСобытия</DataPath>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Событие</v8:content>
+																				</v8:item>
+																			</Title>
+																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
+																			<AutoWidthInTable>None</AutoWidthInTable>
+																			<ContextMenu name="НастройкиПодтвержденияПредставлениеСобытияКонтекстноеМеню" id="18268"/>
+																			<ExtendedTooltip name="НастройкиПодтвержденияПредставлениеСобытияРасширеннаяПодсказка" id="18269"/>
+																		</LabelField>
+																		<LabelField name="НастройкиПодтвержденияПереходКНастройке" id="18271">
+																			<DataPath>НастройкиПодтверждения.ПереходКНастройке</DataPath>
+																			<EditMode>Directly</EditMode>
+																			<CellHyperlink>true</CellHyperlink>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
+																			<Width>10</Width>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<Hiperlink>true</Hiperlink>
+																			<ContextMenu name="НастройкиПодтвержденияПереходКНастройкеКонтекстноеМеню" id="18272"/>
+																			<ExtendedTooltip name="НастройкиПодтвержденияПереходКНастройкеРасширеннаяПодсказка" id="18273"/>
+																		</LabelField>
+																		<CheckBoxField name="НастройкиПодтвержденияПодтверждение" id="18275">
+																			<DataPath>НастройкиПодтверждения.Подтверждение</DataPath>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Подтверждать</v8:content>
+																				</v8:item>
+																			</Title>
+																			<HorizontalAlign>Right</HorizontalAlign>
+																			<EditMode>Directly</EditMode>
+																			<CheckBoxType>CheckBox</CheckBoxType>
+																			<ContextMenu name="НастройкиПодтвержденияПодтверждениеКонтекстноеМеню" id="18276"/>
+																			<ExtendedTooltip name="НастройкиПодтвержденияПодтверждениеРасширеннаяПодсказка" id="18277"/>
+																		</CheckBoxField>
+																	</ChildItems>
+																</Table>
+																<UsualGroup name="ГруппаОтложеннаяПроверкаНаКСО" id="18279">
+																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаОтложеннаяПроверкаНаКСОРасширеннаяПодсказка" id="18280">
+																		<AutoMaxWidth>false</AutoMaxWidth>
+																		<MaxWidth>42</MaxWidth>
+																		<HorizontalStretch>true</HorizontalStretch>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Подтверждение операций сотрудником будет отложено до момента перехода к оплате.
+Список операций, по которым возможна отложенная проверка:
+- проверка возраста сотрудником,
+- уменьшение количества товара,
+- контроль корректности выбранного товара.</v8:content>
+																			</v8:item>
+																		</Title>
+																	</ExtendedTooltip>
+																	<ChildItems>
+																		<CheckBoxField name="НастройкиРМКОтложеннаяПроверкаНаКСО" id="18281">
+																			<DataPath>НастройкиРМК.ОтложеннаяПроверкаНаКСО</DataPath>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Отложенная проверка</v8:content>
+																				</v8:item>
+																			</Title>
+																			<TitleLocation>Right</TitleLocation>
+																			<ContextMenu name="НастройкиРМКОтложеннаяПроверкаНаКСОКонтекстноеМеню" id="18282"/>
+																			<ExtendedTooltip name="НастройкиРМКОтложеннаяПроверкаНаКСОРасширеннаяПодсказка" id="18283"/>
+																		</CheckBoxField>
+																	</ChildItems>
+																</UsualGroup>
+															</ChildItems>
+														</UsualGroup>
 													</ChildItems>
 												</Page>
 												<Page name="СтраницаСкупка" id="992">
@@ -2271,6 +2576,34 @@
 																				</CheckBoxField>
 																			</ChildItems>
 																		</UsualGroup>
+																		<UsualGroup name="ГруппаСчитываниеКарты" id="17780">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа считывание карты</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																			<ShowTitle>false</ShowTitle>
+																			<ExtendedTooltip name="ГруппаСчитываниеКартыРасширеннаяПодсказка" id="17781">
+																				<AutoMaxWidth>false</AutoMaxWidth>
+																				<MaxWidth>42</MaxWidth>
+																				<Title formatted="false">
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>При активации этой настройки на рабочем месте кассира станет доступно считывание карты лояльности исключительно посредством сканирования штрихкода - другие способы будут недоступны.</v8:content>
+																					</v8:item>
+																				</Title>
+																			</ExtendedTooltip>
+																			<ChildItems>
+																				<CheckBoxField name="НастройкиРМКСчитыватьДисконтнуюКартуСканированием" id="17782">
+																					<DataPath>НастройкиРМК.СчитыватьДисконтнуюКартуСканированием</DataPath>
+																					<TitleLocation>Right</TitleLocation>
+																					<ContextMenu name="НастройкиРМКСчитыватьДисконтнуюКартуСканированиемКонтекстноеМеню" id="17783"/>
+																					<ExtendedTooltip name="НастройкиРМКСчитыватьДисконтнуюКартуСканированиемРасширеннаяПодсказка" id="17784"/>
+																				</CheckBoxField>
+																			</ChildItems>
+																		</UsualGroup>
 																	</ChildItems>
 																</UsualGroup>
 																<UsualGroup name="ГруппаНастройкиСМСКарточка" id="3296">
@@ -2801,6 +3134,38 @@
 																						</CheckBoxField>
 																					</ChildItems>
 																				</UsualGroup>
+																				<UsualGroup name="ГруппаСоздатьПокупателя" id="20948">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа создать покупателя</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTip>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа создать покупателя</v8:content>
+																						</v8:item>
+																					</ToolTip>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаСоздатьПокупателяРасширеннаяПодсказка" id="20949">
+																						<Title formatted="false">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>Будет доступна возможность создавать контрагента в рабочем месте кассира.</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<CheckBoxField name="НастройкиРМКРазрешитьСоздаватьПокупателя" id="20950">
+																							<DataPath>НастройкиРМК.РазрешитьСоздаватьПокупателя</DataPath>
+																							<TitleLocation>Right</TitleLocation>
+																							<ContextMenu name="НастройкиРМКРазрешитьСоздаватьПокупателяКонтекстноеМеню" id="20951"/>
+																							<ExtendedTooltip name="НастройкиРМКРазрешитьСоздаватьПокупателяРасширеннаяПодсказка" id="20952"/>
+																						</CheckBoxField>
+																					</ChildItems>
+																				</UsualGroup>
 																			</ChildItems>
 																		</UsualGroup>
 																	</ChildItems>
@@ -2821,438 +3186,512 @@
 													<Group>Vertical</Group>
 													<ExtendedTooltip name="СкидкиИОкругленияРасширеннаяПодсказка" id="41"/>
 													<ChildItems>
-														<UsualGroup name="ГруппаНастройкиСкидок" id="52">
+														<Pages name="СтраницыНастройкиСкидок" id="16174">
 															<Title>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Настройки скидок</v8:content>
+																	<v8:content>Страницы настройки скидок</v8:content>
 																</v8:item>
 															</Title>
-															<Group>Vertical</Group>
-															<ShowTitle>false</ShowTitle>
-															<ExtendedTooltip name="ГруппаНастройкиСкидокРасширеннаяПодсказка" id="53"/>
+															<PagesRepresentation>TabsOnTop</PagesRepresentation>
+															<ExtendedTooltip name="СтраницыНастройкиСкидокРасширеннаяПодсказка" id="16175"/>
 															<ChildItems>
-																<UsualGroup name="ГруппаРучныеСкидки" id="984">
+																<Page name="СтраницаНастройкиСкидок" id="16176">
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа ручные скидки</v8:content>
+																			<v8:content>Настройки скидок</v8:content>
 																		</v8:item>
 																	</Title>
-																	<Group>Vertical</Group>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаРучныеСкидкиРасширеннаяПодсказка" id="985"/>
+																	<ExtendedTooltip name="СтраницаНастройкиСкидокРасширеннаяПодсказка" id="16177"/>
 																	<ChildItems>
-																		<InputField name="НастройкиРМКМаксимальныйПроцентРучнойСкидки" id="278">
-																			<DataPath>НастройкиРМК.МаксимальныйПроцентРучнойСкидки</DataPath>
+																		<UsualGroup name="ГруппаНастройкиСкидок" id="52">
 																			<Title>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>Максимальный процент ручной скидки</v8:content>
+																					<v8:content>Настройки скидок</v8:content>
 																				</v8:item>
 																			</Title>
-																			<TitleLocation>Top</TitleLocation>
-																			<AutoMaxWidth>false</AutoMaxWidth>
-																			<MaxWidth>42</MaxWidth>
-																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																			<ContextMenu name="НастройкиРМКМаксимальныйПроцентРучнойСкидкиКонтекстноеМеню" id="279"/>
-																			<ExtendedTooltip name="НастройкиРМКМаксимальныйПроцентРучнойСкидкиРасширеннаяПодсказка" id="280"/>
-																		</InputField>
-																		<InputField name="НастройкиРМКМаксимальныйПроцентРучнойНаценки" id="274">
-																			<DataPath>НастройкиРМК.МаксимальныйПроцентРучнойНаценки</DataPath>
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Максимальный процент ручной наценки</v8:content>
-																				</v8:item>
-																			</Title>
-																			<TitleLocation>Top</TitleLocation>
-																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<AutoMaxWidth>false</AutoMaxWidth>
-																			<MaxWidth>42</MaxWidth>
-																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																			<ContextMenu name="НастройкиРМКМаксимальныйПроцентРучнойНаценкиКонтекстноеМеню" id="275"/>
-																			<ExtendedTooltip name="НастройкиРМКМаксимальныйПроцентРучнойНаценкиРасширеннаяПодсказка" id="276">
-																				<AutoMaxWidth>false</AutoMaxWidth>
-																				<MaxWidth>42</MaxWidth>
-																				<HorizontalStretch>true</HorizontalStretch>
-																				<Title formatted="false">
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>«0» - скидки/наценки не используются. </v8:content>
-																					</v8:item>
-																				</Title>
-																			</ExtendedTooltip>
-																		</InputField>
+																			<Group>Vertical</Group>
+																			<ShowTitle>false</ShowTitle>
+																			<ExtendedTooltip name="ГруппаНастройкиСкидокРасширеннаяПодсказка" id="53"/>
+																			<ChildItems>
+																				<UsualGroup name="ГруппаРучныеСкидки" id="984">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа ручные скидки</v8:content>
+																						</v8:item>
+																					</Title>
+																					<Group>Vertical</Group>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаРучныеСкидкиРасширеннаяПодсказка" id="985"/>
+																					<ChildItems>
+																						<InputField name="НастройкиРМКМаксимальныйПроцентРучнойСкидки" id="278">
+																							<DataPath>НастройкиРМК.МаксимальныйПроцентРучнойСкидки</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Максимальный процент ручной скидки</v8:content>
+																								</v8:item>
+																							</Title>
+																							<TitleLocation>Top</TitleLocation>
+																							<AutoMaxWidth>false</AutoMaxWidth>
+																							<MaxWidth>42</MaxWidth>
+																							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																							<ContextMenu name="НастройкиРМКМаксимальныйПроцентРучнойСкидкиКонтекстноеМеню" id="279"/>
+																							<ExtendedTooltip name="НастройкиРМКМаксимальныйПроцентРучнойСкидкиРасширеннаяПодсказка" id="280"/>
+																						</InputField>
+																						<InputField name="НастройкиРМКМаксимальныйПроцентРучнойНаценки" id="274">
+																							<DataPath>НастройкиРМК.МаксимальныйПроцентРучнойНаценки</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Максимальный процент ручной наценки</v8:content>
+																								</v8:item>
+																							</Title>
+																							<TitleLocation>Top</TitleLocation>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<AutoMaxWidth>false</AutoMaxWidth>
+																							<MaxWidth>42</MaxWidth>
+																							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																							<ContextMenu name="НастройкиРМКМаксимальныйПроцентРучнойНаценкиКонтекстноеМеню" id="275"/>
+																							<ExtendedTooltip name="НастройкиРМКМаксимальныйПроцентРучнойНаценкиРасширеннаяПодсказка" id="276">
+																								<AutoMaxWidth>false</AutoMaxWidth>
+																								<MaxWidth>42</MaxWidth>
+																								<HorizontalStretch>true</HorizontalStretch>
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>«0» - скидки/наценки не используются. </v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																						</InputField>
+																					</ChildItems>
+																				</UsualGroup>
+																				<UsualGroup name="ГруппаОкругление" id="385">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа округление</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаОкруглениеРасширеннаяПодсказка" id="386">
+																						<AutoMaxWidth>false</AutoMaxWidth>
+																						<MaxWidth>42</MaxWidth>
+																						<HorizontalStretch>true</HorizontalStretch>
+																						<Title formatted="false">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>Округление уменьшает сумму чека при оплате наличными.</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<RadioButtonField name="НастройкиРМКТочностьОкругления" id="1531">
+																							<DataPath>НастройкиРМК.ТочностьОкругления</DataPath>
+																							<TitleLocation>Top</TitleLocation>
+																							<MarkRequiredComplete>false</MarkRequiredComplete>
+																							<RadioButtonType>Tumbler</RadioButtonType>
+																							<ContextMenu name="НастройкиРМКТочностьОкругленияКонтекстноеМеню" id="1532"/>
+																							<ExtendedTooltip name="НастройкиРМКТочностьОкругленияРасширеннаяПодсказка" id="1533"/>
+																						</RadioButtonField>
+																					</ChildItems>
+																				</UsualGroup>
+																				<UsualGroup name="ГруппаРасчетСкидок" id="1016">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа расчет скидок</v8:content>
+																						</v8:item>
+																					</Title>
+																					<Group>Vertical</Group>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаРасчетСкидокРасширеннаяПодсказка" id="1017"/>
+																					<ChildItems>
+																						<UsualGroup name="ГруппаПолныйПересчет" id="387">
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Группа полный пересчет</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<ShowTitle>false</ShowTitle>
+																							<ExtendedTooltip name="ГруппаПолныйПересчетРасширеннаяПодсказка" id="388">
+																								<AutoMaxWidth>false</AutoMaxWidth>
+																								<MaxWidth>42</MaxWidth>
+																								<HorizontalStretch>true</HorizontalStretch>
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Производит пересчет скидок при любом изменении чека. Может значительно замедлить работу рабочего места кассира.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<ChildItems>
+																								<CheckBoxField name="НастройкиРМКПроизводитьПолныйРасчетСкидок" id="369">
+																									<DataPath>НастройкиРМК.ПроизводитьПолныйРасчетСкидок</DataPath>
+																									<Title>
+																										<v8:item>
+																											<v8:lang>ru</v8:lang>
+																											<v8:content>Автоматический пересчет скидок</v8:content>
+																										</v8:item>
+																									</Title>
+																									<TitleLocation>Right</TitleLocation>
+																									<ContextMenu name="НастройкиРМКПроизводитьПолныйРасчетСкидокКонтекстноеМеню" id="370"/>
+																									<ExtendedTooltip name="НастройкиРМКПроизводитьПолныйРасчетСкидокРасширеннаяПодсказка" id="371"/>
+																								</CheckBoxField>
+																							</ChildItems>
+																						</UsualGroup>
+																						<UsualGroup name="ГруппаВопросПоРасчету" id="389">
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Группа вопрос по расчету</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<ShowTitle>false</ShowTitle>
+																							<ExtendedTooltip name="ГруппаВопросПоРасчетуРасширеннаяПодсказка" id="390">
+																								<AutoMaxWidth>false</AutoMaxWidth>
+																								<MaxWidth>42</MaxWidth>
+																								<HorizontalStretch>true</HorizontalStretch>
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Позволяет вывести диалог с вопросом о расчете скидок.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<ChildItems>
+																								<CheckBoxField name="НастройкиРМКВопросПоРасчетуСкидок" id="373">
+																									<DataPath>НастройкиРМК.ВопросПоРасчетуСкидок</DataPath>
+																									<Title>
+																										<v8:item>
+																											<v8:lang>ru</v8:lang>
+																											<v8:content>Вопрос по расчету скидок</v8:content>
+																										</v8:item>
+																									</Title>
+																									<TitleLocation>Right</TitleLocation>
+																									<ContextMenu name="НастройкиРМКВопросПоРасчетуСкидокКонтекстноеМеню" id="374"/>
+																									<ExtendedTooltip name="НастройкиРМКВопросПоРасчетуСкидокРасширеннаяПодсказка" id="375"/>
+																								</CheckBoxField>
+																							</ChildItems>
+																						</UsualGroup>
+																						<UsualGroup name="ГруппаИспользоватьПромокоды" id="391">
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Группа использовать промокоды</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<ShowTitle>false</ShowTitle>
+																							<ExtendedTooltip name="ГруппаИспользоватьПромокодыРасширеннаяПодсказка" id="392">
+																								<AutoMaxWidth>false</AutoMaxWidth>
+																								<MaxWidth>42</MaxWidth>
+																								<HorizontalStretch>true</HorizontalStretch>
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Позволяет вводить промокоды для активации скидок.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<ChildItems>
+																								<CheckBoxField name="НастройкиРМКИспользоватьПромокоды" id="377">
+																									<DataPath>НастройкиРМК.ИспользоватьПромокоды</DataPath>
+																									<Title>
+																										<v8:item>
+																											<v8:lang>ru</v8:lang>
+																											<v8:content>Использовать промокоды</v8:content>
+																										</v8:item>
+																									</Title>
+																									<TitleLocation>Right</TitleLocation>
+																									<ContextMenu name="НастройкиРМКИспользоватьПромокодыКонтекстноеМеню" id="378"/>
+																									<ExtendedTooltip name="НастройкиРМКИспользоватьПромокодыРасширеннаяПодсказка" id="379"/>
+																								</CheckBoxField>
+																							</ChildItems>
+																						</UsualGroup>
+																						<UsualGroup name="ГруппаОплатаБонусами" id="449">
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Группа оплата бонусами</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<ShowTitle>false</ShowTitle>
+																							<ExtendedTooltip name="ГруппаОплатаБонусамиРасширеннаяПодсказка" id="450">
+																								<AutoMaxWidth>false</AutoMaxWidth>
+																								<MaxWidth>42</MaxWidth>
+																								<HorizontalStretch>true</HorizontalStretch>
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Принимать оплату по данным бонусного баланса карты из управляющей системы.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<ChildItems>
+																								<CheckBoxField name="НастройкиРМКИспользоватьОплатуБонусами" id="417">
+																									<DataPath>НастройкиРМК.ИспользоватьОплатуБонусами</DataPath>
+																									<Title>
+																										<v8:item>
+																											<v8:lang>ru</v8:lang>
+																											<v8:content>Использовать оплату бонусами</v8:content>
+																										</v8:item>
+																									</Title>
+																									<TitleLocation>Right</TitleLocation>
+																									<ContextMenu name="НастройкиРМКИспользоватьОплатуБонусамиКонтекстноеМеню" id="418"/>
+																									<ExtendedTooltip name="НастройкиРМКИспользоватьОплатуБонусамиРасширеннаяПодсказка" id="419"/>
+																								</CheckBoxField>
+																							</ChildItems>
+																						</UsualGroup>
+																						<UsualGroup name="ГруппаОплатаСертификатом" id="451">
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Группа оплата сертификатом</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<ShowTitle>false</ShowTitle>
+																							<ExtendedTooltip name="ГруппаОплатаСертификатомРасширеннаяПодсказка" id="452">
+																								<AutoMaxWidth>false</AutoMaxWidth>
+																								<MaxWidth>42</MaxWidth>
+																								<HorizontalStretch>true</HorizontalStretch>
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Принимать оплату по данным статуса и баланса сертификата из управляющей системы.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<ChildItems>
+																								<CheckBoxField name="НастройкиРМКИспользоватьОплатуСертификатами" id="421">
+																									<DataPath>НастройкиРМК.ИспользоватьОплатуСертификатами</DataPath>
+																									<Title>
+																										<v8:item>
+																											<v8:lang>ru</v8:lang>
+																											<v8:content>Использовать оплату сертификатами</v8:content>
+																										</v8:item>
+																									</Title>
+																									<TitleLocation>Right</TitleLocation>
+																									<ContextMenu name="НастройкиРМКИспользоватьОплатуСертификатамиКонтекстноеМеню" id="422"/>
+																									<ExtendedTooltip name="НастройкиРМКИспользоватьОплатуСертификатамиРасширеннаяПодсказка" id="423"/>
+																								</CheckBoxField>
+																							</ChildItems>
+																						</UsualGroup>
+																						<UsualGroup name="ГруппаВыдаватьПодарок" id="980">
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Группа выдавать подарок</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																							<ShowTitle>false</ShowTitle>
+																							<ExtendedTooltip name="ГруппаВыдаватьПодарокРасширеннаяПодсказка" id="981">
+																								<AutoMaxWidth>false</AutoMaxWidth>
+																								<MaxWidth>38</MaxWidth>
+																								<HorizontalStretch>true</HorizontalStretch>
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>При расчете скидок, также будут учитываться подарки.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<ChildItems>
+																								<CheckBoxField name="НастройкиРМКВыдаватьПодарокНаКассе" id="976">
+																									<DataPath>НастройкиРМК.ВыдаватьПодарокНаКассе</DataPath>
+																									<Visible>false</Visible>
+																									<Title>
+																										<v8:item>
+																											<v8:lang>ru</v8:lang>
+																											<v8:content>Выдавать подарок на кассе</v8:content>
+																										</v8:item>
+																									</Title>
+																									<ContextMenu name="НастройкиРМКВыдаватьПодарокНаКассеКонтекстноеМеню" id="977"/>
+																									<ExtendedTooltip name="НастройкиРМКВыдаватьПодарокНаКассеРасширеннаяПодсказка" id="978"/>
+																								</CheckBoxField>
+																							</ChildItems>
+																						</UsualGroup>
+																					</ChildItems>
+																				</UsualGroup>
+																			</ChildItems>
+																		</UsualGroup>
 																	</ChildItems>
-																</UsualGroup>
-																<UsualGroup name="ГруппаОкругление" id="385">
+																</Page>
+																<Page name="СтраницаСоциальныхКатегорий" id="15240">
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа округление</v8:content>
+																			<v8:content>Социальные категории</v8:content>
 																		</v8:item>
 																	</Title>
-																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаОкруглениеРасширеннаяПодсказка" id="386">
-																		<AutoMaxWidth>false</AutoMaxWidth>
-																		<MaxWidth>42</MaxWidth>
-																		<HorizontalStretch>true</HorizontalStretch>
-																		<Title formatted="false">
-																			<v8:item>
-																				<v8:lang>ru</v8:lang>
-																				<v8:content>Округление уменьшает сумму чека при оплате наличными.</v8:content>
-																			</v8:item>
-																		</Title>
-																	</ExtendedTooltip>
+																	<ExtendedTooltip name="СтраницаСоциальныхКатегорийРасширеннаяПодсказка" id="15241"/>
 																	<ChildItems>
-																		<RadioButtonField name="НастройкиРМКТочностьОкругления" id="1531">
-																			<DataPath>НастройкиРМК.ТочностьОкругления</DataPath>
-																			<TitleLocation>Top</TitleLocation>
-																			<MarkRequiredComplete>false</MarkRequiredComplete>
-																			<RadioButtonType>Tumbler</RadioButtonType>
-																			<ContextMenu name="НастройкиРМКТочностьОкругленияКонтекстноеМеню" id="1532"/>
-																			<ExtendedTooltip name="НастройкиРМКТочностьОкругленияРасширеннаяПодсказка" id="1533"/>
-																		</RadioButtonField>
+																		<UsualGroup name="ГруппаПодтверждениеMAX" id="16178">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа подтверждение MAX</v8:content>
+																				</v8:item>
+																			</Title>
+																			<Group>Vertical</Group>
+																			<ShowTitle>false</ShowTitle>
+																			<ShowAsCard>true</ShowAsCard>
+																			<ExtendedTooltip name="ГруппаПодтверждениеMAXРасширеннаяПодсказка" id="16179"/>
+																			<ChildItems>
+																				<UsualGroup name="ГруппаПодтверждениеСтатусовПокупателяЧерезMAX" id="12232">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Подтверждение статусов покупателя через MAX</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<Group>Vertical</Group>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаПодтверждениеСтатусовПокупателяЧерезMAXРасширеннаяПодсказка" id="12233">
+																						<AutoMaxWidth>false</AutoMaxWidth>
+																						<MaxWidth>42</MaxWidth>
+																						<Title formatted="true">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>&lt;link e1cib/list/ОбщаяФорма.ФормаНастройкиMAX&gt;Параметры подключения&lt;/&gt; подтверждения статуса пенсионера вводятся для организаций, по которым оформляются продажи.</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<CheckBoxField name="НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAX" id="12234">
+																							<DataPath>НастройкиРМК.ИспользоватьПодтверждениеСтатусовПокупателяЧерезMAX</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Использовать подтверждение статуса пенсионера через MAX</v8:content>
+																								</v8:item>
+																							</Title>
+																							<TitleLocation>Right</TitleLocation>
+																							<ToolTipRepresentation>None</ToolTipRepresentation>
+																							<ContextMenu name="НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAXКонтекстноеМеню" id="12235"/>
+																							<ExtendedTooltip name="НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAXРасширеннаяПодсказка" id="12236"/>
+																							<Events>
+																								<Event name="OnChange">НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAXПриИзменении</Event>
+																							</Events>
+																						</CheckBoxField>
+																					</ChildItems>
+																				</UsualGroup>
+																				<UsualGroup name="ГруппаПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателя" id="12238">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа показывать на дисплеи покупателя QRMAXСтатусов покупателя</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTipRepresentation>None</ToolTipRepresentation>
+																					<Group>Vertical</Group>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателяРасширеннаяПодсказка" id="12239">
+																						<AutoMaxWidth>false</AutoMaxWidth>
+																						<MaxWidth>42</MaxWidth>
+																						<HorizontalStretch>true</HorizontalStretch>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<CheckBoxField name="НастройкиРМКПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателя" id="12240">
+																							<DataPath>НастройкиРМК.ПоказыватьНаДисплеиПокупателяQRMAX</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Показывать на дисплее покупателя QR MAX</v8:content>
+																								</v8:item>
+																							</Title>
+																							<TitleLocation>Right</TitleLocation>
+																							<ContextMenu name="НастройкиРМКПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателяКонтекстноеМеню" id="12241"/>
+																							<ExtendedTooltip name="НастройкиРМКПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателяРасширеннаяПодсказка" id="12242"/>
+																						</CheckBoxField>
+																					</ChildItems>
+																				</UsualGroup>
+																			</ChildItems>
+																		</UsualGroup>
+																		<Table name="СкидкиНаценкиКатегорииГраждан" id="15242">
+																			<Representation>List</Representation>
+																			<Visible>false</Visible>
+																			<SelectionMode>SingleRow</SelectionMode>
+																			<AutoInsertNewRow>true</AutoInsertNewRow>
+																			<EnableStartDrag>true</EnableStartDrag>
+																			<EnableDrag>true</EnableDrag>
+																			<DataPath>СкидкиНаценкиКатегорииГраждан</DataPath>
+																			<ShowCommandBar>auto</ShowCommandBar>
+																			<RowFilter xsi:nil="true"/>
+																			<ContextMenu name="СкидкиНаценкиКатегорииГражданКонтекстноеМеню" id="15243"/>
+																			<AutoCommandBar name="СкидкиНаценкиКатегорииГражданКоманднаяПанель" id="15244">
+																				<Autofill>false</Autofill>
+																			</AutoCommandBar>
+																			<ExtendedTooltip name="СкидкиНаценкиКатегорииГражданРасширеннаяПодсказка" id="15245"/>
+																			<SearchStringAddition name="СкидкиНаценкиКатегорииГражданСтрокаПоиска" id="15246">
+																				<AdditionSource>
+																					<Item>СкидкиНаценкиКатегорииГраждан</Item>
+																					<Type>SearchStringRepresentation</Type>
+																				</AdditionSource>
+																				<ContextMenu name="СкидкиНаценкиКатегорииГражданСтрокаПоискаКонтекстноеМеню" id="15247"/>
+																				<ExtendedTooltip name="СкидкиНаценкиКатегорииГражданСтрокаПоискаРасширеннаяПодсказка" id="15248"/>
+																			</SearchStringAddition>
+																			<ViewStatusAddition name="СкидкиНаценкиКатегорииГражданСостояниеПросмотра" id="15249">
+																				<AdditionSource>
+																					<Item>СкидкиНаценкиКатегорииГраждан</Item>
+																					<Type>ViewStatusRepresentation</Type>
+																				</AdditionSource>
+																				<ContextMenu name="СкидкиНаценкиКатегорииГражданСостояниеПросмотраКонтекстноеМеню" id="15250"/>
+																				<ExtendedTooltip name="СкидкиНаценкиКатегорииГражданСостояниеПросмотраРасширеннаяПодсказка" id="15251"/>
+																			</ViewStatusAddition>
+																			<SearchControlAddition name="СкидкиНаценкиКатегорииГражданУправлениеПоиском" id="15252">
+																				<AdditionSource>
+																					<Item>СкидкиНаценкиКатегорииГраждан</Item>
+																					<Type>SearchControl</Type>
+																				</AdditionSource>
+																				<ContextMenu name="СкидкиНаценкиКатегорииГражданУправлениеПоискомКонтекстноеМеню" id="15253"/>
+																				<ExtendedTooltip name="СкидкиНаценкиКатегорииГражданУправлениеПоискомРасширеннаяПодсказка" id="15254"/>
+																			</SearchControlAddition>
+																			<ChildItems>
+																				<InputField name="СкидкиНаценкиКатегорииГражданСоциальнаяКатегория" id="15263">
+																					<DataPath>СкидкиНаценкиКатегорииГраждан.СоциальнаяКатегория</DataPath>
+																					<ReadOnly>true</ReadOnly>
+																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
+																					<AutoWidthInTable>None</AutoWidthInTable>
+																					<HorizontalStretch>true</HorizontalStretch>
+																					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																					<ContextMenu name="СкидкиНаценкиКатегорииГражданСоциальнаяКатегорияКонтекстноеМеню" id="15264"/>
+																					<ExtendedTooltip name="СкидкиНаценкиКатегорииГражданСоциальнаяКатегорияРасширеннаяПодсказка" id="15265"/>
+																				</InputField>
+																				<InputField name="СкидкиНаценкиКатегорииГражданЗначениеСкидкиНаценки" id="15267">
+																					<DataPath>СкидкиНаценкиКатегорииГраждан.ЗначениеСкидкиНаценки</DataPath>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Значение</v8:content>
+																						</v8:item>
+																					</Title>
+																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
+																					<AutoWidthInTable>ByDataAndTitle</AutoWidthInTable>
+																					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																					<ContextMenu name="СкидкиНаценкиКатегорииГражданЗначениеСкидкиНаценкиКонтекстноеМеню" id="15268"/>
+																					<ExtendedTooltip name="СкидкиНаценкиКатегорииГражданЗначениеСкидкиНаценкиРасширеннаяПодсказка" id="15269"/>
+																				</InputField>
+																			</ChildItems>
+																		</Table>
 																	</ChildItems>
-																</UsualGroup>
-																<UsualGroup name="ГруппаРасчетСкидок" id="1016">
-																	<Title>
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа расчет скидок</v8:content>
-																		</v8:item>
-																	</Title>
-																	<Group>Vertical</Group>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаРасчетСкидокРасширеннаяПодсказка" id="1017"/>
-																	<ChildItems>
-																		<UsualGroup name="ГруппаПолныйПересчет" id="387">
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа полный пересчет</v8:content>
-																				</v8:item>
-																			</Title>
-																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаПолныйПересчетРасширеннаяПодсказка" id="388">
-																				<AutoMaxWidth>false</AutoMaxWidth>
-																				<MaxWidth>42</MaxWidth>
-																				<HorizontalStretch>true</HorizontalStretch>
-																				<Title formatted="false">
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>Производит пересчет скидок при любом изменении чека. Может значительно замедлить работу рабочего места кассира.</v8:content>
-																					</v8:item>
-																				</Title>
-																			</ExtendedTooltip>
-																			<ChildItems>
-																				<CheckBoxField name="НастройкиРМКПроизводитьПолныйРасчетСкидок" id="369">
-																					<DataPath>НастройкиРМК.ПроизводитьПолныйРасчетСкидок</DataPath>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Автоматический пересчет скидок</v8:content>
-																						</v8:item>
-																					</Title>
-																					<TitleLocation>Right</TitleLocation>
-																					<ContextMenu name="НастройкиРМКПроизводитьПолныйРасчетСкидокКонтекстноеМеню" id="370"/>
-																					<ExtendedTooltip name="НастройкиРМКПроизводитьПолныйРасчетСкидокРасширеннаяПодсказка" id="371"/>
-																				</CheckBoxField>
-																			</ChildItems>
-																		</UsualGroup>
-																		<UsualGroup name="ГруппаВопросПоРасчету" id="389">
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа вопрос по расчету</v8:content>
-																				</v8:item>
-																			</Title>
-																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаВопросПоРасчетуРасширеннаяПодсказка" id="390">
-																				<AutoMaxWidth>false</AutoMaxWidth>
-																				<MaxWidth>42</MaxWidth>
-																				<HorizontalStretch>true</HorizontalStretch>
-																				<Title formatted="false">
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>Позволяет вывести диалог с вопросом о расчете скидок.</v8:content>
-																					</v8:item>
-																				</Title>
-																			</ExtendedTooltip>
-																			<ChildItems>
-																				<CheckBoxField name="НастройкиРМКВопросПоРасчетуСкидок" id="373">
-																					<DataPath>НастройкиРМК.ВопросПоРасчетуСкидок</DataPath>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Вопрос по расчету скидок</v8:content>
-																						</v8:item>
-																					</Title>
-																					<TitleLocation>Right</TitleLocation>
-																					<ContextMenu name="НастройкиРМКВопросПоРасчетуСкидокКонтекстноеМеню" id="374"/>
-																					<ExtendedTooltip name="НастройкиРМКВопросПоРасчетуСкидокРасширеннаяПодсказка" id="375"/>
-																				</CheckBoxField>
-																			</ChildItems>
-																		</UsualGroup>
-																		<UsualGroup name="ГруппаИспользоватьПромокоды" id="391">
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа использовать промокоды</v8:content>
-																				</v8:item>
-																			</Title>
-																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаИспользоватьПромокодыРасширеннаяПодсказка" id="392">
-																				<AutoMaxWidth>false</AutoMaxWidth>
-																				<MaxWidth>42</MaxWidth>
-																				<HorizontalStretch>true</HorizontalStretch>
-																				<Title formatted="false">
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>Позволяет вводить промокоды для активации скидок.</v8:content>
-																					</v8:item>
-																				</Title>
-																			</ExtendedTooltip>
-																			<ChildItems>
-																				<CheckBoxField name="НастройкиРМКИспользоватьПромокоды" id="377">
-																					<DataPath>НастройкиРМК.ИспользоватьПромокоды</DataPath>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Использовать промокоды</v8:content>
-																						</v8:item>
-																					</Title>
-																					<TitleLocation>Right</TitleLocation>
-																					<ContextMenu name="НастройкиРМКИспользоватьПромокодыКонтекстноеМеню" id="378"/>
-																					<ExtendedTooltip name="НастройкиРМКИспользоватьПромокодыРасширеннаяПодсказка" id="379"/>
-																				</CheckBoxField>
-																			</ChildItems>
-																		</UsualGroup>
-																		<UsualGroup name="ГруппаОплатаБонусами" id="449">
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа оплата бонусами</v8:content>
-																				</v8:item>
-																			</Title>
-																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаОплатаБонусамиРасширеннаяПодсказка" id="450">
-																				<AutoMaxWidth>false</AutoMaxWidth>
-																				<MaxWidth>42</MaxWidth>
-																				<HorizontalStretch>true</HorizontalStretch>
-																				<Title formatted="false">
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>Принимать оплату по данным бонусного баланса карты из управляющей системы.</v8:content>
-																					</v8:item>
-																				</Title>
-																			</ExtendedTooltip>
-																			<ChildItems>
-																				<CheckBoxField name="НастройкиРМКИспользоватьОплатуБонусами" id="417">
-																					<DataPath>НастройкиРМК.ИспользоватьОплатуБонусами</DataPath>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Использовать оплату бонусами</v8:content>
-																						</v8:item>
-																					</Title>
-																					<TitleLocation>Right</TitleLocation>
-																					<ContextMenu name="НастройкиРМКИспользоватьОплатуБонусамиКонтекстноеМеню" id="418"/>
-																					<ExtendedTooltip name="НастройкиРМКИспользоватьОплатуБонусамиРасширеннаяПодсказка" id="419"/>
-																				</CheckBoxField>
-																			</ChildItems>
-																		</UsualGroup>
-																		<UsualGroup name="ГруппаОплатаСертификатом" id="451">
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа оплата сертификатом</v8:content>
-																				</v8:item>
-																			</Title>
-																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаОплатаСертификатомРасширеннаяПодсказка" id="452">
-																				<AutoMaxWidth>false</AutoMaxWidth>
-																				<MaxWidth>42</MaxWidth>
-																				<HorizontalStretch>true</HorizontalStretch>
-																				<Title formatted="false">
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>Принимать оплату по данным статуса и баланса сертификата из управляющей системы.</v8:content>
-																					</v8:item>
-																				</Title>
-																			</ExtendedTooltip>
-																			<ChildItems>
-																				<CheckBoxField name="НастройкиРМКИспользоватьОплатуСертификатами" id="421">
-																					<DataPath>НастройкиРМК.ИспользоватьОплатуСертификатами</DataPath>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Использовать оплату сертификатами</v8:content>
-																						</v8:item>
-																					</Title>
-																					<TitleLocation>Right</TitleLocation>
-																					<ContextMenu name="НастройкиРМКИспользоватьОплатуСертификатамиКонтекстноеМеню" id="422"/>
-																					<ExtendedTooltip name="НастройкиРМКИспользоватьОплатуСертификатамиРасширеннаяПодсказка" id="423"/>
-																				</CheckBoxField>
-																			</ChildItems>
-																		</UsualGroup>
-																		<UsualGroup name="ГруппаВыдаватьПодарок" id="980">
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа выдавать подарок</v8:content>
-																				</v8:item>
-																			</Title>
-																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаВыдаватьПодарокРасширеннаяПодсказка" id="981">
-																				<AutoMaxWidth>false</AutoMaxWidth>
-																				<MaxWidth>38</MaxWidth>
-																				<HorizontalStretch>true</HorizontalStretch>
-																				<Title formatted="false">
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>При расчете скидок, также будут учитываться подарки.</v8:content>
-																					</v8:item>
-																				</Title>
-																			</ExtendedTooltip>
-																			<ChildItems>
-																				<CheckBoxField name="НастройкиРМКВыдаватьПодарокНаКассе" id="976">
-																					<DataPath>НастройкиРМК.ВыдаватьПодарокНаКассе</DataPath>
-																					<Visible>false</Visible>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Выдавать подарок на кассе</v8:content>
-																						</v8:item>
-																					</Title>
-																					<ContextMenu name="НастройкиРМКВыдаватьПодарокНаКассеКонтекстноеМеню" id="977"/>
-																					<ExtendedTooltip name="НастройкиРМКВыдаватьПодарокНаКассеРасширеннаяПодсказка" id="978"/>
-																				</CheckBoxField>
-																			</ChildItems>
-																		</UsualGroup>
-																	</ChildItems>
-																</UsualGroup>
-																<UsualGroup name="ГруппаЗначениеСкидкиПенсионерам" id="12226">
-																	<Title>
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа значение скидки пенсионерам</v8:content>
-																		</v8:item>
-																	</Title>
-																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<Group>Vertical</Group>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаЗначениеСкидкиПенсионерамРасширеннаяПодсказка" id="12227">
-																		<AutoMaxWidth>false</AutoMaxWidth>
-																		<MaxWidth>42</MaxWidth>
-																		<Title formatted="false">
-																			<v8:item>
-																				<v8:lang>ru</v8:lang>
-																				<v8:content>«0» - скидка не используется. Скидка применяется по нажатию кнопки «Скидка пенсионерам» в интерфейсе РМК.</v8:content>
-																			</v8:item>
-																		</Title>
-																	</ExtendedTooltip>
-																	<ChildItems>
-																		<InputField name="ЗначениеСкидкиПенсионерам" id="12228">
-																			<DataPath>ЗначениеСкидкиПенсионерам</DataPath>
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Процент скидки пенсионерам</v8:content>
-																				</v8:item>
-																			</Title>
-																			<TitleLocation>Top</TitleLocation>
-																			<ToolTipRepresentation>None</ToolTipRepresentation>
-																			<AutoMaxWidth>false</AutoMaxWidth>
-																			<MaxWidth>42</MaxWidth>
-																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																			<ContextMenu name="ЗначениеСкидкиПенсионерамКонтекстноеМеню" id="12229"/>
-																			<ExtendedTooltip name="ЗначениеСкидкиПенсионерамРасширеннаяПодсказка" id="12230"/>
-																			<Events>
-																				<Event name="OnChange">ЗначениеСкидкиПенсионерамПриИзменении</Event>
-																			</Events>
-																		</InputField>
-																	</ChildItems>
-																</UsualGroup>
-																<UsualGroup name="ГруппаПодтверждениеСтатусовПокупателяЧерезMAX" id="12232">
-																	<Title>
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>Подтверждение статусов покупателя через MAX</v8:content>
-																		</v8:item>
-																	</Title>
-																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<Group>Vertical</Group>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаПодтверждениеСтатусовПокупателяЧерезMAXРасширеннаяПодсказка" id="12233">
-																		<AutoMaxWidth>false</AutoMaxWidth>
-																		<MaxWidth>42</MaxWidth>
-																		<Title formatted="true">
-																			<v8:item>
-																				<v8:lang>ru</v8:lang>
-																				<v8:content>&lt;link e1cib/list/ОбщаяФорма.ФормаНастройкиMAX&gt;Параметры подключения&lt;/&gt; подтверждения статуса пенсионера вводятся для организаций, по которым оформляются продажи.</v8:content>
-																			</v8:item>
-																		</Title>
-																	</ExtendedTooltip>
-																	<ChildItems>
-																		<CheckBoxField name="НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAX" id="12234">
-																			<DataPath>НастройкиРМК.ИспользоватьПодтверждениеСтатусовПокупателяЧерезMAX</DataPath>
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Использовать подтверждение статуса пенсионера через MAX</v8:content>
-																				</v8:item>
-																			</Title>
-																			<TitleLocation>Right</TitleLocation>
-																			<ToolTipRepresentation>None</ToolTipRepresentation>
-																			<ContextMenu name="НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAXКонтекстноеМеню" id="12235"/>
-																			<ExtendedTooltip name="НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAXРасширеннаяПодсказка" id="12236"/>
-																			<Events>
-																				<Event name="OnChange">НастройкиРМКИспользоватьПодтверждениеСтатусовПокупателяЧерезMAXПриИзменении</Event>
-																			</Events>
-																		</CheckBoxField>
-																	</ChildItems>
-																</UsualGroup>
-																<UsualGroup name="ГруппаПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателя" id="12238">
-																	<Title>
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа показывать на дисплеи покупателя QRMAXСтатусов покупателя</v8:content>
-																		</v8:item>
-																	</Title>
-																	<ToolTipRepresentation>None</ToolTipRepresentation>
-																	<Group>Vertical</Group>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателяРасширеннаяПодсказка" id="12239">
-																		<AutoMaxWidth>false</AutoMaxWidth>
-																		<MaxWidth>42</MaxWidth>
-																		<HorizontalStretch>true</HorizontalStretch>
-																	</ExtendedTooltip>
-																	<ChildItems>
-																		<CheckBoxField name="НастройкиРМКПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателя" id="12240">
-																			<DataPath>НастройкиРМК.ПоказыватьНаДисплеиПокупателяQRMAX</DataPath>
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Показывать на дисплее покупателя QR MAX</v8:content>
-																				</v8:item>
-																			</Title>
-																			<TitleLocation>Right</TitleLocation>
-																			<ContextMenu name="НастройкиРМКПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателяКонтекстноеМеню" id="12241"/>
-																			<ExtendedTooltip name="НастройкиРМКПоказыватьНаДисплеиПокупателяQRMAXСтатусовПокупателяРасширеннаяПодсказка" id="12242"/>
-																		</CheckBoxField>
-																	</ChildItems>
-																</UsualGroup>
+																</Page>
 															</ChildItems>
-														</UsualGroup>
+														</Pages>
 													</ChildItems>
 												</Page>
 												<Page name="СтраницаВидыОплат" id="83">
@@ -3880,7 +4319,7 @@
 															<ShowAsCard>true</ShowAsCard>
 															<ExtendedTooltip name="ГруппаБИПРасширеннаяПодсказка" id="1027"/>
 															<ChildItems>
-																<UsualGroup name="ГруппаОплатаПлатежнымиСистемами" id="504">
+																<UsualGroup name="ГруппаОплатаПлатежнымиСистемами" id="17320">
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -3889,14 +4328,17 @@
 																	</Title>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаОплатаПлатежнымиСистемамиРасширеннаяПодсказка" id="505">
+																	<ExtendedTooltip name="ГруппаОплатаПлатежнымиСистемамиРасширеннаяПодсказка" id="17321">
 																		<AutoMaxWidth>false</AutoMaxWidth>
 																		<MaxWidth>42</MaxWidth>
 																		<HorizontalStretch>true</HorizontalStretch>
 																		<Title formatted="true">
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Использование оплаты системой быстрых платежей или ЮКасса. Необходимо выполнить &lt;link НастройкаСБП&gt;настройку подключения и обмена данными с СБП&lt;/&gt; или &lt;link НастройкаЮКасса&gt;ЮКасса&lt;/&gt;(предварительно требуется включить возможность принимать платежи ЮКасса в панели "Интернет-поддержка и сервисы"). При использовании системы быстрых платежей необходимо выполнить &lt;link ПечатьКассовгоQR&gt;настройку печати кассового QR&lt;/&gt;.</v8:content>
+																				<v8:content>Использование оплаты платежными системами:
+● Система быстрых платежей (СБП). Выполнить &lt;link НастройкаСБП&gt;настройку подключения и обмена данными с СБП&lt;/&gt;, затем настроить печать &lt;link НастройкаКассовойСсылкиСБП&gt;кассового QR‑кода&lt;/&gt;.
+● Платёжный сервис ЮKassa. Предварительно необходимо активировать функцию приёма платежей в панели «Интернет‑поддержка и сервисы», после чего выполнить &lt;link НастройкаЮКасса&gt;настройку сервиса&lt;/&gt;.
+● Платёжный сервис Яндекс Пэй. Выполнить &lt;link НастройкаЯндексПэй&gt;настройку сервиса&lt;/&gt; для приёма платежей.</v8:content>
 																			</v8:item>
 																		</Title>
 																		<Events>
@@ -3904,7 +4346,7 @@
 																		</Events>
 																	</ExtendedTooltip>
 																	<ChildItems>
-																		<CheckBoxField name="НастройкиРМКИспользоватьОплатуПлатежнымиСистемами" id="425">
+																		<CheckBoxField name="НастройкиРМКИспользоватьОплатуПлатежнымиСистемами" id="17322">
 																			<DataPath>НастройкиРМК.ИспользоватьОплатуПлатежнымиСистемами</DataPath>
 																			<Title>
 																				<v8:item>
@@ -3913,8 +4355,8 @@
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
-																			<ContextMenu name="НастройкиРМКИспользоватьОплатуПлатежнымиСистемамиКонтекстноеМеню" id="426"/>
-																			<ExtendedTooltip name="НастройкиРМКИспользоватьОплатуПлатежнымиСистемамиРасширеннаяПодсказка" id="427"/>
+																			<ContextMenu name="НастройкиРМКИспользоватьОплатуПлатежнымиСистемамиКонтекстноеМеню" id="17323"/>
+																			<ExtendedTooltip name="НастройкиРМКИспользоватьОплатуПлатежнымиСистемамиРасширеннаяПодсказка" id="17324"/>
 																			<Events>
 																				<Event name="OnChange">НастройкиРМКИспользоватьОплатуПлатежнымиСистемамиПриИзменении</Event>
 																			</Events>
@@ -3943,6 +4385,29 @@
 																			<ShowTitle>false</ShowTitle>
 																			<ExtendedTooltip name="ГруппаСБПВертикальнаяРасширеннаяПодсказка" id="2521"/>
 																			<ChildItems>
+																				<InputField name="НастройкиРМКСпособОплатыСБП" id="20462">
+																					<DataPath>НастройкиРМК.СпособОплатыСБП</DataPath>
+																					<Visible>false</Visible>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>СБП</v8:content>
+																						</v8:item>
+																					</Title>
+																					<TitleLocation>Top</TitleLocation>
+																					<ToolTip>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Если в системе несколько видов оплат с типом "СБП" для кассы самообслуживания необходимо выбрать один.</v8:content>
+																						</v8:item>
+																					</ToolTip>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<AutoMaxWidth>false</AutoMaxWidth>
+																					<MaxWidth>38</MaxWidth>
+																					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																					<ContextMenu name="НастройкиРМКСпособОплатыСБПКонтекстноеМеню" id="20463"/>
+																					<ExtendedTooltip name="НастройкиРМКСпособОплатыСБПРасширеннаяПодсказка" id="20464"/>
+																				</InputField>
 																				<UsualGroup name="ГруппаНеПечататьВозвратСПБ" id="615">
 																					<Title>
 																						<v8:item>
@@ -4325,18 +4790,22 @@ K - контрольная цифра. Штрихкод всегда начин�
 															<DataPath>ПрефиксШтрихкодаВесовогоТовара</DataPath>
 															<TitleLocation>Top</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+															<ChoiceButton>true</ChoiceButton>
 															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 															<ContextMenu name="ПрефиксШтрихкодаВесовогоТовараКонтекстноеМеню" id="521"/>
 															<ExtendedTooltip name="ПрефиксШтрихкодаВесовогоТовараРасширеннаяПодсказка" id="522">
 																<Title formatted="false">
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
-																		<v8:content>Не рекомендуется в качестве префиксов использовать цифры 4 и 9, они отведены под коды СИЗ и остатки маркируемой обуви.</v8:content>
+																		<v8:content>Можно указать несколько префиксов через запятую.
+Не рекомендуется в качестве префиксов использовать цифры 4 и 9, они отведены под коды СИЗ и остатки маркируемой продукции.</v8:content>
 																	</v8:item>
 																</Title>
 															</ExtendedTooltip>
 															<Events>
 																<Event name="OnChange">ПрефиксШтрихкодаВесовогоТовараПриИзменении</Event>
+																<Event name="StartChoice">ПрефиксШтрихкодаВесовогоТовараНачалоВыбора</Event>
+																<Event name="TextEditEnd">ПрефиксШтрихкодаВесовогоТовараОкончаниеВводаТекста</Event>
 															</Events>
 														</InputField>
 														<InputField name="ПрефиксШтрихкодаШтучногоФасованногоТовара" id="524">
@@ -4344,16 +4813,26 @@ K - контрольная цифра. Штрихкод всегда начин�
 															<Title>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Префикс штрихкода штучного фасованного товара (P)</v8:content>
+																	<v8:content>Префиксы штрихкода штучного фасованного товара (P)</v8:content>
 																</v8:item>
 															</Title>
 															<TitleLocation>Top</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+															<ChoiceButton>true</ChoiceButton>
 															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 															<ContextMenu name="ПрефиксШтрихкодаШтучногоФасованногоТовараКонтекстноеМеню" id="525"/>
-															<ExtendedTooltip name="ПрефиксШтрихкодаШтучногоФасованногоТовараРасширеннаяПодсказка" id="526"/>
+															<ExtendedTooltip name="ПрефиксШтрихкодаШтучногоФасованногоТовараРасширеннаяПодсказка" id="526">
+																<Title formatted="false">
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Можно указать несколько префиксов через запятую.</v8:content>
+																	</v8:item>
+																</Title>
+															</ExtendedTooltip>
 															<Events>
 																<Event name="OnChange">ПрефиксШтрихкодаШтучногоФасованногоТовараПриИзменении</Event>
+																<Event name="StartChoice">ПрефиксШтрихкодаШтучногоФасованногоТовараНачалоВыбора</Event>
+																<Event name="TextEditEnd">ПрефиксШтрихкодаШтучногоФасованногоТовараОкончаниеВводаТекста</Event>
 															</Events>
 														</InputField>
 														<Button name="АнализШтрихкодов" id="528">
@@ -4446,6 +4925,50 @@ K - контрольная цифра. Штрихкод всегда начин�
 																							<TitleLocation>Right</TitleLocation>
 																							<ContextMenu name="НастройкиРМКПечататьБумажныйЧекКонтекстноеМеню" id="582"/>
 																							<ExtendedTooltip name="НастройкиРМКПечататьБумажныйЧекРасширеннаяПодсказка" id="583"/>
+																							<Events>
+																								<Event name="OnChange">НастройкиРМКПечататьБумажныйЧекПриИзменении</Event>
+																							</Events>
+																						</CheckBoxField>
+																					</ChildItems>
+																				</UsualGroup>
+																				<UsualGroup name="ГруппаЕстьВозможностьФормированияОтличногоЧека" id="22648">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа есть возможность формирования отличного чека</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<Group>Vertical</Group>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаЕстьВозможностьФормированияОтличногоЧекаРасширеннаяПодсказка" id="22649">
+																						<AutoMaxWidth>false</AutoMaxWidth>
+																						<MaxWidth>43</MaxWidth>
+																						<Title formatted="false">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>Предоставляет кассиру возможность формировать чек в формате, отличном от установленного по умолчанию. При установке учитывайте техническую возможность используемой ККТ.</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<CheckBoxField name="РазрешитьПечататьБумажныйЧек" id="22650">
+																							<DataPath>РазрешитьПечататьБумажныйЧек</DataPath>
+																							<TitleLocation>Right</TitleLocation>
+																							<ContextMenu name="РазрешитьПечататьБумажныйЧекКонтекстноеМеню" id="22651"/>
+																							<ExtendedTooltip name="РазрешитьПечататьБумажныйЧекРасширеннаяПодсказка" id="22652"/>
+																							<Events>
+																								<Event name="OnChange">РазрешитьПечататьБумажныйЧекПриИзменении</Event>
+																							</Events>
+																						</CheckBoxField>
+																						<CheckBoxField name="РазрешитьФормироватьЭлектронныеЧеки" id="22654">
+																							<DataPath>РазрешитьФормироватьЭлектронныеЧеки</DataPath>
+																							<TitleLocation>Right</TitleLocation>
+																							<ContextMenu name="РазрешитьФормироватьЭлектронныеЧекиКонтекстноеМеню" id="22655"/>
+																							<ExtendedTooltip name="РазрешитьФормироватьЭлектронныеЧекиРасширеннаяПодсказка" id="22656"/>
+																							<Events>
+																								<Event name="OnChange">РазрешитьФормироватьЭлектронныеЧекиПриИзменении</Event>
+																							</Events>
 																						</CheckBoxField>
 																					</ChildItems>
 																				</UsualGroup>
@@ -4614,6 +5137,34 @@ K - контрольная цифра. Штрихкод всегда начин�
 																							<TitleLocation>Right</TitleLocation>
 																							<ContextMenu name="НастройкиРМКРазрешитьСозданиеСерийКонтекстноеМеню" id="10509"/>
 																							<ExtendedTooltip name="НастройкиРМКРазрешитьСозданиеСерийРасширеннаяПодсказка" id="10510"/>
+																						</CheckBoxField>
+																					</ChildItems>
+																				</UsualGroup>
+																				<UsualGroup name="ГруппаЗадаватьВопросОПодтвержденииАвтономнойККТ" id="15943">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа задавать вопрос о подтверждении автономной ККТ</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаЗадаватьВопросОПодтвержденииАвтономнойККТРасширеннаяПодсказка" id="15944">
+																						<AutoMaxWidth>false</AutoMaxWidth>
+																						<MaxWidth>38</MaxWidth>
+																						<Title formatted="false">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>При активации будет отключено подтверждение операций на ККТ без подключения.</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<CheckBoxField name="НастройкиРМКОтключитьПодтверждениеОперацийАвтономнойККТ" id="15945">
+																							<DataPath>НастройкиРМК.ОтключитьПодтверждениеОперацийАвтономнойККТ</DataPath>
+																							<TitleLocation>Right</TitleLocation>
+																							<ContextMenu name="НастройкиРМКОтключитьПодтверждениеОперацийАвтономнойККТКонтекстноеМеню" id="15946"/>
+																							<ExtendedTooltip name="НастройкиРМКОтключитьПодтверждениеОперацийАвтономнойККТРасширеннаяПодсказка" id="15947"/>
 																						</CheckBoxField>
 																					</ChildItems>
 																				</UsualGroup>
@@ -5499,7 +6050,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																			<ShowAsCard>true</ShowAsCard>
 																			<ExtendedTooltip name="НастройкиИнтерфейсаКарточкаРасширеннаяПодсказка" id="3299"/>
 																			<ChildItems>
-																				<UsualGroup name="ГруппаЗапускВРежимеКиоск" id="14802">
+																				<UsualGroup name="ГруппаЗапускВРежимеКиоск" id="17087">
 																					<Title>
 																						<v8:item>
 																							<v8:lang>ru</v8:lang>
@@ -5509,7 +6060,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 																					<Representation>None</Representation>
 																					<ShowTitle>false</ShowTitle>
-																					<ExtendedTooltip name="ГруппаЗапускВРежимеКиоскРасширеннаяПодсказка" id="14803">
+																					<ExtendedTooltip name="ГруппаЗапускВРежимеКиоскРасширеннаяПодсказка" id="17088">
 																						<Title formatted="true">
 																							<v8:item>
 																								<v8:lang>ru</v8:lang>
@@ -5523,7 +6074,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																						</Events>
 																					</ExtendedTooltip>
 																					<ChildItems>
-																						<CheckBoxField name="НастройкиРМКЗапускВРежимеКиоск" id="14804">
+																						<CheckBoxField name="НастройкиРМКЗапускВРежимеКиоск" id="17089">
 																							<DataPath>НастройкиРМК.ЗапускВРежимеКиоск</DataPath>
 																							<Title>
 																								<v8:item>
@@ -5532,8 +6083,42 @@ K - контрольная цифра. Штрихкод всегда начин�
 																								</v8:item>
 																							</Title>
 																							<TitleLocation>Right</TitleLocation>
-																							<ContextMenu name="НастройкиРМКЗапускВРежимеКиоскКонтекстноеМеню" id="14805"/>
-																							<ExtendedTooltip name="НастройкиРМКЗапускВРежимеКиоскРасширеннаяПодсказка" id="14806"/>
+																							<ContextMenu name="НастройкиРМКЗапускВРежимеКиоскКонтекстноеМеню" id="17090"/>
+																							<ExtendedTooltip name="НастройкиРМКЗапускВРежимеКиоскРасширеннаяПодсказка" id="17091"/>
+																						</CheckBoxField>
+																					</ChildItems>
+																				</UsualGroup>
+																				<UsualGroup name="ГруппаКартинкаТовара" id="16855">
+																					<Visible>false</Visible>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа картинка товара</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																					<Representation>None</Representation>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаКартинкаТовараРасширеннаяПодсказка" id="16856">
+																						<Title formatted="false">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>В строке товарной позиции будет отображаться картинка из карточки номенклатуры.</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																					<ChildItems>
+																						<CheckBoxField name="НастройкиРМКОтображатьКартинкуТовара" id="16857">
+																							<DataPath>НастройкиРМК.ОтображатьКартинкуТовара</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Отображать картинку товара в корзине</v8:content>
+																								</v8:item>
+																							</Title>
+																							<TitleLocation>Right</TitleLocation>
+																							<ContextMenu name="НастройкиРМКОтображатьКартинкуТовараКонтекстноеМеню" id="16858"/>
+																							<ExtendedTooltip name="НастройкиРМКОтображатьКартинкуТовараРасширеннаяПодсказка" id="16859"/>
 																						</CheckBoxField>
 																					</ChildItems>
 																				</UsualGroup>
@@ -5674,11 +6259,18 @@ K - контрольная цифра. Штрихкод всегда начин�
 																				</CheckBoxField>
 																				<InputField name="НастройкиРМКИзображениеПриНачалеПродажи" id="10938">
 																					<DataPath>НастройкиРМК.ИзображениеПриНачалеПродажи</DataPath>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Изображение при начале продажи</v8:content>
+																						</v8:item>
+																					</Title>
 																					<TitleLocation>Top</TitleLocation>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>38</MaxWidth>
 																					<DropListButton>false</DropListButton>
-																					<ChoiceButton>false</ChoiceButton>
+																					<ChoiceButton>true</ChoiceButton>
+																					<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
 																					<ClearButton>true</ClearButton>
 																					<OpenButton>true</OpenButton>
 																					<CreateButton>false</CreateButton>
@@ -5698,7 +6290,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																					<ContextMenu name="НастройкиРМКИзображениеПриНачалеПродажиКонтекстноеМеню" id="10939"/>
 																					<ExtendedTooltip name="НастройкиРМКИзображениеПриНачалеПродажиРасширеннаяПодсказка" id="10940"/>
 																					<Events>
-																						<Event name="AutoComplete">НастройкиРМКИзображениеПриНачалеПродажиАвтоПодбор</Event>
 																						<Event name="StartChoice">НастройкиРМКИзображениеПриНачалеПродажиНачалоВыбора</Event>
 																						<Event name="Opening">НастройкиРМКИзображениеПриНачалеПродажиОткрытие</Event>
 																						<Event name="Clearing">НастройкиРМКИзображениеПриНачалеПродажиОчистка</Event>
@@ -5821,6 +6412,71 @@ K - контрольная цифра. Штрихкод всегда начин�
 																</Page>
 															</ChildItems>
 														</Pages>
+													</ChildItems>
+												</Page>
+												<Page name="СтраницаЗвуки" id="18757">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Страница звуки</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="СтраницаЗвукиРасширеннаяПодсказка" id="18758"/>
+													<ChildItems>
+														<UsualGroup name="ГруппаЗвуки" id="18759">
+															<Group>Vertical</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаЗвукиРасширеннаяПодсказка" id="18760"/>
+															<ChildItems>
+																<UsualGroup name="ГруппаФайлЗвуковогоОповещения" id="18761">
+																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаФайлЗвуковогоОповещенияРасширеннаяПодсказка" id="18762"/>
+																	<ChildItems>
+																		<InputField name="НастройкиРМКФайлЗвуковогоОповещенияСотрудника" id="18763">
+																			<DataPath>НастройкиРМК.ФайлЗвуковогоОповещенияСотрудника</DataPath>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Файл звукового оповещения сотрудника</v8:content>
+																				</v8:item>
+																			</Title>
+																			<TitleLocation>Top</TitleLocation>
+																			<AutoMaxWidth>false</AutoMaxWidth>
+																			<MaxWidth>38</MaxWidth>
+																			<DropListButton>false</DropListButton>
+																			<ChoiceButton>true</ChoiceButton>
+																			<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+																			<ClearButton>true</ClearButton>
+																			<OpenButton>true</OpenButton>
+																			<CreateButton>false</CreateButton>
+																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																			<QuickChoice>false</QuickChoice>
+																			<ChooseType>false</ChooseType>
+																			<TextEdit>false</TextEdit>
+																			<AutoShowClearButtonMode>FilledOnly</AutoShowClearButtonMode>
+																			<AutoShowOpenButtonMode>FilledOnly</AutoShowOpenButtonMode>
+																			<InputHint>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Добавить звуковое оповещение</v8:content>
+																				</v8:item>
+																			</InputHint>
+																			<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+																			<ContextMenu name="НастройкиРМКФайлЗвуковогоОповещенияСотрудникаКонтекстноеМеню" id="18764"/>
+																			<ExtendedTooltip name="НастройкиРМКФайлЗвуковогоОповещенияСотрудникаРасширеннаяПодсказка" id="18765"/>
+																			<Events>
+																				<Event name="StartChoice">НастройкиРМКФайлЗвуковогоОповещенияСотрудникаНачалоВыбора</Event>
+																				<Event name="Opening">НастройкиРМКФайлЗвуковогоОповещенияСотрудникаОткрытие</Event>
+																				<Event name="Clearing">НастройкиРМКФайлЗвуковогоОповещенияСотрудникаОчистка</Event>
+																			</Events>
+																		</InputField>
+																	</ChildItems>
+																</UsualGroup>
+															</ChildItems>
+														</UsualGroup>
 													</ChildItems>
 												</Page>
 												<Page name="СтраницаГорячиеКлавиши" id="751">
@@ -8670,16 +9326,15 @@ K - контрольная цифра. Штрихкод всегда начин�
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Префикс штрихкода весового товара (P)</v8:content>
+					<v8:content>Префиксы штрихкода весового товара (P)</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:decimal</v8:Type>
-				<v8:NumberQualifiers>
-					<v8:Digits>1</v8:Digits>
-					<v8:FractionDigits>0</v8:FractionDigits>
-					<v8:AllowedSign>Any</v8:AllowedSign>
-				</v8:NumberQualifiers>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
 		<Attribute name="ПрефиксШтрихкодаШтучногоФасованногоТовара" id="21">
@@ -8690,12 +9345,11 @@ K - контрольная цифра. Штрихкод всегда начин�
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:decimal</v8:Type>
-				<v8:NumberQualifiers>
-					<v8:Digits>1</v8:Digits>
-					<v8:FractionDigits>0</v8:FractionDigits>
-					<v8:AllowedSign>Any</v8:AllowedSign>
-				</v8:NumberQualifiers>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
 		<Attribute name="КассирыДляВхода" id="22">
@@ -12539,20 +13193,178 @@ K - контрольная цифра. Штрихкод всегда начин�
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="ЗначениеСкидкиПенсионерам" id="107">
+		<Attribute name="ИспользованаГруппаСкладов" id="108">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Значение скидки пенсионерам</v8:content>
+					<v8:content>Использована группа складов</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:decimal</v8:Type>
-				<v8:NumberQualifiers>
-					<v8:Digits>15</v8:Digits>
-					<v8:FractionDigits>2</v8:FractionDigits>
-					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
-				</v8:NumberQualifiers>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СкидкиНаценкиКатегорииГраждан" id="107">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скидки наценки категории граждан</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="СоциальнаяКатегория" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Социальная категория</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.СоциальнаяКатегорияРМК</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ЗначениеСкидкиНаценки" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение скидки наценки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.Число15_2РМК</v8:TypeSet>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВидимостьНастройкиСкидокКатегорий" id="109">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Видимость настройки скидок категорий</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НастройкиПодтверждения" id="110">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки подтверждения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Событие" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Событие</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.СобытияДляПодтвержденияНаКСО</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Подтверждение" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подтверждение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПредставлениеСобытия" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Представление события</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПереходКНастройке" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ИмяРазделаПриОткрытии" id="111">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя раздела при открытии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмяЭлементаПриОткрытии" id="112">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя элемента при открытии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РазрешитьФормироватьЭлектронныеЧеки" id="113">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить формировать электронные чеки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РазрешитьПечататьБумажныйЧек" id="114">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить печатать бумажный чек</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>
@@ -12930,6 +13742,15 @@ K - контрольная цифра. Штрихкод всегда начин�
 				</v8:item>
 			</Title>
 			<Action>ЗаписатьВариантИнтерфейсаПользователя</Action>
+		</Command>
+		<Command name="ПоказатьКодСотрудника" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать код сотрудника (пароль)</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПоказатьКодСотрудника</Action>
 		</Command>
 	</Commands>
 	<Parameters>

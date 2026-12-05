@@ -510,6 +510,7 @@
 											<Behavior>Usual</Behavior>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
 											<ExtendedTooltip name="ГруппаЭтапыПодключенияРасширеннаяПодсказка" id="1859"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаОрганизация" id="1863">
@@ -651,32 +652,80 @@
 																</PictureDecoration>
 																<UsualGroup name="Группа10" id="3924">
 																	<Group>Vertical</Group>
+																	<VerticalSpacing>OneAndHalf</VerticalSpacing>
 																	<Representation>None</Representation>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="3925"/>
 																	<ChildItems>
-																		<InputField name="КлючAPI" id="1894">
-																			<DataPath>КлючAPI</DataPath>
+																		<UsualGroup name="Группа4" id="4562">
 																			<Title>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>Уникальный ключ API (роль "Администратор")</v8:content>
+																					<v8:content>Группа4</v8:content>
 																				</v8:item>
 																			</Title>
-																			<ToolTip>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>Создайте уникальный ключ в настройках личного кабинета в разделе API ключи</v8:content>
-																				</v8:item>
-																			</ToolTip>
-																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<EditMode>EnterOnInput</EditMode>
-																			<MarkRequiredComplete>false</MarkRequiredComplete>
-																			<AutoEditMode>true</AutoEditMode>
-																			<AutoMarkIncomplete>false</AutoMarkIncomplete>
-																			<ContextMenu name="КлючAPIКонтекстноеМеню" id="1895"/>
-																			<ExtendedTooltip name="КлючAPIРасширеннаяПодсказка" id="1896"/>
-																		</InputField>
+																			<Group>Vertical</Group>
+																			<VerticalSpacing>Single</VerticalSpacing>
+																			<Representation>None</Representation>
+																			<ShowTitle>false</ShowTitle>
+																			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="4563"/>
+																			<ChildItems>
+																				<InputField name="КлючAPI" id="1894">
+																					<DataPath>КлючAPI</DataPath>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Уникальный ключ API (роль "Администратор")</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ToolTip>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Создайте уникальный ключ в настройках личного кабинета в разделе API ключи</v8:content>
+																						</v8:item>
+																					</ToolTip>
+																					<ToolTipRepresentation>Button</ToolTipRepresentation>
+																					<EditMode>EnterOnInput</EditMode>
+																					<MarkRequiredComplete>false</MarkRequiredComplete>
+																					<AutoEditMode>true</AutoEditMode>
+																					<AutoMarkIncomplete>false</AutoMarkIncomplete>
+																					<ContextMenu name="КлючAPIКонтекстноеМеню" id="1895"/>
+																					<ExtendedTooltip name="КлючAPIРасширеннаяПодсказка" id="1896"/>
+																				</InputField>
+																				<UsualGroup name="ГруппаБаннерКлюча" id="4606">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа баннер ключа</v8:content>
+																						</v8:item>
+																					</Title>
+																					<Representation>None</Representation>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаБаннерКлючаРасширеннаяПодсказка" id="4607"/>
+																				</UsualGroup>
+																				<LabelField name="ПредставлениеСрокДействияКлюча" id="4559">
+																					<DataPath>ПредставлениеСрокДействияКлюча</DataPath>
+																					<ToolTipRepresentation>Button</ToolTipRepresentation>
+																					<Width>8</Width>
+																					<HorizontalStretch>false</HorizontalStretch>
+																					<ContextMenu name="ПредставлениеСрокДействияКлючаКонтекстноеМеню" id="4560"/>
+																					<ExtendedTooltip name="ПредставлениеСрокДействияКлючаРасширеннаяПодсказка" id="4561">
+																						<Title formatted="true">
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>Дата до которой действителен подключенный ключ.
+
+Так же может принимать значения:
+&lt;b&gt;Не указан - &lt;/&gt;Срок действия не был получен с сервиса, рекомендуется произвести подключение заново для заполнения.
+&lt;b&gt;Бессрочно - &lt;/&gt;Срок действия не ограничен, но это временно. Ozon объявит дату, после которой все выпущенные ключи также станут временными.
+
+Подробнее: &lt;link https://dev.ozon.ru/start/454-Novye-pravila-raboty-s-kliuchami-v-Seller-API/&gt;Новые правила работы с ключами в Seller API&lt;/&gt;</v8:content>
+																							</v8:item>
+																						</Title>
+																					</ExtendedTooltip>
+																				</LabelField>
+																			</ChildItems>
+																		</UsualGroup>
 																		<UsualGroup name="ГруппаИнформацияОДубле" id="1905">
 																			<Visible>false</Visible>
 																			<Title>
@@ -716,6 +765,7 @@
 																				<Button name="КнопкаПодключитьOzon" id="1913">
 																					<Type>UsualButton</Type>
 																					<CommandName>Form.Command.КнопкаПодключитьOzon</CommandName>
+																					<ToolTipRepresentation>Button</ToolTipRepresentation>
 																					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 																					<ExtendedTooltip name="КнопкаПодключитьOzonРасширеннаяПодсказка" id="1914"/>
 																				</Button>
@@ -5362,6 +5412,21 @@
 			</Title>
 			<Type/>
 		</Attribute>
+		<Attribute name="ПредставлениеСрокДействияКлюча" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Действует до</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ОтобратьПоМаркеруВПроцессе" id="20">
@@ -5828,12 +5893,6 @@
 					<v8:content>Подключить Ozon</v8:content>
 				</v8:item>
 			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Подключить Ozon</v8:content>
-				</v8:item>
-			</ToolTip>
 			<Action>ПодключитьOzon</Action>
 		</Command>
 		<Command name="КнопкаСортировкаФайловДляСайтаФормаСписка" id="15">

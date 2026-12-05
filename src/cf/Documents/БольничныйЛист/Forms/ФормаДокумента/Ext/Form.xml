@@ -80,7 +80,7 @@
 			<Representation>None</Representation>
 			<ChildItemsWidth>LeftWide</ChildItemsWidth>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="572"/>
+			<ExtendedTooltip name="ШапкаExtendedTooltip" id="572"/>
 			<ChildItems>
 				<UsualGroup name="МесяцОрганизация" id="722">
 					<Title>
@@ -118,7 +118,7 @@
 						<InputField name="Организация" id="282">
 							<DataPath>Объект.Организация</DataPath>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="283"/>
-							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="575"/>
+							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="575"/>
 							<Events>
 								<Event name="OnChange">ОрганизацияПриИзменении</Event>
 							</Events>
@@ -134,20 +134,20 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ДатаНомерРасширеннаяПодсказка" id="590"/>
+							<ExtendedTooltip name="ДатаНомерExtendedTooltip" id="590"/>
 							<ChildItems>
 								<InputField name="Дата" id="278">
 									<DataPath>Объект.Date</DataPath>
 									<Width>10</Width>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="279"/>
-									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="591"/>
+									<ExtendedTooltip name="ДатаExtendedTooltip" id="591"/>
 								</InputField>
 								<InputField name="Номер" id="276">
 									<DataPath>Объект.Number</DataPath>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="277"/>
-									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="592"/>
+									<ExtendedTooltip name="НомерExtendedTooltip" id="592"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
@@ -177,7 +177,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СотрудникКонтекстноеМеню" id="14"/>
-							<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="577"/>
+							<ExtendedTooltip name="СотрудникExtendedTooltip" id="577"/>
 							<Events>
 								<Event name="OnChange">СотрудникПриИзменении</Event>
 							</Events>
@@ -207,7 +207,7 @@
 							</Title>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="НомерЛисткаНетрудоспособностиКонтекстноеМеню" id="533"/>
-							<ExtendedTooltip name="НомерЛисткаНетрудоспособностиРасширеннаяПодсказка" id="594"/>
+							<ExtendedTooltip name="НомерЛисткаНетрудоспособностиExtendedTooltip" id="594"/>
 							<Events>
 								<Event name="OnChange">НомерЛисткаНетрудоспособностиПриИзменении</Event>
 							</Events>
@@ -269,7 +269,7 @@
 				</v8:item>
 			</Title>
 			<PagesRepresentation>TabsOnTop</PagesRepresentation>
-			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="604"/>
+			<ExtendedTooltip name="СтраницыExtendedTooltip" id="604"/>
 			<ChildItems>
 				<Page name="ОсновноеСтраница" id="261">
 					<Title>
@@ -280,7 +280,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ScrollOnCompress>false</ScrollOnCompress>
-					<ExtendedTooltip name="ОсновноеСтраницаРасширеннаяПодсказка" id="605"/>
+					<ExtendedTooltip name="ОсновноеСтраницаExtendedTooltip" id="605"/>
 					<ChildItems>
 						<UsualGroup name="ПервичныйБольничный" id="259">
 							<Title>
@@ -293,7 +293,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ПервичныйБольничныйРасширеннаяПодсказка" id="586"/>
+							<ExtendedTooltip name="ПервичныйБольничныйExtendedTooltip" id="586"/>
 							<ChildItems>
 								<CheckBoxField name="ЯвляетсяПродолжениемБолезни" id="21">
 									<DataPath>Объект.ЯвляетсяПродолжениемБолезни</DataPath>
@@ -308,7 +308,7 @@
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЯвляетсяПродолжениемБолезниКонтекстноеМеню" id="22"/>
-									<ExtendedTooltip name="ЯвляетсяПродолжениемБолезниРасширеннаяПодсказка" id="587"/>
+									<ExtendedTooltip name="ЯвляетсяПродолжениемБолезниExtendedTooltip" id="587"/>
 									<Events>
 										<Event name="OnChange">ЯвляетсяПродолжениемБолезниПриИзменении</Event>
 									</Events>
@@ -318,7 +318,7 @@
 									<TitleLocation>None</TitleLocation>
 									<Hiperlink>true</Hiperlink>
 									<ContextMenu name="НадписьПервичныйЛистокНетрудоспособностиКонтекстноеМеню" id="545"/>
-									<ExtendedTooltip name="НадписьПервичныйЛистокНетрудоспособностиРасширеннаяПодсказка" id="588"/>
+									<ExtendedTooltip name="НадписьПервичныйЛистокНетрудоспособностиExtendedTooltip" id="588"/>
 									<Events>
 										<Event name="Click">НадписьПервичныйЛистокНетрудоспособностиНажатие</Event>
 									</Events>
@@ -337,7 +337,7 @@
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
 							<ThroughAlign>DontUse</ThroughAlign>
-							<ExtendedTooltip name="ПричинаНетрудоспособностиГруппаРасширеннаяПодсказка" id="579"/>
+							<ExtendedTooltip name="ПричинаНетрудоспособностиГруппаExtendedTooltip" id="579"/>
 							<ChildItems>
 								<UsualGroup name="ПричинаНетрудоспособностиГруппаГоризонтальная" id="767">
 									<Title>
@@ -376,7 +376,7 @@
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ПериодБольничногоРасширеннаяПодсказка" id="581"/>
+													<ExtendedTooltip name="ПериодБольничногоExtendedTooltip" id="581"/>
 													<ChildItems>
 														<InputField name="ДатаНачала" id="27">
 															<DataPath>Объект.ДатаНачала</DataPath>
@@ -389,7 +389,7 @@
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="28"/>
-															<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="582"/>
+															<ExtendedTooltip name="ДатаНачалаExtendedTooltip" id="582"/>
 															<Events>
 																<Event name="OnChange">ДатаНачалаПриИзменении</Event>
 															</Events>
@@ -405,7 +405,7 @@
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="32"/>
-															<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="583"/>
+															<ExtendedTooltip name="ДатаОкончанияExtendedTooltip" id="583"/>
 															<Events>
 																<Event name="OnChange">ДатаОкончанияПриИзменении</Event>
 															</Events>
@@ -417,7 +417,7 @@
 															<MaxWidth>10</MaxWidth>
 															<HorizontalStretch>true</HorizontalStretch>
 															<ContextMenu name="НадписьДнейОсвобожденияОтРаботыКонтекстноеМеню" id="540"/>
-															<ExtendedTooltip name="НадписьДнейОсвобожденияОтРаботыРасширеннаяПодсказка" id="584"/>
+															<ExtendedTooltip name="НадписьДнейОсвобожденияОтРаботыExtendedTooltip" id="584"/>
 														</LabelField>
 													</ChildItems>
 												</UsualGroup>
@@ -757,7 +757,7 @@
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПроцентОплатыКонтекстноеМеню" id="20"/>
-									<ExtendedTooltip name="ПроцентОплатыРасширеннаяПодсказка" id="614"/>
+									<ExtendedTooltip name="ПроцентОплатыExtendedTooltip" id="614"/>
 									<Events>
 										<Event name="OnChange">ПроцентОплатыПриИзменении</Event>
 									</Events>
@@ -784,7 +784,7 @@
 							<Representation>WeakSeparation</Representation>
 							<ShowTitle>false</ShowTitle>
 							<BackColor>style:ButtonBackColor</BackColor>
-							<ExtendedTooltip name="РезультатыРасширеннаяПодсказка" id="636"/>
+							<ExtendedTooltip name="РезультатыExtendedTooltip" id="636"/>
 							<ChildItems>
 								<UsualGroup name="НачисленоГруппа" id="290">
 									<Title>
@@ -796,7 +796,7 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ExtendedTooltip name="НачисленоГруппаРасширеннаяПодсказка" id="641"/>
+									<ExtendedTooltip name="НачисленоГруппаExtendedTooltip" id="641"/>
 									<ChildItems>
 										<InputField name="НачисленоИтог" id="404">
 											<DataPath>НачисленоИтог</DataPath>
@@ -804,7 +804,7 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<Width>10</Width>
 											<ContextMenu name="НачисленоИтогКонтекстноеМеню" id="405"/>
-											<ExtendedTooltip name="НачисленоИтогРасширеннаяПодсказка" id="642"/>
+											<ExtendedTooltip name="НачисленоИтогExtendedTooltip" id="642"/>
 										</InputField>
 										<InputField name="НачисленоРаботодатель" id="294">
 											<DataPath>НачисленоРаботодатель</DataPath>
@@ -812,7 +812,7 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<Width>10</Width>
 											<ContextMenu name="НачисленоРаботодательКонтекстноеМеню" id="295"/>
-											<ExtendedTooltip name="НачисленоРаботодательРасширеннаяПодсказка" id="643"/>
+											<ExtendedTooltip name="НачисленоРаботодательExtendedTooltip" id="643"/>
 										</InputField>
 										<InputField name="НачисленоФСС" id="296">
 											<DataPath>НачисленоФСС</DataPath>
@@ -820,7 +820,7 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<Width>10</Width>
 											<ContextMenu name="НачисленоФССКонтекстноеМеню" id="297"/>
-											<ExtendedTooltip name="НачисленоФССРасширеннаяПодсказка" id="644"/>
+											<ExtendedTooltip name="НачисленоФССExtendedTooltip" id="644"/>
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
@@ -861,7 +861,7 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ExtendedTooltip name="СреднийЗаработокИнфоРасширеннаяПодсказка" id="656"/>
+									<ExtendedTooltip name="СреднийЗаработокИнфоExtendedTooltip" id="656"/>
 									<ChildItems>
 										<InputField name="СреднийДневнойЗаработок" id="264">
 											<DataPath>СреднийДневнойЗаработок</DataPath>
@@ -882,7 +882,7 @@
 												</v8:item>
 											</Format>
 											<ContextMenu name="СреднийДневнойЗаработокКонтекстноеМеню" id="265"/>
-											<ExtendedTooltip name="СреднийДневнойЗаработокРасширеннаяПодсказка" id="661"/>
+											<ExtendedTooltip name="СреднийДневнойЗаработокExtendedTooltip" id="661"/>
 											<Events>
 												<Event name="OnChange">СреднийДневнойЗаработокПриИзменении</Event>
 											</Events>
@@ -1108,7 +1108,7 @@
 									<TitleLocation>None</TitleLocation>
 									<Width>4</Width>
 									<ContextMenu name="НадписьДнейОплатыПособияКонтекстноеМеню" id="897"/>
-									<ExtendedTooltip name="НадписьДнейОплатыПособияРасширеннаяПодсказка" id="898"/>
+									<ExtendedTooltip name="НадписьДнейОплатыПособияExtendedTooltip" id="898"/>
 								</LabelField>
 							</ChildItems>
 						</UsualGroup>
@@ -1271,7 +1271,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>NormalSeparation</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="УсловияРасширеннаяПодсказка" id="606"/>
+							<ExtendedTooltip name="УсловияExtendedTooltip" id="606"/>
 							<ChildItems>
 								<UsualGroup name="ОбязательныеУсловия" id="262">
 									<Title>
@@ -1284,7 +1284,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ОбязательныеУсловияРасширеннаяПодсказка" id="607"/>
+									<ExtendedTooltip name="ОбязательныеУсловияExtendedTooltip" id="607"/>
 									<ChildItems>
 										<UsualGroup name="СтажиСотрудника" id="1353">
 											<Title>
@@ -1497,7 +1497,7 @@
 										<InputField name="ОграничениеПособия" id="388">
 											<DataPath>Объект.ОграничениеПособия</DataPath>
 											<ContextMenu name="ОграничениеПособияКонтекстноеМеню" id="389"/>
-											<ExtendedTooltip name="ОграничениеПособияРасширеннаяПодсказка" id="616"/>
+											<ExtendedTooltip name="ОграничениеПособияExtendedTooltip" id="616"/>
 											<Events>
 												<Event name="OnChange">ОграничениеПособияПриИзменении</Event>
 											</Events>
@@ -1550,7 +1550,7 @@
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="ГруппаПрименятьЛьготыПриИсчисленииПособияРасширеннаяПодсказка" id="620"/>
+											<ExtendedTooltip name="ГруппаПрименятьЛьготыПриИсчисленииПособияExtendedTooltip" id="620"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаФлагЛьготИУсловия" id="565">
 													<Title>
@@ -1565,7 +1565,7 @@
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаФлагЛьготИУсловияРасширеннаяПодсказка" id="621"/>
+													<ExtendedTooltip name="ГруппаФлагЛьготИУсловияExtendedTooltip" id="621"/>
 													<ChildItems>
 														<CheckBoxField name="ПрименятьЛьготыПриНачисленииПособия" id="557">
 															<DataPath>Объект.ПрименятьЛьготыПриНачисленииПособия</DataPath>
@@ -1578,7 +1578,7 @@
 															<TitleLocation>Right</TitleLocation>
 															<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 															<ContextMenu name="ПрименятьЛьготыПриНачисленииПособияКонтекстноеМеню" id="558"/>
-															<ExtendedTooltip name="ПрименятьЛьготыПриНачисленииПособияРасширеннаяПодсказка" id="622"/>
+															<ExtendedTooltip name="ПрименятьЛьготыПриНачисленииПособияExtendedTooltip" id="622"/>
 															<Events>
 																<Event name="OnChange">ПрименятьЛьготыПриНачисленииПособияПриИзменении</Event>
 															</Events>
@@ -1632,7 +1632,7 @@
 																</xr:Item>
 															</ChoiceList>
 															<ContextMenu name="ФинансированиеФедеральнымБюджетомКонтекстноеМеню" id="560"/>
-															<ExtendedTooltip name="ФинансированиеФедеральнымБюджетомРасширеннаяПодсказка" id="623"/>
+															<ExtendedTooltip name="ФинансированиеФедеральнымБюджетомExtendedTooltip" id="623"/>
 															<Events>
 																<Event name="OnChange">ФинансированиеФедеральнымБюджетомПриИзменении</Event>
 															</Events>
@@ -1650,12 +1650,12 @@
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаУсловияОплатыСЛьготамиРасширеннаяПодсказка" id="624"/>
+													<ExtendedTooltip name="ГруппаУсловияОплатыСЛьготамиExtendedTooltip" id="624"/>
 													<ChildItems>
 														<InputField name="ПроцентОплатыБезЛьгот" id="567">
 															<DataPath>Объект.ПроцентОплатыБезЛьгот</DataPath>
 															<ContextMenu name="ПроцентОплатыБезЛьготКонтекстноеМеню" id="568"/>
-															<ExtendedTooltip name="ПроцентОплатыБезЛьготРасширеннаяПодсказка" id="625"/>
+															<ExtendedTooltip name="ПроцентОплатыБезЛьготExtendedTooltip" id="625"/>
 															<Events>
 																<Event name="OnChange">ПроцентОплатыБезЛьготПриИзменении</Event>
 															</Events>
@@ -1663,7 +1663,7 @@
 														<InputField name="ОграничениеПособияБезЛьгот" id="569">
 															<DataPath>Объект.ОграничениеПособияБезЛьгот</DataPath>
 															<ContextMenu name="ОграничениеПособияБезЛьготКонтекстноеМеню" id="570"/>
-															<ExtendedTooltip name="ОграничениеПособияБезЛьготРасширеннаяПодсказка" id="626"/>
+															<ExtendedTooltip name="ОграничениеПособияБезЛьготExtendedTooltip" id="626"/>
 															<Events>
 																<Event name="OnChange">ОграничениеПособияБезЛьготПриИзменении</Event>
 															</Events>
@@ -1807,13 +1807,13 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Сведения для ФСС</v8:content>
+							<v8:content>Сведения для СФР</v8:content>
 						</v8:item>
 					</Title>
 					<ToolTip>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Прямые выплаты ФСС</v8:content>
+							<v8:content>Прямые выплаты СФР</v8:content>
 						</v8:item>
 					</ToolTip>
 					<Group>Vertical</Group>
@@ -2053,7 +2053,7 @@
 											<Title formatted="false">
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>Отсутствует входящий запрос ФСС</v8:content>
+													<v8:content>Отсутствует входящий запрос СФР</v8:content>
 												</v8:item>
 											</Title>
 											<GroupVerticalAlign>Center</GroupVerticalAlign>
@@ -2099,7 +2099,7 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Сообщить о страховом случае в ФСС</v8:content>
+															<v8:content>Сообщить о страховом случае в СФР</v8:content>
 														</v8:item>
 													</Title>
 													<ExtendedTooltip name="СообщитьОСтраховомСлучаеРасширеннаяПодсказка" id="1310"/>
@@ -2190,7 +2190,7 @@
 											<Title formatted="false">
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>Отсутствует ответ на запрос ФСС</v8:content>
+													<v8:content>Отсутствует ответ на запрос СФР</v8:content>
 												</v8:item>
 											</Title>
 											<GroupVerticalAlign>Center</GroupVerticalAlign>
@@ -2334,7 +2334,7 @@
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Ссылки прямых выплат ФСС</v8:content>
+											<v8:content>Ссылки прямых выплат СФР</v8:content>
 										</v8:item>
 									</Title>
 									<ContextMenu name="СсылкиПрямыхВыплатФССКонтекстноеМеню" id="1271"/>
@@ -2457,7 +2457,7 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Отправить ЭЛН в ФСС</v8:content>
+															<v8:content>Отправить ЭЛН в СФР</v8:content>
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
@@ -2560,7 +2560,7 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Отправить в ФСС исправленные сведения об ЭЛН</v8:content>
+															<v8:content>Отправить в СФР исправленные сведения об ЭЛН</v8:content>
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
@@ -2681,7 +2681,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
-			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="908"/>
+			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыExtendedTooltip" id="908"/>
 		</UsualGroup>
 		<UsualGroup name="ГруппаКомментарийОтветственный" id="720">
 			<Title>
@@ -2706,7 +2706,7 @@
 					<ExtendedEdit>true</ExtendedEdit>
 					<ChoiceButton>true</ChoiceButton>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="301"/>
-					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="704"/>
+					<ExtendedTooltip name="КомментарийExtendedTooltip" id="704"/>
 					<Events>
 						<Event name="StartChoice">КомментарийНачалоВыбора</Event>
 					</Events>
@@ -2715,7 +2715,7 @@
 					<DataPath>Объект.Ответственный</DataPath>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="303"/>
-					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="593"/>
+					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="593"/>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
@@ -3135,7 +3135,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Сообщение о страховом случае в ФСС</v8:content>
+					<v8:content>Сообщение о страховом случае в СФР</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -3279,13 +3279,13 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Получить из ФСС</v8:content>
+					<v8:content>Получить из СФР</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Получить данные листка нетрудоспособности из ФСС. Необходимо соединение с интернетом.</v8:content>
+					<v8:content>Получить данные листка нетрудоспособности из СФР. Необходимо соединение с интернетом.</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Picture>
@@ -3414,13 +3414,13 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Получить из ФСС принудительно</v8:content>
+					<v8:content>Получить из СФР принудительно</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Получить данные листка нетрудоспособности из ФСС без учета имеющихся данных (без кэша). Необходимо соединение с интернетом.</v8:content>
+					<v8:content>Получить данные листка нетрудоспособности из СФР без учета имеющихся данных (без кэша). Необходимо соединение с интернетом.</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Picture>

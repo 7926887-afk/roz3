@@ -158,6 +158,7 @@
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
+							<TypeDomainEnabled>false</TypeDomainEnabled>
 							<ContextMenu name="СписокАвансовДокументКонтекстноеМеню" id="162"/>
 							<ExtendedTooltip name="СписокАвансовДокументРасширеннаяПодсказка" id="193"/>
 						</InputField>
@@ -324,6 +325,7 @@
 							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<AutoMarkIncomplete>false</AutoMarkIncomplete>
+							<TypeDomainEnabled>false</TypeDomainEnabled>
 							<ChoiceParameterLinks>
 								<xr:Link>
 									<xr:Name>Отбор.Контрагент</xr:Name>
@@ -493,6 +495,7 @@
 						<v8:Type>cfg:DocumentRef.ПоступлениеВКассу</v8:Type>
 						<v8:Type>cfg:DocumentRef.КорректировкаПоступления</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПриемИПередачаВРемонт</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетКомиссионераОСписании</v8:Type>
 						<v8:Type>cfg:DocumentRef.Взаимозачет</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПоступлениеНаСчет</v8:Type>
 						<v8:Type>cfg:CatalogRef.ДисконтныеКарты</v8:Type>
@@ -866,6 +869,7 @@
 						<v8:Type>cfg:DocumentRef.ПоступлениеВКассу</v8:Type>
 						<v8:Type>cfg:DocumentRef.КорректировкаПоступления</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПриемИПередачаВРемонт</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетКомиссионераОСписании</v8:Type>
 						<v8:Type>cfg:DocumentRef.Взаимозачет</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПоступлениеНаСчет</v8:Type>
 						<v8:Type>cfg:DocumentRef.ОперацияПоПлатежнымКартам</v8:Type>

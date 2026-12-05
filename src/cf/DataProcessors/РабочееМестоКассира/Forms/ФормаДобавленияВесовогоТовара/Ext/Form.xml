@@ -29,6 +29,7 @@
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
 	<ShowCloseButton>false</ShowCloseButton>
+	<CollapseItemsByImportanceVariant>DontUse</CollapseItemsByImportanceVariant>
 	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -300,7 +301,9 @@
 											<Border width="2">
 												<v8ui:style xsi:type="v8ui:ControlBorderType">Single</v8ui:style>
 											</Border>
-											<ContextMenu name="ИзображениеТовараКонтекстноеМеню" id="35"/>
+											<ContextMenu name="ИзображениеТовараКонтекстноеМеню" id="35">
+												<Autofill>false</Autofill>
+											</ContextMenu>
 											<ExtendedTooltip name="ИзображениеТовараРасширеннаяПодсказка" id="36"/>
 										</PictureField>
 										<UsualGroup name="ГруппаКоманд" id="28">

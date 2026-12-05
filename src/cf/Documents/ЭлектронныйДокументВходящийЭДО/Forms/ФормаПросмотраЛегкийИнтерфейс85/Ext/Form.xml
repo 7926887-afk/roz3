@@ -139,6 +139,13 @@
 						</Title>
 						<ExtendedTooltip name="КнопкаОтклонитьАннулированиеРасширеннаяПодсказка" id="22"/>
 					</Button>
+					<Button name="КнопкаСоздатьДокументПоЧерновику" id="1593">
+						<Type>CommandBarButton</Type>
+						<DefaultButton>true</DefaultButton>
+						<CommandName>Form.Command.СоздатьДокументПоЧерновику</CommandName>
+						<ButtonImportance>Main</ButtonImportance>
+						<ExtendedTooltip name="КнопкаСоздатьДокументПоЧерновикуРасширеннаяПодсказка" id="1594"/>
+					</Button>
 					<Button name="КнопкаРаспечататьКомандыДокумента" id="91">
 						<Type>CommandBarButton</Type>
 						<Representation>Picture</Representation>
@@ -4418,6 +4425,21 @@
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
 			<Action>ЗапроситьУточнение</Action>
+		</Command>
+		<Command name="СоздатьДокументПоЧерновику" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать документ</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>StdPicture.Document</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СоздатьДокументПоЧерновику</Action>
+			<Representation>TextPicture</Representation>
+			<SelectedRowsUse>Use</SelectedRowsUse>
 		</Command>
 	</Commands>
 	<CommandInterface>

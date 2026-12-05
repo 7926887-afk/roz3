@@ -16,7 +16,6 @@
 			<Explanation/>
 			<Picture/>
 			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">Enum.ОбработчикиДрайверовПодключаемогоОборудования</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DefinedType.ВидыКонтактнойИнформацииБПО</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ТипыПодключенияОборудования</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ТипыПодключаемогоОборудования</xr:Item>
@@ -42,21 +41,22 @@
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.QRКодДляПроверкиСтатусаВМаксДисплейПокупателяБПО</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonTemplate.ИнструкцияПокупателейMAXБПО</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.СменаДрайвераОборудования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.НастройкиАвторизацииМакс</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>
-			<Subsystem>ВесовоеОборудование</Subsystem>
-			<Subsystem>ДисплеиПокупателя</Subsystem>
-			<Subsystem>НесертифицированноеОборудование</Subsystem>
-			<Subsystem>ОблачныеККТ</Subsystem>
-			<Subsystem>ПлатежныеСистемы</Subsystem>
-			<Subsystem>ПринтерыЭтикеток</Subsystem>
-			<Subsystem>СчитывательRFID</Subsystem>
-			<Subsystem>ТерминалыСбораДанных</Subsystem>
-			<Subsystem>ТСПИоТ</Subsystem>
 			<Subsystem>УстройстваВвода</Subsystem>
 			<Subsystem>ЧекопечатающиеУстройства</Subsystem>
+			<Subsystem>ПлатежныеСистемы</Subsystem>
+			<Subsystem>ДисплеиПокупателя</Subsystem>
+			<Subsystem>ВесовоеОборудование</Subsystem>
+			<Subsystem>ТерминалыСбораДанных</Subsystem>
+			<Subsystem>ПринтерыЭтикеток</Subsystem>
+			<Subsystem>СчитывательRFID</Subsystem>
 			<Subsystem>УстройствоРаспознавания</Subsystem>
+			<Subsystem>ОблачныеККТ</Subsystem>
+			<Subsystem>ТСПИоТ</Subsystem>
+			<Subsystem>НесертифицированноеОборудование</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

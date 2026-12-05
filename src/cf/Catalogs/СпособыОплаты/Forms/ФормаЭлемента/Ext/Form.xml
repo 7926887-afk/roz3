@@ -198,6 +198,12 @@
 															<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
 															<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="41"/>
 														</InputField>
+														<CheckBoxField name="Недействителен" id="295">
+															<DataPath>Объект.Недействителен</DataPath>
+															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<ContextMenu name="НедействителенКонтекстноеМеню" id="296"/>
+															<ExtendedTooltip name="НедействителенРасширеннаяПодсказка" id="297"/>
+														</CheckBoxField>
 														<UsualGroup name="ГруппаПояснениеНастроекКомиссии" id="157">
 															<Visible>false</Visible>
 															<Title>
@@ -246,37 +252,6 @@
 																</LabelDecoration>
 															</ChildItems>
 														</UsualGroup>
-														<InputField name="Комментарий" id="120">
-															<DataPath>Объект.Комментарий</DataPath>
-															<TitleLocation>None</TitleLocation>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
-															<MaxWidth>50</MaxWidth>
-															<Height>2</Height>
-															<AutoMaxHeight>false</AutoMaxHeight>
-															<MaxHeight>2</MaxHeight>
-															<MultiLine>true</MultiLine>
-															<ChoiceButton>true</ChoiceButton>
-															<InputHint>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Комментарий</v8:content>
-																</v8:item>
-															</InputHint>
-															<ContextMenu name="КомментарийКонтекстноеМеню" id="121">
-																<ChildItems>
-																	<Button name="ВыбратьКомментарий" id="264">
-																		<Type>CommandBarButton</Type>
-																		<CommandName>Form.Command.ВыбратьКомментарий</CommandName>
-																		<ExtendedTooltip name="ВыбратьКомментарийРасширеннаяПодсказка" id="265"/>
-																	</Button>
-																</ChildItems>
-															</ContextMenu>
-															<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="122"/>
-															<Events>
-																<Event name="StartChoice">ВыбратьКомментарий</Event>
-															</Events>
-														</InputField>
 													</ChildItems>
 												</UsualGroup>
 												<UsualGroup name="ГруппаКолонкаСправа" id="80">
@@ -286,7 +261,7 @@
 															<v8:content>Колонка справа</v8:content>
 														</v8:item>
 													</Title>
-													<Width>40</Width>
+													<Width>50</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
@@ -298,6 +273,7 @@
 															<DataPath>Объект.Организация</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
+															<AutoMaxWidth>false</AutoMaxWidth>
 															<ContextMenu name="ОрганизацияКонтекстноеМеню" id="21"/>
 															<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="35"/>
 															<Events>
@@ -308,6 +284,7 @@
 															<DataPath>Объект.БанковскийСчетЭквайринг</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
+															<AutoMaxWidth>false</AutoMaxWidth>
 															<ContextMenu name="БанковскийСчетЭквайрингКонтекстноеМеню" id="91"/>
 															<ExtendedTooltip name="БанковскийСчетЭквайрингРасширеннаяПодсказка" id="92"/>
 														</InputField>
@@ -383,6 +360,7 @@
 															<DataPath>Объект.Code</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
+															<AutoMaxWidth>false</AutoMaxWidth>
 															<Wrap>false</Wrap>
 															<ContextMenu name="КодКонтекстноеМеню" id="11"/>
 															<ExtendedTooltip name="КодРасширеннаяПодсказка" id="42"/>
@@ -478,7 +456,7 @@
 																					<ToolTipRepresentation>Button</ToolTipRepresentation>
 																					<EditMode>EnterOnInput</EditMode>
 																					<AutoEditMode>true</AutoEditMode>
-																					<MaxWidth>22</MaxWidth>
+																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<ContextMenu name="ПатентКонтекстноеМеню" id="142"/>
 																					<ExtendedTooltip name="ПатентРасширеннаяПодсказка" id="143"/>
 																				</InputField>
@@ -501,12 +479,43 @@
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<EditMode>EnterOnInput</EditMode>
 																			<AutoEditMode>true</AutoEditMode>
-																			<MaxWidth>35</MaxWidth>
+																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<ContextMenu name="НалогообложениеНДСКонтекстноеМеню" id="148"/>
 																			<ExtendedTooltip name="НалогообложениеНДСРасширеннаяПодсказка" id="149"/>
 																		</InputField>
 																	</ChildItems>
 																</UsualGroup>
+																<InputField name="Комментарий" id="120">
+																	<DataPath>Объект.Комментарий</DataPath>
+																	<TitleLocation>None</TitleLocation>
+																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<Height>2</Height>
+																	<AutoMaxHeight>false</AutoMaxHeight>
+																	<MaxHeight>2</MaxHeight>
+																	<MultiLine>true</MultiLine>
+																	<ChoiceButton>true</ChoiceButton>
+																	<InputHint>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Комментарий</v8:content>
+																		</v8:item>
+																	</InputHint>
+																	<ContextMenu name="КомментарийКонтекстноеМеню" id="121">
+																		<ChildItems>
+																			<Button name="ВыбратьКомментарий" id="264">
+																				<Type>CommandBarButton</Type>
+																				<CommandName>Form.Command.ВыбратьКомментарий</CommandName>
+																				<ExtendedTooltip name="ВыбратьКомментарийРасширеннаяПодсказка" id="265"/>
+																			</Button>
+																		</ChildItems>
+																	</ContextMenu>
+																	<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="122"/>
+																	<Events>
+																		<Event name="StartChoice">ВыбратьКомментарий</Event>
+																	</Events>
+																</InputField>
 															</ChildItems>
 														</UsualGroup>
 													</ChildItems>
@@ -851,18 +860,6 @@
 							<DataPath>Объект.Договор</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
-							<ChoiceParameterLinks>
-								<xr:Link>
-									<xr:Name>Отбор.Организация</xr:Name>
-									<xr:DataPath xsi:type="xs:string">ВидКассы</xr:DataPath>
-									<xr:ValueChange>Clear</xr:ValueChange>
-								</xr:Link>
-								<xr:Link>
-									<xr:Name>Отбор.Владелец</xr:Name>
-									<xr:DataPath xsi:type="xs:string">Объект.Эквайрер</xr:DataPath>
-									<xr:ValueChange>Clear</xr:ValueChange>
-								</xr:Link>
-							</ChoiceParameterLinks>
 							<ChoiceParameters>
 								<app:item name="Отбор.ЭтоДоговорЭквайринга">
 									<app:value xsi:type="FormChoiceListDesTimeValue">

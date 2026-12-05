@@ -82,19 +82,6 @@
 					<ContextMenu name="ПроизводственныйОбъектКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ПроизводственныйОбъектРасширеннаяПодсказка" id="19"/>
 				</InputField>
-				<InputField name="ПроизводственныйОбъектАдресСтрокой" id="33">
-					<DataPath>Список.ПроизводственныйОбъектАдресСтрокой</DataPath>
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Адрес объекта</v8:content>
-						</v8:item>
-					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<ContextMenu name="ПроизводственныйОбъектАдресСтрокойКонтекстноеМеню" id="34"/>
-					<ExtendedTooltip name="ПроизводственныйОбъектАдресСтрокойРасширеннаяПодсказка" id="35"/>
-				</InputField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
@@ -114,15 +101,22 @@
 				<ManualQuery>true</ManualQuery>
 				<DynamicDataRead>false</DynamicDataRead>
 				<QueryText>ВЫБРАТЬ РАЗЛИЧНЫЕ
-	НастройкиОбменаСУЗ.Организация,
-	НастройкиОбменаСУЗ.ПроизводственныйОбъект КАК ПроизводственныйОбъект,
-	НастройкиОбменаСУЗ.ПроизводственныйОбъектАдресСтрокой КАК ПроизводственныйОбъектАдресСтрокой
+	НастройкиОбменаСУЗ.Организация КАК Организация,
+	НастройкиОбменаСУЗ.ПроизводственныйОбъект КАК ПроизводственныйОбъект
 ИЗ
 	РегистрСведений.НастройкиОбменаСУЗ КАК НастройкиОбменаСУЗ
 ГДЕ
-	(НЕ НастройкиОбменаСУЗ.ПроизводственныйОбъект.Ссылка ЕСТЬ NULL
+	НЕ НастройкиОбменаСУЗ.ПроизводственныйОбъект.Ссылка ЕСТЬ NULL
 	ИЛИ ТИПЗНАЧЕНИЯ(НастройкиОбменаСУЗ.ПроизводственныйОбъект) = ТИП(Строка)
-	И НастройкиОбменаСУЗ.ПроизводственныйОбъект &lt;&gt; "")</QueryText>
+	И НастройкиОбменаСУЗ.ПроизводственныйОбъект &lt;&gt; ""</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПроизводственныйОбъект</dcssch:dataPath>
+					<dcssch:field>ПроизводственныйОбъект</dcssch:field>
+				</Field>
 				<AutoSaveUserSettings>false</AutoSaveUserSettings>
 				<ListSettings>
 					<dcsset:order>

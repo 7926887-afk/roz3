@@ -2097,6 +2097,12 @@
 																								</InputField>
 																							</ChildItems>
 																						</UsualGroup>
+																						<Button name="ПодключитьККТТакси" id="2135">
+																							<Type>Hyperlink</Type>
+																							<CommandName>Form.Command.ПодключитьККТ</CommandName>
+																							<ToolTipRepresentation>Button</ToolTipRepresentation>
+																							<ExtendedTooltip name="ПодключитьККТТаксиРасширеннаяПодсказка" id="2136"/>
+																						</Button>
 																					</ChildItems>
 																				</UsualGroup>
 																			</ChildItems>
@@ -4050,13 +4056,34 @@
 																									<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="1979"/>
 																									<ExtendedTooltip name="СтруктурнаяЕдиницаРасширеннаяПодсказка" id="1980"/>
 																								</InputField>
-																								<InputField name="КассаККМ" id="1982">
-																									<DataPath>КассаККМ</DataPath>
-																									<AutoMaxWidth>false</AutoMaxWidth>
-																									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																									<ContextMenu name="КассаККМКонтекстноеМеню" id="1983"/>
-																									<ExtendedTooltip name="КассаККМРасширеннаяПодсказка" id="1984"/>
-																								</InputField>
+																								<UsualGroup name="ГруппаКассаИККТ" id="2137">
+																									<Title>
+																										<v8:item>
+																											<v8:lang>ru</v8:lang>
+																											<v8:content>Группа касса ИККТ</v8:content>
+																										</v8:item>
+																									</Title>
+																									<VerticalSpacing>None</VerticalSpacing>
+																									<Representation>None</Representation>
+																									<ShowTitle>false</ShowTitle>
+																									<ExtendedTooltip name="ГруппаКассаИККТРасширеннаяПодсказка" id="2138"/>
+																									<ChildItems>
+																										<InputField name="КассаККМ" id="1982">
+																											<DataPath>КассаККМ</DataPath>
+																											<AutoMaxWidth>false</AutoMaxWidth>
+																											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																											<ContextMenu name="КассаККМКонтекстноеМеню" id="1983"/>
+																											<ExtendedTooltip name="КассаККМРасширеннаяПодсказка" id="1984"/>
+																										</InputField>
+																										<Button name="ПодключитьККТ" id="2139">
+																											<Type>UsualButton</Type>
+																											<CommandName>Form.Command.ПодключитьККТ</CommandName>
+																											<ToolTipRepresentation>Button</ToolTipRepresentation>
+																											<ButtonImportance>Supplementary</ButtonImportance>
+																											<ExtendedTooltip name="ПодключитьККТРасширеннаяПодсказка" id="2140"/>
+																										</Button>
+																									</ChildItems>
+																								</UsualGroup>
 																							</ChildItems>
 																						</UsualGroup>
 																					</ChildItems>
@@ -5380,6 +5407,21 @@
 					<v8:content>Загрузить данные организации повторно</v8:content>
 				</v8:item>
 			</ToolTip>
+		</Command>
+		<Command name="ПодключитьККТ" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>У меня есть зарегистрированная ККТ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При подключении зарегистрированной ККТ будет автоматически заполнена информация о названии организации, системе налогообложения и адресе торгового объекта.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодключитьККТ</Action>
 		</Command>
 	</Commands>
 </Form>

@@ -1168,11 +1168,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>0</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="КПП" id="15">
@@ -1183,11 +1179,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>0</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="ФИО" id="16">
@@ -1400,11 +1392,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>12</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 			</Type>
 		</Attribute>
 		<Attribute name="КПП" id="14">
@@ -1415,11 +1403,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>9</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
 			</Type>
 		</Attribute>
 		<Attribute name="Контрагент" id="15">

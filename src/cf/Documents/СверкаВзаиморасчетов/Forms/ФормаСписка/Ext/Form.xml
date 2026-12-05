@@ -9,102 +9,122 @@
 	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
-			<ButtonGroup name="ГруппаВажныеКоманды" id="71">
+			<ButtonGroup name="КоманднаяПанель" id="337">
 				<Title>
 					<v8:item>
 						<v8:lang>ru</v8:lang>
-						<v8:content>Важные команды</v8:content>
+						<v8:content>Командная панель</v8:content>
 					</v8:item>
 				</Title>
-				<Representation>Compact</Representation>
-				<ExtendedTooltip name="ГруппаВажныеКомандыРасширеннаяПодсказка" id="72"/>
+				<ExtendedTooltip name="КоманднаяПанельРасширеннаяПодсказка" id="338"/>
 				<ChildItems>
-					<Popup name="ПодменюОрганайзер" id="181">
+					<ButtonGroup name="ГруппаВажныеКоманды" id="71">
 						<Title>
 							<v8:item>
 								<v8:lang>ru</v8:lang>
-								<v8:content>Органайзер</v8:content>
+								<v8:content>Важные команды</v8:content>
 							</v8:item>
 						</Title>
-						<Picture>
-							<xr:Ref>CommonPicture.Органайзер</xr:Ref>
-							<xr:LoadTransparent>false</xr:LoadTransparent>
-						</Picture>
-						<Representation>Picture</Representation>
-						<ExtendedTooltip name="ПодменюОрганайзерРасширеннаяПодсказка" id="182"/>
-					</Popup>
-					<Popup name="ПодменюОтправить" id="193">
-						<Title>
-							<v8:item>
-								<v8:lang>ru</v8:lang>
-								<v8:content>Отправить</v8:content>
-							</v8:item>
-						</Title>
-						<Picture>
-							<xr:Ref>StdPicture.SendMessage</xr:Ref>
-							<xr:LoadTransparent>true</xr:LoadTransparent>
-						</Picture>
-						<Representation>Picture</Representation>
-						<ExtendedTooltip name="ПодменюОтправитьРасширеннаяПодсказка" id="194"/>
-					</Popup>
-					<Popup name="ПодменюПечать" id="172">
-						<Title>
-							<v8:item>
-								<v8:lang>ru</v8:lang>
-								<v8:content>Печать</v8:content>
-							</v8:item>
-						</Title>
-						<Picture>
-							<xr:Ref>StdPicture.Print</xr:Ref>
-							<xr:LoadTransparent>true</xr:LoadTransparent>
-						</Picture>
-						<Representation>Picture</Representation>
-						<ExtendedTooltip name="ПодменюПечатьРасширеннаяПодсказка" id="173"/>
+						<Representation>Compact</Representation>
+						<ExtendedTooltip name="ГруппаВажныеКомандыРасширеннаяПодсказка" id="72"/>
 						<ChildItems>
-							<Popup name="ПодменюПечатьФаксимиле" id="176">
+							<Popup name="ПодменюОрганайзер" id="181">
 								<Title>
 									<v8:item>
 										<v8:lang>ru</v8:lang>
-										<v8:content>Факсимиле</v8:content>
+										<v8:content>Органайзер</v8:content>
 									</v8:item>
 								</Title>
-								<ExtendedTooltip name="ПодменюПечатьФаксимилеРасширеннаяПодсказка" id="177"/>
+								<Picture>
+									<xr:Ref>CommonPicture.Органайзер</xr:Ref>
+									<xr:LoadTransparent>false</xr:LoadTransparent>
+								</Picture>
+								<Representation>Picture</Representation>
+								<ExtendedTooltip name="ПодменюОрганайзерРасширеннаяПодсказка" id="182"/>
+							</Popup>
+							<Popup name="ПодменюОтправить" id="193">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Отправить</v8:content>
+									</v8:item>
+								</Title>
+								<Picture>
+									<xr:Ref>StdPicture.SendMessage</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>Picture</Representation>
+								<ExtendedTooltip name="ПодменюОтправитьРасширеннаяПодсказка" id="194"/>
+							</Popup>
+							<Popup name="ПодменюПечать" id="172">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Печать</v8:content>
+									</v8:item>
+								</Title>
+								<Picture>
+									<xr:Ref>StdPicture.Print</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>Picture</Representation>
+								<ExtendedTooltip name="ПодменюПечатьРасширеннаяПодсказка" id="173"/>
+								<ChildItems>
+									<Popup name="ПодменюПечатьФаксимиле" id="176">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Факсимиле</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="ПодменюПечатьФаксимилеРасширеннаяПодсказка" id="177"/>
+									</Popup>
+								</ChildItems>
 							</Popup>
 						</ChildItems>
-					</Popup>
-				</ChildItems>
-			</ButtonGroup>
-			<ButtonGroup name="ГруппаГлобальныеКоманды" id="73">
-				<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Глобальные команды</v8:content>
-					</v8:item>
-				</Title>
-				<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
-				<ExtendedTooltip name="ГруппаГлобальныеКомандыРасширеннаяПодсказка" id="74"/>
-				<ChildItems>
-					<Button name="ОбщаяКомандаСтруктураПодчиненности" id="113">
-						<Type>CommandBarButton</Type>
-						<CommandName>CommonCommand.СвязанныеДокументы</CommandName>
-						<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
-						<ExtendedTooltip name="ОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка" id="114"/>
-					</Button>
-					<Popup name="ПодменюЗаполнить" id="174">
+					</ButtonGroup>
+					<ButtonGroup name="ГруппаГлобальныеКоманды" id="73">
 						<Title>
 							<v8:item>
 								<v8:lang>ru</v8:lang>
-								<v8:content>Заполнение</v8:content>
+								<v8:content>Глобальные команды</v8:content>
 							</v8:item>
 						</Title>
-						<ExtendedTooltip name="ПодменюЗаполнитьРасширеннаяПодсказка" id="175"/>
+						<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+						<ExtendedTooltip name="ГруппаГлобальныеКомандыРасширеннаяПодсказка" id="74"/>
+						<ChildItems>
+							<Button name="ОбщаяКомандаСтруктураПодчиненности" id="113">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.СвязанныеДокументы</CommandName>
+								<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+								<ExtendedTooltip name="ОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка" id="114"/>
+							</Button>
+							<Popup name="ПодменюЗаполнить" id="174">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Заполнение</v8:content>
+									</v8:item>
+								</Title>
+								<ExtendedTooltip name="ПодменюЗаполнитьРасширеннаяПодсказка" id="175"/>
+							</Popup>
+							<Button name="ОбщаяКомандаИсторияИзменений" id="81">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.ИсторияИзменений</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ОбщаяКомандаИсторияИзмененийРасширеннаяПодсказка" id="82"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Popup name="ГруппаКомандыЭДО" id="203">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ЭДО</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ГруппаКомандыЭДОРасширеннаяПодсказка" id="204"/>
 					</Popup>
-					<Button name="ОбщаяКомандаИсторияИзменений" id="81">
-						<Type>CommandBarButton</Type>
-						<CommandName>CommonCommand.ИсторияИзменений</CommandName>
-						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-						<ExtendedTooltip name="ОбщаяКомандаИсторияИзмененийРасширеннаяПодсказка" id="82"/>
-					</Button>
 				</ChildItems>
 			</ButtonGroup>
 		</ChildItems>
@@ -167,19 +187,7 @@
 					<UpdateOnDataChange>Auto</UpdateOnDataChange>
 					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
 					<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
-					<AutoCommandBar name="СписокКоманднаяПанель" id="3">
-						<ChildItems>
-							<Popup name="ГруппаКомандыЭДО" id="203">
-								<Title>
-									<v8:item>
-										<v8:lang>ru</v8:lang>
-										<v8:content>ЭДО</v8:content>
-									</v8:item>
-								</Title>
-								<ExtendedTooltip name="ГруппаКомандыЭДОРасширеннаяПодсказка" id="204"/>
-							</Popup>
-						</ChildItems>
-					</AutoCommandBar>
+					<AutoCommandBar name="СписокКоманднаяПанель" id="3"/>
 					<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="45"/>
 					<SearchStringAddition name="СписокСтрокаПоиска" id="55">
 						<AdditionSource>

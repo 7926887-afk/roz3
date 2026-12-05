@@ -540,7 +540,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="148"/>
 					<ChildItems>
 						<Table name="Запасы" id="20">
@@ -550,6 +550,7 @@
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<InitialRowActivation>Activate</InitialRowActivation>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -581,50 +582,6 @@
 										</Title>
 										<ExtendedTooltip name="ГруппаЗапасыКоманднаяПанельРасширеннаяПодсказка" id="313"/>
 										<ChildItems>
-											<ButtonGroup name="ЗапасыФлажки" id="735">
-												<Title>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Запасы флажки</v8:content>
-													</v8:item>
-												</Title>
-												<ToolTip>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Запасы флажки</v8:content>
-													</v8:item>
-												</ToolTip>
-												<ExtendedTooltip name="ЗапасыФлажкиРасширеннаяПодсказка" id="736"/>
-												<ChildItems>
-													<Button name="ЗапасыУстановитьФлажки" id="370">
-														<Type>CommandBarButton</Type>
-														<Visible>false</Visible>
-														<CommandName>Form.Command.ЗапасыУстановитьФлажки</CommandName>
-														<ExtendedTooltip name="ЗапасыУстановитьФлажкиРасширеннаяПодсказка" id="371"/>
-													</Button>
-													<Button name="ЗапасыСнятьФлажки" id="372">
-														<Type>CommandBarButton</Type>
-														<Visible>false</Visible>
-														<CommandName>Form.Command.ЗапасыСнятьФлажки</CommandName>
-														<ExtendedTooltip name="ЗапасыСнятьФлажкиРасширеннаяПодсказка" id="373"/>
-													</Button>
-													<Popup name="ЗапасыИзменитьВыделенные" id="741">
-														<Title>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Изменить выделенные</v8:content>
-															</v8:item>
-														</Title>
-														<ToolTip>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Запасы изменить выделенные</v8:content>
-															</v8:item>
-														</ToolTip>
-														<ExtendedTooltip name="ЗапасыИзменитьВыделенныеРасширеннаяПодсказка" id="742"/>
-													</Popup>
-												</ChildItems>
-											</ButtonGroup>
 											<ButtonGroup name="ГруппаЗапасыДобавить" id="314">
 												<Title>
 													<v8:item>
@@ -666,6 +623,51 @@
 																<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 																<ExtendedTooltip name="ОтменитьПоискРасширеннаяПодсказка" id="331"/>
 															</Button>
+														</ChildItems>
+													</ButtonGroup>
+													<ButtonGroup name="ЗапасыФлажки" id="735">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Запасы флажки</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Запасы флажки</v8:content>
+															</v8:item>
+														</ToolTip>
+														<Representation>Compact</Representation>
+														<ExtendedTooltip name="ЗапасыФлажкиРасширеннаяПодсказка" id="736"/>
+														<ChildItems>
+															<Button name="ЗапасыУстановитьФлажки" id="370">
+																<Type>CommandBarButton</Type>
+																<Visible>false</Visible>
+																<CommandName>Form.Command.ЗапасыУстановитьФлажки</CommandName>
+																<ExtendedTooltip name="ЗапасыУстановитьФлажкиРасширеннаяПодсказка" id="371"/>
+															</Button>
+															<Button name="ЗапасыСнятьФлажки" id="372">
+																<Type>CommandBarButton</Type>
+																<Visible>false</Visible>
+																<CommandName>Form.Command.ЗапасыСнятьФлажки</CommandName>
+																<ExtendedTooltip name="ЗапасыСнятьФлажкиРасширеннаяПодсказка" id="373"/>
+															</Button>
+															<Popup name="ЗапасыИзменитьВыделенные" id="741">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Изменить</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Запасы изменить выделенные</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<ExtendedTooltip name="ЗапасыИзменитьВыделенныеРасширеннаяПодсказка" id="742"/>
+															</Popup>
 														</ChildItems>
 													</ButtonGroup>
 													<ButtonGroup name="Группа2" id="332">
@@ -1206,13 +1208,15 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДенежныеСредстваРасширеннаяПодсказка" id="520"/>
 					<ChildItems>
 						<Table name="ДенежныеСредства" id="521">
 							<Representation>List</Representation>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<InitialRowActivation>Activate</InitialRowActivation>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<DataPath>Объект.ДенежныеСредства</DataPath>
@@ -1379,7 +1383,7 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПредоплатаРасширеннаяПодсказка" id="218"/>
 					<ChildItems>
 						<Table name="Предоплата" id="219">
@@ -1388,6 +1392,7 @@
 							<Footer>true</Footer>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<InitialRowActivation>Activate</InitialRowActivation>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>

@@ -338,7 +338,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.ВнеоборотныеАктивы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаВнеоборотныеАктивыРасширеннаяПодсказка" id="323"/>
 					<ChildItems>
 						<Pages name="СтраницыВнеоборотныеАктивы" id="590">
@@ -360,12 +360,13 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаВнеоборотныеАктивыРасширеннаяПодсказка" id="593"/>
 									<ChildItems>
 										<Table name="ВнеоборотныеАктивы" id="13">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -627,7 +628,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="342"/>
 					<ChildItems>
 						<Pages name="ГруппаЗапасыСтраницы" id="259">
@@ -652,12 +653,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаЗапасыСкладРасширеннаяПодсказка" id="344"/>
 									<ChildItems>
 										<Table name="Запасы" id="41">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1091,12 +1093,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ПрямыеЗатраты.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаПрямыеЗатратыРасширеннаяПодсказка" id="356"/>
 									<ChildItems>
 										<Table name="ПрямыеЗатраты" id="65">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1249,12 +1252,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ЗапасыПереданные.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаЗапасыПереданныеРасширеннаяПодсказка" id="363"/>
 									<ChildItems>
 										<Table name="ЗапасыПереданные" id="109">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1537,12 +1541,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ЗапасыПринятые.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаЗапасыПринятыеРасширеннаяПодсказка" id="377"/>
 									<ChildItems>
 										<Table name="ЗапасыПринятые" id="79">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1818,11 +1823,12 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ЗапасыВРазрезеГТД.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаЗапасыВРазрезеГТДРасширеннаяПодсказка" id="392"/>
 									<ChildItems>
 										<Table name="ЗапасыВРазрезеГТД" id="274">
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2138,10 +2144,11 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ЗапасыПереданныеВРазрезеГТД.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаЗапасыПереданныеВРазрезеГТДРасширеннаяПодсказка" id="890"/>
 									<ChildItems>
 										<Table name="ЗапасыПереданныеВРазрезеГТД" id="891">
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2434,10 +2441,11 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ЗапасыПринятыеВРазрезеГТД.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаЗапасыПринятыеВРазрезеГТДРасширеннаяПодсказка" id="932"/>
 									<ChildItems>
 										<Table name="ЗапасыПринятыеВРазрезеГТД" id="933">
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2726,7 +2734,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.ДенежныеСредства.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДенежныеСредстваРасширеннаяПодсказка" id="402"/>
 					<ChildItems>
 						<Pages name="СтраницыДенежныеСредства" id="610">
@@ -2748,12 +2756,13 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаДСРасширеннаяПодсказка" id="613"/>
 									<ChildItems>
 										<Table name="ДенежныеСредства" id="135">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2904,7 +2913,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыСКонтрагентамиРасширеннаяПодсказка" id="409"/>
 					<ChildItems>
 						<Pages name="ГруппаРасчетыСКонтрагентамиСтраницы" id="261">
@@ -2929,12 +2938,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.РасчетыСПоставщиками.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаРасчетыСПоставщикамиРасширеннаяПодсказка" id="411"/>
 									<ChildItems>
 										<Table name="РасчетыСПоставщиками" id="171">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3153,12 +3163,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.РасчетыСПокупателями.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаРасчетыСПокупателямиРасширеннаяПодсказка" id="422"/>
 									<ChildItems>
 										<Table name="РасчетыСПокупателями" id="151">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3381,7 +3392,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РасчетыПоНалогам.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыПоНалогамРасширеннаяПодсказка" id="433"/>
 					<ChildItems>
 						<Pages name="СтраницыНалоги" id="614">
@@ -3403,12 +3414,13 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаРасчетыПоНалогамРасширеннаяПодсказка" id="617"/>
 									<ChildItems>
 										<Table name="РасчетыПоНалогам" id="191">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3539,7 +3551,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РасчетыСПерсоналом.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыСПерсоналомРасширеннаяПодсказка" id="438"/>
 					<ChildItems>
 						<Pages name="СтраницыПерсонал" id="618">
@@ -3561,12 +3573,13 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаРасчетыСПерсоналомРасширеннаяПодсказка" id="621"/>
 									<ChildItems>
 										<Table name="РасчетыСПерсоналом" id="201">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3770,7 +3783,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РасчетыСПодотчетниками.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыСПодотчетникамиРасширеннаяПодсказка" id="448"/>
 					<ChildItems>
 						<Pages name="СтраницыПодотчетники" id="624">
@@ -3792,12 +3805,13 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаРасчетыСПодотчетникамиРасширеннаяПодсказка" id="627"/>
 									<ChildItems>
 										<Table name="РасчетыСПодотчетниками" id="219">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3988,7 +4002,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыСПрочимиКонтрагентамиРасширеннаяПодсказка" id="1063"/>
 					<ChildItems>
 						<Pages name="СтраницыРасчетыСПрочимиКонтрагентами" id="1101">
@@ -4010,10 +4024,11 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаРасчетыСПрочимиКонтрагентамиРасширеннаяПодсказка" id="1104"/>
 									<ChildItems>
 										<Table name="РасчетыСПрочимиКонтрагентами" id="1064">
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -4219,7 +4234,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.ПрочиеРазделы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПрочиеРазделыРасширеннаяПодсказка" id="458"/>
 					<ChildItems>
 						<Pages name="СтраницыПрочее" id="630">
@@ -4241,12 +4256,13 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаПрочееРасширеннаяПодсказка" id="633"/>
 									<ChildItems>
 										<Table name="ПрочиеРазделы" id="237">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -4425,7 +4441,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыПоЭквайрингуРасширеннаяПодсказка" id="651"/>
 					<ChildItems>
 						<Pages name="ГруппаРасчетыПоЭквайрингуСтраницы" id="652">
@@ -4450,10 +4466,11 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.РасчетыСПокупателями.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаРасчетыПоЭквайрингуСтраницаРасширеннаяПодсказка" id="705"/>
 									<ChildItems>
 										<Table name="РасчетыПоЭквайрингу" id="706">
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -4616,7 +4633,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.ДенежныеСредства.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗакупкиНоменклатурыДляУСНРасширеннаяПодсказка" id="782"/>
 					<ChildItems>
 						<Pages name="СтраницыЗакупкиКУДиР" id="783">
@@ -4638,10 +4655,11 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаЗакупкиКУДиРРасширеннаяПодсказка" id="786"/>
 									<ChildItems>
 										<Table name="ЗакупкиДляКУДИР" id="815">
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -4810,7 +4828,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>false</ShowTitle>
 					<TitleDataPath>Объект.ДенежныеСредства.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыСФондамиПоСтраховымВзносамРасширеннаяПодсказка" id="850"/>
 					<ChildItems>
 						<Pages name="СтраницыРасчетыСФондамиПоСтраховымВзносам" id="851">
@@ -4832,10 +4850,11 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаРасчетыСФондамиПоСтраховымВзносамРасширеннаяПодсказка" id="854"/>
 									<ChildItems>
 										<Table name="РасчетыСФондамиПоСтраховымВзносам" id="855">
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -5050,7 +5069,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РасчетыПоКредитамИЗаймам.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасчетыПоКредитамИЗаймамРасширеннаяПодсказка" id="1441"/>
 					<ChildItems>
 						<Pages name="ГруппаГруппаРасчетыПоКредитамИЗаймамСтраницы" id="1442">
@@ -5074,10 +5093,11 @@
 									</Title>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаРасчетыПоКредитамИЗаймамРасширеннаяПодсказка" id="1445"/>
 									<ChildItems>
 										<Table name="РасчетыПоКредитамИЗаймам" id="1173">
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -5297,7 +5317,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РасчетыПоКредитамИЗаймам.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСкидкиРасширеннаяПодсказка" id="1134"/>
 					<ChildItems>
 						<Pages name="ГруппаСкидкиСтраницы" id="1135">
@@ -5333,12 +5353,13 @@
 									</ToolTip>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаБонусыРасширеннаяПодсказка" id="1138"/>
 									<ChildItems>
 										<Table name="БонусныеБаллы" id="1139">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -5483,12 +5504,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ПрямыеЗатраты.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаПодарочныеСертификатыРасширеннаяПодсказка" id="1225"/>
 									<ChildItems>
 										<Table name="ПодарочныеСертификаты" id="1226">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -5626,12 +5648,13 @@
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<TitleDataPath>Объект.ЗапасыПереданные.RowsCount</TitleDataPath>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="ГруппаНакопленныеПродажиПоКартамРасширеннаяПодсказка" id="1258"/>
 									<ChildItems>
 										<Table name="НакопленныеПродажиПоДисконтнымКартам" id="1259">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>

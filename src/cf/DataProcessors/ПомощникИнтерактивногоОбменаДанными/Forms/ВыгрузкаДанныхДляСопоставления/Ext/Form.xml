@@ -94,13 +94,12 @@
 							</Title>
 							<Group>HorizontalIfPossible</Group>
 							<Behavior>Usual</Behavior>
-							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаНачалоРасширеннаяПодсказка" id="166"/>
 							<ChildItems>
 								<PictureDecoration name="Декорация14" id="179">
 									<Picture>
-										<xr:Ref>StdPicture.DialogExclamation</xr:Ref>
+										<xr:Ref>StdPicture.DialogInformation</xr:Ref>
 										<xr:LoadTransparent>true</xr:LoadTransparent>
 									</Picture>
 									<FileDragMode>AsFile</FileDragMode>
@@ -120,20 +119,6 @@
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаРегистрацияДанныхРасширеннаяПодсказка" id="229"/>
 									<ChildItems>
-										<LabelDecoration name="Декорация15" id="182">
-											<Title formatted="false">
-												<v8:item>
-													<v8:lang>ru</v8:lang>
-													<v8:content>Выгрузка данных может занять длительное время в случаях:
- - медленного канала связи;
- - большого объема данных в этом приложении.
-
-Если операция будет отменена, можно выполнить ее позднее из формы списка настроенных синхронизаций данных.</v8:content>
-												</v8:item>
-											</Title>
-											<ContextMenu name="Декорация15КонтекстноеМеню" id="183"/>
-											<ExtendedTooltip name="Декорация15РасширеннаяПодсказка" id="184"/>
-										</LabelDecoration>
 										<RadioButtonField name="РежимВыгрузкиДанных" id="233">
 											<DataPath>РежимВыгрузкиДанных</DataPath>
 											<Title>
@@ -142,6 +127,8 @@
 													<v8:content>Состав выгружаемых данных</v8:content>
 												</v8:item>
 											</Title>
+											<TitleLocation>None</TitleLocation>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 											<RadioButtonType>Auto</RadioButtonType>
 											<ColumnsCount>1</ColumnsCount>
 											<ChoiceList>
@@ -152,12 +139,41 @@
 														<Presentation>
 															<v8:item>
 																<v8:lang>ru</v8:lang>
-																<v8:content>Выгрузить все данные (начальная выгрузка данных)</v8:content>
+																<v8:content>Выгрузить все данные</v8:content>
 															</v8:item>
 														</Presentation>
 														<Value xsi:type="xs:string">НачальнаяВыгрузка</Value>
 													</xr:Value>
 												</xr:Item>
+											</ChoiceList>
+											<ContextMenu name="РежимВыгрузкиДанныхКонтекстноеМеню" id="234"/>
+											<ExtendedTooltip name="РежимВыгрузкиДанныхРасширеннаяПодсказка" id="235">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Рекомендуется выбирать в случаях, когда присутствует большая вероятность дублирования информации. При этом необходимо учитывать, что полная выгрузка данных с последующей загрузкой может происходить длительное время.
+Выгрузку всех данных можно выполнить позже, из формы списка настроенных синхронизаций данных.</v8:content>
+													</v8:item>
+												</Title>
+											</ExtendedTooltip>
+										</RadioButtonField>
+										<LabelDecoration name="Декорация4" id="304">
+											<ContextMenu name="Декорация4КонтекстноеМеню" id="305"/>
+											<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="306"/>
+										</LabelDecoration>
+										<RadioButtonField name="РежимВыгрузкиДанных1" id="300">
+											<DataPath>РежимВыгрузкиДанных</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Состав выгружаемых данных</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>None</TitleLocation>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<RadioButtonType>Auto</RadioButtonType>
+											<ColumnsCount>1</ColumnsCount>
+											<ChoiceList>
 												<xr:Item>
 													<xr:Presentation/>
 													<xr:CheckState>0</xr:CheckState>
@@ -165,15 +181,22 @@
 														<Presentation>
 															<v8:item>
 																<v8:lang>ru</v8:lang>
-																<v8:content>Выгрузить только зарегистрированные к обмену данные</v8:content>
+																<v8:content>Выгрузить только зарегистрированные данные</v8:content>
 															</v8:item>
 														</Presentation>
 														<Value xsi:type="xs:string">ОбычнаяВыгрузка</Value>
 													</xr:Value>
 												</xr:Item>
 											</ChoiceList>
-											<ContextMenu name="РежимВыгрузкиДанныхКонтекстноеМеню" id="234"/>
-											<ExtendedTooltip name="РежимВыгрузкиДанныхРасширеннаяПодсказка" id="235"/>
+											<ContextMenu name="РежимВыгрузкиДанных1КонтекстноеМеню" id="301"/>
+											<ExtendedTooltip name="РежимВыгрузкиДанных1РасширеннаяПодсказка" id="302">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Рекомендуется выбирать в сценариях, когда планируется точечно синхронизировать данные, с малой вероятностью привнесения дублей.</v8:content>
+													</v8:item>
+												</Title>
+											</ExtendedTooltip>
 										</RadioButtonField>
 									</ChildItems>
 								</UsualGroup>

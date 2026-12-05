@@ -1704,6 +1704,11 @@
 							<dcsset:comparisonType>Equal</dcsset:comparisonType>
 							<dcsset:right xsi:type="xs:string">Расходы по УСН</dcsset:right>
 						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ТаблицаРасчеты.Описание</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">Страховые взносы ИП</dcsset:right>
+						</dcsset:item>
 					</dcsset:item>
 				</dcsset:filter>
 				<dcsset:appearance>
@@ -1736,6 +1741,11 @@
 							<dcsset:left xsi:type="dcscor:Field">ТаблицаРасчеты.Описание</dcsset:left>
 							<dcsset:comparisonType>Contains</dcsset:comparisonType>
 							<dcsset:right xsi:type="xs:string">Расчет</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ТаблицаРасчеты.Описание</dcsset:left>
+							<dcsset:comparisonType>Contains</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">Расходы по УСН - Страховые взносы ИП</dcsset:right>
 						</dcsset:item>
 					</dcsset:item>
 				</dcsset:filter>

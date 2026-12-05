@@ -1533,6 +1533,12 @@
 																				</Popup>
 																			</ChildItems>
 																		</ButtonGroup>
+																		<Button name="СменитьОтветственногоВходящие" id="2739">
+																			<Type>CommandBarButton</Type>
+																			<CommandName>Form.Command.СменитьОтветственного</CommandName>
+																			<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+																			<ExtendedTooltip name="СменитьОтветственногоВходящиеРасширеннаяПодсказка" id="2740"/>
+																		</Button>
 																		<Button name="ПолучитьСсылкуВходящие" id="1537">
 																			<Type>CommandBarButton</Type>
 																			<CommandName>Form.Item.ВходящиеЭлектронныеДокументы.StandardCommand.GetURL</CommandName>
@@ -2077,6 +2083,12 @@
 																				</Popup>
 																			</ChildItems>
 																		</ButtonGroup>
+																		<Button name="СменитьОтветственногоИсходящие" id="2737">
+																			<Type>CommandBarButton</Type>
+																			<CommandName>Form.Command.СменитьОтветственного</CommandName>
+																			<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+																			<ExtendedTooltip name="СменитьОтветственногоИсходящиеРасширеннаяПодсказка" id="2738"/>
+																		</Button>
 																		<Button name="ПолучитьСсылкуИсходящие" id="1557">
 																			<Type>CommandBarButton</Type>
 																			<CommandName>Form.Item.ИсходящиеЭлектронныеДокументы.StandardCommand.GetURL</CommandName>
@@ -3884,6 +3896,11 @@
 																			</Popup>
 																		</ChildItems>
 																	</ButtonGroup>
+																	<Button name="ВходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственного" id="2733">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.СменитьОтветственного</CommandName>
+																		<ExtendedTooltip name="ВходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственногоРасширеннаяПодсказка" id="2734"/>
+																	</Button>
 																	<Button name="ВходящиеЭлектронныеДокументыКонтекстноеМенюПолучитьСсылку" id="1850">
 																		<Type>CommandBarButton</Type>
 																		<CommandName>Form.Item.ВходящиеЭлектронныеДокументы.StandardCommand.GetURL</CommandName>
@@ -4595,6 +4612,11 @@
 																			</Popup>
 																		</ChildItems>
 																	</ButtonGroup>
+																	<Button name="ИсходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственного" id="2735">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.СменитьОтветственного</CommandName>
+																		<ExtendedTooltip name="ИсходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственногоРасширеннаяПодсказка" id="2736"/>
+																	</Button>
 																	<Button name="ИсходящиеЭлектронныеДокументыКонтекстноеМенюПолучитьСсылку" id="1852">
 																		<Type>CommandBarButton</Type>
 																		<CommandName>Form.Item.ИсходящиеЭлектронныеДокументы.StandardCommand.GetURL</CommandName>
@@ -9988,5 +10010,47 @@
 			<Action>ОтклонитьДокумент</Action>
 			<Representation>TextPicture</Representation>
 		</Command>
+		<Command name="СменитьОтветственного" id="58">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сменить ответственного</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить ответственного за обработку электронных документов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ПеренаправитьЭлектронныйДокумент</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СменитьОтветственногоКоманда</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьРазделениеДокументовПоОтветственнымЭДО</Item>
+			</FunctionalOptions>
+		</Command>
 	</Commands>
+	<Parameters>
+		<Parameter name="Раздел">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ОтборВходящихДокументов">
+			<Type/>
+		</Parameter>
+		<Parameter name="ОтборИсходящихДокументов">
+			<Type/>
+		</Parameter>
+		<Parameter name="ОтборУчетныхДокументов">
+			<Type/>
+		</Parameter>
+	</Parameters>
 </Form>

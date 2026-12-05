@@ -4,7 +4,6 @@
 	<Group>Vertical</Group>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowTitle>true</ShowTitle>
 	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -34,7 +33,6 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="СписокНастройкиОтбораРасширеннаяПодсказка" id="35"/>
 		</UsualGroup>
 		<CommandBar name="КоманднаяПанельФормы" id="36">
@@ -116,30 +114,22 @@
 				<LabelField name="Наименование" id="4">
 					<DataPath>Список.Description</DataPath>
 					<DefaultItem>true</DefaultItem>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="15"/>
 				</LabelField>
 				<LabelField name="БуквенныйКод" id="6">
 					<DataPath>Список.БуквенныйКод</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="БуквенныйКодКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="БуквенныйКодРасширеннаяПодсказка" id="13"/>
 				</LabelField>
 				<LabelField name="БуквенныйКодБюджетный" id="20">
 					<DataPath>Список.БуквенныйКодБюджетный</DataPath>
 					<Visible>false</Visible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="БуквенныйКодБюджетныйКонтекстноеМеню" id="21"/>
 					<ExtendedTooltip name="БуквенныйКодБюджетныйРасширеннаяПодсказка" id="22"/>
 				</LabelField>
 				<LabelField name="ЦифровойКод" id="10">
 					<DataPath>Список.ЦифровойКод</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЦифровойКодКонтекстноеМеню" id="11"/>
 					<ExtendedTooltip name="ЦифровойКодРасширеннаяПодсказка" id="14"/>
 				</LabelField>
@@ -148,8 +138,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СсылкаКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="19"/>
 				</LabelField>

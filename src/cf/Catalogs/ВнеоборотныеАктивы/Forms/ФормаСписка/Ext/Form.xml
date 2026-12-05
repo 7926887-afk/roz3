@@ -328,6 +328,13 @@
 							<ContextMenu name="СсылкаКонтекстноеМеню" id="123"/>
 							<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="124"/>
 						</LabelField>
+						<LabelField name="Организация" id="308">
+							<DataPath>Список.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="309"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="310"/>
+						</LabelField>
 					</ChildItems>
 				</Table>
 				<UsualGroup name="ПраваяПанель" id="127">
@@ -550,6 +557,7 @@
 											</ChildItems>
 										</UsualGroup>
 										<UsualGroup name="ИнформацияПоследнегоНачисления" id="292">
+											<Visible>false</Visible>
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -759,6 +767,7 @@
 			</Type>
 			<MainAttribute>true</MainAttribute>
 			<UseAlways>
+				<Field>Список.Организация</Field>
 				<Field>Список.СпособАмортизации</Field>
 				<Field>Список.Ссылка</Field>
 			</UseAlways>

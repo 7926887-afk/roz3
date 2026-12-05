@@ -130,7 +130,7 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаГлавноеРасширеннаяПодсказка" id="233"/>
 					<ChildItems>
 						<UsualGroup name="Шапка" id="1">
@@ -633,7 +633,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="113"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаУсловияИнвентаризации" id="312">
@@ -1541,6 +1541,11 @@
 											<Events>
 												<Event name="OnChange">ЗапасыСуммаПриИзменении</Event>
 											</Events>
+										</InputField>
+										<InputField name="ЗапасыСуммаБезНДС" id="699">
+											<DataPath>Объект.Запасы.СуммаБезНДС</DataPath>
+											<ContextMenu name="ЗапасыСуммаБезНДСКонтекстноеМеню" id="700"/>
+											<ExtendedTooltip name="ЗапасыСуммаБезНДСРасширеннаяПодсказка" id="701"/>
 										</InputField>
 									</ChildItems>
 								</ColumnGroup>

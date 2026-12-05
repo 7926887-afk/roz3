@@ -217,6 +217,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОприходованиеЗапасов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ор_ИзготовлениеЛекарственныхФорм</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.СборкаЗапасов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаказПоставщику</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КомплектацияЗапасов</xr:Item>
 			</BasedOn>
 			<InputByString>
 				<xr:Field>Document.УстановкаЦенНоменклатуры.StandardAttribute.Number</xr:Field>
@@ -236,7 +238,9 @@
 			<RegisterRecordsDeletion>AutoDeleteOff</RegisterRecordsDeletion>
 			<RegisterRecordsWritingOnPost>WriteSelected</RegisterRecordsWritingOnPost>
 			<SequenceFilling>AutoFill</SequenceFilling>
-			<RegisterRecords/>
+			<RegisterRecords>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.эв_НоменклатураФиксированныхЦены</xr:Item>
+			</RegisterRecords>
 			<PostInPrivilegedMode>true</PostInPrivilegedMode>
 			<UnpostInPrivilegedMode>true</UnpostInPrivilegedMode>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
@@ -674,10 +678,12 @@
 					</Synonym>
 					<Comment/>
 					<Type>
+						<v8:Type>cfg:DocumentRef.КомплектацияЗапасов</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПриходнаяНакладная</v8:Type>
 						<v8:Type>cfg:DocumentRef.АвансовыйОтчет</v8:Type>
 						<v8:Type>cfg:DocumentRef.СборкаЗапасов</v8:Type>
 						<v8:Type>cfg:DocumentRef.ор_ИзготовлениеЛекарственныхФорм</v8:Type>
+						<v8:Type>cfg:DocumentRef.ЗаказПоставщику</v8:Type>
 						<v8:Type>cfg:DocumentRef.ОприходованиеЗапасов</v8:Type>
 					</Type>
 					<PasswordMode>false</PasswordMode>
@@ -926,6 +932,7 @@
 			<Form>ор_ФормаДокумента</Form>
 			<Form>ВидыЦен</Form>
 			<Form>ФормаВыборКолонок</Form>
+			<Form>ФормаПараметрыПереоценки</Form>
 			<TabularSection uuid="a33428a8-6be3-4aef-8d82-237cc4fcbb02">
 				<InternalInfo>
 					<xr:GeneratedType name="DocumentTabularSection.УстановкаЦенНоменклатуры.Запасы" category="TabularSection">
@@ -1561,6 +1568,7 @@
 			<Template>ор_ПротоколСогласованияЦен2019</Template>
 			<Template>ПоНоменклатуреСХарактеристиками</Template>
 			<Template>ор_ПротоколСогласованияЦен2025</Template>
+			<Template>ПФ_MXL_ПереоценкаТоваров</Template>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>

@@ -240,6 +240,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОперацияПоПлатежнымКартам</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаРеализации</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПриемИПередачаВРемонт</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчетОРозничныхПродажах</xr:Item>
 			</BasedOn>
 			<InputByString>
 				<xr:Field>Document.СчетФактура.StandardAttribute.Number</xr:Field>
@@ -1270,7 +1271,7 @@
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
-							<v8:Length>30</v8:Length>
+							<v8:Length>50</v8:Length>
 							<v8:AllowedLength>Variable</v8:AllowedLength>
 						</v8:StringQualifiers>
 					</Type>
@@ -1290,7 +1291,7 @@
 					<MinValue xsi:nil="true"/>
 					<MaxValue xsi:nil="true"/>
 					<FillFromFillingValue>false</FillFromFillingValue>
-					<FillValue xsi:type="xs:string"/>
+					<FillValue xsi:nil="true"/>
 					<FillChecking>DontCheck</FillChecking>
 					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
 					<ChoiceParameterLinks/>
@@ -2890,6 +2891,7 @@
 						<v8:Type>cfg:DocumentRef.ОтчетОРозничныхПродажах</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПодтверждениеНулевойСтавкиНДС</v8:Type>
 						<v8:Type>cfg:DocumentRef.ОтчетКомитенту</v8:Type>
+						<v8:Type>cfg:DocumentRef.Взаимозачет</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПоступлениеНаСчет</v8:Type>
 						<v8:Type>cfg:DocumentRef.ОперацияПоПлатежнымКартам</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПередачаТоваровМеждуОрганизациями</v8:Type>
@@ -3384,11 +3386,7 @@
 							</Synonym>
 							<Comment/>
 							<Type>
-								<v8:Type>xs:string</v8:Type>
-								<v8:StringQualifiers>
-									<v8:Length>30</v8:Length>
-									<v8:AllowedLength>Variable</v8:AllowedLength>
-								</v8:StringQualifiers>
+								<v8:TypeSet>cfg:DefinedType.НомерДокументаОплаты</v8:TypeSet>
 							</Type>
 							<PasswordMode>false</PasswordMode>
 							<Format/>
@@ -3799,11 +3797,7 @@
 							</Synonym>
 							<Comment/>
 							<Type>
-								<v8:Type>xs:string</v8:Type>
-								<v8:StringQualifiers>
-									<v8:Length>30</v8:Length>
-									<v8:AllowedLength>Variable</v8:AllowedLength>
-								</v8:StringQualifiers>
+								<v8:TypeSet>cfg:DefinedType.НомерДокументаОплаты</v8:TypeSet>
 							</Type>
 							<PasswordMode>false</PasswordMode>
 							<Format/>
@@ -4072,6 +4066,7 @@
 								<v8:Type>cfg:DocumentRef.ОтчетОРозничныхПродажах</v8:Type>
 								<v8:Type>cfg:DocumentRef.ПодтверждениеНулевойСтавкиНДС</v8:Type>
 								<v8:Type>cfg:DocumentRef.ОтчетКомитенту</v8:Type>
+								<v8:Type>cfg:DocumentRef.Взаимозачет</v8:Type>
 								<v8:Type>cfg:DocumentRef.ПоступлениеНаСчет</v8:Type>
 								<v8:Type>cfg:DocumentRef.ОперацияПоПлатежнымКартам</v8:Type>
 								<v8:Type>cfg:DocumentRef.ПередачаТоваровМеждуОрганизациями</v8:Type>
@@ -5839,6 +5834,29 @@
 					<CommandParameterType>
 						<v8:Type>cfg:DocumentRef.ПоступлениеВКассу</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПоступлениеНаСчет</v8:Type>
+					</CommandParameterType>
+					<ParameterUseMode>Single</ParameterUseMode>
+					<ModifiesData>false</ModifiesData>
+					<Representation>Auto</Representation>
+					<ToolTip/>
+					<Picture/>
+					<Shortcut/>
+					<OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
+				</Properties>
+			</Command>
+			<Command uuid="29fbe8df-0ddb-4f6f-a69c-a8cbd1372d2b">
+				<Properties>
+					<Name>СчетФактураАванс</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет-фактура на аванс</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Group>FormCommandBarCreateBasedOn</Group>
+					<CommandParameterType>
+						<v8:Type>cfg:DocumentRef.ОтчетОРозничныхПродажах</v8:Type>
 					</CommandParameterType>
 					<ParameterUseMode>Single</ParameterUseMode>
 					<ModifiesData>false</ModifiesData>

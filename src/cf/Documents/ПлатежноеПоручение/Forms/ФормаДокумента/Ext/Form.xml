@@ -150,6 +150,7 @@
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 	</Events>
 	<ChildItems>
 		<UsualGroup name="ГруппаШапкаСтаницыПодвал" id="2274">
@@ -158,6 +159,39 @@
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаШапкаСтаницыПодвалРасширеннаяПодсказка" id="2275"/>
 			<ChildItems>
+				<UsualGroup name="ГруппаПредупреждения" id="2461">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа предупреждения</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Предупреждения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПредупрежденияРасширеннаяПодсказка" id="2462"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПредупреждениеОбОтказеБанка" id="2463">
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Предупреждение об отказе банка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПредупреждениеОбОтказеБанкаРасширеннаяПодсказка" id="2464"/>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
 				<Pages name="СтраницыВидовОпераций" id="994">
 					<Title>
 						<v8:item>
@@ -175,6 +209,7 @@
 									<v8:content>Главное</v8:content>
 								</v8:item>
 							</Title>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаШапкаРасширеннаяПодсказка" id="1643"/>
 							<ChildItems>
 								<UsualGroup name="Шапка" id="1397">
@@ -1008,6 +1043,21 @@
 																					</v8:item>
 																				</Title>
 																			</ExtendedTooltip>
+																		</InputField>
+																		<InputField name="ИдентификаторОперацииЦР" id="2650">
+																			<DataPath>Объект.ИдентификаторОперацииЦР</DataPath>
+																			<ReadOnly>true</ReadOnly>
+																			<TitleLocation>Left</TitleLocation>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Идентификатор операции по цифровому счету. Устанавливается автоматически.</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																			<ContextMenu name="ИдентификаторОперацииЦРКонтекстноеМеню" id="2651"/>
+																			<ExtendedTooltip name="ИдентификаторОперацииЦРРасширеннаяПодсказка" id="2652"/>
 																		</InputField>
 																		<InputField name="Состояние" id="1049">
 																			<DataPath>Состояние</DataPath>
@@ -2006,7 +2056,7 @@
 							<ChildItems>
 								<Table name="ДокументыПланированияРасшифровкаПлатежа" id="667">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2184,7 +2234,7 @@
 							<ChildItems>
 								<Table name="ВыплатаЗаработнойПлаты" id="468">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2298,6 +2348,13 @@
 												<Event name="OnChange">ВыплатаЗаработнойПлатыВедомостьПриИзменении</Event>
 											</Events>
 										</InputField>
+										<InputField name="ВыплатаЗаработнойПлатыСтатьяДДС" id="2653">
+											<DataPath>Объект.ВыплатаЗаработнойПлаты.СтатьяДДС</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ВыплатаЗаработнойПлатыСтатьяДДСКонтекстноеМеню" id="2654"/>
+											<ExtendedTooltip name="ВыплатаЗаработнойПлатыСтатьяДДСРасширеннаяПодсказка" id="2655"/>
+										</InputField>
 										<InputField name="ВыплатаЗаработнойПлатыПодразделение" id="885">
 											<DataPath>Объект.ВыплатаЗаработнойПлаты.Подразделение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
@@ -2354,7 +2411,7 @@
 							<ExtendedTooltip name="ВыплатыРегламентированнойЗаработнойПлатыРасширеннаяПодсказка" id="1055"/>
 							<ChildItems>
 								<Table name="ВыплатаРегламентированнойЗаработнойПлаты" id="1056">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2409,7 +2466,6 @@
 									</AutoCommandBar>
 									<ExtendedTooltip name="ВыплатаРегламентированнойЗаработнойПлатыРасширеннаяПодсказка" id="1059"/>
 									<SearchStringAddition name="ВыплатаРегламентированнойЗаработнойПлатыСтрокаПоиска" id="1060">
-										<Enabled>false</Enabled>
 										<AdditionSource>
 											<Item>ВыплатаРегламентированнойЗаработнойПлаты</Item>
 											<Type>SearchStringRepresentation</Type>
@@ -2418,7 +2474,6 @@
 										<ExtendedTooltip name="ВыплатаРегламентированнойЗаработнойПлатыСтрокаПоискаРасширеннаяПодсказка" id="1062"/>
 									</SearchStringAddition>
 									<ViewStatusAddition name="ВыплатаРегламентированнойЗаработнойПлатыСостояниеПросмотра" id="1063">
-										<Enabled>false</Enabled>
 										<AdditionSource>
 											<Item>ВыплатаРегламентированнойЗаработнойПлаты</Item>
 											<Type>ViewStatusRepresentation</Type>
@@ -2427,7 +2482,6 @@
 										<ExtendedTooltip name="ВыплатаРегламентированнойЗаработнойПлатыСостояниеПросмотраРасширеннаяПодсказка" id="1065"/>
 									</ViewStatusAddition>
 									<SearchControlAddition name="ВыплатаРегламентированнойЗаработнойПлатыУправлениеПоиском" id="1066">
-										<Enabled>false</Enabled>
 										<AdditionSource>
 											<Item>ВыплатаРегламентированнойЗаработнойПлаты</Item>
 											<Type>SearchControl</Type>
@@ -2490,7 +2544,7 @@
 							<ExtendedTooltip name="РасчетыСКонтрагентомРасширеннаяПодсказка" id="342"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежа" id="343">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<InitialRowActivation>Activate</InitialRowActivation>
@@ -2994,7 +3048,7 @@
 							<ExtendedTooltip name="РасчетыПоКредитамРасширеннаяПодсказка" id="899"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаРасчетыПоКредитам" id="908">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3197,7 +3251,7 @@
 									<ExtendedTooltip name="ГруппаПрочиеРасширеннаяПодсказка" id="524"/>
 									<ChildItems>
 										<Table name="РасшифровкаПлатежаПрочиеРасчеты" id="549">
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3522,7 +3576,6 @@
 							<Group>AutoScreenTypeSensitive</Group>
 							<Behavior>Collapsible</Behavior>
 							<CollapsedRepresentationItem xsi:type="xs:string">ПодвалСвернут</CollapsedRepresentationItem>
-							<Collapsed>true</Collapsed>
 							<ControlRepresentation>ButtonInParentElement</ControlRepresentation>
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ПодвалРазвернутРасширеннаяПодсказка" id="1759"/>
@@ -5385,7 +5438,22 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="ОрганизацияДо" id="66">
+		<Attribute name="ПричинаОтклоненияБанком" id="64">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Причина отклонения банком</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОрганизацияДо" id="65">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -5394,6 +5462,7 @@
 			</Title>
 			<Type>
 				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+				<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
 			</Type>
 		</Attribute>
 	</Attributes>

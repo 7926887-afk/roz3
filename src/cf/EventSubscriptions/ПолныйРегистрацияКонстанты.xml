@@ -27,6 +27,7 @@
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьПодсистемуНастройки</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ВыводитьQRКодНаПечатныхФормахДокументов</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияИспользоватьЭтапыПроизводства</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.ЕдиницаИзмеренияМетрИС</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьФормуИнформационногоЦентра</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ПользовательСтандартногоИнтерфейсаOData</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.СписокЗапрещенныхРасширений</v8:Type>
@@ -47,6 +48,7 @@
 				<v8:Type>cfg:ConstantValueManager.РасчетСтоимостиОперацийПоНормеВремени</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьБиллинг</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьКонтактыКонтрагентов</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.СрокЖизниОнлайнЗаказов</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьСтаруюОбработкуПечатиЦенников</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьГруппыВнешнихПользователей</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ПровайдерSMS</v8:Type>
@@ -103,8 +105,10 @@
 				<v8:Type>cfg:ConstantValueManager.ОтображатьПереходКСпискуПокупателей</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьПодсистемуКомпания</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.НастройкиКонтроляДублейЛиды</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.СекретШиныОтчетности</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияРазрешитьСкладыВТабличныхЧастях</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ДополнительныйЯзык2</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.СрокХраненияНомеровПартийГИСМТ</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияУчетНоменклатурыПоставщиков</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьДатыЗапретаИзменения</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьАвансовыеОтчеты</v8:Type>
@@ -174,6 +178,7 @@
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьКомандуНапоминаний</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ПередачаТоваровМеждуОрганизациями</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ПереносАдресатовЗавершен</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.КлиентШиныОтчетности</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияРезервированиеЗапасов</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьИсториюРеквизитов</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ВедетсяУчетОсновныхСредств</v8:Type>
@@ -184,6 +189,7 @@
 				<v8:Type>cfg:ConstantValueManager.Компания</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.СрокОплатыПоставщику</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьМаршрутныеЛисты</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияОтображатьПереходККассамСамообслуживания</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьАвтоматическуюЗагрузкуСведенийОбОтклоненияхИСМП</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.НачалоИспользованияСФ1137</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ДокументооборотСКонтролирующимиОрганами_ИспользоватьВнешнийМодуль</v8:Type>
@@ -235,6 +241,7 @@
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияИспользоватьРучныеСкидкиНаценкиЗакупки</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ОтображатьДокументыПоПродажам</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.МаксимальныйРазмерФайлаОбластиДанных</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.ДатаНачалаАрхивацииЧековККМ</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияУчетРозничныхПродаж</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.УдалитьЗапрашиватьДанныеСервисаИСМП</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьОтчетыВыполненияЗаказов</v8:Type>
@@ -265,6 +272,7 @@
 				<v8:Type>cfg:ConstantValueManager.АдресСервисаМЧДРР</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьЗагрузкуДанныхИзРТ23</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьКалендариСотрудников</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.ИспользоватьПолучениеСообщенийИзШиныОтчетность24</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьДополнительныеРеквизитыИСведения</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ВыгружатьПродажиНемаркируемойПродукцииВЕГАИС</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ОтображатьПодсистемуРаботы</v8:Type>
@@ -377,6 +385,7 @@
 				<v8:Type>cfg:ConstantValueManager.МодельРаботыСКлючамиПередВыгрузкой</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ЗапретКомиссионныхПартийБезВладельца</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.НижняяГраницаСчитыванияСтатистики</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.РегистрационныйНомер</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ПозицияИдентификатораВСтатистике</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ОтображатьПереходКСпискуНоменклатурыВГлавном</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьСинхронизациюСОблаком</v8:Type>
@@ -399,6 +408,7 @@
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияИспользоватьНаборы</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьПодсистемуКаналыПродаж</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.РазрешенныеНеаккредитованныеУЦ</v8:Type>
+				<v8:Type>cfg:ConstantValueManager.АрхивироватьЧекиККМПоРасписанию</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ИспользоватьЗаданияНаРаботу</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.ФункциональнаяОпцияИспользоватьСовместительство</v8:Type>
 				<v8:Type>cfg:ConstantValueManager.КлючПодписиТокенаДоступа1СДокументооборот</v8:Type>

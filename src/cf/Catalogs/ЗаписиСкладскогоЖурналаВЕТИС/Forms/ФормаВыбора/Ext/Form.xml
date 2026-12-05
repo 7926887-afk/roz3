@@ -149,6 +149,16 @@
 					<ContextMenu name="ХозяйствующийСубъектКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="ХозяйствующийСубъектРасширеннаяПодсказка" id="24"/>
 				</LabelField>
+				<LabelField name="Ссылка" id="34">
+					<DataPath>Список.Ссылка</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="36"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
@@ -164,6 +174,7 @@
 				<Field>Список.Предприятие</Field>
 				<Field>Список.ПродукцияПродукция</Field>
 				<Field>Список.СкоропортящаясяПродукция</Field>
+				<Field>Список.Ссылка</Field>
 				<Field>Список.СтранаПроизводства</Field>
 				<Field>Список.ХозяйствующийСубъект</Field>
 			</UseAlways>

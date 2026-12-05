@@ -11370,8 +11370,8 @@
 									</app:value>
 								</app:item>
 							</ChoiceParameters>
-							<QuickChoice>Auto</QuickChoice>
-							<CreateOnInput>Auto</CreateOnInput>
+							<QuickChoice>Use</QuickChoice>
+							<CreateOnInput>DontUse</CreateOnInput>
 							<ChoiceForm/>
 							<LinkByType/>
 							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
@@ -13492,6 +13492,7 @@
 								<v8:Type>cfg:DocumentRef.ЧекККМ</v8:Type>
 								<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
 								<v8:Type>cfg:DocumentRef.ПоступлениеВКассу</v8:Type>
+								<v8:Type>cfg:DocumentRef.ЗаказПокупателя</v8:Type>
 								<v8:Type>cfg:DocumentRef.РасходИзКассы</v8:Type>
 								<v8:Type>cfg:DocumentRef.Взаимозачет</v8:Type>
 								<v8:Type>cfg:DocumentRef.ПоступлениеНаСчет</v8:Type>
@@ -20049,6 +20050,7 @@
 			<Template>ПФ_MXL_КалькуляцияСРазузлованием</Template>
 			<Template>ПФ_MXL_БизнесПриложение1</Template>
 			<Template>ПФ_MXL_БизнесПриложение2</Template>
+			<Template>КоммерческоеПредложениеПример_pdf</Template>
 			<Command uuid="33869677-42fb-46c2-9751-4996b4a74962">
 				<Properties>
 					<Name>ВвестиФактическийПлатеж</Name>

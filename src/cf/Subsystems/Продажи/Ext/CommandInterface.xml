@@ -156,12 +156,12 @@
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="DataProcessor.ЭлектронныеПеревозочныеДокументы.StandardCommand.Open">
+		<Command name="DataProcessor.ОбменСКонтрагентами.Command.АрхивЭлектронныхДокументов">
 			<Visibility>
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="DataProcessor.ОбменСКонтрагентами.Command.АрхивЭлектронныхДокументов">
+		<Command name="DataProcessor.ЭлектронныеПеревозочныеДокументы.StandardCommand.Open">
 			<Visibility>
 				<xr:Common>false</xr:Common>
 			</Visibility>
@@ -253,15 +253,19 @@
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
-		<Command name="DataProcessor.ОбменСКонтрагентами.Command.ОткрытьТекущиеДелаЭДО">
-			<CommandGroup>CommandGroup.Сервис</CommandGroup>
-			<Placement>Auto</Placement>
-		</Command>
 		<Command name="DataProcessor.ОбменСКонтрагентами.Command.АрхивЭлектронныхДокументов">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
 		<Command name="DataProcessor.ОбменСКонтрагентами.Command.ДокументыНаПодпись">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="DataProcessor.ОбменСКонтрагентами.Command.ОткрытьТекущиеДелаЭДО">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="CommonCommand.КассаСамообслуживания">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
@@ -375,10 +379,13 @@
 		<Command name="DataProcessor.ОбменСКонтрагентами.Command.ОткрытьТекущиеДелаЭДО">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 		</Command>
+		<Command name="DataProcessor.ОбменСКонтрагентами.Command.ДокументыНаПодпись">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
 		<Command name="DataProcessor.ОбменСКонтрагентами.Command.АрхивЭлектронныхДокументов">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 		</Command>
-		<Command name="DataProcessor.ОбменСКонтрагентами.Command.ДокументыНаПодпись">
+		<Command name="CommonCommand.КассаСамообслуживания">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 		</Command>
 	</CommandsOrder>

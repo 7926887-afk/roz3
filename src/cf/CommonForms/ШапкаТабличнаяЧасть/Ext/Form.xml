@@ -50,6 +50,649 @@
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<UsualGroup name="ГруппаПоложениеПанелиДетали" id="549">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы "Детали"</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<Group>Vertical</Group>
+			<VerticalSpacing>OneAndHalf</VerticalSpacing>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПоложениеПанелиДеталиРасширеннаяПодсказка" id="550">
+				<Title formatted="true">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>При расположении "в правой панели" в таблице выводятся только основные колонки таблицы - номенклатура и количество. При расположении "под списком", в таблице выводится больше колонок таблицы документа, а на странице "Детали" правой панели отображаются итоги и основные данные документа. Настроить расположение для всех списков документов можно в
+&lt;link ПерсональныеНастройкиПоложениеТаблицы&gt;персональных настройках&lt;/&gt;.</v8:content>
+					</v8:item>
+				</Title>
+				<Events>
+					<Event name="URLProcessing">ГруппаПоложениеПанелиДеталиРасширеннаяПодсказкаОбработкаНавигационнойСсылки</Event>
+				</Events>
+			</ExtendedTooltip>
+			<ChildItems>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВЗаказахПокупателей" id="551">
+					<DataPath>ПоложениеТаблицыДеталиВЗаказахПокупателей</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВЗаказахПокупателейКонтекстноеМеню" id="552"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВЗаказахПокупателейРасширеннаяПодсказка" id="553"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВСчетахНаОплатуПолученных" id="594">
+					<DataPath>ПоложениеТаблицыДеталиВСчетахНаОплатуПолученных</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВСчетахНаОплатуПолученныхКонтекстноеМеню" id="595"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВСчетахНаОплатуПолученныхРасширеннаяПодсказка" id="596"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВСчетахНаОплату" id="573">
+					<DataPath>ПоложениеТаблицыДеталиВСчетахНаОплату</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВСчетахНаОплатуКонтекстноеМеню" id="574"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВСчетахНаОплатуРасширеннаяПодсказка" id="575"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВДополнительныхРасходах" id="585">
+					<DataPath>ПоложениеТаблицыДеталиВДополнительныхРасходах</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВДополнительныхРасходахКонтекстноеМеню" id="586"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВДополнительныхРасходахРасширеннаяПодсказка" id="587"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВПриходныхНакладных" id="579">
+					<DataPath>ПоложениеТаблицыДеталиВПриходныхНакладных</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВПриходныхНакладныхКонтекстноеМеню" id="580"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВПриходныхНакладныхРасширеннаяПодсказка" id="581"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВРасходныхНакладных" id="576">
+					<DataPath>ПоложениеТаблицыДеталиВРасходныхНакладных</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВРасходныхНакладныхКонтекстноеМеню" id="577"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВРасходныхНакладныхРасширеннаяПодсказка" id="578"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВЗаказахПоставщикам" id="582">
+					<DataPath>ПоложениеТаблицыДеталиВЗаказахПоставщикам</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВЗаказахПоставщикамКонтекстноеМеню" id="583"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВЗаказахПоставщикамРасширеннаяПодсказка" id="584"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВИнвентаризацияхЗапасов" id="588">
+					<DataPath>ПоложениеТаблицыДеталиВИнвентаризацияхЗапасов</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВИнвентаризацияхЗапасовКонтекстноеМеню" id="589"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВИнвентаризацияхЗапасовРасширеннаяПодсказка" id="590"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВУстановкахЦенНоменклатуры" id="597">
+					<DataPath>ПоложениеТаблицыДеталиВУстановкахЦенНоменклатуры</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВУстановкахЦенНоменклатурыКонтекстноеМеню" id="598"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВУстановкахЦенНоменклатурыРасширеннаяПодсказка" id="599"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВРасходахПриИмпорте" id="603">
+					<DataPath>ПоложениеТаблицыДеталиВРасходахПриИмпорте</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВРасходахПриИмпортеКонтекстноеМеню" id="604"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВРасходахПриИмпортеРасширеннаяПодсказка" id="605"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВАктахОРасхождениях" id="600">
+					<DataPath>ПоложениеТаблицыДеталиВАктахОРасхождениях</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВАктахОРасхожденияхКонтекстноеМеню" id="601"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВАктахОРасхожденияхРасширеннаяПодсказка" id="602"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВКорректировкахРеализаций" id="609">
+					<DataPath>ПоложениеТаблицыДеталиВКорректировкахРеализаций</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВКорректировкахРеализацийКонтекстноеМеню" id="610"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВКорректировкахРеализацийРасширеннаяПодсказка" id="611"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВКорректировкахПоступлений" id="606">
+					<DataPath>ПоложениеТаблицыДеталиВКорректировкахПоступлений</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВКорректировкахПоступленийКонтекстноеМеню" id="607"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВКорректировкахПоступленийРасширеннаяПодсказка" id="608"/>
+				</RadioButtonField>
+				<RadioButtonField name="ПоложениеТаблицыДеталиВЗаказНарядах" id="570">
+					<DataPath>ПоложениеТаблицыДеталиВЗаказНарядах</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положение таблицы Детали</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ItemTitleHeight>1</ItemTitleHeight>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>В правой панели</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ВПравойПанели</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Под списком</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ПоложениеТаблицыДетали.EnumValue.ПодСписком</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоложениеТаблицыДеталиВЗаказНарядахКонтекстноеМеню" id="571"/>
+					<ExtendedTooltip name="ПоложениеТаблицыДеталиВЗаказНарядахРасширеннаяПодсказка" id="572"/>
+				</RadioButtonField>
+			</ChildItems>
+		</UsualGroup>
 		<UsualGroup name="ГруппаПоложениеВДокументах" id="544">
 			<Title>
 				<v8:item>
@@ -3754,6 +4397,171 @@
 			</Title>
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВЗаказахПокупателей" id="113">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в заказах покупателей</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УстановитьПоложениеТаблицыДеталиДляВсехДокументов" id="115">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить положение таблицы для всех документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВЗаказНарядах" id="116">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в заказ-нарядах</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВСчетахНаОплату" id="117">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в счетах на оплату</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВРасходныхНакладных" id="118">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в расходных накладных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВПриходныхНакладных" id="119">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в приходных накладных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВЗаказахПоставщикам" id="120">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в заказах поставщикам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВДополнительныхРасходах" id="121">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в дополнительных расходах</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВИнвентаризацияхЗапасов" id="122">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в счетах на оплату</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВСчетахНаОплатуПолученных" id="123">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в счетах на оплату полученных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВУстановкахЦенНоменклатуры" id="124">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в установках цен номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВАктахОРасхождениях" id="125">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в актах о расхождениях</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВРасходахПриИмпорте" id="126">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в расходах при импорте</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВКорректировкахПоступлений" id="127">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в корректировках поступлений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоложениеТаблицыДеталиВКорректировкахРеализаций" id="128">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Положение таблицы детали в корректировках реализаций</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПоложениеТаблицыДетали</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

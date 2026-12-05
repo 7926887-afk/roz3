@@ -313,6 +313,21 @@
 																</Title>
 																<ExtendedTooltip name="СписокОтчетКомиссионераЗагрузитьИзФайлаOzonРасширеннаяПодсказка" id="1895"/>
 															</Button>
+															<Button name="СписокОтчетКомиссионераЗагрузкаWB" id="3140">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.ЗагрузкаWB</CommandName>
+																<Picture>
+																	<xr:Ref>CommonPicture.ЛоготипWB</xr:Ref>
+																	<xr:LoadTransparent>false</xr:LoadTransparent>
+																</Picture>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Отчет о продажах товара WB (из файла)</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="СписокОтчетКомиссионераЗагрузкаWBРасширеннаяПодсказка" id="3141"/>
+															</Button>
 														</ChildItems>
 													</Popup>
 													<Button name="СписокОтчетКомиссионераИзменитьФорму" id="1145">
@@ -2988,7 +3003,7 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Отчет о списании</v8:content>
+							<v8:content>Отчет о списании/оприходовании</v8:content>
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
@@ -3279,6 +3294,14 @@
 													<ContextMenu name="СписокСписаниеУКомиссионераНомерКонтекстноеМеню" id="337"/>
 													<ExtendedTooltip name="СписокСписаниеУКомиссионераНомерРасширеннаяПодсказка" id="338"/>
 												</LabelField>
+												<LabelField name="СписокСписаниеУКомиссионераВидОперации" id="3142">
+													<DataPath>СписокСписаниеУКомиссионера.ВидОперации</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
+													<Width>15</Width>
+													<ContextMenu name="СписокСписаниеУКомиссионераВидОперацииКонтекстноеМеню" id="3143"/>
+													<ExtendedTooltip name="СписокСписаниеУКомиссионераВидОперацииРасширеннаяПодсказка" id="3144"/>
+												</LabelField>
 												<LabelField name="СписокСписаниеУКомиссионераКонтрагент" id="339">
 													<DataPath>СписокСписаниеУКомиссионера.Контрагент</DataPath>
 													<EditMode>EnterOnInput</EditMode>
@@ -3322,6 +3345,19 @@
 														</LabelField>
 													</ChildItems>
 												</ColumnGroup>
+												<LabelField name="СписокСписаниеУКомиссионераСуммаКомпенсацииДекомпенсации" id="3145">
+													<DataPath>СписокСписаниеУКомиссионера.СуммаКомпенсацииДекомпенсации</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Компенсация/декомпенсация</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
+													<ContextMenu name="СписокСписаниеУКомиссионераСуммаКомпенсацииДекомпенсацииКонтекстноеМеню" id="3146"/>
+													<ExtendedTooltip name="СписокСписаниеУКомиссионераСуммаКомпенсацииДекомпенсацииРасширеннаяПодсказка" id="3147"/>
+												</LabelField>
 												<LabelField name="СписокСписаниеУКомиссионераСсылка" id="1204">
 													<DataPath>СписокСписаниеУКомиссионера.Ссылка</DataPath>
 													<UserVisible>
@@ -9265,6 +9301,12 @@
 	ДокументОтчетКомиссионераОСписании.Дата КАК Дата,
 	ДокументОтчетКомиссионераОСписании.Проведен КАК Проведен,
 	ДокументОтчетКомиссионераОСписании.Автор КАК Автор,
+	ВЫБОР
+		КОГДА
+			ДокументОтчетКомиссионераОСписании.ВидОперации = ЗНАЧЕНИЕ(Перечисление.ВидыОперацийОтчетКомиссионераОСписании.ПустаяСсылка)
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.ВидыОперацийОтчетКомиссионераОСписании.СписаниеУКомиссионера)
+		ИНАЧЕ ДокументОтчетКомиссионераОСписании.ВидОперации
+	КОНЕЦ КАК ВидОперации,
 	ДокументОтчетКомиссионераОСписании.ВалютаДокумента КАК ВалютаДокумента,
 	ДокументОтчетКомиссионераОСписании.ВидЦен КАК ВидЦен,
 	ДокументОтчетКомиссионераОСписании.Договор КАК Договор,
@@ -9296,15 +9338,13 @@
 		Количество КАК Количество,
 		СтранаПроисхождения КАК СтранаПроисхождения,
 		НомерГТД КАК НомерГТД,
-		ПрямоеСписаниеГТД КАК ПрямоеСписаниеГТД
-	) КАК Запасы,
+		ПрямоеСписаниеГТД КАК ПрямоеСписаниеГТД) КАК Запасы,
 	ДокументОтчетКомиссионераОСписании.ДополнительныеРеквизиты.(
 		Ссылка КАК Ссылка,
 		НомерСтроки КАК НомерСтроки,
 		Свойство КАК Свойство,
 		Значение КАК Значение,
-		ТекстоваяСтрока КАК ТекстоваяСтрока
-	) КАК ДополнительныеРеквизиты,
+		ТекстоваяСтрока КАК ТекстоваяСтрока) КАК ДополнительныеРеквизиты,
 	ДокументОтчетКомиссионераОСписании.МоментВремени КАК МоментВремени,
 	ВЫБОР
 		КОГДА НаличиеФайлов.ЕстьФайлы ЕСТЬ NULL
@@ -9312,11 +9352,226 @@
 		КОГДА НаличиеФайлов.ЕстьФайлы
 			ТОГДА 1
 		ИНАЧЕ 0
-	КОНЕЦ КАК ЕстьФайлы
+	КОНЕЦ КАК ЕстьФайлы,
+	ДокументОтчетКомиссионераОСписании.СуммаКомпенсацииДекомпенсации КАК СуммаКомпенсацииДекомпенсации
 ИЗ
 	Документ.ОтчетКомиссионераОСписании КАК ДокументОтчетКомиссионераОСписании
 		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.НаличиеФайлов КАК НаличиеФайлов
 		ПО ДокументОтчетКомиссионераОСписании.Ссылка = НаличиеФайлов.ОбъектСФайлами</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидОперации</dcssch:dataPath>
+					<dcssch:field>ВидОперации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Автор</dcssch:dataPath>
+					<dcssch:field>Автор</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВалютаДокумента</dcssch:dataPath>
+					<dcssch:field>ВалютаДокумента</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидЦен</dcssch:dataPath>
+					<dcssch:field>ВидЦен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Договор</dcssch:dataPath>
+					<dcssch:field>Договор</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументОснование</dcssch:dataPath>
+					<dcssch:field>ДокументОснование</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Заказ</dcssch:dataPath>
+					<dcssch:field>Заказ</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Контрагент</dcssch:dataPath>
+					<dcssch:field>Контрагент</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Кратность</dcssch:dataPath>
+					<dcssch:field>Кратность</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Курс</dcssch:dataPath>
+					<dcssch:field>Курс</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ответственный</dcssch:dataPath>
+					<dcssch:field>Ответственный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПоложениеЗаказа</dcssch:dataPath>
+					<dcssch:field>ПоложениеЗаказа</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СуммаДокумента</dcssch:dataPath>
+					<dcssch:field>СуммаДокумента</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ХозяйственнаяОперация</dcssch:dataPath>
+					<dcssch:field>ХозяйственнаяОперация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КонтактноеЛицоПодписант</dcssch:dataPath>
+					<dcssch:field>КонтактноеЛицоПодписант</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Корреспонденция</dcssch:dataPath>
+					<dcssch:field>Корреспонденция</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Ссылка</dcssch:dataPath>
+					<dcssch:field>Запасы.Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.НомерСтроки</dcssch:dataPath>
+					<dcssch:field>Запасы.НомерСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Номенклатура</dcssch:dataPath>
+					<dcssch:field>Запасы.Номенклатура</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.ЕдиницаИзмерения</dcssch:dataPath>
+					<dcssch:field>Запасы.ЕдиницаИзмерения</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Характеристика</dcssch:dataPath>
+					<dcssch:field>Запасы.Характеристика</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Партия</dcssch:dataPath>
+					<dcssch:field>Запасы.Партия</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Цена</dcssch:dataPath>
+					<dcssch:field>Запасы.Цена</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Сумма</dcssch:dataPath>
+					<dcssch:field>Запасы.Сумма</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Заказ</dcssch:dataPath>
+					<dcssch:field>Запасы.Заказ</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.СуммаСтарая</dcssch:dataPath>
+					<dcssch:field>Запасы.СуммаСтарая</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.Количество</dcssch:dataPath>
+					<dcssch:field>Запасы.Количество</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.СтранаПроисхождения</dcssch:dataPath>
+					<dcssch:field>Запасы.СтранаПроисхождения</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.НомерГТД</dcssch:dataPath>
+					<dcssch:field>Запасы.НомерГТД</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Запасы.ПрямоеСписаниеГТД</dcssch:dataPath>
+					<dcssch:field>Запасы.ПрямоеСписаниеГТД</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldNestedDataSet">
+					<dcssch:dataPath>Запасы</dcssch:dataPath>
+					<dcssch:field>Запасы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты.Ссылка</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты.Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты.НомерСтроки</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты.НомерСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты.Свойство</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты.Свойство</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты.Значение</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты.Значение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты.ТекстоваяСтрока</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты.ТекстоваяСтрока</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldNestedDataSet">
+					<dcssch:dataPath>ДополнительныеРеквизиты</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЕстьФайлы</dcssch:dataPath>
+					<dcssch:field>ЕстьФайлы</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть файлы</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СуммаКомпенсацииДекомпенсации</dcssch:dataPath>
+					<dcssch:field>СуммаКомпенсацииДекомпенсации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проект</dcssch:dataPath>
+					<dcssch:field>Проект</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КорреспонденцияКомпенсация</dcssch:dataPath>
+					<dcssch:field>КорреспонденцияКомпенсация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СерииНоменклатуры</dcssch:dataPath>
+					<dcssch:field>СерииНоменклатуры</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СведенияПрослеживаемости</dcssch:dataPath>
+					<dcssch:field>СведенияПрослеживаемости</dcssch:field>
+				</Field>
 				<MainTable>Document.ОтчетКомиссионераОСписании</MainTable>
 				<ListSettings>
 					<dcsset:filter>
@@ -12988,6 +13243,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>СоздатьОтчетКомиссионера</Action>
+		</Command>
+		<Command name="ЗагрузкаWB" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузка WB</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузка WB</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузкаWB</Action>
 		</Command>
 	</Commands>
 </Form>

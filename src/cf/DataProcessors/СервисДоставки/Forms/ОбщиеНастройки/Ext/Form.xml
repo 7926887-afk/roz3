@@ -919,6 +919,46 @@
 								</RadioButtonField>
 							</ChildItems>
 						</UsualGroup>
+						<UsualGroup name="ГруппаВыгружатьКодыМаркировки" id="857">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Выгружать коды маркировки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Выгружать кодов маркировки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВыгружатьКодыМаркировкиРасширеннаяПодсказка" id="858">
+								<AutoMaxWidth>false</AutoMaxWidth>
+							</ExtendedTooltip>
+							<ChildItems>
+								<CheckBoxField name="ВыгружатьКодыМаркировки" id="859">
+									<DataPath>ВыгружатьКодыМаркировки</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выгружать коды маркировки</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Tumbler</CheckBoxType>
+									<EditFormat>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>БЛ=Нет; БИ=Да</v8:content>
+										</v8:item>
+									</EditFormat>
+									<ContextMenu name="ВыгружатьКодыМаркировкиКонтекстноеМеню" id="860"/>
+									<ExtendedTooltip name="ВыгружатьКодыМаркировкиРасширеннаяПодсказка" id="861"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
 						<UsualGroup name="ГруппаНастройкиВГХ" id="396">
 							<Title>
 								<v8:item>
@@ -2637,6 +2677,17 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Шаблон очищает поля заказа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыгружатьКодыМаркировки" id="121">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгружать коды маркировки</v8:content>
 				</v8:item>
 			</Title>
 			<Type>

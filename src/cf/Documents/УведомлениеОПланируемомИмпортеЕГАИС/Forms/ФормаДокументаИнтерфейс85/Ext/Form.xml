@@ -346,6 +346,9 @@
 											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОрганизацияЕГАИСКонтекстноеМеню" id="121"/>
 											<ExtendedTooltip name="ОрганизацияЕГАИСРасширеннаяПодсказка" id="122"/>
+											<Events>
+												<Event name="OnChange">ОрганизацияЕГАИСПриИзменении</Event>
+											</Events>
 										</InputField>
 										<InputField name="ТаможенныйСклад" id="375">
 											<DataPath>Объект.ТаможенныйСклад</DataPath>
@@ -1211,6 +1214,28 @@
 				</v8:item>
 			</Title>
 			<Type/>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИННПроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПППроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>

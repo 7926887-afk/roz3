@@ -33,6 +33,7 @@
 	<ChildItems>
 		<UsualGroup name="ГруппаЗаголовок" id="1580">
 			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаЗаголовокExtendedTooltip" id="1600"/>
@@ -112,12 +113,6 @@
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаНастройкиИППЛеваяКолонкаРасширеннаяПодсказка" id="1734"/>
 									<ChildItems>
-										<Button name="СообщениеВСлужбуТехническойПоддержки" id="1735">
-											<Type>Hyperlink</Type>
-											<CommandName>Form.Command.СообщениеВСлужбуТехническойПоддержки</CommandName>
-											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<ExtendedTooltip name="СообщениеВСлужбуТехническойПоддержкиРасширеннаяПодсказка" id="1736"/>
-										</Button>
 										<Button name="ИнформационноТехнологическоеСопровождение" id="1992">
 											<Type>Hyperlink</Type>
 											<CommandName>Form.Command.ИнформационноТехнологическоеСопровождение</CommandName>
@@ -134,12 +129,6 @@
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаНастройкиИПППраваяКолонкаРасширеннаяПодсказка" id="1738"/>
 									<ChildItems>
-										<Button name="ТехническаяИнформация" id="2103">
-											<Type>Hyperlink</Type>
-											<CommandName>Form.Command.ТехническаяИнформация</CommandName>
-											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<ExtendedTooltip name="ТехническаяИнформацияРасширеннаяПодсказка" id="2104"/>
-										</Button>
 										<Button name="МониторИнтернетПоддержки" id="1739">
 											<Type>Hyperlink</Type>
 											<Representation>Text</Representation>
@@ -160,6 +149,61 @@
 					<CommandName>Form.StandardCommand.Help</CommandName>
 					<ExtendedTooltip name="СправкаТаксиРасширеннаяПодсказка" id="2175"/>
 				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаТехническаяПоддержка" id="2260">
+			<EnableContentChange>true</EnableContentChange>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Техническая поддержка</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<HorizontalSpacing>Double</HorizontalSpacing>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Button</ControlRepresentation>
+			<ExtendedTooltip name="ГруппаТехническаяПоддержкаРасширеннаяПодсказка" id="2261"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаТехническаяПоддержкаЛеваяКолонка" id="2278">
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаТехническаяПоддержкаЛеваяКолонкаРасширеннаяПодсказка" id="2279"/>
+					<ChildItems>
+						<Button name="СообщениеВСлужбуТехническойПоддержки" id="1735">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.СообщениеВСлужбуТехническойПоддержки</CommandName>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ExtendedTooltip name="СообщениеВСлужбуТехническойПоддержкиРасширеннаяПодсказка" id="1736"/>
+						</Button>
+						<Button name="ИнформацияДляТехническойПоддержки" id="2290">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.ИнформацияДляТехническойПоддержки</CommandName>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ExtendedTooltip name="ИнформацияДляТехническойПоддержкиРасширеннаяПодсказка" id="2291"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаТехническаяПоддержкаПраваяКолонка" id="2284">
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаТехническаяПоддержкаПраваяКолонкаРасширеннаяПодсказка" id="2285"/>
+					<ChildItems>
+						<Button name="ТехническаяИнформация" id="2103">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.ТехническаяИнформация</CommandName>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ExtendedTooltip name="ТехническаяИнформацияРасширеннаяПодсказка" id="2104"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ГруппаКлассификаторы" id="1637">
@@ -2173,6 +2217,42 @@
 						</UsualGroup>
 					</ChildItems>
 				</UsualGroup>
+				<UsualGroup name="ОнлайнЗаказыПраво" id="2382">
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ОнлайнЗаказыПравоРасширеннаяПодсказка" id="2383"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНастройкиСрокаЖизни" id="2384">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастройкиСрокаЖизниРасширеннаяПодсказка" id="2385"/>
+							<ChildItems>
+								<Button name="ОткрытьНастройкиСрокаЖизниОнлайнЗаказов" id="2386">
+									<Type>Hyperlink</Type>
+									<CommandName>Form.Command.ОткрытьНастройкиСрокаЖизниОнлайнЗаказов</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Срок жизни ссылки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedTooltip name="ОткрытьНастройкиСрокаЖизниОнлайнЗаказовРасширеннаяПодсказка" id="2387">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Срок жизни ссылки по умолчанию. Настройки срока жизни, указанные в документе основании, имеют приоритет.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ГруппаОнлайнОплаты" id="1948">
@@ -3101,7 +3181,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Сообщение в службу технической поддержки</v8:content>
+					<v8:content>Сообщение в службу поддержки</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
@@ -3361,12 +3441,6 @@
 					<v8:content>Настройки подключения</v8:content>
 				</v8:item>
 			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Открыть настройки подключения онлайн-заказов</v8:content>
-				</v8:item>
-			</ToolTip>
 			<Action>ОткрытьНастройкиПодключенияОнлайнЗаказов</Action>
 		</Command>
 		<Command name="ОткрытьШаблоныСообщенийОнлайнЗаказов" id="29">
@@ -3407,6 +3481,30 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ОткрытьШаблоныСообщенийПлатежныхСистем</Action>
+		</Command>
+		<Command name="ИнформацияДляТехническойПоддержки" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Информация для поддержки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Информация для службы технической поддержки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИнформацияДляТехническойПоддержки</Action>
+		</Command>
+		<Command name="ОткрытьНастройкиСрокаЖизниОнлайнЗаказов" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть настройки срока жизни онлайн заказов</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОткрытьНастройкиСрокаЖизниОнлайнЗаказов</Action>
 		</Command>
 	</Commands>
 </Form>

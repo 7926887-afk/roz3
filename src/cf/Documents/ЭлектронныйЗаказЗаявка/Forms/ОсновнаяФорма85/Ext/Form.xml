@@ -106,6 +106,33 @@
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<UsualGroup name="ГруппаДемоРежим" id="530">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа демо режим</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДемоРежимРасширеннаяПодсказка" id="531"/>
+			<ChildItems>
+				<LabelDecoration name="НадписьДемоРежима" id="532">
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;font Almarai, Arial, sans-serif&gt;&lt;fontsize 10&gt;&lt;color #333333&gt;&lt;b&gt;Включён демонстрационный режим. &lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;font Almarai, Arial, sans-serif&gt;&lt;fontsize 10&gt;&lt;color #333333&gt;Обмен документами осуществляется с тестовым контуром.&lt;/&gt;&lt;/&gt;&lt;/&gt;
+</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьДемоРежимаКонтекстноеМеню" id="533"/>
+					<ExtendedTooltip name="НадписьДемоРежимаРасширеннаяПодсказка" id="534"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
 		<UsualGroup name="ГруппаДанные" id="262">
 			<VerticalStretch>true</VerticalStretch>
 			<Group>AlwaysHorizontal</Group>
@@ -232,6 +259,9 @@
 															<HorizontalAlign>Center</HorizontalAlign>
 															<ContextMenu name="НавигацияКартинкаКонтекстноеМеню" id="252"/>
 															<ExtendedTooltip name="НавигацияКартинкаРасширеннаяПодсказка" id="253"/>
+															<Events>
+																<Event name="URLProcessing">НавигацияКартинкаОбработкаНавигационнойСсылки</Event>
+															</Events>
 														</LabelDecoration>
 													</ChildItems>
 												</UsualGroup>

@@ -431,6 +431,20 @@
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 									<ExtendedTooltip name="ШтрихкодыУпаковокРасширеннаяПодсказка" id="178"/>
 								</Button>
+								<Button name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="204">
+									<Type>Hyperlink</Type>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<CommandName>Form.Command.УстановитьСтандартныеНастройкиКлассификатораВидовПродукции</CommandName>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedTooltip name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукцииРасширеннаяПодсказка" id="205">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Настройки ведения учета по товарным категориям (например, даты начала учета, контроль статусов и владельцев кодов маркировки) будут приведены к стандартным значениям классификатора видов продукции.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</Button>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="ГруппаНастройкиПраво" id="163">
@@ -905,6 +919,15 @@
 			</ToolTip>
 			<Action>ОткрытьПротоколОбменаЕГАИС</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить стандартные настройки классификатора видов продукции</v8:content>
+				</v8:item>
+			</Title>
+			<Action>УстановитьСтандартныеНастройкиКлассификатораВидовПродукции</Action>
 		</Command>
 	</Commands>
 </Form>

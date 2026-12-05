@@ -2535,6 +2535,235 @@
 				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
+		<UsualGroup name="ГруппаДекорацииОписанияДекларацииНДС" id="1027">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Декорации описания декларации НДС</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДекорацииОписанияДекларацииНДСРасширеннаяПодсказка" id="1028"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДекорацииОписанияТексты23" id="1029">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Декорации описания тексты</v8:content>
+						</v8:item>
+					</Title>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДекорацииОписанияТексты23РасширеннаяПодсказка" id="1030"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияТекстОписание2" id="1031">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Формируется не позднее 25-го числа месяца, следующего за налоговым периодом.
+Декларация по НДС сдается только в электронном виде.</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияТекстОписание2КонтекстноеМеню" id="1032"/>
+							<ExtendedTooltip name="ДекорацияТекстОписание2РасширеннаяПодсказка" id="1033"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияНадписьПериодовДокументовДекларацияНДС" id="1037">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Если документы за %1 уже внесены, то можно сразу приступать к формированию.</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalAlign>Center</VerticalAlign>
+							<ContextMenu name="ДекорацияНадписьПериодовДокументовДекларацияНДСКонтекстноеМеню" id="1038"/>
+							<ExtendedTooltip name="ДекорацияНадписьПериодовДокументовДекларацияНДСРасширеннаяПодсказка" id="1039"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияТекстОписание3" id="1043">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Рекомендуется выполнить регламентные операции.</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияТекстОписание3КонтекстноеМеню" id="1044"/>
+							<ExtendedTooltip name="ДекорацияТекстОписание3РасширеннаяПодсказка" id="1045"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияПереходКПапкамДокументовИзДекларацияНДС3" id="1052">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link СчетаФактурыНаАванс&gt;Регистрация счетов-фактур на аванс&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияПереходКПапкамДокументовИзДекларацияНДС3КонтекстноеМеню" id="1053"/>
+							<ExtendedTooltip name="ДекорацияПереходКПапкамДокументовИзДекларацияНДС3РасширеннаяПодсказка" id="1054"/>
+							<Events>
+								<Event name="URLProcessing">ДекорацияПереходКРеглОперацииИзДекларацииНДСОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияПереходККнигеПродажИзДекларацияНДС" id="1046">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Формирование записей книги продаж %1</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияПереходККнигеПродажИзДекларацияНДСКонтекстноеМеню" id="1047"/>
+							<ExtendedTooltip name="ДекорацияПереходККнигеПродажИзДекларацияНДСРасширеннаяПодсказка" id="1048"/>
+							<Events>
+								<Event name="Click">ДекорацияПереходККнигеПродажИзДекларацияНДСНажатие</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияПереходККнигеПокупокИзДекларацияНДС" id="1049">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Формирование записей книги покупок %1</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияПереходККнигеПокупокИзДекларацияНДСКонтекстноеМеню" id="1050"/>
+							<ExtendedTooltip name="ДекорацияПереходККнигеПокупокИзДекларацияНДСРасширеннаяПодсказка" id="1051"/>
+							<Events>
+								<Event name="Click">ДекорацияПереходККнигеПокупокИзДекларацияНДСНажатие</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияПереходКРазделу7ИзДекларацияНДС" id="1055">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Формирование записей раздела 7 декларации по НДС %1</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияПереходКРазделу7ИзДекларацияНДСКонтекстноеМеню" id="1056"/>
+							<ExtendedTooltip name="ДекорацияПереходКРазделу7ИзДекларацияНДСРасширеннаяПодсказка" id="1057"/>
+							<Events>
+								<Event name="Click">ДекорацияПереходКРазделу7ИзДекларацияНДСНажатие</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияПереходКПапкамДокументовИзДекларацияНДС" id="1034">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link ЗакрытиеМесяца&gt;Закрытие месяца&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>None</ToolTipRepresentation>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияПереходКПапкамДокументовИзДекларацияНДСКонтекстноеМеню" id="1035"/>
+							<ExtendedTooltip name="ДекорацияПереходКПапкамДокументовИзДекларацияНДСРасширеннаяПодсказка" id="1036">
+								<Title formatted="true">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>
+&lt;b&gt;Доступ ограничен&lt;/&gt;
+
+У вас недостаточно прав для выполнения операции.
+
+&lt;b&gt;Что можно сделать:&lt;/&gt;
+• Обратитесь к пользователю с полными правами
+• Запросите у него выполнение операции или попросите предоставить необходимые права доступа</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="URLProcessing">ДекорацияПереходКРеглОперацииИзДекларацииНДСОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДекорацииОписанияНДСНалог" id="1091">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Декорации описания НДС налог</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДекорацииОписанияНДСНалогРасширеннаяПодсказка" id="1092"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДекорацииОписанияТексты25" id="1093">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа декорации описания тексты</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДекорацииОписанияТексты25РасширеннаяПодсказка" id="1094"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияТекстОписание6" id="1101">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Уплачивается равными долями (по 1/3 суммы исчисленного налога) не позднее 28-го
+числа каждого из трех месяцев, следующих за истекшим кварталом.</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияТекстОписание6КонтекстноеМеню" id="1102"/>
+							<ExtendedTooltip name="ДекорацияТекстОписание6РасширеннаяПодсказка" id="1103"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияТекстОписаниеНДСНалог" id="1098">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link НДС&gt;Заполните&lt;/&gt; декларацию по НДС за %1</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<ContextMenu name="ДекорацияТекстОписаниеНДСНалогКонтекстноеМеню" id="1099"/>
+							<ExtendedTooltip name="ДекорацияТекстОписаниеНДСНалогРасширеннаяПодсказка" id="1100"/>
+							<Events>
+								<Event name="URLProcessing">ДекорацияПереходКДекларацииНДСИзНалогНДСОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
 		<UsualGroup name="ГруппаОшибки" id="43">
 			<Title>
 				<v8:item>

@@ -1060,6 +1060,13 @@
 											<ContextMenu name="ТоварыСрокГодностиКонтекстноеМеню" id="690"/>
 											<ExtendedTooltip name="ТоварыСрокГодностиРасширеннаяПодсказка" id="691"/>
 										</InputField>
+										<InputField name="ТоварыНомерПартии" id="810">
+											<DataPath>Объект.Товары.НомерПартии</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="811"/>
+											<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="812"/>
+										</InputField>
 										<InputField name="ТоварыНомерСерии" id="698">
 											<DataPath>Объект.Товары.НомерСерии</DataPath>
 											<ContextMenu name="ТоварыНомерСерииКонтекстноеМеню" id="699"/>

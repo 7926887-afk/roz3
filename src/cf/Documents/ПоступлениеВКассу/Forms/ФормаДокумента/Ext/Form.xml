@@ -170,6 +170,7 @@
 		<Event name="BeforeWrite">ПередЗаписью</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -1177,7 +1178,7 @@
 												<Table name="РасшифровкаПлатежа" id="2059">
 													<Representation>List</Representation>
 													<SkipOnInput>false</SkipOnInput>
-													<HeightInTableRows>1</HeightInTableRows>
+													<HeightInTableRows>5</HeightInTableRows>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
 													<InitialRowActivation>Activate</InitialRowActivation>
@@ -1868,7 +1869,7 @@
 							<ChildItems>
 								<Table name="РасчетыСПодотчетникомРасшифровкаПлатежа" id="2296">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2414,7 +2415,7 @@
 							<ExtendedTooltip name="РасчетыПрочиеРасширеннаяПодсказка" id="972"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаПрочиеРасчеты" id="1205">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2632,7 +2633,7 @@
 							<ExtendedTooltip name="РасчетыПоКредитамРасширеннаяПодсказка" id="1142"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаРасчетыПоКредитам" id="1151">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2851,7 +2852,7 @@
 							<ChildItems>
 								<Table name="ДокументыПланированияРасшифровкаПлатежа" id="678">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>

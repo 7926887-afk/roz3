@@ -13,15 +13,15 @@
 			<Location>Constant.ИспользоватьОбменЭД</Location>
 			<PrivilegedGetMode>true</PrivilegedGetMode>
 			<Content>
-				<xr:Object>InformationRegister.ФорматыЭлектронныхДокументов</xr:Object>
-				<xr:Object>Enum.СпособыОбменаЭД</xr:Object>
 				<xr:Object>Enum.СтатусыСообщенийЭДО</xr:Object>
-				<xr:Object>InformationRegister.УдалитьЖурналСобытийЭД</xr:Object>
+				<xr:Object>Enum.СпособыОбменаЭД</xr:Object>
+				<xr:Object>InformationRegister.ФорматыЭлектронныхДокументов</xr:Object>
 				<xr:Object>Catalog.УдалитьСертификатыЭП</xr:Object>
+				<xr:Object>InformationRegister.УдалитьЖурналСобытийЭД</xr:Object>
 				<xr:Object>Enum.ТипыЭлементовРегламентаЭДО</xr:Object>
-				<xr:Object>InformationRegister.ПоддерживаемыеФорматыЭлектронныхДокументов</xr:Object>
-				<xr:Object>Document.ЭлектронныйДокументИсходящийЭДО</xr:Object>
 				<xr:Object>Enum.СостоянияДокументовЭДО</xr:Object>
+				<xr:Object>Document.ЭлектронныйДокументИсходящийЭДО</xr:Object>
+				<xr:Object>InformationRegister.ПоддерживаемыеФорматыЭлектронныхДокументов</xr:Object>
 				<xr:Object>Enum.СостоянияСоглашенийЭД</xr:Object>
 				<xr:Object>Catalog.СообщениеЭДОПрисоединенныеФайлы</xr:Object>
 				<xr:Object>InformationRegister.НастройкиОтправкиЭлектронныхДокументов</xr:Object>
@@ -64,6 +64,12 @@
 				<xr:Object>Document.ЭлектронныйПутевойЛист</xr:Object>
 				<xr:Object>Catalog.НоменклатураКонтрагентов</xr:Object>
 				<xr:Object>CommonCommand.НоменклатураКонтрагентов</xr:Object>
+				<xr:Object>DataProcessor.ЭлектронныеПеревозочныеДокументы</xr:Object>
+				<xr:Object>Document.ЭлектроннаяЭкспедиторскаяРасписка</xr:Object>
+				<xr:Object>Document.ЭлектроннаяCкладскаяРасписка</xr:Object>
+				<xr:Object>Document.ЧерновикЭлектронногоДокументаЭДО</xr:Object>
+				<xr:Object>Document.ЭлектронноеПоручениеЭкспедитору</xr:Object>
+				<xr:Object>DataProcessor.ЭлектронныеПеревозочныеДокументы.Command.ЭлектронныеПеревозочныеДокументы</xr:Object>
 			</Content>
 		</Properties>
 	</FunctionalOption>

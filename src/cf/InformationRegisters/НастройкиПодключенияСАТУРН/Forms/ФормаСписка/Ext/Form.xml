@@ -126,7 +126,9 @@
 			</Type>
 			<MainAttribute>true</MainAttribute>
 			<UseAlways>
-				<Field>Список.КлючАвторизации</Field>
+				<Field>~Список.ИдентификаторВладельцаХранилища</Field>
+				<Field>Список.ДействуетДо</Field>
+				<Field>Список.ИдентификаторХранилища</Field>
 			</UseAlways>
 			<Settings xsi:type="DynamicList">
 				<ManualQuery>true</ManualQuery>
@@ -134,8 +136,8 @@
 				<QueryText>ВЫБРАТЬ 
        НастройкиПодключенияСАТУРН.Пользователь, 
        НастройкиПодключенияСАТУРН.Организация, 
-       НастройкиПодключенияСАТУРН.Логин, 
-       НастройкиПодключенияСАТУРН.КлючАвторизации,
+       НастройкиПодключенияСАТУРН.Логин,
+       НастройкиПодключенияСАТУРН.ИдентификаторХранилища, 
        ДАТАВРЕМЯ(1, 1, 1) КАК ДействуетДо
  ИЗ 
        РегистрСведений.НастройкиПодключенияСАТУРН
@@ -154,10 +156,6 @@
 					<dcssch:field>Логин</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>КлючАвторизации</dcssch:dataPath>
-					<dcssch:field>КлючАвторизации</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ДействуетДо</dcssch:dataPath>
 					<dcssch:field>ДействуетДо</dcssch:field>
 					<dcssch:title xsi:type="v8:LocalStringType">
@@ -166,6 +164,18 @@
 							<v8:content>Действует до</v8:content>
 						</v8:item>
 					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИдентификаторВладельцаХранилища</dcssch:dataPath>
+					<dcssch:field>ИдентификаторВладельцаХранилища</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьКлючАвторизации</dcssch:dataPath>
+					<dcssch:field>УдалитьКлючАвторизации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьКлючОбновления</dcssch:dataPath>
+					<dcssch:field>УдалитьКлючОбновления</dcssch:field>
 				</Field>
 				<MainTable>InformationRegister.НастройкиПодключенияСАТУРН</MainTable>
 				<ListSettings>

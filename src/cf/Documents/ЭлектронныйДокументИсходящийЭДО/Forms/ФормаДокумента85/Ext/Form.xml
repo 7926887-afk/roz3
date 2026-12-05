@@ -220,6 +220,24 @@
 							<ContextMenu name="УчетнаяЗаписьОблачногоЭДОКонтекстноеМеню" id="407"/>
 							<ExtendedTooltip name="УчетнаяЗаписьОблачногоЭДОРасширеннаяПодсказка" id="408"/>
 						</InputField>
+						<CheckBoxField name="ЭтоЧерновик" id="409">
+							<DataPath>Объект.ЭтоЧерновик</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="ЭтоЧерновикКонтекстноеМеню" id="410"/>
+							<ExtendedTooltip name="ЭтоЧерновикРасширеннаяПодсказка" id="411"/>
+						</CheckBoxField>
+						<InputField name="ЧерновикОснование" id="415">
+							<DataPath>Объект.ЧерновикОснование</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="ЧерновикОснованиеКонтекстноеМеню" id="416"/>
+							<ExtendedTooltip name="ЧерновикОснованиеРасширеннаяПодсказка" id="417"/>
+						</InputField>
+						<InputField name="ВидЧерновика" id="412">
+							<DataPath>Объект.ВидЧерновика</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="ВидЧерновикаКонтекстноеМеню" id="413"/>
+							<ExtendedTooltip name="ВидЧерновикаРасширеннаяПодсказка" id="414"/>
+						</InputField>
 					</ChildItems>
 				</UsualGroup>
 				<PictureDecoration name="Разделитель" id="399">

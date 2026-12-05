@@ -10,7 +10,6 @@
 		<ExcludedCommand>ExecuteAndClose</ExcludedCommand>
 		<ExcludedCommand>SetDeletionMark</ExcludedCommand>
 	</CommandSet>
-	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 		<ChildItems>
@@ -40,14 +39,14 @@
 				<Type>CommandBarButton</Type>
 				<SkipOnInput>false</SkipOnInput>
 				<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
-				<ExtendedTooltip name="ЗаписатьИЗакрытьРасширеннаяПодсказка" id="166"/>
+				<ExtendedTooltip name="ЗаписатьИЗакрытьExtendedTooltip" id="166"/>
 			</Button>
 			<Button name="Дополнительно" id="148">
 				<Type>CommandBarButton</Type>
 				<SkipOnInput>false</SkipOnInput>
 				<CommandName>Form.Command.Дополнительно</CommandName>
 				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-				<ExtendedTooltip name="ДополнительноРасширеннаяПодсказка" id="170"/>
+				<ExtendedTooltip name="ДополнительноExtendedTooltip" id="170"/>
 			</Button>
 			<Button name="ФормаПринятьКИсполнению" id="240">
 				<Type>CommandBarButton</Type>
@@ -63,7 +62,7 @@
 				<Type>CommandBarButton</Type>
 				<SkipOnInput>false</SkipOnInput>
 				<CommandName>Form.StandardCommand.Help</CommandName>
-				<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="171"/>
+				<ExtendedTooltip name="СправкаExtendedTooltip" id="171"/>
 			</Button>
 			<Button name="ИзменитьФорму" id="238">
 				<Type>CommandBarButton</Type>
@@ -102,7 +101,6 @@
 						</v8:item>
 					</Title>
 					<Group>AlwaysHorizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаФормаРасширеннаяПодсказка" id="329"/>
 					<ChildItems>
@@ -213,7 +211,6 @@
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>WeakSeparation</Representation>
-													<ShowTitle>true</ShowTitle>
 													<ExtendedTooltip name="ГруппаПодписантыРасширеннаяПодсказка" id="393"/>
 												</UsualGroup>
 												<UsualGroup name="ГруппаЗаданиеПредмет" id="321">
@@ -226,7 +223,6 @@
 													<Group>HorizontalIfPossible</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>WeakSeparation</Representation>
-													<ShowTitle>true</ShowTitle>
 													<ExtendedTooltip name="ГруппаЗаданиеПредметРасширеннаяПодсказка" id="322"/>
 													<ChildItems>
 														<LabelField name="ЗаданиеПредмет" id="315">
@@ -248,7 +244,6 @@
 													<Group>HorizontalIfPossible</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>WeakSeparation</Representation>
-													<ShowTitle>true</ShowTitle>
 													<ExtendedTooltip name="ГруппаСодержаниеТекстРасширеннаяПодсказка" id="324"/>
 													<ChildItems>
 														<LabelDecoration name="Содержание" id="318">
@@ -276,7 +271,6 @@
 											<Group>HorizontalIfPossible</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>None</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаФайлыРасширеннаяПодсказка" id="266"/>
 										</UsualGroup>
 										<UsualGroup name="ГруппаПолейСодержания" id="332">
@@ -302,7 +296,6 @@
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>WeakSeparation</Representation>
-													<ShowTitle>true</ShowTitle>
 													<ExtendedTooltip name="ГруппаОбращениеСотрудникаРасширеннаяПодсказка" id="363"/>
 													<ChildItems>
 														<LabelField name="ЗаданиеОрганизация" id="370">
@@ -326,7 +319,6 @@
 													<Group>HorizontalIfPossible</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>WeakSeparation</Representation>
-													<ShowTitle>true</ShowTitle>
 													<ExtendedTooltip name="ГруппаКомментарийСотрудникаРасширеннаяПодсказка" id="374"/>
 													<ChildItems>
 														<LabelDecoration name="КомментарийСотрудника" id="375">
@@ -351,7 +343,6 @@
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>WeakSeparation</Representation>
-													<ShowTitle>true</ShowTitle>
 													<ExtendedTooltip name="ГруппаОтветСотрудникуРасширеннаяПодсказка" id="344"/>
 													<ChildItems>
 														<LabelField name="ЗаданиеВариантФормированияФайлаОтвета" id="334">
@@ -419,7 +410,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>WeakSeparation</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="ГруппаОтветРасширеннаяПодсказка" id="282"/>
 									<ChildItems>
 										<UsualGroup name="ГруппаШаблонОтвета" id="378">
@@ -560,7 +550,6 @@
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
 									<Representation>WeakSeparation</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="ГруппаИсторияЗаявкиРасширеннаяПодсказка" id="355"/>
 								</UsualGroup>
 							</ChildItems>
@@ -575,7 +564,6 @@
 						</v8:item>
 					</Title>
 					<Group>AlwaysHorizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ОбращенияСотрудникаСтраницаРасширеннаяПодсказка" id="388"/>
 					<ChildItems>
@@ -620,7 +608,6 @@
 							<AutoCommandBar name="РеквизитыДокументаКоманднаяПанель" id="396"/>
 							<ExtendedTooltip name="РеквизитыДокументаРасширеннаяПодсказка" id="397"/>
 							<SearchStringAddition name="РеквизитыДокументаСтрокаПоиска" id="398">
-								<Enabled>false</Enabled>
 								<AdditionSource>
 									<Item>РеквизитыДокумента</Item>
 									<Type>SearchStringRepresentation</Type>
@@ -629,7 +616,6 @@
 								<ExtendedTooltip name="РеквизитыДокументаСтрокаПоискаРасширеннаяПодсказка" id="400"/>
 							</SearchStringAddition>
 							<ViewStatusAddition name="РеквизитыДокументаСостояниеПросмотра" id="401">
-								<Enabled>false</Enabled>
 								<AdditionSource>
 									<Item>РеквизитыДокумента</Item>
 									<Type>ViewStatusRepresentation</Type>
@@ -638,7 +624,6 @@
 								<ExtendedTooltip name="РеквизитыДокументаСостояниеПросмотраРасширеннаяПодсказка" id="403"/>
 							</ViewStatusAddition>
 							<SearchControlAddition name="РеквизитыДокументаУправлениеПоиском" id="404">
-								<Enabled>false</Enabled>
 								<AdditionSource>
 									<Item>РеквизитыДокумента</Item>
 									<Type>SearchControl</Type>

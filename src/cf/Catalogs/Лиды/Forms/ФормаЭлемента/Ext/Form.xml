@@ -1019,13 +1019,30 @@
 																			<ButtonImportance>Supplementary</ButtonImportance>
 																			<ExtendedTooltip name="ДобавитьКонтактПервичныйРасширеннаяПодсказка" id="783"/>
 																		</Button>
+																		<Button name="ПоказатьВсеКонтакты" id="1158">
+																			<Type>CommandBarButton</Type>
+																			<Representation>Picture</Representation>
+																			<CommandName>Form.Command.ПоказатьВсеКонтакты</CommandName>
+																			<Picture>
+																				<xr:Ref>StdPicture.ShowInList</xr:Ref>
+																				<xr:LoadTransparent>true</xr:LoadTransparent>
+																			</Picture>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Показать все</v8:content>
+																				</v8:item>
+																			</Title>
+																			<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+																			<ExtendedTooltip name="ПоказатьВсеКонтактыРасширеннаяПодсказка" id="1159"/>
+																		</Button>
 																		<Button name="ПоказатьПомеченныеНаУдалениеКонтакты" id="813">
 																			<Type>CommandBarHyperlink</Type>
 																			<CommandName>Form.Command.ПоказатьПомеченныеНаУдалениеКонтакты</CommandName>
 																			<Title>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>Контакты помеченные на удаление</v8:content>
+																					<v8:content>Помеченные на удаление</v8:content>
 																				</v8:item>
 																			</Title>
 																			<LocationInCommandBar>InCommandBar</LocationInCommandBar>
@@ -1298,7 +1315,7 @@
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа контакты заголовок</v8:content>
+																			<v8:content>Контакты</v8:content>
 																		</v8:item>
 																	</Title>
 																	<ToolTip>
@@ -1309,6 +1326,43 @@
 																	</ToolTip>
 																	<ShowTitle>true</ShowTitle>
 																	<ExtendedTooltip name="ГруппаКонтактыЗаголовокРасширеннаяПодсказка" id="864"/>
+																	<ChildItems>
+																		<CommandBar name="КоманднаяПанельКонтрагент" id="1154">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Командная панель контрагент</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Командная панель контрагент</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<AppearanceMode>CommandBar</AppearanceMode>
+																			<ExtendedTooltip name="КоманднаяПанельКонтрагентРасширеннаяПодсказка" id="1155"/>
+																			<ChildItems>
+																				<Button name="ПоказатьВсеКонтактыКонтрагент" id="1156">
+																					<Type>CommandBarButton</Type>
+																					<Representation>PictureAndText</Representation>
+																					<CommandName>Form.Command.ПоказатьВсеКонтактыКонтрагент</CommandName>
+																					<Picture>
+																						<xr:Ref>StdPicture.ShowInList</xr:Ref>
+																						<xr:LoadTransparent>true</xr:LoadTransparent>
+																					</Picture>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Показать в списке</v8:content>
+																						</v8:item>
+																					</Title>
+																					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+																					<ExtendedTooltip name="ПоказатьВсеКонтактыКонтрагентРасширеннаяПодсказка" id="1157"/>
+																				</Button>
+																			</ChildItems>
+																		</CommandBar>
+																	</ChildItems>
 																</UsualGroup>
 																<UsualGroup name="ГруппаКонтактыПокупателя" id="520">
 																	<Visible>false</Visible>
@@ -3141,6 +3195,36 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ПоказатьПомеченныеНаУдалениеКонтакты</Action>
+		</Command>
+		<Command name="ПоказатьВсеКонтактыКонтрагент" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать все контакты контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать в списке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьВсеКонтактыКонтрагент</Action>
+		</Command>
+		<Command name="ПоказатьВсеКонтакты" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать в списке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать в списке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьВсеКонтакты</Action>
 		</Command>
 	</Commands>
 	<Parameters>

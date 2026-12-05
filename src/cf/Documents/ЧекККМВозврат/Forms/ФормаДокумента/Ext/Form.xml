@@ -597,7 +597,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаЗапасыРасширеннаяПодсказка" id="228"/>
 					<ChildItems>
 						<Table name="Запасы" id="114">
@@ -1129,7 +1129,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.БезналичнаяОплата.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаБезналичнаяОплатаРасширеннаяПодсказка" id="243"/>
 					<ChildItems>
 						<Table name="БезналичнаяОплата" id="137">
@@ -1442,6 +1442,14 @@
 									<ContextMenu name="БезналичнаяОплатаДоговорПлатежногоАгентаКонтекстноеМеню" id="850"/>
 									<ExtendedTooltip name="БезналичнаяОплатаДоговорПлатежногоАгентаРасширеннаяПодсказка" id="851"/>
 								</InputField>
+								<InputField name="БезналичнаяОплатаСуммаСкидки" id="1374">
+									<DataPath>Объект.БезналичнаяОплата.СуммаСкидки</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БезналичнаяОплатаСуммаСкидкиКонтекстноеМеню" id="1375"/>
+									<ExtendedTooltip name="БезналичнаяОплатаСуммаСкидкиРасширеннаяПодсказка" id="1376"/>
+								</InputField>
 							</ChildItems>
 						</Table>
 					</ChildItems>
@@ -1455,7 +1463,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Предоплата.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаПредоплатаРасширеннаяПодсказка" id="558"/>
 					<ChildItems>
 						<Pages name="СтраницыРасчетовСКонтрагентом" id="588">
@@ -1614,7 +1622,7 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаАкцизныеМаркиРасширеннаяПодсказка" id="455"/>
 					<ChildItems>
 						<Table name="АкцизныеМарки" id="456">
@@ -1721,12 +1729,13 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.БонусныеБаллыКНачислению.TotalКоличествоБонусныхБаллов</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаБонусыРасширеннаяПодсказка" id="494"/>
 					<ChildItems>
 						<Table name="БонусныеБаллыКНачислению" id="498">
 							<ReadOnly>true</ReadOnly>
 							<AutoMaxWidth>false</AutoMaxWidth>
+							<HeightInTableRows>5</HeightInTableRows>
 							<SelectionMode>SingleRow</SelectionMode>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -3037,6 +3046,22 @@
 							<v8:Type>xs:boolean</v8:Type>
 						</Type>
 					</Column>
+					<Column name="СуммаСкидкиФСС" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сумма скидки ФСС</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:decimal</v8:Type>
+							<v8:NumberQualifiers>
+								<v8:Digits>10</v8:Digits>
+								<v8:FractionDigits>2</v8:FractionDigits>
+								<v8:AllowedSign>Any</v8:AllowedSign>
+							</v8:NumberQualifiers>
+						</Type>
+					</Column>
 				</AdditionalColumns>
 				<AdditionalColumns table="Объект.Подарки">
 					<Column name="ЗаполнениеХарактеристикиПроверено" id="62">
@@ -3605,6 +3630,22 @@
 					<v8:Length>0</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СуммаСкидкиФСС" id="62">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма скидки ФСС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
 		<ConditionalAppearance>

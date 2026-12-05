@@ -63,6 +63,11 @@
 				<CommandName>Form.Command.СоздатьЗапросОстатковВРегистре3</CommandName>
 				<ExtendedTooltip name="СписокСоздатьЗапросОстатковВРегистре3РасширеннаяПодсказка" id="137"/>
 			</Button>
+			<Button name="СписокСоздатьЗапросОтчетаОстаткиПоВскрытымБутылкам" id="185">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СоздатьЗапросОтчетаОстаткиПоВскрытымБутылкам</CommandName>
+				<ExtendedTooltip name="СписокСоздатьЗапросОтчетаОстаткиПоВскрытымБутылкамРасширеннаяПодсказка" id="186"/>
+			</Button>
 		</ChildItems>
 	</AutoCommandBar>
 	<Events>
@@ -194,6 +199,32 @@
 									</v8:item>
 								</Presentation>
 								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыДокументовЕГАИС.EnumValue.ЗапросОтчетаОстаткиВРегистре2</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Остатки в регистре №3</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыДокументовЕГАИС.EnumValue.ЗапросОтчетаОстаткиВРегистре3</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Остатки по вскрытым бутылкам</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыДокументовЕГАИС.EnumValue.ЗапросОтчетаОстаткиПоВскрытымБутылкам</Value>
 							</xr:Value>
 						</xr:Item>
 					</ChoiceList>
@@ -489,6 +520,11 @@
 								<Type>CommandBarButton</Type>
 								<CommandName>Form.Command.СоздатьЗапросОстатковВРегистре3</CommandName>
 								<ExtendedTooltip name="СоздатьЗапросОстатковВРегистре3РасширеннаяПодсказка" id="182"/>
+							</Button>
+							<Button name="СоздатьЗапросОтчетаОстаткиПоВскрытымБутылкам" id="187">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.СоздатьЗапросОтчетаОстаткиПоВскрытымБутылкам</CommandName>
+								<ExtendedTooltip name="СоздатьЗапросОтчетаОстаткиПоВскрытымБутылкамРасширеннаяПодсказка" id="188"/>
 							</Button>
 						</ChildItems>
 					</Popup>
@@ -1198,6 +1234,24 @@
 			<Action>СоздатьЗапросОстатковВРегистре3</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
 			<ActionPurpose>Create</ActionPurpose>
+		</Command>
+		<Command name="СоздатьЗапросОтчетаОстаткиПоВскрытымБутылкам" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки по вскрытым бутылкам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать запрос отчета остатки по вскрытым бутылкам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьЗапросОтчетаОстаткиПоВскрытымБутылкам</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<ActionPurpose>Create</ActionPurpose>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
 		</Command>
 	</Commands>
 </Form>

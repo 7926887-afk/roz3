@@ -677,6 +677,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ДействияПриПолученииДанныхОбмена</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Subsystem.СтандартныеПодсистемы.Subsystem.ОбменДанными.Subsystem.Регистрация</name>
 		<right>
 			<name>View</name>
@@ -878,13 +889,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.УниверсальныйОбменДаннымиXML</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.ТранспортСообщенийОбменаCOM</name>
 		<right>
 			<name>Use</name>
@@ -1011,6 +1015,13 @@
 		<name>WebService.Exchange_3_0_1_1.Operation.TestConnection</name>
 		<right>
 			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ДействияПриПолученииДанныхОбмена.Command.НастройкаДействий</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>

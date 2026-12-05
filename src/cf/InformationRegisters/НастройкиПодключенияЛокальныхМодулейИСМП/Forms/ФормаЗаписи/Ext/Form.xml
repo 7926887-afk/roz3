@@ -16,6 +16,36 @@
 		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<UsualGroup name="ГруппаПодсказкаСозданиеНовогоПодключения" id="370">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подсказка создание нового подключения</v8:content>
+				</v8:item>
+			</Title>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>style:ToolTipBackColor</BackColor>
+			<ExtendedTooltip name="ГруппаПодсказкаСозданиеНовогоПодключенияРасширеннаяПодсказка" id="371"/>
+			<ChildItems>
+				<LabelDecoration name="ПодсказкаСозданиеНовогоПодключения" id="367">
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>При использовании ТС ПИоТ настройка подключения к Локальному модулю автоматически синхронизируется из настройки ТС ПИоТ&lt;b&gt;. &lt;/&gt;
+&lt;link ОткрытьСписокТСПИоТ&gt;&lt;b&gt;Перейти к списку настроек ТС ПИоТ&lt;/&gt;&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПодсказкаСозданиеНовогоПодключенияКонтекстноеМеню" id="368"/>
+					<ExtendedTooltip name="ПодсказкаСозданиеНовогоПодключенияРасширеннаяПодсказка" id="369"/>
+					<Events>
+						<Event name="URLProcessing">ПодсказкаСозданиеНовогоПодключенияОбработкаНавигационнойСсылки</Event>
+					</Events>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
 		<UsualGroup name="ГруппаОсновное" id="255">
 			<Title>
 				<v8:item>
@@ -379,12 +409,25 @@
 								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
+						<LabelField name="ТСПИоТ" id="304">
+							<DataPath>Запись.ТСПИоТ</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Синхронизировано с ТС ПИоТ</v8:content>
+								</v8:item>
+							</Title>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Hiperlink>true</Hiperlink>
+							<ContextMenu name="ТСПИоТКонтекстноеМеню" id="305"/>
+							<ExtendedTooltip name="ТСПИоТРасширеннаяПодсказка" id="306"/>
+						</LabelField>
 					</ChildItems>
 				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ГруппаТекущееСостояниеСистемы" id="93">
-			<Group>AlwaysHorizontal</Group>
+			<Group>Vertical</Group>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаТекущееСостояниеСистемыРасширеннаяПодсказка" id="94"/>
@@ -402,7 +445,6 @@
 							<v8:content>Страницы проверка подключения</v8:content>
 						</v8:item>
 					</ToolTip>
-					<HorizontalStretch>false</HorizontalStretch>
 					<PagesRepresentation>None</PagesRepresentation>
 					<ExtendedTooltip name="СтраницыПроверкаПодключенияРасширеннаяПодсказка" id="43"/>
 					<ChildItems>
@@ -455,8 +497,8 @@
 												</v8:item>
 											</Title>
 											<Picture>
-												<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
-												<xr:LoadTransparent>false</xr:LoadTransparent>
+												<xr:Ref>StdPicture.AppearanceExclamationMarkIcon</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
 											<FileDragMode>AsFile</FileDragMode>
 											<ContextMenu name="КартинкаПроверкаНеВыполняласьКонтекстноеМеню" id="49"/>
@@ -656,6 +698,22 @@
 													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаНастройкаЗавершенаРасширеннаяПодсказка" id="131"/>
 													<ChildItems>
+														<PictureDecoration name="КартинкаПроверкаВыполнена" id="68">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Картинка</v8:content>
+																</v8:item>
+															</Title>
+															<GroupVerticalAlign>Bottom</GroupVerticalAlign>
+															<Picture>
+																<xr:Ref>StdPicture.AppearanceCheckIcon</xr:Ref>
+																<xr:LoadTransparent>true</xr:LoadTransparent>
+															</Picture>
+															<FileDragMode>AsFile</FileDragMode>
+															<ContextMenu name="КартинкаПроверкаВыполненаКонтекстноеМеню" id="69"/>
+															<ExtendedTooltip name="КартинкаПроверкаВыполненаРасширеннаяПодсказка" id="70"/>
+														</PictureDecoration>
 														<Pages name="СтраницыПредставлениеДатыПоследнейСинхронизации" id="226">
 															<Title>
 																<v8:item>
@@ -691,22 +749,6 @@
 																			<ShowTitle>false</ShowTitle>
 																			<ExtendedTooltip name="ГруппаНастройкаЗавершенаДатаСинхронизацииРасширеннаяПодсказка" id="273"/>
 																			<ChildItems>
-																				<PictureDecoration name="КартинкаПроверкаВыполнена" id="68">
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Картинка</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupVerticalAlign>Bottom</GroupVerticalAlign>
-																					<Picture>
-																						<xr:Ref>CommonPicture.Успешно</xr:Ref>
-																						<xr:LoadTransparent>false</xr:LoadTransparent>
-																					</Picture>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="КартинкаПроверкаВыполненаКонтекстноеМеню" id="69"/>
-																					<ExtendedTooltip name="КартинкаПроверкаВыполненаРасширеннаяПодсказка" id="70"/>
-																				</PictureDecoration>
 																				<LabelDecoration name="НадписьПроверкаВыполнена" id="71">
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<Title formatted="true">
@@ -723,6 +765,13 @@
 																					<TitleLocation>Left</TitleLocation>
 																					<EditMode>EnterOnInput</EditMode>
 																					<AutoEditMode>true</AutoEditMode>
+																					<Width>7</Width>
+																					<Format>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>ДЛФ=D</v8:content>
+																						</v8:item>
+																					</Format>
 																					<ContextMenu name="ДатаПоследнейСинхронизацииКонтекстноеМеню" id="96"/>
 																					<ExtendedTooltip name="ДатаПоследнейСинхронизацииРасширеннаяПодсказка" id="97"/>
 																				</LabelField>
@@ -755,21 +804,6 @@
 																			<ShowTitle>false</ShowTitle>
 																			<ExtendedTooltip name="ГруппаНастройкаЗавершенаНетДатыСинхронизацииРасширеннаяПодсказка" id="292"/>
 																			<ChildItems>
-																				<PictureDecoration name="КартинкаПроверкаВыполненаНетДатыСинхронизации" id="266">
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Картинка</v8:content>
-																						</v8:item>
-																					</Title>
-																					<Picture>
-																						<xr:Ref>CommonPicture.Успешно</xr:Ref>
-																						<xr:LoadTransparent>false</xr:LoadTransparent>
-																					</Picture>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="КартинкаПроверкаВыполненаНетДатыСинхронизацииКонтекстноеМеню" id="267"/>
-																					<ExtendedTooltip name="КартинкаПроверкаВыполненаНетДатыСинхронизацииРасширеннаяПодсказка" id="268"/>
-																				</PictureDecoration>
 																				<LabelDecoration name="НадписьПроверкаВыполненаНетДатыСинхронизации" id="269">
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<Title formatted="true">
@@ -784,6 +818,65 @@
 																				</LabelDecoration>
 																			</ChildItems>
 																		</UsualGroup>
+																	</ChildItems>
+																</Page>
+															</ChildItems>
+														</Pages>
+														<Pages name="СтраницыПредставлениеПолученногоТокенаПМСР" id="358">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Страницы представление полученного токена ПМСР</v8:content>
+																</v8:item>
+															</Title>
+															<HorizontalStretch>true</HorizontalStretch>
+															<PagesRepresentation>None</PagesRepresentation>
+															<ExtendedTooltip name="СтраницыПредставлениеПолученногоТокенаПМСРРасширеннаяПодсказка" id="359"/>
+															<ChildItems>
+																<Page name="СтраницаТокенДействителен" id="331">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Страница токен действителен</v8:content>
+																		</v8:item>
+																	</Title>
+																	<Group>AlwaysHorizontal</Group>
+																	<ExtendedTooltip name="СтраницаТокенДействителенРасширеннаяПодсказка" id="332"/>
+																	<ChildItems>
+																		<LabelField name="ДатаДействияТокенаПМСР" id="341">
+																			<DataPath>Запись.ДатаДействияТокенаПМСР</DataPath>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Токен действителен до</v8:content>
+																				</v8:item>
+																			</Title>
+																			<TitleLocation>Left</TitleLocation>
+																			<Width>7</Width>
+																			<Format>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>ДЛФ=D</v8:content>
+																				</v8:item>
+																			</Format>
+																			<ContextMenu name="ДатаДействияТокенаПМСРКонтекстноеМеню" id="342"/>
+																			<ExtendedTooltip name="ДатаДействияТокенаПМСРРасширеннаяПодсказка" id="343"/>
+																		</LabelField>
+																	</ChildItems>
+																</Page>
+																<Page name="СтраницаТокенНеУказан" id="362">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Страница токен не указан</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="СтраницаТокенНеУказанРасширеннаяПодсказка" id="363"/>
+																	<ChildItems>
+																		<LabelDecoration name="ПустаяНадписьТокенПМСР" id="364">
+																			<ContextMenu name="ПустаяНадписьТокенПМСРКонтекстноеМеню" id="365"/>
+																			<ExtendedTooltip name="ПустаяНадписьТокенПМСРРасширеннаяПодсказка" id="366"/>
+																		</LabelDecoration>
 																	</ChildItems>
 																</Page>
 															</ChildItems>
@@ -822,12 +915,12 @@
 																	<ContextMenu name="КартинкаОшибкаСинхронизацииКонтекстноеМеню" id="192"/>
 																	<ExtendedTooltip name="КартинкаОшибкаСинхронизацииРасширеннаяПодсказка" id="193"/>
 																</PictureDecoration>
-																<LabelField name="НадписьПредставлениеСтатусаСистемы1" id="197">
+																<LabelField name="ПредставлениеСтатусаСистемы" id="197">
 																	<DataPath>ПредставлениеСтатусаСистемы</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
 																	<AutoEditMode>true</AutoEditMode>
-																	<ContextMenu name="НадписьПредставлениеСтатусаСистемы1КонтекстноеМеню" id="198"/>
-																	<ExtendedTooltip name="НадписьПредставлениеСтатусаСистемы1РасширеннаяПодсказка" id="199"/>
+																	<ContextMenu name="ПредставлениеСтатусаСистемыКонтекстноеМеню" id="198"/>
+																	<ExtendedTooltip name="ПредставлениеСтатусаСистемыРасширеннаяПодсказка" id="199"/>
 																</LabelField>
 																<LabelField name="ДатаПоследнейСинхронизацииОшибка" id="188">
 																	<DataPath>ДатаПоследнейСинхронизации</DataPath>
@@ -945,8 +1038,8 @@
 												</v8:item>
 											</Title>
 											<Picture>
-												<xr:Ref>CommonPicture.НеВыполнено</xr:Ref>
-												<xr:LoadTransparent>false</xr:LoadTransparent>
+												<xr:Ref>StdPicture.AppearanceCrossIcon</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
 											<FileDragMode>AsFile</FileDragMode>
 											<ContextMenu name="КартинкаПроверкаНеВыполненаКонтекстноеМеню" id="79"/>
@@ -1048,8 +1141,8 @@
 												</v8:item>
 											</Title>
 											<Picture>
-												<xr:Ref>CommonPicture.НеВыполнено</xr:Ref>
-												<xr:LoadTransparent>false</xr:LoadTransparent>
+												<xr:Ref>StdPicture.AppearanceCrossIcon</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
 											<FileDragMode>AsFile</FileDragMode>
 											<ContextMenu name="КартинкаНастройкаНеВыполненаКонтекстноеМеню" id="175"/>
@@ -1065,6 +1158,196 @@
 											</Title>
 											<ContextMenu name="НадписьНастройкаНеВыполненаКонтекстноеМеню" id="178"/>
 											<ExtendedTooltip name="НадписьНастройкаНеВыполненаРасширеннаяПодсказка" id="179"/>
+											<Events>
+												<Event name="URLProcessing">НадписьНастройкаНеВыполненаОбработкаНавигационнойСсылки</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="СтраницаПроверкаВыполняетсяПодДругимРабочимМестом" id="317">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница проверка выполняется под другим рабочим местом</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<ShowTitle>true</ShowTitle>
+							<ScrollOnCompress>false</ScrollOnCompress>
+							<ExtendedTooltip name="СтраницаПроверкаВыполняетсяПодДругимРабочимМестомРасширеннаяПодсказка" id="318"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПроверкаВыполняетсяПодДругимРабочимМестом" id="319">
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПроверкаВыполняетсяПодДругимРабочимМестомРасширеннаяПодсказка" id="320"/>
+									<ChildItems>
+										<PictureDecoration name="КартинкаПроверкаВыполняетсяПодДругимРабочимМестом" id="321">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Картинка</v8:content>
+												</v8:item>
+											</Title>
+											<Picture>
+												<xr:Ref>CommonPicture.ИнформацияГосИС</xr:Ref>
+												<xr:LoadTransparent>false</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="КартинкаПроверкаВыполняетсяПодДругимРабочимМестомКонтекстноеМеню" id="322"/>
+											<ExtendedTooltip name="КартинкаПроверкаВыполняетсяПодДругимРабочимМестомРасширеннаяПодсказка" id="323"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьПроверкаВыполняетсяПодДругимРабочимМестом" id="324">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Для проверки подключения к Локальному модулю "Честный знак" откройте настройку под выбранным рабочим местом.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьПроверкаВыполняетсяПодДругимРабочимМестомКонтекстноеМеню" id="325"/>
+											<ExtendedTooltip name="НадписьПроверкаВыполняетсяПодДругимРабочимМестомРасширеннаяПодсказка" id="326"/>
+											<Events>
+												<Event name="URLProcessing">НадписьНастройкаНеВыполненаОбработкаНавигационнойСсылки</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="СтраницаТокенПросроченВозможноОбновление" id="333">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница токен просрочен возможно обновление</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
+							<ExtendedTooltip name="СтраницаТокенПросроченВозможноОбновлениеРасширеннаяПодсказка" id="334"/>
+							<ChildItems>
+								<PictureDecoration name="КартинкаТокенПросроченВозможноОбновление" id="344">
+									<Width>2</Width>
+									<Height>1</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Картинка токен просрочен возможно обновление</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>StdPicture.AppearanceCrossIcon</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="КартинкаТокенПросроченВозможноОбновлениеКонтекстноеМеню" id="345"/>
+									<ExtendedTooltip name="КартинкаТокенПросроченВозможноОбновлениеРасширеннаяПодсказка" id="346"/>
+								</PictureDecoration>
+								<LabelDecoration name="НадписьТокенПросроченВозможноОбновление" id="347">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="true">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Токен для работы с Локальным модулем просрочен. &lt;link ОбновитьТокенПМСРИзТСПИоТ&gt;Обновить информацию из ТС ПИоТ&lt;/&gt;</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьТокенПросроченВозможноОбновлениеКонтекстноеМеню" id="348"/>
+									<ExtendedTooltip name="НадписьТокенПросроченВозможноОбновлениеРасширеннаяПодсказка" id="349"/>
+									<Events>
+										<Event name="URLProcessing">НадписьТокенПросроченОбработкаНавигационнойСсылки</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+						<Page name="СтраницаТокенПросрочен" id="372">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница токен просрочен</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
+							<ExtendedTooltip name="СтраницаТокенПросроченРасширеннаяПодсказка" id="373"/>
+							<ChildItems>
+								<PictureDecoration name="КартинкаТокенПросрочен" id="374">
+									<Width>2</Width>
+									<Height>1</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Картинка токен просрочен</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>StdPicture.AppearanceCrossIcon</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="КартинкаТокенПросроченКонтекстноеМеню" id="375"/>
+									<ExtendedTooltip name="КартинкаТокенПросроченРасширеннаяПодсказка" id="376"/>
+								</PictureDecoration>
+								<LabelDecoration name="НадписьТокенПросрочен" id="377">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="true">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Токен для работы с Локальным модулем просрочен.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьТокенПросроченКонтекстноеМеню" id="378"/>
+									<ExtendedTooltip name="НадписьТокенПросроченРасширеннаяПодсказка" id="379"/>
+									<Events>
+										<Event name="URLProcessing">НадписьТокенПросроченОбработкаНавигационнойСсылки</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+						<Page name="СтраницаИнициализацияБудетВыполнена1СПИоТ" id="380">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница инициализация будет выполнена 1С:ПИоТ</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<ShowTitle>true</ShowTitle>
+							<ScrollOnCompress>false</ScrollOnCompress>
+							<ExtendedTooltip name="СтраницаИнициализацияБудетВыполнена1СПИоТРасширеннаяПодсказка" id="381"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаИнициализацияБудетВыполнена1СПИоТ" id="382">
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИнициализацияБудетВыполнена1СПИоТРасширеннаяПодсказка" id="383"/>
+									<ChildItems>
+										<PictureDecoration name="КартинкаИнициализацияБудетВыполнена1СПИоТ" id="384">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Картинка</v8:content>
+												</v8:item>
+											</Title>
+											<Picture>
+												<xr:Ref>CommonPicture.ИнформацияГосИС</xr:Ref>
+												<xr:LoadTransparent>false</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="КартинкаИнициализацияБудетВыполнена1СПИоТКонтекстноеМеню" id="385"/>
+											<ExtendedTooltip name="КартинкаИнициализацияБудетВыполнена1СПИоТРасширеннаяПодсказка" id="386"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьИнициализацияБудетВыполнена1СПИоТ" id="387">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Локальный модуль "Честный знак" будет инициализирован на стороне 1С:ПИоТ при первом запуске.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьИнициализацияБудетВыполнена1СПИоТКонтекстноеМеню" id="388"/>
+											<ExtendedTooltip name="НадписьИнициализацияБудетВыполнена1СПИоТРасширеннаяПодсказка" id="389"/>
 											<Events>
 												<Event name="URLProcessing">НадписьНастройкаНеВыполненаОбработкаНавигационнойСсылки</Event>
 											</Events>
@@ -1100,6 +1383,7 @@
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
+			<SavedData>true</SavedData>
 			<FillCheck>ShowError</FillCheck>
 		</Attribute>
 		<Attribute name="ОбменНаСервере" id="4">
@@ -1254,6 +1538,37 @@
 			</Title>
 			<Type>
 				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ККТ" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ККТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ТокенДействует" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Токен действует</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТипТСПИоТВнутренний" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип ТС ПИоТ внутренний</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

@@ -556,11 +556,11 @@
 												</InputField>
 											</ChildItems>
 										</UsualGroup>
-										<InputField name="ТаможенныйСклад" id="533">
+										<InputField name="ТаможенныйСклад" id="544">
 											<DataPath>Объект.ТаможенныйСклад</DataPath>
 											<TextSize>Enlarged</TextSize>
-											<ContextMenu name="ТаможенныйСкладКонтекстноеМеню" id="534"/>
-											<ExtendedTooltip name="ТаможенныйСкладРасширеннаяПодсказка" id="589"/>
+											<ContextMenu name="ТаможенныйСкладКонтекстноеМеню" id="545"/>
+											<ExtendedTooltip name="ТаможенныйСкладРасширеннаяПодсказка" id="535"/>
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
@@ -1143,6 +1143,12 @@
 																	<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="86"/>
 																	<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="87"/>
 																</InputField>
+																<InputField name="ТоварыКрепость" id="538">
+																	<DataPath>Объект.Товары.Крепость</DataPath>
+																	<TextSize>Enlarged</TextSize>
+																	<ContextMenu name="ТоварыКрепостьКонтекстноеМеню" id="539"/>
+																	<ExtendedTooltip name="ТоварыКрепостьРасширеннаяПодсказка" id="540"/>
+																</InputField>
 																<InputField name="ТоварыПредставлениеКрепости" id="381">
 																	<DataPath>Объект.Товары.ПредставлениеКрепости</DataPath>
 																	<ChoiceButton>true</ChoiceButton>
@@ -1298,6 +1304,12 @@
 											<TextSize>Enlarged</TextSize>
 											<ContextMenu name="ШапкаНомерПартииКонтекстноеМеню" id="507"/>
 											<ExtendedTooltip name="ШапкаНомерПартииРасширеннаяПодсказка" id="508"/>
+										</InputField>
+										<InputField name="ШапкаКрепость" id="541">
+											<DataPath>Items.Товары.CurrentData.Крепость</DataPath>
+											<TextSize>Enlarged</TextSize>
+											<ContextMenu name="ШапкаКрепостьКонтекстноеМеню" id="542"/>
+											<ExtendedTooltip name="ШапкаКрепостьРасширеннаяПодсказка" id="543"/>
 										</InputField>
 										<InputField name="ШапкаПредставлениеКрепости" id="503">
 											<DataPath>Items.Товары.CurrentData.ПредставлениеКрепости</DataPath>
@@ -2057,6 +2069,28 @@
 				</v8:item>
 			</Title>
 			<Type/>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИНН</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>

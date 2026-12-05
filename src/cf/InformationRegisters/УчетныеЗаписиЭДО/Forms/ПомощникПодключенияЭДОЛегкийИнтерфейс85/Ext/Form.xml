@@ -883,6 +883,109 @@
 								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
+						<UsualGroup name="ГруппаРаботаБезПриглашений" id="875">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа работа без приглашений</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<Width>15</Width>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРаботаБезПриглашенийРасширеннаяПодсказка" id="876"/>
+							<ChildItems>
+								<InputField name="ТребоватьПриглашенияПередНачаломЭДО" id="882">
+									<DataPath>ТребоватьПриглашенияПередНачаломЭДО</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Требуются ли приглашения от контрагентов для начала ЭДО </v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowAuto</ToolTipRepresentation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>15</MaxWidth>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChooseType>false</ChooseType>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Не требуются</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:boolean">false</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Требуются</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:boolean">true</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<TextSize>Enlarged</TextSize>
+									<ContextMenu name="ТребоватьПриглашенияПередНачаломЭДОКонтекстноеМеню" id="883"/>
+									<ExtendedTooltip name="ТребоватьПриглашенияПередНачаломЭДОРасширеннаяПодсказка" id="884"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНазначение" id="888">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа назначение</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<Width>15</Width>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНазначениеРасширеннаяПодсказка" id="889"/>
+							<ChildItems>
+								<InputField name="НазначениеУчетнойЗаписи" id="895">
+									<DataPath>НазначениеУчетнойЗаписи</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Минимальная длина - 7 символов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowAuto</ToolTipRepresentation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Height>3</Height>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<MaxHeight>4</MaxHeight>
+									<VerticalStretch>false</VerticalStretch>
+									<MultiLine>true</MultiLine>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Например, "Для документов от поставщиков"</v8:content>
+										</v8:item>
+									</InputHint>
+									<TextSize>Enlarged</TextSize>
+									<ContextMenu name="НазначениеУчетнойЗаписиКонтекстноеМеню" id="896"/>
+									<ExtendedTooltip name="НазначениеУчетнойЗаписиРасширеннаяПодсказка" id="897"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
 						<UsualGroup name="СертификатПароль" id="831">
 							<Title>
 								<v8:item>
@@ -1012,7 +1115,6 @@
 									<ChildItems>
 										<InputField name="Пароль" id="839">
 											<DataPath>Пароль</DataPath>
-											<DefaultItem>true</DefaultItem>
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -2782,6 +2884,53 @@
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
+		</Attribute>
+		<Attribute name="ТребоватьПриглашенияПередНачаломЭДО" id="133">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Приглашения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НазначениеУчетнойЗаписи" id="134">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Назначение учетной записи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>255</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="ОператорПоддерживаетНастройкуТребованияПриглашений" id="135">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оператор поддерживает настройку требования приглашений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АбонентыИТребованияПриглашений" id="136">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Абоненты и требования приглашений</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
 		</Attribute>
 	</Attributes>
 	<Commands>

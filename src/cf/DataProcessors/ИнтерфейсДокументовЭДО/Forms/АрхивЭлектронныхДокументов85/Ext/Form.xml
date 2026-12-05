@@ -97,9 +97,10 @@
 								</InputField>
 								<InputField name="Контрагент" id="711">
 									<DataPath>Контрагент</DataPath>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceButtonRepresentation>ShowInDropListAndInInputField</ChoiceButtonRepresentation>
 									<ClearButton>true</ClearButton>
 									<OpenButton>false</OpenButton>
-									<QuickChoice>true</QuickChoice>
 									<ContextMenu name="КонтрагентКонтекстноеМеню" id="712"/>
 									<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="713"/>
 									<Events>
@@ -255,6 +256,7 @@
 							<ViewStatusLocation>Top</ViewStatusLocation>
 							<RefreshRequest>PullFromTop</RefreshRequest>
 							<ShowCommandBar>true</ShowCommandBar>
+							<CellHyperlinksRepresentation>DontShow</CellHyperlinksRepresentation>
 							<AutoRefresh>false</AutoRefresh>
 							<AutoRefreshPeriod>60</AutoRefreshPeriod>
 							<Period>
@@ -623,6 +625,7 @@
 								<ExcludedCommand>Create</ExcludedCommand>
 								<ExcludedCommand>Delete</ExcludedCommand>
 							</CommandSet>
+							<CellHyperlinksRepresentation>DontShow</CellHyperlinksRepresentation>
 							<AutoRefresh>false</AutoRefresh>
 							<AutoRefreshPeriod>60</AutoRefreshPeriod>
 							<Period>
@@ -883,6 +886,7 @@
 									<v8:content>Все приглашения</v8:content>
 								</v8:item>
 							</Title>
+							<CellHyperlinksRepresentation>DontShow</CellHyperlinksRepresentation>
 							<AutoRefresh>false</AutoRefresh>
 							<AutoRefreshPeriod>60</AutoRefreshPeriod>
 							<Period>

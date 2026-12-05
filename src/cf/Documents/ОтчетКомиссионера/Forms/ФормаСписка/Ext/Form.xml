@@ -132,6 +132,17 @@
 								</Title>
 								<ExtendedTooltip name="ЗагрузитьИзФайлаOzonРасширеннаяПодсказка" id="229"/>
 							</Button>
+							<Button name="ФормаЗагрузитьИзФайлаWB" id="675">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ЗагрузитьИзФайлаWB</CommandName>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Отчет о продажах товара WB (из файла)</v8:content>
+									</v8:item>
+								</Title>
+								<ExtendedTooltip name="ФормаЗагрузитьИзФайлаWBРасширеннаяПодсказка" id="676"/>
+							</Button>
 						</ChildItems>
 					</Popup>
 				</ChildItems>
@@ -2294,6 +2305,26 @@
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
 			<Action>СвернутьПравуюПанель</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ЗагрузитьИзФайлаWB" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить из файла WB</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить из файла WB</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЛоготипWB</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗагрузитьИзФайлаWB</Action>
 			<Representation>TextPicture</Representation>
 		</Command>
 	</Commands>

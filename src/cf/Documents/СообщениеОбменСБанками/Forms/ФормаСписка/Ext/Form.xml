@@ -172,6 +172,11 @@
 									<ContextMenu name="БанкКонтекстноеМеню" id="29"/>
 									<ExtendedTooltip name="БанкРасширеннаяПодсказка" id="30"/>
 								</LabelField>
+								<LabelField name="НомерСчета" id="132">
+									<DataPath>Входящие.НомерСчета</DataPath>
+									<ContextMenu name="НомерСчетаКонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="НомерСчетаРасширеннаяПодсказка" id="134"/>
+								</LabelField>
 								<LabelField name="Организация" id="40">
 									<DataPath>Входящие.Организация</DataPath>
 									<ContextMenu name="ОрганизацияКонтекстноеМеню" id="41"/>
@@ -322,6 +327,11 @@
 									<DataPath>Исходящие.Банк</DataPath>
 									<ContextMenu name="СписокИсходящиеБанкКонтекстноеМеню" id="81"/>
 									<ExtendedTooltip name="СписокИсходящиеБанкРасширеннаяПодсказка" id="82"/>
+								</LabelField>
+								<LabelField name="СписокИсходящиеНомерСчета" id="136">
+									<DataPath>Исходящие.НомерСчета</DataPath>
+									<ContextMenu name="СписокИсходящиеНомерСчетаКонтекстноеМеню" id="137"/>
+									<ExtendedTooltip name="СписокИсходящиеНомерСчетаРасширеннаяПодсказка" id="138"/>
 								</LabelField>
 								<LabelField name="СписокИсходящиеОрганизация" id="83">
 									<DataPath>Исходящие.Организация</DataPath>

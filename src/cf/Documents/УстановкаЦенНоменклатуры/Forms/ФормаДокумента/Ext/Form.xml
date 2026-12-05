@@ -703,6 +703,7 @@
 						<Table name="ВидыЦен" id="9" DisplayImportance="VeryHigh">
 							<Representation>Tree</Representation>
 							<CommandBarLocation>Top</CommandBarLocation>
+							<HeightInTableRows>5</HeightInTableRows>
 							<SelectionMode>SingleRow</SelectionMode>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -1109,30 +1110,30 @@
 															</ToolTip>
 															<ExtendedTooltip name="ГруппаИзменить85РасширеннаяПодсказка" id="1109"/>
 															<ChildItems>
-																<Button name="ИзменитьПроцент" id="1116">
+																<Button name="ИзменитьПроцент" id="1120">
 																	<Type>CommandBarButton</Type>
 																	<CommandName>Form.Command.ИзменитьПроцент</CommandName>
-																	<ExtendedTooltip name="ИзменитьПроцентРасширеннаяПодсказка" id="1117"/>
+																	<ExtendedTooltip name="ИзменитьПроцентРасширеннаяПодсказка" id="1121"/>
 																</Button>
-																<Button name="ИзменитьФормула1" id="1120">
+																<Button name="ИзменитьФормула1" id="1124">
 																	<Type>CommandBarButton</Type>
 																	<CommandName>Form.Command.ИзменитьФормула</CommandName>
-																	<ExtendedTooltip name="ИзменитьФормула1РасширеннаяПодсказка" id="1121"/>
+																	<ExtendedTooltip name="ИзменитьФормула1РасширеннаяПодсказка" id="1125"/>
 																</Button>
-																<Button name="ИзменитьСумма" id="1118">
+																<Button name="ИзменитьСумма" id="1122">
 																	<Type>CommandBarButton</Type>
 																	<CommandName>Form.Command.ИзменитьСумма</CommandName>
-																	<ExtendedTooltip name="ИзменитьСуммаРасширеннаяПодсказка" id="1119"/>
+																	<ExtendedTooltip name="ИзменитьСуммаРасширеннаяПодсказка" id="1123"/>
 																</Button>
-																<Button name="ИзменитьОкругление1" id="1112">
+																<Button name="ИзменитьОкругление1" id="1116">
 																	<Type>CommandBarButton</Type>
 																	<CommandName>Form.Command.ИзменитьОкругление</CommandName>
-																	<ExtendedTooltip name="ИзменитьОкругление1РасширеннаяПодсказка" id="1113"/>
+																	<ExtendedTooltip name="ИзменитьОкругление1РасширеннаяПодсказка" id="1117"/>
 																</Button>
-																<Button name="ИзменитьОчистить1" id="1114">
+																<Button name="ИзменитьОчистить1" id="1118">
 																	<Type>CommandBarButton</Type>
 																	<CommandName>Form.Command.ИзменитьОчистить</CommandName>
-																	<ExtendedTooltip name="ИзменитьОчистить1РасширеннаяПодсказка" id="1115"/>
+																	<ExtendedTooltip name="ИзменитьОчистить1РасширеннаяПодсказка" id="1119"/>
 																</Button>
 															</ChildItems>
 														</Popup>
@@ -1332,15 +1333,15 @@
 															<Visible>false</Visible>
 															<ExtendedTooltip name="ГруппаПереместитьСтроки85РасширеннаяПодсказка" id="1111"/>
 															<ChildItems>
-																<Button name="ПереместитьВверх2" id="1122">
+																<Button name="ПереместитьВверх2" id="1112">
 																	<Type>CommandBarButton</Type>
 																	<CommandName>Form.Command.ПереместитьВверх</CommandName>
-																	<ExtendedTooltip name="ПереместитьВверх2РасширеннаяПодсказка" id="1123"/>
+																	<ExtendedTooltip name="ПереместитьВверх2РасширеннаяПодсказка" id="1113"/>
 																</Button>
-																<Button name="ПереместитьВниз2" id="1124">
+																<Button name="ПереместитьВниз2" id="1114">
 																	<Type>CommandBarButton</Type>
 																	<CommandName>Form.Command.ПереместитьВниз</CommandName>
-																	<ExtendedTooltip name="ПереместитьВниз2РасширеннаяПодсказка" id="1125"/>
+																	<ExtendedTooltip name="ПереместитьВниз2РасширеннаяПодсказка" id="1115"/>
 																</Button>
 															</ChildItems>
 														</ButtonGroup>
@@ -1350,6 +1351,7 @@
 													<Representation>List</Representation>
 													<CommandBarLocation>None</CommandBarLocation>
 													<AutoMaxHeight>false</AutoMaxHeight>
+													<HeightInTableRows>5</HeightInTableRows>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1864,22 +1866,6 @@
 															</Title>
 															<ExtendedTooltip name="ПоказатьНоменклатуруРасширеннаяПодсказка" id="684"/>
 														</Button>
-														<ButtonGroup name="ГруппаПереместитьСтроку2" id="1067">
-															<Representation>Compact</Representation>
-															<ExtendedTooltip name="ГруппаПереместитьСтроку2РасширеннаяПодсказка" id="1068"/>
-															<ChildItems>
-																<Button name="ПереместитьВверхХар" id="1073">
-																	<Type>CommandBarButton</Type>
-																	<CommandName>Form.Command.ПереместитьВверхХар</CommandName>
-																	<ExtendedTooltip name="ПереместитьВверхХарРасширеннаяПодсказка" id="1074"/>
-																</Button>
-																<Button name="ПереместитьВнизХар" id="1075">
-																	<Type>CommandBarButton</Type>
-																	<CommandName>Form.Command.ПереместитьВнизХар</CommandName>
-																	<ExtendedTooltip name="ПереместитьВнизХарРасширеннаяПодсказка" id="1076"/>
-																</Button>
-															</ChildItems>
-														</ButtonGroup>
 														<Popup name="ГруппаИзменить85_Характеристики" id="1126">
 															<Visible>false</Visible>
 															<Title>
@@ -1923,6 +1909,22 @@
 																</Button>
 															</ChildItems>
 														</Popup>
+														<ButtonGroup name="ГруппаПереместитьСтроку2" id="1067">
+															<Representation>Compact</Representation>
+															<ExtendedTooltip name="ГруппаПереместитьСтроку2РасширеннаяПодсказка" id="1068"/>
+															<ChildItems>
+																<Button name="ПереместитьВверхХар" id="1073">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>Form.Command.ПереместитьВверхХар</CommandName>
+																	<ExtendedTooltip name="ПереместитьВверхХарРасширеннаяПодсказка" id="1074"/>
+																</Button>
+																<Button name="ПереместитьВнизХар" id="1075">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>Form.Command.ПереместитьВнизХар</CommandName>
+																	<ExtendedTooltip name="ПереместитьВнизХарРасширеннаяПодсказка" id="1076"/>
+																</Button>
+															</ChildItems>
+														</ButtonGroup>
 														<Popup name="ГруппаДействияХарактеристики" id="717" DisplayImportance="High">
 															<Title>
 																<v8:item>
@@ -2054,6 +2056,7 @@
 													<Representation>List</Representation>
 													<CommandBarLocation>None</CommandBarLocation>
 													<AutoMaxHeight>false</AutoMaxHeight>
+													<HeightInTableRows>5</HeightInTableRows>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2390,6 +2393,7 @@
 																	<Representation>List</Representation>
 																	<MaxWidth>30</MaxWidth>
 																	<AutoMaxHeight>false</AutoMaxHeight>
+																	<HeightInTableRows>5</HeightInTableRows>
 																	<SelectionMode>SingleRow</SelectionMode>
 																	<RowSelectionMode>Cell</RowSelectionMode>
 																	<Header>false</Header>
@@ -2511,7 +2515,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>false</ScrollOnCompress>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаДополнительноРасширеннаяПодсказка" id="8"/>
 					<ChildItems>
 						<LabelField name="Автор" id="47">

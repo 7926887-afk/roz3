@@ -453,6 +453,7 @@ SMS-сообщения, написанные латинскими символа
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Участники.RowsCount</TitleDataPath>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ПанельПраваяРасширеннаяПодсказка" id="363"/>
 					<ChildItems>
 						<Button name="ДобавитьПолучателя" id="371">
@@ -474,6 +475,7 @@ SMS-сообщения, написанные латинскими символа
 							<Representation>List</Representation>
 							<MaxWidth>37</MaxWidth>
 							<Height>1</Height>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -605,6 +607,7 @@ SMS-сообщения, написанные латинскими символа
 					<Group>AutoScreenTypeSensitive</Group>
 					<HorizontalSpacing>Double</HorizontalSpacing>
 					<ShowTitle>true</ShowTitle>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="ДополнительноРасширеннаяПодсказка" id="443"/>
 					<ChildItems>
 						<UsualGroup name="Группа5" id="444">

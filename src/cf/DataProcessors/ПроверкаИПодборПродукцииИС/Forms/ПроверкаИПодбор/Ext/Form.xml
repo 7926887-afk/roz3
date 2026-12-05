@@ -189,21 +189,35 @@
 						</LabelDecoration>
 					</ChildItems>
 				</UsualGroup>
-				<LabelField name="ПроверяемыйДокумент" id="23">
-					<DataPath>ПроверяемыйДокумент</DataPath>
+				<UsualGroup name="ГруппаПроверяемыйДокумент" id="475">
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>В документе</v8:content>
+							<v8:content>Группа проверяемый документ</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<AutoMaxWidth>false</AutoMaxWidth>
-					<Hiperlink>true</Hiperlink>
-					<ContextMenu name="ПроверяемыйДокументКонтекстноеМеню" id="24"/>
-					<ExtendedTooltip name="ПроверяемыйДокументРасширеннаяПодсказка" id="25"/>
-				</LabelField>
+					<Group>AlwaysHorizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПроверяемыйДокументРасширеннаяПодсказка" id="476"/>
+					<ChildItems>
+						<LabelField name="ПроверяемыйДокумент" id="23">
+							<DataPath>ПроверяемыйДокумент</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>В документе</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Hiperlink>true</Hiperlink>
+							<ContextMenu name="ПроверяемыйДокументКонтекстноеМеню" id="24"/>
+							<ExtendedTooltip name="ПроверяемыйДокументРасширеннаяПодсказка" id="25"/>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
 		<Pages name="СтраницыПродукция" id="26">
@@ -469,6 +483,7 @@
 									<Button name="ДеревоМаркированнойПродукцииУточнитьДанныеПоШтрихкоду" id="456">
 										<Type>CommandBarButton</Type>
 										<CommandName>Form.Command.УточнитьДанныеПоШтрихкоду</CommandName>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 										<ExtendedTooltip name="ДеревоМаркированнойПродукцииУточнитьДанныеПоШтрихкодуРасширеннаяПодсказка" id="457"/>
 									</Button>
 									<Button name="ДеревоМаркированнойПродукцииПропуститьОшибкуОбработкиВГИСМТ" id="458">
@@ -1170,9 +1185,7 @@
 									</Button>
 									<Button name="ПодобраннаяМаркируемаяПродукцияУточнитьДанныеПодобраннойПродукции" id="368">
 										<Type>CommandBarButton</Type>
-										<DefaultButton>true</DefaultButton>
 										<CommandName>Form.Command.УточнитьДанныеПодобраннойПродукции</CommandName>
-										<ButtonImportance>Main</ButtonImportance>
 										<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияУточнитьДанныеПодобраннойПродукцииРасширеннаяПодсказка" id="369"/>
 									</Button>
 									<Popup name="ПодобраннаяМаркируемаяПродукцияГруппаОСУ" id="383">
@@ -1366,6 +1379,7 @@
 											<Events>
 												<Event name="OnChange">ПодобраннаяМаркируемаяПродукцияСерияПриИзменении</Event>
 												<Event name="StartChoice">ПодобраннаяМаркируемаяПродукцияСерияНачалоВыбора</Event>
+												<Event name="Creating">ПодобраннаяМаркируемаяПродукцияСерияСоздание</Event>
 											</Events>
 										</InputField>
 									</ChildItems>
@@ -1383,20 +1397,70 @@
 									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияГруппаРеквизитыСерииРасширеннаяПодсказка" id="259"/>
 									<ChildItems>
-										<InputField name="ПодобраннаяМаркируемаяПродукцияМРЦ" id="407">
-											<DataPath>ПодобраннаяМаркируемаяПродукция.МРЦ</DataPath>
-											<ReadOnly>true</ReadOnly>
+										<InputField name="ПодобраннаяМаркируемаяПродукцияПредставлениеСвойствКодовМаркировкиСтроки" id="480">
+											<DataPath>ПодобраннаяМаркируемаяПродукция.ПредставлениеСвойствКодовМаркировкиСтроки</DataPath>
+											<ContextMenu name="ПодобраннаяМаркируемаяПродукцияПредставлениеСвойствКодовМаркировкиСтрокиКонтекстноеМеню" id="481"/>
+											<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияПредставлениеСвойствКодовМаркировкиСтрокиРасширеннаяПодсказка" id="482"/>
+										</InputField>
+										<ColumnGroup name="ПодобраннаяМаркируемаяПродукцияГруппаСвойстваКодов" id="483">
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+											</UserVisible>
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>МРЦ</v8:content>
+													<v8:content>Подобранная маркируемая продукция группа свойства кодов</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
-											<ContextMenu name="ПодобраннаяМаркируемаяПродукцияМРЦКонтекстноеМеню" id="408"/>
-											<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияМРЦРасширеннаяПодсказка" id="409"/>
-										</InputField>
+											<Group>Horizontal</Group>
+											<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияГруппаСвойстваКодовРасширеннаяПодсказка" id="484"/>
+											<ChildItems>
+												<InputField name="ПодобраннаяМаркируемаяПродукцияМРЦ" id="485">
+													<DataPath>ПодобраннаяМаркируемаяПродукция.МРЦ</DataPath>
+													<TypeDomainEnabled>false</TypeDomainEnabled>
+													<ContextMenu name="ПодобраннаяМаркируемаяПродукцияМРЦКонтекстноеМеню" id="486"/>
+													<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияМРЦРасширеннаяПодсказка" id="487"/>
+												</InputField>
+												<InputField name="ПодобраннаяМаркируемаяПродукцияНомерПартии" id="488">
+													<DataPath>ПодобраннаяМаркируемаяПродукция.НомерПартии</DataPath>
+													<ContextMenu name="ПодобраннаяМаркируемаяПродукцияНомерПартииКонтекстноеМеню" id="489"/>
+													<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияНомерПартииРасширеннаяПодсказка" id="490"/>
+												</InputField>
+												<InputField name="ПодобраннаяМаркируемаяПродукцияДатаПроизводства" id="491">
+													<DataPath>ПодобраннаяМаркируемаяПродукция.ДатаПроизводства</DataPath>
+													<Format>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ДФ=dd.MM.yyyy</v8:content>
+														</v8:item>
+													</Format>
+													<EditFormat>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ДФ=dd.MM.yyyy</v8:content>
+														</v8:item>
+													</EditFormat>
+													<TypeDomainEnabled>false</TypeDomainEnabled>
+													<ContextMenu name="ПодобраннаяМаркируемаяПродукцияДатаПроизводстваКонтекстноеМеню" id="492"/>
+													<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияДатаПроизводстваРасширеннаяПодсказка" id="493"/>
+												</InputField>
+												<InputField name="ПодобраннаяМаркируемаяПродукцияГоденДоТолькоПросмотр" id="494">
+													<DataPath>ПодобраннаяМаркируемаяПродукция.ГоденДо</DataPath>
+													<ContextMenu name="ПодобраннаяМаркируемаяПродукцияГоденДоТолькоПросмотрКонтекстноеМеню" id="495"/>
+													<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияГоденДоТолькоПросмотрРасширеннаяПодсказка" id="496"/>
+												</InputField>
+												<InputField name="ПодобраннаяМаркируемаяПродукцияИННПроизводителя" id="497">
+													<DataPath>ПодобраннаяМаркируемаяПродукция.ИННПроизводителя</DataPath>
+													<ContextMenu name="ПодобраннаяМаркируемаяПродукцияИННПроизводителяКонтекстноеМеню" id="498"/>
+													<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияИННПроизводителяРасширеннаяПодсказка" id="499"/>
+												</InputField>
+												<InputField name="ПодобраннаяМаркируемаяПродукцияКПППроизводителя" id="500">
+													<DataPath>ПодобраннаяМаркируемаяПродукция.КПППроизводителя</DataPath>
+													<ContextMenu name="ПодобраннаяМаркируемаяПродукцияКПППроизводителяКонтекстноеМеню" id="501"/>
+													<ExtendedTooltip name="ПодобраннаяМаркируемаяПродукцияКПППроизводителяРасширеннаяПодсказка" id="502"/>
+												</InputField>
+											</ChildItems>
+										</ColumnGroup>
 										<InputField name="ПодобраннаяМаркируемаяПродукцияГоденДо" id="342">
 											<DataPath>ПодобраннаяМаркируемаяПродукция.ГоденДо</DataPath>
 											<EditMode>EnterOnInput</EditMode>
@@ -1961,11 +2025,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>12</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="СтатусКодаМаркировки" id="73">
@@ -2489,11 +2549,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>12</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="СтатусRFID" id="240">
@@ -2624,6 +2680,32 @@
 					</Title>
 					<Type>
 						<v8:Type>cfg:EnumRef.ГруппыСтатусовРазрешительныхДокументовИСМП</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КПППроизводителя" id="261">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КПППроизводителя</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="НомерПартии" id="262">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
 					</Type>
 				</Column>
 				<Column name="РазрешительныйРежимМинимальнаяРозничнаяЦена" id="258">
@@ -3421,7 +3503,7 @@
 						<v8:Type>cfg:CatalogRef.КлючиВидовПродукцииИС</v8:Type>
 					</Type>
 				</Column>
-				<Column name="ВключаетМРЦ" id="229">
+				<Column name="ВключаетМРЦ" id="275">
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3442,7 +3524,7 @@
 					<Type>
 						<v8:Type>xs:decimal</v8:Type>
 						<v8:NumberQualifiers>
-							<v8:Digits>8</v8:Digits>
+							<v8:Digits>15</v8:Digits>
 							<v8:FractionDigits>2</v8:FractionDigits>
 							<v8:AllowedSign>Any</v8:AllowedSign>
 						</v8:NumberQualifiers>
@@ -3457,6 +3539,87 @@
 					</Title>
 					<Type>
 						<v8:Type>cfg:CatalogRef.Справки2ЕГАИС</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаПроизводства" id="257">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерПартии" id="258">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИННПроизводителя" id="259">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="КПППроизводителя" id="260">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КПП производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>9</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПредставлениеСвойствКодовМаркировкиСтроки" id="271">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Свойства кодов</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДействуетПолныйКонтрольМарок" id="272">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Действует полный контроль марок</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
 			</Columns>
@@ -3761,6 +3924,72 @@
 							<v8:FractionDigits>0</v8:FractionDigits>
 							<v8:AllowedSign>Any</v8:AllowedSign>
 						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаПроизводства" id="266">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерПартии" id="267">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИННПроизводителя" id="268">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="КПППроизводителя" id="269">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КПП производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>9</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПересчитатьКоличествоИС" id="280">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пересчитать количество ИС</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
 			</Columns>
@@ -4086,6 +4315,102 @@
 						<v8:Type>cfg:CatalogRef.КлючиВидовПродукцииИС</v8:Type>
 					</Type>
 				</Column>
+				<Column name="ГоденДо" id="273">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Годен до</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаПроизводства" id="274">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="МРЦ" id="285">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>8</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВключаетМРЦ" id="276">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Включает МРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерПартии" id="277">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИННПроизводителя" id="278">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="КПППроизводителя" id="279">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КПП производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>9</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="ЦветТекстаТребуетВнимания" id="112">
@@ -4357,6 +4682,20 @@
 					</Title>
 					<Type>
 						<v8:TypeSet>cfg:DefinedType.GTIN</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ДатаПроизводства" id="227">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
 					</Type>
 				</Column>
 			</Columns>
@@ -4661,6 +5000,20 @@
 					</Title>
 					<Type>
 						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаПроизводства" id="230">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
 					</Type>
 				</Column>
 			</Columns>
@@ -5018,6 +5371,20 @@
 						<v8:TypeSet>cfg:DefinedType.СерияНоменклатуры</v8:TypeSet>
 					</Type>
 				</Column>
+				<Column name="ДатаПроизводства" id="228">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="СопоставлениеGTIN" id="207">
@@ -5269,6 +5636,200 @@
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
+		</Attribute>
+		<Attribute name="ПакетДокументов" id="263">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пакет документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:TypeSet>cfg:DocumentRef</v8:TypeSet>
+			</Settings>
+		</Attribute>
+		<Attribute name="ТоварыСвязанныхДокументов" id="270">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Маркируемая продукция связанных документов ФГИС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Номенклатура" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.Номенклатура</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ХарактеристикаНоменклатуры</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="Серия" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Серия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.СерияНоменклатуры</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ГоденДо" id="140">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Годен до</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Количество" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество (учетное)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>18</v8:Digits>
+							<v8:FractionDigits>8</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТребуетВзвешивания" id="170">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Требует взвешивания</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПроизвольнаяЕдиницаУчета" id="184">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Произвольная единица учета</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="МРЦ" id="242">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>8</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВключаетМРЦ" id="243">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Включает МРЦ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаПроизводства" id="266">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерПартии" id="267">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИННПроизводителя" id="268">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="КПППроизводителя" id="269">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КПП производителя/импортера</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>9</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
 		</Attribute>
 		<Attribute name="ПредложитьЗагрузитьВУпаковкеШтрихкодУпаковки" id="257">
 			<Title>

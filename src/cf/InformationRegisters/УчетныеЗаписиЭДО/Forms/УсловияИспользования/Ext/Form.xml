@@ -231,7 +231,7 @@
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Сведения будут доступны всем пользователям программных продуктов 1С актуальных версий.</v8:content>
+											<v8:content>Сведения будут доступны контрагентам.</v8:content>
 										</v8:item>
 									</Title>
 									<GroupVerticalAlign>Center</GroupVerticalAlign>
@@ -319,13 +319,21 @@
 												<InputField name="ИнформацияДляКонтрагентовНазначениеУчетнойЗаписи" id="70">
 													<DataPath>ИнформацияДляКонтрагентов.НазначениеУчетнойЗаписи</DataPath>
 													<Width>5</Width>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ИнформацияДляКонтрагентовНазначениеУчетнойЗаписиКонтекстноеМеню" id="71"/>
 													<ExtendedTooltip name="ИнформацияДляКонтрагентовНазначениеУчетнойЗаписиРасширеннаяПодсказка" id="72"/>
 												</InputField>
 												<InputField name="ИнформацияДляКонтрагентовПодробноеОписаниеУчетнойЗаписи" id="73">
 													<DataPath>ИнформацияДляКонтрагентов.ПодробноеОписаниеУчетнойЗаписи</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Подробное описание учетной записи (устарело)</v8:content>
+														</v8:item>
+													</Title>
 													<Width>10</Width>
 													<MultiLine>true</MultiLine>
+													<TypeDomainEnabled>false</TypeDomainEnabled>
 													<ContextMenu name="ИнформацияДляКонтрагентовПодробноеОписаниеУчетнойЗаписиКонтекстноеМеню" id="74"/>
 													<ExtendedTooltip name="ИнформацияДляКонтрагентовПодробноеОписаниеУчетнойЗаписиРасширеннаяПодсказка" id="75"/>
 												</InputField>
@@ -353,6 +361,7 @@
 													<v8:content>Учетная запись ЭДО</v8:content>
 												</v8:item>
 											</Title>
+											<TitleLocation>Top</TitleLocation>
 											<OpenButton>true</OpenButton>
 											<ContextMenu name="НаименованиеУчетнойЗаписиКонтекстноеМеню" id="79"/>
 											<ExtendedTooltip name="НаименованиеУчетнойЗаписиРасширеннаяПодсказка" id="80"/>
@@ -362,8 +371,9 @@
 										</InputField>
 										<InputField name="НазначениеУчетнойЗаписи" id="81">
 											<DataPath>ИнформацияДляКонтрагентов[0].НазначениеУчетнойЗаписи</DataPath>
-											<TitleLocation>Left</TitleLocation>
-											<TitleHeight>2</TitleHeight>
+											<TitleLocation>Top</TitleLocation>
+											<MultiLine>true</MultiLine>
+											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<InputHint>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -375,8 +385,13 @@
 										</InputField>
 										<InputField name="ПодробноеОписаниеУчетнойЗаписи" id="84">
 											<DataPath>ИнформацияДляКонтрагентов[0].ПодробноеОписаниеУчетнойЗаписи</DataPath>
-											<TitleLocation>Left</TitleLocation>
-											<TitleHeight>2</TitleHeight>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подробное описание учетной записи (устарело)</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Top</TitleLocation>
 											<AutoMaxHeight>false</AutoMaxHeight>
 											<MaxHeight>3</MaxHeight>
 											<MultiLine>true</MultiLine>
@@ -626,7 +641,7 @@
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
-							<v8:Length>0</v8:Length>
+							<v8:Length>300</v8:Length>
 							<v8:AllowedLength>Variable</v8:AllowedLength>
 						</v8:StringQualifiers>
 					</Type>

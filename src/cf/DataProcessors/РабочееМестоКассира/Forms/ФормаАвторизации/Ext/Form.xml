@@ -17,6 +17,7 @@
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
 	<ShowCloseButton>false</ShowCloseButton>
+	<CollapseItemsByImportanceVariant>DontUse</CollapseItemsByImportanceVariant>
 	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -56,6 +57,7 @@
 							<ChildItems>
 								<LabelDecoration name="ЗаголовокФормы" id="98">
 									<Visible>false</Visible>
+									<HorizontalStretch>true</HorizontalStretch>
 									<Font ref="style:TitleLevel1" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 									<Title formatted="false">
 										<v8:item>
@@ -63,6 +65,7 @@
 											<v8:content> </v8:content>
 										</v8:item>
 									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
 									<ContextMenu name="ЗаголовокФормыКонтекстноеМеню" id="99"/>
 									<ExtendedTooltip name="ЗаголовокФормыРасширеннаяПодсказка" id="100"/>
 								</LabelDecoration>
@@ -468,6 +471,22 @@
 						</CommandBar>
 					</ChildItems>
 				</Page>
+				<Page name="СлужебныйСлой" id="137">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="СлужебныйСлойРасширеннаяПодсказка" id="138"/>
+					<ChildItems>
+						<HTMLDocumentField name="СхемаЗвуковогоОповещения" id="139">
+							<DataPath>СхемаЗвуковогоОповещения</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<Width>30</Width>
+							<Height>1</Height>
+							<HorizontalStretch>false</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<ContextMenu name="СхемаЗвуковогоОповещенияКонтекстноеМеню" id="140"/>
+							<ExtendedTooltip name="СхемаЗвуковогоОповещенияРасширеннаяПодсказка" id="141"/>
+						</HTMLDocumentField>
+					</ChildItems>
+				</Page>
 			</ChildItems>
 		</Pages>
 	</ChildItems>
@@ -700,7 +719,29 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="ТекстПодтвержденияОтмены" id="21">
+		<Attribute name="РазрешитьВыборСклада" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить выбор склада</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекущаяНастройкаРМК" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущая настройка РМК</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.НастройкиРабочегоМестаКассира</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстПодтвержденияОтмены" id="23">
 			<Type>
 				<v8:Type>xs:string</v8:Type>
 				<v8:StringQualifiers>
@@ -708,6 +749,71 @@
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
+		</Attribute>
+		<Attribute name="ЭтоМобильныйКлиент" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это мобильный клиент</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмяФайлаЗвуковогоОповещения" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя файла звукового оповещения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СхемаЗвуковогоОповещения" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Схема звукового оповещения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТаблицаКассККМПИоТ" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица касс ККМ ПИот</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ИдентификаторУстройства" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификатор устройства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ПодключаемоеОборудованиеРМК</v8:TypeSet>
+					</Type>
+				</Column>
+			</Columns>
 		</Attribute>
 	</Attributes>
 	<Commands>

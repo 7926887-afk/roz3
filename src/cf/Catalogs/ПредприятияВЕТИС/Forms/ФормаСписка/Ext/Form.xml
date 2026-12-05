@@ -350,6 +350,16 @@
 									<ContextMenu name="АдресПредставлениеКонтекстноеМеню" id="193"/>
 									<ExtendedTooltip name="АдресПредставлениеРасширеннаяПодсказка" id="194"/>
 								</LabelField>
+								<LabelField name="Ссылка" id="270">
+									<DataPath>Список.Ссылка</DataPath>
+									<UserVisible>
+										<xr:Common>false</xr:Common>
+									</UserVisible>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СсылкаКонтекстноеМеню" id="271"/>
+									<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="272"/>
+								</LabelField>
 							</ChildItems>
 						</Table>
 					</ChildItems>

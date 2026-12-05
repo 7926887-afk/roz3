@@ -406,6 +406,9 @@
 											<TextSize>Enlarged</TextSize>
 											<ContextMenu name="ОрганизацияЕГАИСКонтекстноеМеню" id="121"/>
 											<ExtendedTooltip name="ОрганизацияЕГАИСРасширеннаяПодсказка" id="122"/>
+											<Events>
+												<Event name="OnChange">ОрганизацияЕГАИСПриИзменении</Event>
+											</Events>
 										</InputField>
 										<InputField name="Ответственный" id="142">
 											<DataPath>Объект.Ответственный</DataPath>
@@ -442,7 +445,7 @@
 											<ContextMenu name="ТаможенныйПостКонтекстноеМеню" id="329"/>
 											<ExtendedTooltip name="ТаможенныйПостРасширеннаяПодсказка" id="330"/>
 										</InputField>
-										<InputField name="ТаможенныйСклад" id="367">
+										<InputField name="ТаможенныйСклад" id="347">
 											<DataPath>Объект.ТаможенныйСклад</DataPath>
 											<TextSize>Enlarged</TextSize>
 											<ContextMenu name="ТаможенныйСкладКонтекстноеМеню" id="348"/>
@@ -1185,6 +1188,28 @@
 				</v8:item>
 			</Title>
 			<Type/>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИННПроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПППроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>

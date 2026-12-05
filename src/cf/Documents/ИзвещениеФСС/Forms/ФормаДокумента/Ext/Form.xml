@@ -2,7 +2,6 @@
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<Group>Vertical</Group>
-	<ShowTitle>true</ShowTitle>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -56,7 +55,7 @@
 				<Title>
 					<v8:item>
 						<v8:lang>ru</v8:lang>
-						<v8:content>Получить из ФСС</v8:content>
+						<v8:content>Получить из СЭДО</v8:content>
 					</v8:item>
 				</Title>
 				<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
@@ -241,8 +240,7 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Открыть
-извещение
-ФСС</v8:content>
+извещение</v8:content>
 						</v8:item>
 					</Title>
 					<ExtendedTooltip name="ФормаОткрытьИзвещениеФССРасширеннаяПодсказка" id="72"/>
@@ -269,8 +267,6 @@
 									<v8:content>Вид</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<MaxWidth>60</MaxWidth>
 							<ContextMenu name="ВидДокументаКонтекстноеМеню" id="69"/>
 							<ExtendedTooltip name="ВидДокументаРасширеннаяПодсказка" id="70"/>
@@ -346,7 +342,6 @@
 							</Title>
 							<Group>Vertical</Group>
 							<VerticalSpacing>None</VerticalSpacing>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаТребуетсяПодтверждениеРасширеннаяПодсказка" id="429"/>
 							<ChildItems>
@@ -384,7 +379,6 @@
 							</Title>
 							<Group>Vertical</Group>
 							<VerticalSpacing>Half</VerticalSpacing>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаПодтверждениеОтправленоНоНеПолученоФССРасширеннаяПодсказка" id="204"/>
 							<ChildItems>
@@ -409,24 +403,25 @@
 												<v8:item>
 													<v8:lang>ru</v8:lang>
 													<v8:content>Подтверждение получения отправлено 14.04.2020, 
-однако, нет информации что оно получено ФСС.</v8:content>
+однако, нет информации что оно получено СФР.</v8:content>
 												</v8:item>
 											</Title>
 											<BackColor>style:ЦветФонаСлабогоПредупрежденияБЗК</BackColor>
 											<ContextMenu name="НадписьПодтверждениеОтправленоНоНеПолученоФССКонтекстноеМеню" id="194"/>
 											<ExtendedTooltip name="НадписьПодтверждениеОтправленоНоНеПолученоФССРасширеннаяПодсказка" id="195"/>
 										</LabelDecoration>
-										<Button name="КнопкаПроверитьПолучение" id="201">
+										<Button name="КнопкаПроверитьПолучение" id="568">
 											<Type>Hyperlink</Type>
 											<Representation>Text</Representation>
-											<CommandName>Form.Command.ПолучитьИзФСС</CommandName>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<CommandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьНовыеСообщенияСЭДОФСС</CommandName>
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
 													<v8:content>Проверить получение</v8:content>
 												</v8:item>
 											</Title>
-											<ExtendedTooltip name="КнопкаПроверитьПолучениеРасширеннаяПодсказка" id="202"/>
+											<ExtendedTooltip name="КнопкаПроверитьПолучениеРасширеннаяПодсказка" id="569"/>
 										</Button>
 									</ChildItems>
 								</UsualGroup>
@@ -434,7 +429,7 @@
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Осталось 3 дня для отправки недостающих сведений в ФСС</v8:content>
+											<v8:content>Осталось 3 дня для отправки недостающих сведений в СФР</v8:content>
 										</v8:item>
 									</Title>
 									<ContextMenu name="НадписьОсталосьДней1КонтекстноеМеню" id="476"/>
@@ -451,7 +446,6 @@
 							</Title>
 							<Group>Vertical</Group>
 							<VerticalSpacing>Half</VerticalSpacing>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаПодтверждениеОтправленоИПолученоФССРасширеннаяПодсказка" id="210"/>
 							<ChildItems>
@@ -460,7 +454,7 @@
 										<v8:item>
 											<v8:lang>ru</v8:lang>
 											<v8:content>Подтверждение получения отправлено 14.04.2020
-и получено ФСС.</v8:content>
+и получено СФР.</v8:content>
 										</v8:item>
 									</Title>
 									<BackColor>style:ЦветФонаУспешнойОперацииБЗК</BackColor>
@@ -471,7 +465,7 @@
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Осталось 3 дня для отправки недостающих сведений в ФСС</v8:content>
+											<v8:content>Осталось 3 дня для отправки недостающих сведений в СФР</v8:content>
 										</v8:item>
 									</Title>
 									<ContextMenu name="НадписьОсталосьДней2КонтекстноеМеню" id="473"/>
@@ -487,7 +481,6 @@
 								</v8:item>
 							</Title>
 							<Group>Vertical</Group>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаНетПодтвержденияПолученияРасширеннаяПодсказка" id="212"/>
 							<ChildItems>
@@ -621,8 +614,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="256"/>
 					<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="257"/>
 					<Events>
@@ -663,8 +654,6 @@
 						<LabelField name="ОшибкаПриПоискеФизическогоЛицаНадпись" id="325">
 							<DataPath>ОшибкаПриПоискеФизическогоЛицаНадпись</DataPath>
 							<TitleLocation>None</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="ОшибкаПриПоискеФизическогоЛицаНадписьКонтекстноеМеню" id="326"/>
@@ -693,7 +682,6 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>NormalSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаМногострочныйРежимРасширеннаяПодсказка" id="524"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаВходящийРеестрМногострочныйРежим" id="525">
@@ -724,8 +712,6 @@
 									<v8:content>Реестр</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВходящийРеестрМногострочныйРежимКонтекстноеМеню" id="528"/>
 							<ExtendedTooltip name="ВходящийРеестрМногострочныйРежимРасширеннаяПодсказка" id="529"/>
 							<Events>
@@ -741,8 +727,6 @@
 									<v8:content>№</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВходящийИдентификаторРеестраМногострочныйРежимКонтекстноеМеню" id="531"/>
 							<ExtendedTooltip name="ВходящийИдентификаторРеестраМногострочныйРежимРасширеннаяПодсказка" id="532"/>
 						</InputField>
@@ -886,7 +870,6 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>StrongSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаРанееОтправленныеСведенияРасширеннаяПодсказка" id="397"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаВходящийЗапрос" id="553">
@@ -916,8 +899,6 @@
 									<v8:content>Входящий запрос</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВходящийЗапросКонтекстноеМеню" id="540"/>
 							<ExtendedTooltip name="ВходящийЗапросРасширеннаяПодсказка" id="541"/>
 							<Events>
@@ -953,8 +934,6 @@
 									<v8:content>Ответ на запрос</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВходящийОтветНаЗапросКонтекстноеМеню" id="543"/>
 							<ExtendedTooltip name="ВходящийОтветНаЗапросРасширеннаяПодсказка" id="544"/>
 							<Events>
@@ -970,8 +949,6 @@
 									<v8:content>№ реестра</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ВходящийОтветНаЗапросИдентификаторРеестраКонтекстноеМеню" id="551"/>
@@ -979,8 +956,6 @@
 						</InputField>
 						<InputField name="ВходящийОтветНаЗапросСНИЛС" id="555">
 							<ReadOnly>true</ReadOnly>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>14</MaxWidth>
 							<ContextMenu name="ВходящийОтветНаЗапросСНИЛСКонтекстноеМеню" id="556"/>
@@ -1010,8 +985,6 @@
 									<v8:content>Реестр</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВходящийРеестрКонтекстноеМеню" id="402"/>
 							<ExtendedTooltip name="ВходящийРеестрРасширеннаяПодсказка" id="403"/>
 							<Events>
@@ -1027,8 +1000,6 @@
 									<v8:content>№</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ВходящийИдентификаторРеестраКонтекстноеМеню" id="463"/>
@@ -1036,8 +1007,6 @@
 						</InputField>
 						<InputField name="ВходящийРеестрСНИЛС" id="558">
 							<ReadOnly>true</ReadOnly>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>14</MaxWidth>
 							<ContextMenu name="ВходящийРеестрСНИЛСКонтекстноеМеню" id="559"/>
@@ -1053,8 +1022,6 @@
 							<v8:content>Заявление</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ВходящееЗаявлениеКонтекстноеМеню" id="399"/>
 					<ExtendedTooltip name="ВходящееЗаявлениеРасширеннаяПодсказка" id="400"/>
 					<Events>
@@ -1069,8 +1036,6 @@
 							<v8:content>Больничный</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<OpenButton>true</OpenButton>
 					<ContextMenu name="ВходящийПервичныйДокументКонтекстноеМеню" id="412"/>
 					<ExtendedTooltip name="ВходящийПервичныйДокументРасширеннаяПодсказка" id="413"/>
@@ -1090,15 +1055,12 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>StrongSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаНовыеСведенияРасширеннаяПодсказка" id="415"/>
 			<ChildItems>
 				<CheckBoxField name="ОпределятьАвтоматически" id="447">
 					<DataPath>Объект.ОпределятьАвтоматически</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОпределятьАвтоматическиКонтекстноеМеню" id="448"/>
 					<ExtendedTooltip name="ОпределятьАвтоматическиРасширеннаяПодсказка" id="449"/>
 					<Events>
@@ -1113,8 +1075,6 @@
 							<v8:content>Больничный</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<OpenButton>true</OpenButton>
 					<ContextMenu name="ИсходящийПервичныйДокументКонтекстноеМеню" id="420"/>
 					<ExtendedTooltip name="ИсходящийПервичныйДокументРасширеннаяПодсказка" id="421"/>
@@ -1143,8 +1103,6 @@
 									<v8:content>Заявление</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИсходящееЗаявлениеКонтекстноеМеню" id="417"/>
 							<ExtendedTooltip name="ИсходящееЗаявлениеРасширеннаяПодсказка" id="418"/>
 							<Events>
@@ -1160,8 +1118,6 @@
 									<v8:content>Включено в</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="ИсходящийРеестрКонтекстноеМеню" id="423"/>
 							<ExtendedTooltip name="ИсходящийРеестрРасширеннаяПодсказка" id="424"/>
@@ -1189,7 +1145,7 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Извещение обработано, сведения отправлены в ФСС</v8:content>
+							<v8:content>Извещение обработано, сведения отправлены в СФР</v8:content>
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
@@ -1214,6 +1170,18 @@
 			<ContextMenu name="ОбработаноВШапкеКонтекстноеМеню" id="426"/>
 			<ExtendedTooltip name="ОбработаноВШапкеРасширеннаяПодсказка" id="427"/>
 		</CheckBoxField>
+		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="570">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа дополнительные реквизиты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>HorizontalIfPossible</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="571"/>
+		</UsualGroup>
 		<UsualGroup name="ГруппаРезультат" id="409">
 			<Title>
 				<v8:item>
@@ -1270,7 +1238,6 @@
 			<Collapsed>true</Collapsed>
 			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>WeakSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаСлужебныеПоляРасширеннаяПодсказка" id="254"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаЗагружено" id="311">
@@ -1333,8 +1300,6 @@
 							</UserVisible>
 							<ReadOnly>true</ReadOnly>
 							<TitleLocation>Right</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТребуетсяПодтверждениеКонтекстноеМеню" id="481"/>
 							<ExtendedTooltip name="ТребуетсяПодтверждениеРасширеннаяПодсказка" id="482"/>
 						</CheckBoxField>
@@ -1350,8 +1315,6 @@
 									<v8:content>Дата отправки</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДатаОтправкиПодтвержденияКонтекстноеМеню" id="259"/>
 							<ExtendedTooltip name="ДатаОтправкиПодтвержденияРасширеннаяПодсказка" id="260"/>
 						</InputField>
@@ -1364,7 +1327,7 @@
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Получено ФСС</v8:content>
+									<v8:content>Получено СФР</v8:content>
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
@@ -1381,8 +1344,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="МаксимальнаяДатаПодтвержденияКонтекстноеМеню" id="484"/>
 					<ExtendedTooltip name="МаксимальнаяДатаПодтвержденияРасширеннаяПодсказка" id="485"/>
 				</InputField>
@@ -1392,8 +1353,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="МаксимальнаяДатаОтправкиРеестраКонтекстноеМеню" id="468"/>
 					<ExtendedTooltip name="МаксимальнаяДатаОтправкиРеестраРасширеннаяПодсказка" id="469"/>
 				</InputField>
@@ -1503,20 +1462,6 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ЗаписатьИЗакрыть</Action>
-		</Command>
-		<Command name="ПолучитьИзФСС" id="5">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получить из ФСС</v8:content>
-				</v8:item>
-			</Title>
-			<Picture>
-				<xr:Ref>CommonPicture.ВКонвертПодписатьИОтправить</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ПолучитьИзФСС</Action>
-			<Representation>TextPicture</Representation>
 		</Command>
 		<Command name="ВопросВПоддержку" id="6">
 			<Title>

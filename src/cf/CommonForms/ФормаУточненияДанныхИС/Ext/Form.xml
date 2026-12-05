@@ -66,31 +66,44 @@
 					<v8:content>Группа заголовок</v8:content>
 				</v8:item>
 			</ToolTip>
-			<Group>HorizontalIfPossible</Group>
+			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаЗаголовокРасширеннаяПодсказка" id="123"/>
 			<ChildItems>
-				<Button name="ПоискПоШтрихкоду" id="120">
-					<Type>UsualButton</Type>
-					<SkipOnInput>false</SkipOnInput>
-					<CommandName>Form.Command.ПоискПоШтрихкоду</CommandName>
-					<ExtendedTooltip name="ПоискПоШтрихкодуРасширеннаяПодсказка" id="121"/>
-				</Button>
-				<LabelField name="ПоясняющийТекст" id="101">
-					<DataPath>ПоясняющийТекст</DataPath>
-					<SkipOnInput>true</SkipOnInput>
-					<TitleLocation>None</TitleLocation>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<VerticalStretch>true</VerticalStretch>
-					<ContextMenu name="ПоясняющийТекстКонтекстноеМеню" id="102"/>
-					<ExtendedTooltip name="ПоясняющийТекстРасширеннаяПодсказка" id="103"/>
-					<Events>
-						<Event name="URLProcessing">ПоясняющийТекстОбработкаНавигационнойСсылки</Event>
-					</Events>
-				</LabelField>
+				<UsualGroup name="ГруппаЗаголовокСканированиеОписание" id="333">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа заголовок сканирование описание</v8:content>
+						</v8:item>
+					</Title>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЗаголовокСканированиеОписаниеРасширеннаяПодсказка" id="334"/>
+					<ChildItems>
+						<Button name="ПоискПоШтрихкоду" id="120">
+							<Type>UsualButton</Type>
+							<SkipOnInput>false</SkipOnInput>
+							<CommandName>Form.Command.ПоискПоШтрихкоду</CommandName>
+							<ExtendedTooltip name="ПоискПоШтрихкодуРасширеннаяПодсказка" id="121"/>
+						</Button>
+						<LabelField name="ПоясняющийТекст" id="101">
+							<DataPath>ПоясняющийТекст</DataPath>
+							<SkipOnInput>true</SkipOnInput>
+							<TitleLocation>None</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<VerticalStretch>true</VerticalStretch>
+							<ContextMenu name="ПоясняющийТекстКонтекстноеМеню" id="102"/>
+							<ExtendedTooltip name="ПоясняющийТекстРасширеннаяПодсказка" id="103"/>
+							<Events>
+								<Event name="URLProcessing">ПоясняющийТекстОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ГруппаОсновное" id="331">
@@ -167,6 +180,27 @@
 											<ScrollOnCompress>true</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаУказаниеДанныхРасширеннаяПодсказка" id="129"/>
 											<ChildItems>
+												<UsualGroup name="ГруппаЗаголовокДанныеКМ" id="338">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа заголовок данные КМ</v8:content>
+														</v8:item>
+													</Title>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаЗаголовокДанныеКМРасширеннаяПодсказка" id="339"/>
+													<ChildItems>
+														<LabelField name="ПредставлениеСвойствКодовМаркировкиСтроки" id="335">
+															<DataPath>ПредставлениеСвойствКодовМаркировкиСтроки</DataPath>
+															<TitleTextColor>style:ПоясняющийТекст</TitleTextColor>
+															<Height>1</Height>
+															<TextColor>style:ПоясняющийТекст</TextColor>
+															<ContextMenu name="ПредставлениеСвойствКодовМаркировкиСтрокиКонтекстноеМеню" id="336"/>
+															<ExtendedTooltip name="ПредставлениеСвойствКодовМаркировкиСтрокиРасширеннаяПодсказка" id="337"/>
+														</LabelField>
+													</ChildItems>
+												</UsualGroup>
 												<UsualGroup name="СтраницаТребуетсяУказаниеДополнительныхДанных" id="67">
 													<Title>
 														<v8:item>
@@ -275,7 +309,7 @@
 																<Event name="OnChange">АлкогольнаяПродукцияПриИзменении</Event>
 															</Events>
 														</InputField>
-														<InputField name="Справка2" id="281">
+														<InputField name="Справка2" id="345">
 															<DataPath>Справка2</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
@@ -286,8 +320,8 @@
 																	<xr:ValueChange>Clear</xr:ValueChange>
 																</xr:Link>
 															</ChoiceParameterLinks>
-															<ContextMenu name="Справка2КонтекстноеМеню" id="282"/>
-															<ExtendedTooltip name="Справка2РасширеннаяПодсказка" id="283"/>
+															<ContextMenu name="Справка2КонтекстноеМеню" id="344"/>
+															<ExtendedTooltip name="Справка2РасширеннаяПодсказка" id="343"/>
 														</InputField>
 														<InputField name="Номенклатура" id="56">
 															<DataPath>Номенклатура</DataPath>
@@ -320,13 +354,13 @@
 															<DataPath>Серия</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
-															<DropListButton>false</DropListButton>
-															<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
 															<AutoMarkIncomplete>false</AutoMarkIncomplete>
 															<ContextMenu name="СерияКонтекстноеМеню" id="63"/>
 															<ExtendedTooltip name="СерияРасширеннаяПодсказка" id="64"/>
 															<Events>
+																<Event name="OnChange">СерияПриИзменении</Event>
 																<Event name="StartChoice">СерияНачалоВыбора</Event>
+																<Event name="Creating">СерияСоздание</Event>
 															</Events>
 														</InputField>
 														<InputField name="КодМаркировки" id="272">
@@ -386,6 +420,15 @@
 																</InputField>
 															</ChildItems>
 														</UsualGroup>
+														<InputField name="ДатаПроизводства" id="281">
+															<DataPath>ДатаПроизводства</DataPath>
+															<TextSize>Enlarged</TextSize>
+															<ContextMenu name="ДатаПроизводстваКонтекстноеМеню" id="282"/>
+															<ExtendedTooltip name="ДатаПроизводстваРасширеннаяПодсказка" id="283"/>
+															<Events>
+																<Event name="OnChange">ДатаПроизводстваПриИзменении</Event>
+															</Events>
+														</InputField>
 														<UsualGroup name="ГруппаСрокГодности" id="191">
 															<ToolTip>
 																<v8:item>
@@ -405,9 +448,23 @@
 																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ГоденДоКонтекстноеМеню" id="197"/>
 																	<ExtendedTooltip name="ГоденДоРасширеннаяПодсказка" id="198"/>
+																	<Events>
+																		<Event name="OnChange">ГоденДоПриИзменении</Event>
+																	</Events>
 																</InputField>
 															</ChildItems>
 														</UsualGroup>
+														<InputField name="НомерПартии" id="296">
+															<DataPath>НомерПартии</DataPath>
+															<ChoiceButton>true</ChoiceButton>
+															<TextSize>Enlarged</TextSize>
+															<ContextMenu name="НомерПартииКонтекстноеМеню" id="297"/>
+															<ExtendedTooltip name="НомерПартииРасширеннаяПодсказка" id="298"/>
+															<Events>
+																<Event name="StartChoice">НомерПартииНачалоВыбора</Event>
+																<Event name="ChoiceProcessing">НомерПартииОбработкаВыбора</Event>
+															</Events>
+														</InputField>
 														<UsualGroup name="ГруппаЧастичноеВыбытие" id="241">
 															<Title>
 																<v8:item>
@@ -826,6 +883,24 @@
 																	<ContextMenu name="ДанныеДокументаИдентификаторПроисхожденияВЕТИСКонтекстноеМеню" id="169"/>
 																	<ExtendedTooltip name="ДанныеДокументаИдентификаторПроисхожденияВЕТИСРасширеннаяПодсказка" id="170"/>
 																</InputField>
+																<InputField name="ДанныеДокументаНомерПартии" id="346">
+																	<DataPath>ДанныеДокумента.НомерПартии</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<TitleLocation>None</TitleLocation>
+																	<EditMode>EnterOnInput</EditMode>
+																	<TypeDomainEnabled>false</TypeDomainEnabled>
+																	<TextSize>Enlarged</TextSize>
+																	<ContextMenu name="ДанныеДокументаНомерПартииКонтекстноеМеню" id="347"/>
+																	<ExtendedTooltip name="ДанныеДокументаНомерПартииРасширеннаяПодсказка" id="348"/>
+																</InputField>
+																<InputField name="ДанныеДокументаДатаПроизводства" id="284">
+																	<DataPath>ДанныеДокумента.ДатаПроизводства</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<TitleLocation>None</TitleLocation>
+																	<TextSize>Enlarged</TextSize>
+																	<ContextMenu name="ДанныеДокументаДатаПроизводстваКонтекстноеМеню" id="285"/>
+																	<ExtendedTooltip name="ДанныеДокументаДатаПроизводстваРасширеннаяПодсказка" id="286"/>
+																</InputField>
 																<InputField name="ДанныеДокументаСрокГодности" id="171">
 																	<DataPath>ДанныеДокумента.СрокГодности</DataPath>
 																	<ReadOnly>true</ReadOnly>
@@ -835,13 +910,13 @@
 																	<ContextMenu name="ДанныеДокументаСрокГодностиКонтекстноеМеню" id="172"/>
 																	<ExtendedTooltip name="ДанныеДокументаСрокГодностиРасширеннаяПодсказка" id="173"/>
 																</InputField>
-																<InputField name="ДанныеДокументаАлкогольнаяПродукция" id="284">
+																<InputField name="ДанныеДокументаАлкогольнаяПродукция" id="342">
 																	<DataPath>ДанныеДокумента.АлкогольнаяПродукция</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
 																	<AutoEditMode>true</AutoEditMode>
-																	<ContextMenu name="ДанныеДокументаАлкогольнаяПродукцияКонтекстноеМеню" id="285"/>
-																	<ExtendedTooltip name="ДанныеДокументаАлкогольнаяПродукцияРасширеннаяПодсказка" id="286"/>
+																	<ContextMenu name="ДанныеДокументаАлкогольнаяПродукцияКонтекстноеМеню" id="341"/>
+																	<ExtendedTooltip name="ДанныеДокументаАлкогольнаяПродукцияРасширеннаяПодсказка" id="340"/>
 																</InputField>
 																<InputField name="ДанныеДокументаСправка2" id="287">
 																	<DataPath>ДанныеДокумента.Справка2</DataPath>
@@ -1446,6 +1521,42 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Обработать без маркировки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаПроизводства" id="168">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата производства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерПартии" id="184">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.УникальныйИдентификаторИС</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="СкоропортящаясяПродукция" id="185">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скоропортящаяся продукция</v8:content>
 						</v8:item>
 					</Title>
 					<Type>
@@ -2186,11 +2297,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>0</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="Владелец" id="160">
@@ -2307,7 +2414,7 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="ЗапрашиватьАлкогольнуюПродукцию" id="166">
+		<Attribute name="ЗапрашиватьАлкогольнуюПродукцию" id="172">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -2318,7 +2425,7 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="ЗапрашиватьСправку2" id="167">
+		<Attribute name="ЗапрашиватьСправку2" id="183">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -2338,6 +2445,146 @@
 			</Title>
 			<Type>
 				<v8:Type>cfg:CatalogRef.Справки2ЕГАИС</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПроизводства" id="181">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата производства</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="МРЦ" id="173">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>МРЦ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="174">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИННПроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="175">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПППроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="УказатьДатуПроизводства" id="167">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Указать дату производства</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТипИзмеряемойВеличины" id="180">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип измеряемой величины</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ТипыИзмеряемыхВеличинИС</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УпаковкаИзмеряемойВеличины" id="179">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Упаковка измеряемой величины</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.Упаковка</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КоэффициентИзмеряемойВеличины" id="182">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Коэффициент измеряемой величины</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>18</v8:Digits>
+					<v8:FractionDigits>8</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПредставлениеСвойствКодовМаркировкиСтроки" id="178">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Свойства КМ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НомерПартии" id="176">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер партии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.УникальныйИдентификаторИС</v8:TypeSet>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="УказатьНомерПартии" id="177">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Указать номер партии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>
@@ -2723,6 +2970,45 @@
 			<Type>
 				<v8:Type>cfg:CatalogRef.Справки2ЕГАИС</v8:Type>
 			</Type>
+		</Parameter>
+		<Parameter name="ДатаПроизводства">
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="МРЦ">
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ИННПроизводителя">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="КПППроизводителя">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="НомерПартии">
+			<Type/>
 		</Parameter>
 	</Parameters>
 </Form>

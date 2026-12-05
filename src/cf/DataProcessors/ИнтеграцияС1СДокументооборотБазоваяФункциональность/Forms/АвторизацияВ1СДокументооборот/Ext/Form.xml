@@ -22,13 +22,13 @@
 				<CommandName>Form.Command.ОК</CommandName>
 				<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 				<ButtonImportance>Main</ButtonImportance>
-				<ExtendedTooltip name="ФормаОКExtendedTooltip" id="10"/>
+				<ExtendedTooltip name="ФормаОКРасширеннаяПодсказка" id="10"/>
 			</Button>
 			<Button name="ФормаОтмена" id="5">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.StandardCommand.Cancel</CommandName>
 				<LocationInCommandBar>InCommandBar</LocationInCommandBar>
-				<ExtendedTooltip name="ФормаОтменаExtendedTooltip" id="11"/>
+				<ExtendedTooltip name="ФормаОтменаРасширеннаяПодсказка" id="11"/>
 			</Button>
 			<Button name="ФормаАдресВебСервисаДокументооборота" id="26">
 				<Type>CommandBarButton</Type>
@@ -40,7 +40,7 @@
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.StandardCommand.Help</CommandName>
 				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-				<ExtendedTooltip name="ФормаСправкаExtendedTooltip" id="12"/>
+				<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="12"/>
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
@@ -59,7 +59,7 @@
 			<DefaultItem>true</DefaultItem>
 			<PasswordMode>true</PasswordMode>
 			<ContextMenu name="ПарольКонтекстноеМеню" id="4"/>
-			<ExtendedTooltip name="ПарольExtendedTooltip" id="14"/>
+			<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="14"/>
 		</InputField>
 		<Button name="НастройкаJWT" id="18">
 			<Type>Hyperlink</Type>

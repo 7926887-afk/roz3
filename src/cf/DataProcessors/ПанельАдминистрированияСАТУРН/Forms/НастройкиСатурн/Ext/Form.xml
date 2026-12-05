@@ -191,33 +191,6 @@
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаСправочникиЛевоРасширеннаяПодсказка" id="130"/>
 							<ChildItems>
-								<Button name="ОткрытьКлассификаторОрганизацийСАТУРН" id="111">
-									<Type>Hyperlink</Type>
-									<CommandName>Form.Command.ОткрытьКлассификаторОрганизацийСАТУРН</CommandName>
-									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<ExtendedTooltip name="ОткрытьКлассификаторОрганизацийСАТУРНРасширеннаяПодсказка" id="112">
-										<Title formatted="false">
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Укажите организации, с которыми предполагается вести работу.
-В системе ФГИС "Сатурн" организации представлены в справочнике "Контрагенты".</v8:content>
-											</v8:item>
-										</Title>
-									</ExtendedTooltip>
-								</Button>
-								<Button name="ОткрытьМестаХраненияСАТУРН" id="113">
-									<Type>Hyperlink</Type>
-									<CommandName>Form.Command.ОткрытьМестаХраненияСАТУРН</CommandName>
-									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<ExtendedTooltip name="ОткрытьМестаХраненияСАТУРНРасширеннаяПодсказка" id="114">
-										<Title formatted="false">
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Места хранения, на которых ведется учет в ФГИС "Сатурн".</v8:content>
-											</v8:item>
-										</Title>
-									</ExtendedTooltip>
-								</Button>
 								<UsualGroup name="ГруппаЕдиницаИзмеренияКилограмм" id="80">
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 									<Group>Vertical</Group>
@@ -270,6 +243,62 @@
 									<ButtonImportance>Main</ButtonImportance>
 									<ExtendedTooltip name="ОткрытьКлассификаторыРасширеннаяПодсказка" id="132">
 										<Height>2</Height>
+									</ExtendedTooltip>
+								</Button>
+								<Button name="ОткрытьКлассификаторОрганизацийСАТУРН" id="111">
+									<Type>Hyperlink</Type>
+									<CommandName>Form.Command.ОткрытьКлассификаторОрганизацийСАТУРН</CommandName>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedTooltip name="ОткрытьКлассификаторОрганизацийСАТУРНРасширеннаяПодсказка" id="112">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Укажите организации, с которыми предполагается вести работу.
+В системе ФГИС "Сатурн" организации представлены в справочнике "Контрагенты".</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</Button>
+								<Button name="ОткрытьМестаХраненияСАТУРН" id="113">
+									<Type>Hyperlink</Type>
+									<CommandName>Form.Command.ОткрытьМестаХраненияСАТУРН</CommandName>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedTooltip name="ОткрытьМестаХраненияСАТУРНРасширеннаяПодсказка" id="114">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Места хранения, на которых ведется учет в ФГИС "Сатурн".</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</Button>
+								<Button name="ОткрытьКлассификаторНазначенияПрименения" id="133">
+									<Type>Hyperlink</Type>
+									<DefaultButton>true</DefaultButton>
+									<CommandName>Form.Command.ОткрытьКлассификаторНазначенияПрименения</CommandName>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ButtonImportance>Main</ButtonImportance>
+									<ExtendedTooltip name="ОткрытьКлассификаторНазначенияПримененияРасширеннаяПодсказка" id="134">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Справочник назначений применения ПАТ</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</Button>
+								<Button name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="140">
+									<Type>Hyperlink</Type>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<CommandName>Form.Command.ОткрытьКлассификаторНазначенияПрименения</CommandName>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedTooltip name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукцииРасширеннаяПодсказка" id="141">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Настройки ведения учета по товарным категориям (например, даты начала учета, контроль статусов и владельцев кодов маркировки) будут приведены к стандартным значениям классификатора видов продукции.</v8:content>
+											</v8:item>
+										</Title>
 									</ExtendedTooltip>
 								</Button>
 							</ChildItems>
@@ -583,6 +612,25 @@
 			</ToolTip>
 			<Action>ОткрытьКлассификаторы</Action>
 			<SelectedRowsUse>Use</SelectedRowsUse>
+		</Command>
+		<Command name="ОткрытьКлассификаторНазначенияПрименения" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Назначения применения</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОткрытьКлассификаторНазначенияПрименения</Action>
+			<SelectedRowsUse>Use</SelectedRowsUse>
+		</Command>
+		<Command name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить стандартные настройки классификатора видов продукции</v8:content>
+				</v8:item>
+			</Title>
+			<Action>УстановитьСтандартныеНастройкиКлассификатораВидовПродукции</Action>
 		</Command>
 	</Commands>
 </Form>

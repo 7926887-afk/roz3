@@ -15,6 +15,11 @@
 				<CommandName>Form.Command.ОткрытьФормуНастроекНСПК</CommandName>
 				<ExtendedTooltip name="ОткрытьФормуНастроекНСПКРасширеннаяПодсказка" id="124"/>
 			</Button>
+			<Button name="ФормаРеквизитыОрганизации" id="160">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.РеквизитыОрганизации</CommandName>
+				<ExtendedTooltip name="ФормаРеквизитыОрганизацииРасширеннаяПодсказка" id="161"/>
+			</Button>
 			<Popup name="ПодменюПечать" id="158">
 				<Title>
 					<v8:item>
@@ -773,6 +778,28 @@
 			<CurrentRowUse>Use</CurrentRowUse>
 			<AssociatedTableElementId xsi:type="xs:string">Список</AssociatedTableElementId>
 			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="РеквизитыОрганизации" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать реквизитов организации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Print</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>РеквизитыОрганизации</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>Use</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">Список</AssociatedTableElementId>
 		</Command>
 	</Commands>
 	<CommandInterface>

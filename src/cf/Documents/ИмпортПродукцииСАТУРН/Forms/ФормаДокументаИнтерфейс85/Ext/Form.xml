@@ -1175,6 +1175,7 @@
 									<Events>
 										<Event name="OnChange">ТоварыСерияПриИзменении</Event>
 										<Event name="StartChoice">ТоварыСерияНачалоВыбора</Event>
+										<Event name="Creating">ТоварыСерияСоздание</Event>
 									</Events>
 								</InputField>
 								<InputField name="ТоварыКоличествоУпаковок" id="408">
@@ -1486,6 +1487,28 @@
 						</Title>
 						<Type>
 							<v8:Type>v8:ValueListType</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ИННПроизводителя" id="37">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ИНН производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+						</Type>
+					</Column>
+					<Column name="КПППроизводителя" id="38">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>КПП производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
 						</Type>
 					</Column>
 				</AdditionalColumns>

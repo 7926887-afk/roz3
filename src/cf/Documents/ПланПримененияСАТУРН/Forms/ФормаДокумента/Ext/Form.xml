@@ -810,6 +810,9 @@
 									<TextSize>Enlarged</TextSize>
 									<ContextMenu name="ТоварыПАТКонтекстноеМеню" id="729"/>
 									<ExtendedTooltip name="ТоварыПАТРасширеннаяПодсказка" id="730"/>
+									<Events>
+										<Event name="OnChange">ТоварыПАТПриИзменении</Event>
+									</Events>
 								</InputField>
 								<InputField name="ТоварыДозировка" id="739">
 									<DataPath>Объект.Товары.Дозировка</DataPath>
@@ -829,6 +832,13 @@
 									<TextSize>Enlarged</TextSize>
 									<ContextMenu name="ТоварыСрокВыходаМеханизированныеРаботыКонтекстноеМеню" id="830"/>
 									<ExtendedTooltip name="ТоварыСрокВыходаМеханизированныеРаботыРасширеннаяПодсказка" id="831"/>
+								</InputField>
+								<InputField name="ТоварыВредныйОбъект" id="832">
+									<DataPath>Объект.Товары.ВредныйОбъект</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<TextSize>Enlarged</TextSize>
+									<ContextMenu name="ТоварыВредныйОбъектКонтекстноеМеню" id="833"/>
+									<ExtendedTooltip name="ТоварыВредныйОбъектРасширеннаяПодсказка" id="834"/>
 								</InputField>
 								<InputField name="ТоварыКоличествоУпаковок" id="719">
 									<DataPath>Объект.Товары.КоличествоУпаковок</DataPath>
@@ -1132,6 +1142,28 @@
 						</Title>
 						<Type>
 							<v8:Type>v8:ValueListType</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ИННПроизводителя" id="32">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ИНН производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+						</Type>
+					</Column>
+					<Column name="КПППроизводителя" id="33">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>КПП производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
 						</Type>
 					</Column>
 				</AdditionalColumns>

@@ -95,6 +95,7 @@
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 	</Events>
 	<ChildItems>
 		<UsualGroup name="ГруппаПодсказкаАссистента" id="212">
@@ -407,7 +408,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСотрудникиРасширеннаяПодсказка" id="97"/>
 					<ChildItems>
 						<RadioButtonField name="РежимПросмотраСотрудники" id="384">
@@ -488,13 +489,13 @@
 										</v8:item>
 									</Title>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаТолькоСотрудникиРасширеннаяПодсказка" id="337"/>
 									<ChildItems>
 										<Table name="Сотрудники" id="14">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -708,7 +709,7 @@
 										</v8:item>
 									</Title>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаНачисленияУдержанияРасширеннаяПодсказка" id="107"/>
 									<ChildItems>
 										<UsualGroup name="ГруппаТаблицыСотрудникиНачисления" id="388">
@@ -737,7 +738,7 @@
 													<ChangeRowOrder>false</ChangeRowOrder>
 													<Width>30</Width>
 													<MaxWidth>50</MaxWidth>
-													<HeightInTableRows>1</HeightInTableRows>
+													<HeightInTableRows>5</HeightInTableRows>
 													<SelectionMode>SingleRow</SelectionMode>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -838,7 +839,7 @@
 														<Table name="НачисленияУдержания" id="32">
 															<Representation>List</Representation>
 															<SkipOnInput>false</SkipOnInput>
-															<HeightInTableRows>1</HeightInTableRows>
+															<HeightInTableRows>5</HeightInTableRows>
 															<RowSelectionMode>Cell</RowSelectionMode>
 															<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 															<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1003,7 +1004,7 @@
 										</v8:item>
 									</Title>
 									<ShowTitle>true</ShowTitle>
-									<ScrollOnCompress>true</ScrollOnCompress>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаНалогиРасширеннаяПодсказка" id="165"/>
 									<ChildItems>
 										<UsualGroup name="ГруппаТаблицыСотрудникиНалоги" id="390">

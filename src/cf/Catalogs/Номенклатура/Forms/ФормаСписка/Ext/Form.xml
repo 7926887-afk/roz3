@@ -709,6 +709,17 @@
 																<CommandName>DataProcessor.ПоискИУдалениеДублей.Command.ПоискИУдалениеДублей</CommandName>
 																<ExtendedTooltip name="СписокЗапасыОбработкаПоискИУдалениеДублейПоискИУдалениеДублейРасширеннаяПодсказка" id="1712"/>
 															</Button>
+															<Button name="СписокЗапасыНастроитьИнтеграциюСФГИС" id="10948">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.НастроитьИнтеграциюСФГИС</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Настроить интеграцию с ФГИС</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="СписокЗапасыНастроитьИнтеграциюСФГИСРасширеннаяПодсказка" id="10949"/>
+															</Button>
 														</ChildItems>
 													</Popup>
 													<Button name="СписокЗапасыКонтекстноеМенюПоказыватьНедействительную" id="2367">
@@ -3579,12 +3590,12 @@
 														</v8:item>
 													</Title>
 													<HorizontalStretch>true</HorizontalStretch>
-													<VerticalStretch>true</VerticalStretch>
 													<Picture>
 														<xr:Ref>CommonPicture.ФильтрПустой</xr:Ref>
 														<xr:LoadTransparent>false</xr:LoadTransparent>
 													</Picture>
 													<Group>Vertical</Group>
+													<VerticalSpacing>OneAndHalf</VerticalSpacing>
 													<TitleDataPath>ИндексФильтры</TitleDataPath>
 													<ExtendedTooltip name="ФильтрыНастройкиИДопИнфоРасширеннаяПодсказка" id="2612"/>
 													<ChildItems>
@@ -3595,9 +3606,9 @@
 																	<v8:content>Фильтры</v8:content>
 																</v8:item>
 															</Title>
-															<Height>7</Height>
 															<VerticalStretch>true</VerticalStretch>
 															<Group>Vertical</Group>
+															<VerticalSpacing>Single</VerticalSpacing>
 															<HorizontalAlign>Left</HorizontalAlign>
 															<ControlRepresentation>Button</ControlRepresentation>
 															<Representation>None</Representation>
@@ -3613,6 +3624,7 @@
 																		</v8:item>
 																	</Title>
 																	<HorizontalStretch>false</HorizontalStretch>
+																	<VerticalStretch>false</VerticalStretch>
 																	<Group>Vertical</Group>
 																	<HorizontalSpacing>Single</HorizontalSpacing>
 																	<VerticalSpacing>Double</VerticalSpacing>
@@ -4217,6 +4229,12 @@
 																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
+														<LabelDecoration name="Декорация2" id="12773">
+															<Visible>false</Visible>
+															<VerticalStretch>true</VerticalStretch>
+															<ContextMenu name="Декорация2КонтекстноеМеню" id="12774"/>
+															<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="12775"/>
+														</LabelDecoration>
 													</ChildItems>
 												</Page>
 												<Page name="ГруппаОстаткиДинСписка" id="1830">
@@ -5491,7 +5509,6 @@
 							<v8:content>Правая панель</v8:content>
 						</v8:item>
 					</ToolTip>
-					<HorizontalStretch>false</HorizontalStretch>
 					<VerticalStretch>true</VerticalStretch>
 					<Group>Vertical</Group>
 					<VerticalSpacing>Half</VerticalSpacing>
@@ -5541,7 +5558,6 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ShowAsCard>true</ShowAsCard>
 							<ExtendedTooltip name="ПраваяПанельКарточкаРасширеннаяПодсказка" id="2586"/>
 							<ChildItems>
 								<UsualGroup name="Корзина" id="933">
@@ -6290,7 +6306,7 @@
 											<v8:content>Правая панель страницы</v8:content>
 										</v8:item>
 									</Title>
-									<Width>35</Width>
+									<Width>36</Width>
 									<VerticalStretch>true</VerticalStretch>
 									<Group>Vertical</Group>
 									<ShowTitle>false</ShowTitle>
@@ -7358,6 +7374,7 @@
 											<VerticalStretch>true</VerticalStretch>
 											<Behavior>Collapsible</Behavior>
 											<ControlRepresentation>Button</ControlRepresentation>
+											<TitleDataPath>ТекущаяНомеклатура</TitleDataPath>
 											<ExtendedTooltip name="ДеталиРасширеннаяПодсказка" id="2668"/>
 											<ChildItems>
 												<UsualGroup name="ИнформацияПоНоменклатуреОбщаяГруппа" id="1316">
@@ -7393,6 +7410,7 @@
 															<ChildItems>
 																<LabelField name="СсылкаТекущаяНоменклатура" id="3714">
 																	<DataPath>ТекущаяНомеклатура</DataPath>
+																	<Visible>false</Visible>
 																	<TitleLocation>None</TitleLocation>
 																	<Hiperlink>true</Hiperlink>
 																	<ContextMenu name="СсылкаТекущаяНоменклатураКонтекстноеМеню" id="3715"/>
@@ -7565,8 +7583,6 @@
 																	<ExtendedTooltip name="ГруппаАналогиНоменклатурыРасширеннаяПодсказка" id="1306"/>
 																	<ChildItems>
 																		<PictureDecoration name="КартинкаАналоги" id="1307">
-																			<Width>3</Width>
-																			<Height>1</Height>
 																			<VerticalStretch>false</VerticalStretch>
 																			<Title formatted="false">
 																				<v8:item>
@@ -7575,14 +7591,17 @@
 																				</v8:item>
 																			</Title>
 																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<Hyperlink>true</Hyperlink>
 																			<PictureSize>Proportionally</PictureSize>
 																			<Picture>
 																				<xr:Ref>CommonPicture.СписокНоменклатурыАналоги</xr:Ref>
 																				<xr:LoadTransparent>false</xr:LoadTransparent>
 																			</Picture>
-																			<BackgroundShowMode>ShowAndIncreaseSize</BackgroundShowMode>
 																			<ContextMenu name="КартинкаАналогиКонтекстноеМеню" id="1308"/>
 																			<ExtendedTooltip name="КартинкаАналогиРасширеннаяПодсказка" id="1309"/>
+																			<Events>
+																				<Event name="Click">АналогиНоменклатурыНажатие</Event>
+																			</Events>
 																		</PictureDecoration>
 																		<LabelField name="АналогиНоменклатуры" id="1370">
 																			<DataPath>НадписьАналогиНоменклатуры</DataPath>
@@ -7593,7 +7612,7 @@
 																				</v8:item>
 																			</Title>
 																			<TitleTextColor>style:FormTextColor</TitleTextColor>
-																			<TitleLocation>Top</TitleLocation>
+																			<TitleLocation>None</TitleLocation>
 																			<ToolTip>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -7627,8 +7646,6 @@
 																	<ExtendedTooltip name="ГруппаСопутствующиеТоварыРасширеннаяПодсказка" id="1580"/>
 																	<ChildItems>
 																		<PictureDecoration name="КартинкаСопутствующийТовар" id="1581">
-																			<Width>3</Width>
-																			<Height>1</Height>
 																			<Title formatted="false">
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -7636,14 +7653,17 @@
 																				</v8:item>
 																			</Title>
 																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<Hyperlink>true</Hyperlink>
 																			<PictureSize>Proportionally</PictureSize>
 																			<Picture>
 																				<xr:Ref>CommonPicture.СписокНоменклатурыСопутствующиеТовары</xr:Ref>
 																				<xr:LoadTransparent>false</xr:LoadTransparent>
 																			</Picture>
-																			<BackgroundShowMode>ShowAndIncreaseSize</BackgroundShowMode>
 																			<ContextMenu name="КартинкаСопутствующийТоварКонтекстноеМеню" id="1582"/>
 																			<ExtendedTooltip name="КартинкаСопутствующийТоварРасширеннаяПодсказка" id="1583"/>
+																			<Events>
+																				<Event name="Click">НадписьСопутствующийТоварНажатие</Event>
+																			</Events>
 																		</PictureDecoration>
 																		<LabelField name="НадписьСопутствующийТовар" id="1587">
 																			<DataPath>НадписьСопутствующийТовар</DataPath>
@@ -7654,7 +7674,7 @@
 																				</v8:item>
 																			</Title>
 																			<TitleTextColor>style:FormTextColor</TitleTextColor>
-																			<TitleLocation>Top</TitleLocation>
+																			<TitleLocation>None</TitleLocation>
 																			<ToolTip>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -7687,18 +7707,19 @@
 																	<ExtendedTooltip name="ГруппаЦенаРасширеннаяПодсказка" id="1817"/>
 																	<ChildItems>
 																		<PictureDecoration name="КартинкаЦена" id="1985">
-																			<Width>3</Width>
-																			<Height>1</Height>
 																			<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
 																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<Hyperlink>true</Hyperlink>
 																			<PictureSize>Proportionally</PictureSize>
 																			<Picture>
 																				<xr:Ref>CommonPicture.СписокНоменклатурыПанельЦены</xr:Ref>
 																				<xr:LoadTransparent>false</xr:LoadTransparent>
 																			</Picture>
-																			<BackgroundShowMode>ShowAndIncreaseSize</BackgroundShowMode>
 																			<ContextMenu name="КартинкаЦенаКонтекстноеМеню" id="1986"/>
 																			<ExtendedTooltip name="КартинкаЦенаРасширеннаяПодсказка" id="1987"/>
+																			<Events>
+																				<Event name="Click">НадписьЦенаНажатие</Event>
+																			</Events>
 																		</PictureDecoration>
 																		<LabelField name="НадписьЦена" id="1827">
 																			<DataPath>НадписьЦена</DataPath>
@@ -7709,7 +7730,7 @@
 																				</v8:item>
 																			</Title>
 																			<TitleTextColor>style:FormTextColor</TitleTextColor>
-																			<TitleLocation>Top</TitleLocation>
+																			<TitleLocation>None</TitleLocation>
 																			<ToolTip>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -12088,6 +12109,17 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="ВидимостьОстатковВПанели" id="216">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Видимость остатков в панели</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
 		<ConditionalAppearance>
 			<dcsset:item>
 				<dcsset:selection>
@@ -14190,6 +14222,15 @@
 			</Picture>
 			<Action>СвернутьПодвал</Action>
 			<Representation>Picture</Representation>
+		</Command>
+		<Command name="НастроитьИнтеграциюСФГИС" id="100">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить интеграцию с ФГИС</v8:content>
+				</v8:item>
+			</Title>
+			<Action>НастроитьИнтеграциюСФГИС</Action>
 		</Command>
 	</Commands>
 	<Parameters>

@@ -23,7 +23,6 @@
 		<ExcludedCommand>WriteAndClose</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
-	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
@@ -46,8 +45,6 @@
 			<ChildItems>
 				<LabelField name="ДокументОснование" id="1">
 					<DataPath>Запись.ДокументОснование</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Hiperlink>true</Hiperlink>
 					<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="2"/>
@@ -72,8 +69,7 @@
 							<v8:content>Основное</v8:content>
 						</v8:item>
 					</Title>
-					<Group>HorizontalIfPossible</Group>
-					<ShowTitle>true</ShowTitle>
+					<Group>AlwaysHorizontal</Group>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ОсновноеРасширеннаяПодсказка" id="30"/>
 					<ChildItems>
@@ -93,37 +89,33 @@
 							</ToolTip>
 							<HorizontalStretch>true</HorizontalStretch>
 							<Group>Vertical</Group>
-							<ShowTitle>true</ShowTitle>
+							<Representation>WeakSeparation</Representation>
 							<ExtendedTooltip name="ПараметрыРасширеннаяПодсказка" id="67"/>
 							<ChildItems>
 								<InputField name="ТипОперации" id="16">
 									<DataPath>Запись.ТипОперации</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ТипОперацииКонтекстноеМеню" id="17"/>
 									<ExtendedTooltip name="ТипОперацииРасширеннаяПодсказка" id="18"/>
 								</InputField>
 								<InputField name="СуммаОперации" id="19">
 									<DataPath>Запись.СуммаОперации</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="СуммаОперацииКонтекстноеМеню" id="20"/>
 									<ExtendedTooltip name="СуммаОперацииРасширеннаяПодсказка" id="21"/>
 								</InputField>
 								<InputField name="ИдентификаторОперации" id="4">
 									<DataPath>Запись.ИдентификаторОперации</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ИдентификаторОперацииКонтекстноеМеню" id="5"/>
 									<ExtendedTooltip name="ИдентификаторОперацииРасширеннаяПодсказка" id="6"/>
 								</InputField>
 								<InputField name="ИдентификаторЗапроса" id="7">
 									<DataPath>Запись.ИдентификаторЗапроса</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ИдентификаторЗапросаКонтекстноеМеню" id="8"/>
 									<ExtendedTooltip name="ИдентификаторЗапросаРасширеннаяПодсказка" id="9"/>
@@ -136,24 +128,21 @@
 											<v8:content>Фискальная операция</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ИдентификаторФискальнойОперацииКонтекстноеМеню" id="11"/>
 									<ExtendedTooltip name="ИдентификаторФискальнойОперацииРасширеннаяПодсказка" id="12"/>
 								</InputField>
 								<InputField name="ДатаЗапроса" id="13">
 									<DataPath>Запись.ДатаЗапроса</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ДатаЗапросаКонтекстноеМеню" id="14"/>
 									<ExtendedTooltip name="ДатаЗапросаРасширеннаяПодсказка" id="15"/>
 								</InputField>
 								<InputField name="ВидОплатыНаТерминале" id="59">
 									<DataPath>Запись.ВидОплатыНаТерминале</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ВидОплатыНаТерминалеКонтекстноеМеню" id="60"/>
@@ -161,8 +150,7 @@
 								</InputField>
 								<InputField name="СсылочныйНомер" id="53">
 									<DataPath>Запись.СсылочныйНомер</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="СсылочныйНомерКонтекстноеМеню" id="54"/>
@@ -170,12 +158,17 @@
 								</InputField>
 								<InputField name="КодАвторизации" id="56">
 									<DataPath>Запись.КодАвторизации</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="КодАвторизацииКонтекстноеМеню" id="57"/>
 									<ExtendedTooltip name="КодАвторизацииРасширеннаяПодсказка" id="58"/>
+								</InputField>
+								<InputField name="ИдентификаторQRОперации" id="71">
+									<DataPath>Запись.ИдентификаторQRОперации</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИдентификаторQRОперацииКонтекстноеМеню" id="72"/>
+									<ExtendedTooltip name="ИдентификаторQRОперацииРасширеннаяПодсказка" id="73"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
@@ -194,7 +187,7 @@
 								</v8:item>
 							</ToolTip>
 							<Group>Vertical</Group>
-							<ShowTitle>true</ShowTitle>
+							<Representation>WeakSeparation</Representation>
 							<ExtendedTooltip name="ИдентификаторыРасширеннаяПодсказка" id="65"/>
 							<ChildItems>
 								<InputField name="ИдентификаторТерминала" id="41">
@@ -205,8 +198,7 @@
 											<v8:content>Терминал</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ИдентификаторТерминалаКонтекстноеМеню" id="42"/>
@@ -220,8 +212,7 @@
 											<v8:content>Банк эквайер</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ИдентификаторБанкаЭквайераКонтекстноеМеню" id="45"/>
@@ -235,8 +226,7 @@
 											<v8:content>Платежная система</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ИдентификаторПлатежнойСистемыКонтекстноеМеню" id="48"/>
@@ -250,8 +240,7 @@
 											<v8:content>Банковская транзакция</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ИдентификаторБанковскойТранзакцииКонтекстноеМеню" id="51"/>
@@ -265,8 +254,7 @@
 											<v8:content>Дата транзакции</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ДатаВремяТранзакцииКонтекстноеМеню" id="69"/>
@@ -284,15 +272,13 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ЗапросРасширеннаяПодсказка" id="32"/>
 					<ChildItems>
 						<InputField name="ТекстЗапроса" id="35">
 							<DataPath>ТекстЗапроса</DataPath>
+							<ReadOnly>true</ReadOnly>
 							<TitleLocation>None</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<AutoMaxHeight>false</AutoMaxHeight>
 							<HorizontalStretch>true</HorizontalStretch>
@@ -303,6 +289,7 @@
 					</ChildItems>
 				</Page>
 				<Page name="Ответ" id="33">
+					<ReadOnly>true</ReadOnly>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -311,15 +298,12 @@
 					</Title>
 					<HorizontalStretch>true</HorizontalStretch>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ОтветРасширеннаяПодсказка" id="34"/>
 					<ChildItems>
 						<InputField name="ТекстОтвета" id="38">
 							<DataPath>ТекстОтвета</DataPath>
 							<TitleLocation>None</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MultiLine>true</MultiLine>
 							<ContextMenu name="ТекстОтветаКонтекстноеМеню" id="39"/>

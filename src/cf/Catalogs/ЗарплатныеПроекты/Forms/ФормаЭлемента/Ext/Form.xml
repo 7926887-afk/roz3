@@ -228,45 +228,68 @@
 											<ThroughAlign>DontUse</ThroughAlign>
 											<ExtendedTooltip name="ЭлектронныйДокументооборотСБанкомРасширеннаяПодсказка" id="72"/>
 											<ChildItems>
-												<UsualGroup name="ФайлОбмена" id="107">
+												<UsualGroup name="ФорматФайлаГруппа" id="190">
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Файл обмена</v8:content>
+															<v8:content>Формат файла группа</v8:content>
 														</v8:item>
 													</Title>
-													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>
-													<ExtendedTooltip name="ФайлОбменаРасширеннаяПодсказка" id="108"/>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ФорматФайлаГруппаРасширеннаяПодсказка" id="191"/>
 													<ChildItems>
-														<InputField name="ФорматФайла" id="21">
-															<DataPath>Объект.ФорматФайла</DataPath>
+														<UsualGroup name="ФайлОбмена" id="107">
 															<Title>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Формат</v8:content>
+																	<v8:content>Файл обмена</v8:content>
 																</v8:item>
 															</Title>
-															<ContextMenu name="ФорматФайлаКонтекстноеМеню" id="22"/>
-															<ExtendedTooltip name="ФорматФайлаРасширеннаяПодсказка" id="71"/>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ExtendedTooltip name="ФайлОбменаРасширеннаяПодсказка" id="108"/>
+															<ChildItems>
+																<InputField name="ФорматФайла" id="21">
+																	<DataPath>Объект.ФорматФайла</DataPath>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Формат</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="ФорматФайлаКонтекстноеМеню" id="22"/>
+																	<ExtendedTooltip name="ФорматФайлаРасширеннаяПодсказка" id="71"/>
+																	<Events>
+																		<Event name="OnChange">ФорматФайлаПриИзменении</Event>
+																	</Events>
+																</InputField>
+																<InputField name="КодировкаФайла" id="109">
+																	<DataPath>Объект.КодировкаФайла</DataPath>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Кодировка</v8:content>
+																		</v8:item>
+																	</Title>
+																	<Width>10</Width>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<ContextMenu name="КодировкаФайлаКонтекстноеМеню" id="110"/>
+																	<ExtendedTooltip name="КодировкаФайлаРасширеннаяПодсказка" id="111"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<CheckBoxField name="ДляПеречисленийВЦифровыхРублях" id="192">
+															<DataPath>Объект.ДляПеречисленийВЦифровыхРублях</DataPath>
+															<TitleLocation>Right</TitleLocation>
+															<ContextMenu name="ДляПеречисленийВЦифровыхРубляхКонтекстноеМеню" id="193"/>
+															<ExtendedTooltip name="ДляПеречисленийВЦифровыхРубляхРасширеннаяПодсказка" id="194"/>
 															<Events>
-																<Event name="OnChange">ФорматФайлаПриИзменении</Event>
+																<Event name="OnChange">ДляПеречисленийВЦифровыхРубляхПриИзменении</Event>
 															</Events>
-														</InputField>
-														<InputField name="КодировкаФайла" id="109">
-															<DataPath>Объект.КодировкаФайла</DataPath>
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Кодировка</v8:content>
-																</v8:item>
-															</Title>
-															<Width>10</Width>
-															<HorizontalStretch>false</HorizontalStretch>
-															<ContextMenu name="КодировкаФайлаКонтекстноеМеню" id="110"/>
-															<ExtendedTooltip name="КодировкаФайлаРасширеннаяПодсказка" id="111"/>
-														</InputField>
+														</CheckBoxField>
 													</ChildItems>
 												</UsualGroup>
 												<UsualGroup name="Договор" id="30">
@@ -662,6 +685,17 @@
 		</Attribute>
 		<Attribute name="ПараметрыПодключаемыхКоманд" id="7">
 			<Type/>
+		</Attribute>
+		<Attribute name="ЗарплатныйПроектПоддерживаетПеречисленияВЦифровыхРублях" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зарплатный проект поддерживает перечисления в цифровых рублях</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>

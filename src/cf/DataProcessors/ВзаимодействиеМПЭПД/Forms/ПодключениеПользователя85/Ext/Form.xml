@@ -367,13 +367,18 @@
 											<v8:content>Группа доверенность</v8:content>
 										</v8:item>
 									</Title>
-									<Group>Vertical</Group>
+									<Group>AlwaysHorizontal</Group>
 									<VerticalSpacing>None</VerticalSpacing>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаДоверенностьРасширеннаяПодсказка" id="130"/>
 									<ChildItems>
+										<InputField name="Доверенность" id="555">
+											<DataPath>Доверенность</DataPath>
+											<ContextMenu name="ДоверенностьКонтекстноеМеню" id="556"/>
+											<ExtendedTooltip name="ДоверенностьРасширеннаяПодсказка" id="557"/>
+										</InputField>
 										<LabelDecoration name="ГиперссылкаНаДоверенность" id="447">
 											<Title formatted="false">
 												<v8:item>

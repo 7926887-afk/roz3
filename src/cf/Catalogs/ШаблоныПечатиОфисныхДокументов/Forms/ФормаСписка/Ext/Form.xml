@@ -5,6 +5,7 @@
 	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -12,6 +13,7 @@
 			<DataPath>Назначение</DataPath>
 			<EditMode>EnterOnInput</EditMode>
 			<AutoEditMode>true</AutoEditMode>
+			<ClearButton>true</ClearButton>
 			<ContextMenu name="НазначениеКонтекстноеМеню" id="39"/>
 			<ExtendedTooltip name="НазначениеРасширеннаяПодсказка" id="40"/>
 			<Events>
@@ -23,6 +25,7 @@
 			<DefaultItem>true</DefaultItem>
 			<RowSelectionMode>Cell</RowSelectionMode>
 			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<InitialRowActivation>Activate</InitialRowActivation>
 			<EnableStartDrag>true</EnableStartDrag>
 			<FileDragMode>AsFile</FileDragMode>
 			<DataPath>Список</DataPath>
@@ -443,4 +446,11 @@
 			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
 	</Commands>
+	<Parameters>
+		<Parameter name="Назначение">
+			<Type>
+				<v8:Type>cfg:EnumRef.НазначенияШаблоновПечатиОфисныхДокументов</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
 </Form>

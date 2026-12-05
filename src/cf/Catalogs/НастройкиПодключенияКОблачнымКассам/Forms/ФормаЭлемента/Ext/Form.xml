@@ -295,11 +295,19 @@
 																	<DataPath>Логин</DataPath>
 																	<ContextMenu name="ЛогинКонтекстноеМеню" id="121"/>
 																	<ExtendedTooltip name="ЛогинРасширеннаяПодсказка" id="122"/>
+																	<Events>
+																		<Event name="OnChange">ЛогинПриИзменении</Event>
+																	</Events>
 																</InputField>
 																<InputField name="Пароль" id="123">
 																	<DataPath>Пароль</DataPath>
+																	<PasswordMode>true</PasswordMode>
 																	<ContextMenu name="ПарольКонтекстноеМеню" id="124"/>
 																	<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="125"/>
+																	<Events>
+																		<Event name="OnChange">ПарольПриИзменении</Event>
+																		<Event name="StartChoice">ПарольНачалоВыбора</Event>
+																	</Events>
 																</InputField>
 																<Button name="ПроверитьПодключениеBasic" id="203">
 																	<Type>UsualButton</Type>
@@ -323,6 +331,10 @@
 																	<PasswordMode>true</PasswordMode>
 																	<ContextMenu name="ТокенКонтекстноеМеню" id="118"/>
 																	<ExtendedTooltip name="ТокенРасширеннаяПодсказка" id="119"/>
+																	<Events>
+																		<Event name="OnChange">ТокенПриИзменении</Event>
+																		<Event name="StartChoice">ТокенНачалоВыбора</Event>
+																	</Events>
 																</InputField>
 																<Button name="ПроверитьПодключениеBearer" id="205">
 																	<Type>UsualButton</Type>
@@ -346,6 +358,9 @@
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="ИдентификаторМагазинаКонтекстноеМеню" id="12"/>
 																	<ExtendedTooltip name="ИдентификаторМагазинаРасширеннаяПодсказка" id="13"/>
+																	<Events>
+																		<Event name="OnChange">ИдентификаторМагазинаПриИзменении</Event>
+																	</Events>
 																</InputField>
 																<InputField name="СекретныйКлючМагазина" id="8">
 																	<DataPath>СекретныйКлючМагазина</DataPath>
@@ -353,12 +368,19 @@
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="СекретныйКлючМагазинаКонтекстноеМеню" id="9"/>
 																	<ExtendedTooltip name="СекретныйКлючМагазинаРасширеннаяПодсказка" id="10"/>
+																	<Events>
+																		<Event name="OnChange">СекретныйКлючМагазинаПриИзменении</Event>
+																		<Event name="StartChoice">СекретныйКлючМагазинаНачалоВыбора</Event>
+																	</Events>
 																</InputField>
 																<InputField name="ИдентификаторГруппыКасс" id="14">
 																	<DataPath>ИдентификаторГруппыКасс</DataPath>
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="ИдентификаторГруппыКассКонтекстноеМеню" id="15"/>
 																	<ExtendedTooltip name="ИдентификаторГруппыКассРасширеннаяПодсказка" id="16"/>
+																	<Events>
+																		<Event name="OnChange">ИдентификаторГруппыКассПриИзменении</Event>
+																	</Events>
 																</InputField>
 																<Button name="ПроверитьПодключениеSalesRegisterGroup" id="207">
 																	<Type>UsualButton</Type>

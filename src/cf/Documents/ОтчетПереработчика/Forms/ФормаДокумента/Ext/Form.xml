@@ -661,11 +661,12 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Продукция.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПродукцияРасширеннаяПодсказка" id="171"/>
 					<ChildItems>
 						<Table name="Продукция" id="489">
 							<Representation>List</Representation>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -955,7 +956,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="184"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаЗапасыСпособРаспределения" id="725">
@@ -1055,6 +1056,11 @@
 							</ContextMenu>
 							<AutoCommandBar name="ЗапасыКоманднаяПанель" id="38">
 								<ChildItems>
+									<Button name="ЗапасыДобавить" id="1268">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ЗапасыДобавитьРасширеннаяПодсказка" id="1269"/>
+									</Button>
 									<ButtonGroup name="ЗапасыФлажки" id="1146">
 										<Title>
 											<v8:item>
@@ -1068,6 +1074,7 @@
 												<v8:content>Запасы флажки</v8:content>
 											</v8:item>
 										</ToolTip>
+										<Representation>Compact</Representation>
 										<ExtendedTooltip name="ЗапасыФлажкиРасширеннаяПодсказка" id="1147"/>
 										<ChildItems>
 											<Button name="ЗапасыУстановитьФлажки" id="418">
@@ -1086,7 +1093,7 @@
 												<Title>
 													<v8:item>
 														<v8:lang>ru</v8:lang>
-														<v8:content>Изменить выделенные</v8:content>
+														<v8:content>Изменить</v8:content>
 													</v8:item>
 												</Title>
 												<ToolTip>
@@ -1099,11 +1106,6 @@
 											</Popup>
 										</ChildItems>
 									</ButtonGroup>
-									<Button name="ЗапасыДобавить" id="1268">
-										<Type>CommandBarButton</Type>
-										<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
-										<ExtendedTooltip name="ЗапасыДобавитьРасширеннаяПодсказка" id="1269"/>
-									</Button>
 									<ButtonGroup name="ГруппаСтандартныеКомандыЗапасы" id="366">
 										<Title>
 											<v8:item>
@@ -1560,7 +1562,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РаспределениеЗапасов.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ТЧРаспределениеЗапасовРасширеннаяПодсказка" id="731"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаРаспределениеГоризонтально" id="732">
@@ -2016,7 +2018,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Отходы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаОтходыРасширеннаяПодсказка" id="202"/>
 					<ChildItems>
 						<Table name="Отходы" id="64">
@@ -2250,7 +2252,7 @@
 					<Group>Horizontal</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>КоличествоСтрокРасходы</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРасходыРасширеннаяПодсказка" id="211"/>
 					<ChildItems>
 						<Pages name="СтраницыРасходы" id="576">
@@ -2601,7 +2603,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПредоплатаРасширеннаяПодсказка" id="276"/>
 					<ChildItems>
 						<Table name="Предоплата" id="277">

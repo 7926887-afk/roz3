@@ -490,7 +490,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="100"/>
 					<ChildItems>
 						<Table name="Запасы" id="10">
@@ -500,6 +500,7 @@
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<InitialRowActivation>Activate</InitialRowActivation>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -845,7 +846,7 @@
 					<HorizontalSpacing>OneAndHalf</HorizontalSpacing>
 					<VerticalSpacing>OneAndHalf</VerticalSpacing>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>false</ScrollOnCompress>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="102"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаДополнительноОбщая" id="197">

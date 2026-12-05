@@ -277,13 +277,6 @@
 											</Button>
 										</ChildItems>
 									</ButtonGroup>
-									<Button name="КассыККМКассыПосмотретьСписокТоваров" id="78">
-										<Type>CommandBarButton</Type>
-										<Visible>false</Visible>
-										<CommandName>Form.Command.КассыПосмотретьСписокТоваров</CommandName>
-										<RepresentationInContextMenu>OnlyInContextMenu</RepresentationInContextMenu>
-										<ExtendedTooltip name="КассыККМКассыПосмотретьСписокТоваровРасширеннаяПодсказка" id="158"/>
-									</Button>
 									<Button name="КассыККМКассыОткрытьПравилоОбмена" id="82">
 										<Type>CommandBarButton</Type>
 										<CommandName>Form.Command.КассыОткрытьПравилоОбмена</CommandName>
@@ -909,7 +902,6 @@
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>
 			<UseAlways>
-				<Field>~КассыККМ.ПравилоВыгрузки</Field>
 				<Field>КассыККМ.ДатаЗагрузки</Field>
 				<Field>КассыККМ.КассаККМ</Field>
 				<Field>КассыККМ.ПодключаемоеОборудование</Field>
@@ -928,25 +920,14 @@
 		КОГДА СправочникПодключаемоеОборудование.УзелИнформационнойБазы.ВыгрузкаВыполнена
 			ТОГДА 1
 		ИНАЧЕ ВЫБОР
-				КОГДА СправочникПодключаемоеОборудование.УзелИнформационнойБазы.ДатаВыгрузки &gt; ДАТАВРЕМЯ(1, 1, 1)
-					ТОГДА 0
-				ИНАЧЕ 1
-			КОНЕЦ
+			КОГДА СправочникПодключаемоеОборудование.УзелИнформационнойБазы.ДатаВыгрузки &gt; ДАТАВРЕМЯ(1, 1, 1)
+				ТОГДА 0
+			ИНАЧЕ 1
+		КОНЕЦ
 	КОНЕЦ КАК ИндексКартинкиВыгрузки,
 	СправочникПодключаемоеОборудование.ПравилоОбмена КАК ПравилоОбмена,
 	КассыККМ.Ссылка КАК КассаККМ,
-	ВЫБОР
-		КОГДА 1 В
-				(ВЫБРАТЬ
-					1 КАК Поле1
-				ИЗ
-					РегистрСведений.УдалитьКодыТоваровПодключаемогоОборудованияOffline.Изменения КАК КодыТоваров
-				ГДЕ
-					КодыТоваров.ПравилоОбмена = СправочникПодключаемоеОборудование.ПравилоОбмена
-					И КодыТоваров.Узел = СправочникПодключаемоеОборудование.УзелИнформационнойБазы)
-			ТОГДА 0
-		ИНАЧЕ 1
-	КОНЕЦ КАК Изменения,
+	1 КАК Изменения,
 	СправочникПодключаемоеОборудование.ПравилоОбмена.СтруктурнаяЕдиница КАК Склад,
 	ВЫБОР
 		КОГДА СправочникПодключаемоеОборудование.РабочееМесто = &amp;ТекущееРабочееМесто
@@ -956,7 +937,7 @@
 ИЗ
 	Справочник.ОфлайнОборудование КАК СправочникПодключаемоеОборудование
 		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.КассыККМ КАК КассыККМ
-		ПО (КассыККМ.ОфлайнОборудование = СправочникПодключаемоеОборудование.Ссылка)
+		ПО КассыККМ.ОфлайнОборудование = СправочникПодключаемоеОборудование.Ссылка
 ГДЕ
 	СправочникПодключаемоеОборудование.ТипОфлайнОборудования = ЗНАЧЕНИЕ(Перечисление.ТипыОфлайнОборудования.ККМ)
 	И НЕ КассыККМ.ПометкаУдаления</QueryText>
@@ -971,38 +952,6 @@
 					</dcssch:title>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ВалютаДенежныхСредств</dcssch:dataPath>
-					<dcssch:field>ВалютаДенежныхСредств</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ИмяПредопределенныхДанных</dcssch:dataPath>
-					<dcssch:field>ИмяПредопределенныхДанных</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Ссылка</dcssch:dataPath>
-					<dcssch:field>Ссылка</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Код</dcssch:dataPath>
-					<dcssch:field>Код</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>СтруктурнаяЕдиница</dcssch:dataPath>
-					<dcssch:field>СтруктурнаяЕдиница</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ИспользоватьБезПодключенияОборудования</dcssch:dataPath>
-					<dcssch:field>ИспользоватьБезПодключенияОборудования</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Подразделение</dcssch:dataPath>
-					<dcssch:field>Подразделение</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ЭлектронныйЧекSMSПередаютсяПрограммой1С</dcssch:dataPath>
-					<dcssch:field>ЭлектронныйЧекSMSПередаютсяПрограммой1С</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ДатаЗагрузки</dcssch:dataPath>
 					<dcssch:field>ДатаЗагрузки</dcssch:field>
 					<dcssch:title xsi:type="v8:LocalStringType">
@@ -1011,38 +960,6 @@
 							<v8:content>Дата загрузки</v8:content>
 						</v8:item>
 					</dcssch:title>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>СчетУчета</dcssch:dataPath>
-					<dcssch:field>СчетУчета</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ТипКассы</dcssch:dataPath>
-					<dcssch:field>ТипКассы</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>СоздаватьВыемку</dcssch:dataPath>
-					<dcssch:field>СоздаватьВыемку</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ЭлектронныйЧекEmailПередаютсяПрограммой1С</dcssch:dataPath>
-					<dcssch:field>ЭлектронныйЧекEmailПередаютсяПрограммой1С</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Наименование</dcssch:dataPath>
-					<dcssch:field>Наименование</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>СерийныйНомер</dcssch:dataPath>
-					<dcssch:field>СерийныйНомер</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ТипОборудования</dcssch:dataPath>
-					<dcssch:field>ТипОборудования</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>СоздаватьПоступлениеВКассу</dcssch:dataPath>
-					<dcssch:field>СоздаватьПоступлениеВКассу</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ВыгрузкаВыполнена</dcssch:dataPath>
@@ -1055,22 +972,6 @@
 					</dcssch:title>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>КассаДляРозничнойВыручки</dcssch:dataPath>
-					<dcssch:field>КассаДляРозничнойВыручки</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>МинимальныйОстатокВКассеККМ</dcssch:dataPath>
-					<dcssch:field>МинимальныйОстатокВКассеККМ</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ИспользоватьАвторизациюПоОтветственному</dcssch:dataPath>
-					<dcssch:field>ИспользоватьАвторизациюПоОтветственному</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ИсточникФИОКассираВЧеке</dcssch:dataPath>
-					<dcssch:field>ИсточникФИОКассираВЧеке</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>КассаККМ</dcssch:dataPath>
 					<dcssch:field>КассаККМ</dcssch:field>
 					<dcssch:title xsi:type="v8:LocalStringType">
@@ -1079,26 +980,6 @@
 							<v8:content>Касса ККМ</v8:content>
 						</v8:item>
 					</dcssch:title>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ШаблонЧекаПродажи</dcssch:dataPath>
-					<dcssch:field>ШаблонЧекаПродажи</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ШаблонЧекаВозврата</dcssch:dataPath>
-					<dcssch:field>ШаблонЧекаВозврата</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ОфлайнОборудование</dcssch:dataPath>
-					<dcssch:field>ОфлайнОборудование</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>НеПечататьБумажныйЧек</dcssch:dataPath>
-					<dcssch:field>НеПечататьБумажныйЧек</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Предопределенный</dcssch:dataPath>
-					<dcssch:field>Предопределенный</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ПодключаемоеОборудование</dcssch:dataPath>
@@ -1155,10 +1036,6 @@
 					<dcssch:field>ПравилоОбмена</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Владелец</dcssch:dataPath>
-					<dcssch:field>Владелец</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ПодключеноКТекущемуРабочемуМесту</dcssch:dataPath>
 					<dcssch:field>ПодключеноКТекущемуРабочемуМесту</dcssch:field>
 					<dcssch:title xsi:type="v8:LocalStringType">
@@ -1169,28 +1046,100 @@
 					</dcssch:title>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
-					<dcssch:field>ПометкаУдаления</dcssch:field>
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Проект</dcssch:dataPath>
-					<dcssch:field>Проект</dcssch:field>
+					<dcssch:dataPath>Код</dcssch:dataPath>
+					<dcssch:field>Код</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>УдалитьШаблонЧекаПродажи</dcssch:dataPath>
-					<dcssch:field>УдалитьШаблонЧекаПродажи</dcssch:field>
+					<dcssch:dataPath>СтруктурнаяЕдиница</dcssch:dataPath>
+					<dcssch:field>СтруктурнаяЕдиница</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>УдалитьШаблонЧекаВозврата</dcssch:dataPath>
-					<dcssch:field>УдалитьШаблонЧекаВозврата</dcssch:field>
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипКассы</dcssch:dataPath>
+					<dcssch:field>ТипКассы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВалютаДенежныхСредств</dcssch:dataPath>
+					<dcssch:field>ВалютаДенежныхСредств</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СчетУчета</dcssch:dataPath>
+					<dcssch:field>СчетУчета</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИспользоватьБезПодключенияОборудования</dcssch:dataPath>
+					<dcssch:field>ИспользоватьБезПодключенияОборудования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЭлектронныйЧекSMSПередаютсяПрограммой1С</dcssch:dataPath>
+					<dcssch:field>ЭлектронныйЧекSMSПередаютсяПрограммой1С</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЭлектронныйЧекEmailПередаютсяПрограммой1С</dcssch:dataPath>
+					<dcssch:field>ЭлектронныйЧекEmailПередаютсяПрограммой1С</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СерийныйНомер</dcssch:dataPath>
+					<dcssch:field>СерийныйНомер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипОборудования</dcssch:dataPath>
+					<dcssch:field>ТипОборудования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СоздаватьВыемку</dcssch:dataPath>
+					<dcssch:field>СоздаватьВыемку</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СоздаватьПоступлениеВКассу</dcssch:dataPath>
+					<dcssch:field>СоздаватьПоступлениеВКассу</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КассаДляРозничнойВыручки</dcssch:dataPath>
+					<dcssch:field>КассаДляРозничнойВыручки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МинимальныйОстатокВКассеККМ</dcssch:dataPath>
+					<dcssch:field>МинимальныйОстатокВКассеККМ</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИсточникФИОКассираВЧеке</dcssch:dataPath>
+					<dcssch:field>ИсточникФИОКассираВЧеке</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОфлайнОборудование</dcssch:dataPath>
+					<dcssch:field>ОфлайнОборудование</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НеПечататьБумажныйЧек</dcssch:dataPath>
+					<dcssch:field>НеПечататьБумажныйЧек</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>СверятьСДаннымиОФД</dcssch:dataPath>
 					<dcssch:field>СверятьСДаннымиОФД</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ШаблонЧекаПродажи</dcssch:dataPath>
+					<dcssch:field>ШаблонЧекаПродажи</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ШаблонЧекаВозврата</dcssch:dataPath>
+					<dcssch:field>ШаблонЧекаВозврата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ЗаполнятьОтветственногоВЧекеИзЗаказа</dcssch:dataPath>
 					<dcssch:field>ЗаполнятьОтветственногоВЧекеИзЗаказа</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проект</dcssch:dataPath>
+					<dcssch:field>Проект</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>РасчетВИнтернете</dcssch:dataPath>
@@ -1199,6 +1148,26 @@
 				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>СайтФискализации</dcssch:dataPath>
 					<dcssch:field>СайтФискализации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Предопределенный</dcssch:dataPath>
+					<dcssch:field>Предопределенный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИмяПредопределенныхДанных</dcssch:dataPath>
+					<dcssch:field>ИмяПредопределенныхДанных</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Владелец</dcssch:dataPath>
+					<dcssch:field>Владелец</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Наименование</dcssch:dataPath>
+					<dcssch:field>Наименование</dcssch:field>
 				</Field>
 				<Parameter>
 					<dcssch:name>ТекущееРабочееМесто</dcssch:name>
@@ -1308,7 +1277,6 @@
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>
 			<UseAlways>
-				<Field>~Весы.ПравилоВыгрузки</Field>
 				<Field>Весы.ПодключаемоеОборудование</Field>
 				<Field>Весы.ПравилоОбмена</Field>
 			</UseAlways>
@@ -1323,25 +1291,14 @@
 		КОГДА СправочникПодключаемоеОборудование.УзелИнформационнойБазы.ВыгрузкаВыполнена
 			ТОГДА 1
 		ИНАЧЕ ВЫБОР
-				КОГДА СправочникПодключаемоеОборудование.УзелИнформационнойБазы.ДатаВыгрузки &gt; ДАТАВРЕМЯ(1, 1, 1)
-					ТОГДА 0
-				ИНАЧЕ 1
-			КОНЕЦ
+			КОГДА СправочникПодключаемоеОборудование.УзелИнформационнойБазы.ДатаВыгрузки &gt; ДАТАВРЕМЯ(1, 1, 1)
+				ТОГДА 0
+			ИНАЧЕ 1
+		КОНЕЦ
 	КОНЕЦ КАК ИндексКартинкиВыгрузки,
 	СправочникПодключаемоеОборудование.ПравилоОбмена КАК ПравилоОбмена,
 	СправочникПодключаемоеОборудование.ПравилоОбмена.СтруктурнаяЕдиница КАК Склад,
-	ВЫБОР
-		КОГДА 1 В
-				(ВЫБРАТЬ
-					1 КАК Поле1
-				ИЗ
-					РегистрСведений.УдалитьКодыТоваровПодключаемогоОборудованияOffline.Изменения КАК КодыТоваров
-				ГДЕ
-					КодыТоваров.ПравилоОбмена = СправочникПодключаемоеОборудование.ПравилоОбмена
-					И КодыТоваров.Узел = СправочникПодключаемоеОборудование.УзелИнформационнойБазы)
-			ТОГДА 0
-		ИНАЧЕ 1
-	КОНЕЦ КАК Изменения,
+	1 КАК Изменения,
 	ВЫБОР
 		КОГДА СправочникПодключаемоеОборудование.РабочееМесто = &amp;ТекущееРабочееМесто
 			ТОГДА ИСТИНА
@@ -1354,14 +1311,6 @@
 	И СправочникПодключаемоеОборудование.УстройствоИспользуется
 	И НЕ СправочникПодключаемоеОборудование.ПометкаУдаления</QueryText>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ПараметрыРегистрации</dcssch:dataPath>
-					<dcssch:field>ПараметрыРегистрации</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>РабочееМесто</dcssch:dataPath>
-					<dcssch:field>РабочееМесто</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>Изменения</dcssch:dataPath>
 					<dcssch:field>Изменения</dcssch:field>
 					<dcssch:title xsi:type="v8:LocalStringType">
@@ -1372,96 +1321,8 @@
 					</dcssch:title>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>УстройствоИспользуется</dcssch:dataPath>
-					<dcssch:field>УстройствоИспользуется</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Организация</dcssch:dataPath>
-					<dcssch:field>Организация</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ИмяПредопределенныхДанных</dcssch:dataPath>
-					<dcssch:field>ИмяПредопределенныхДанных</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Ссылка</dcssch:dataPath>
-					<dcssch:field>Ссылка</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ТипОборудования</dcssch:dataPath>
-					<dcssch:field>ТипОборудования</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ТипПодключения</dcssch:dataPath>
-					<dcssch:field>ТипПодключения</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ДрайверОборудования</dcssch:dataPath>
-					<dcssch:field>ДрайверОборудования</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Параметры</dcssch:dataPath>
-					<dcssch:field>Параметры</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Наименование</dcssch:dataPath>
-					<dcssch:field>Наименование</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>СерийныйНомер</dcssch:dataPath>
-					<dcssch:field>СерийныйНомер</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>СпособФорматноЛогическогоКонтроля</dcssch:dataPath>
-					<dcssch:field>СпособФорматноЛогическогоКонтроля</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ДопустимоеРасхождениеФорматноЛогическогоКонтроля</dcssch:dataPath>
-					<dcssch:field>ДопустимоеРасхождениеФорматноЛогическогоКонтроля</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ТребуетсяПереустановка</dcssch:dataPath>
-					<dcssch:field>ТребуетсяПереустановка</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ПравилоОбмена</dcssch:dataPath>
 					<dcssch:field>ПравилоОбмена</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ОграничениеДоступа</dcssch:dataPath>
-					<dcssch:field>ОграничениеДоступа</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ТребуетсяУстановка</dcssch:dataPath>
-					<dcssch:field>ТребуетсяУстановка</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>УзелИнформационнойБазы</dcssch:dataPath>
-					<dcssch:field>УзелИнформационнойБазы</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>ИспользуетсяФН36</dcssch:dataPath>
-					<dcssch:field>ИспользуетсяФН36</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>АвтоматическаяФискализация</dcssch:dataPath>
-					<dcssch:field>АвтоматическаяФискализация</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>УдалитьВыводитьОтраслевыеРеквизиты</dcssch:dataPath>
-					<dcssch:field>УдалитьВыводитьОтраслевыеРеквизиты</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>УдалитьВидТранспортаОфлайнОбмена</dcssch:dataPath>
-					<dcssch:field>УдалитьВидТранспортаОфлайнОбмена</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>УдалитьТипОфлайнОборудования</dcssch:dataPath>
-					<dcssch:field>УдалитьТипОфлайнОборудования</dcssch:field>
-				</Field>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Предопределенный</dcssch:dataPath>
-					<dcssch:field>Предопределенный</dcssch:field>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ПодключаемоеОборудование</dcssch:dataPath>
@@ -1524,8 +1385,124 @@
 					</dcssch:title>
 				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УстройствоИспользуется</dcssch:dataPath>
+					<dcssch:field>УстройствоИспользуется</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипПодключения</dcssch:dataPath>
+					<dcssch:field>ТипПодключения</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипОборудования</dcssch:dataPath>
+					<dcssch:field>ТипОборудования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДрайверОборудования</dcssch:dataPath>
+					<dcssch:field>ДрайверОборудования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Параметры</dcssch:dataPath>
+					<dcssch:field>Параметры</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РабочееМесто</dcssch:dataPath>
+					<dcssch:field>РабочееМесто</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СерийныйНомер</dcssch:dataPath>
+					<dcssch:field>СерийныйНомер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СпособФорматноЛогическогоКонтроля</dcssch:dataPath>
+					<dcssch:field>СпособФорматноЛогическогоКонтроля</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДопустимоеРасхождениеФорматноЛогическогоКонтроля</dcssch:dataPath>
+					<dcssch:field>ДопустимоеРасхождениеФорматноЛогическогоКонтроля</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТребуетсяПереустановка</dcssch:dataPath>
+					<dcssch:field>ТребуетсяПереустановка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТребуетсяУстановка</dcssch:dataPath>
+					<dcssch:field>ТребуетсяУстановка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УзелИнформационнойБазы</dcssch:dataPath>
+					<dcssch:field>УзелИнформационнойБазы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>АвтоматическаяФискализация</dcssch:dataPath>
+					<dcssch:field>АвтоматическаяФискализация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИспользуетсяФН36</dcssch:dataPath>
+					<dcssch:field>ИспользуетсяФН36</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьВыводитьОтраслевыеРеквизиты</dcssch:dataPath>
+					<dcssch:field>УдалитьВыводитьОтраслевыеРеквизиты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьВидТранспортаОфлайнОбмена</dcssch:dataPath>
+					<dcssch:field>УдалитьВидТранспортаОфлайнОбмена</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьТипОфлайнОборудования</dcssch:dataPath>
+					<dcssch:field>УдалитьТипОфлайнОборудования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>АдресТехподдержки</dcssch:dataPath>
+					<dcssch:field>АдресТехподдержки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТелефонТехподдержки</dcssch:dataPath>
+					<dcssch:field>ТелефонТехподдержки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЭлектроннаяПочтаТехподдержки</dcssch:dataPath>
+					<dcssch:field>ЭлектроннаяПочтаТехподдержки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ШаблонДисплеяПокупателя</dcssch:dataPath>
+					<dcssch:field>ШаблонДисплеяПокупателя</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОграничениеДоступа</dcssch:dataPath>
+					<dcssch:field>ОграничениеДоступа</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПараметрыРегистрации</dcssch:dataPath>
+					<dcssch:field>ПараметрыРегистрации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КонтактнаяИнформация</dcssch:dataPath>
+					<dcssch:field>КонтактнаяИнформация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Предопределенный</dcssch:dataPath>
+					<dcssch:field>Предопределенный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИмяПредопределенныхДанных</dcssch:dataPath>
+					<dcssch:field>ИмяПредопределенныхДанных</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
 					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Наименование</dcssch:dataPath>
+					<dcssch:field>Наименование</dcssch:field>
 				</Field>
 				<Parameter>
 					<dcssch:name>ТекущееРабочееМесто</dcssch:name>
@@ -1811,25 +1788,6 @@
 			</ToolTip>
 			<Action>КассыТоварыОчистить</Action>
 			<Representation>Picture</Representation>
-			<CurrentRowUse>Use</CurrentRowUse>
-			<AssociatedTableElementId xsi:type="xs:string">КассыККМ</AssociatedTableElementId>
-			<SelectedRowsUse>DontUse</SelectedRowsUse>
-		</Command>
-		<Command name="КассыПосмотретьСписокТоваров" id="5">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Посмотреть список товаров</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Посмотреть список товаров к выгрузке на ККМ</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Action>КассыПосмотретьСписокТоваров</Action>
-			<Representation>TextPicture</Representation>
 			<CurrentRowUse>Use</CurrentRowUse>
 			<AssociatedTableElementId xsi:type="xs:string">КассыККМ</AssociatedTableElementId>
 			<SelectedRowsUse>DontUse</SelectedRowsUse>

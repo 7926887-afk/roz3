@@ -380,6 +380,16 @@
 			<ContextMenu name="ПланДоставкиКонтекстноеМеню" id="2"/>
 			<AutoCommandBar name="ПланДоставкиКоманднаяПанель" id="3">
 				<ChildItems>
+					<Button name="ФормаОбновить" id="64">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Обновить</CommandName>
+						<ExtendedTooltip name="ФормаОбновитьРасширеннаяПодсказка" id="65"/>
+					</Button>
+					<Button name="ПланДоставкиКнопка1" id="295">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ПланДоставки.StandardCommand.Add</CommandName>
+						<ExtendedTooltip name="ПланДоставкиКнопка1РасширеннаяПодсказка" id="296"/>
+					</Button>
 					<ButtonGroup name="ЗапасыФлажки" id="286">
 						<Title>
 							<v8:item>
@@ -393,6 +403,7 @@
 								<v8:content>Запасы флажки</v8:content>
 							</v8:item>
 						</ToolTip>
+						<Representation>Compact</Representation>
 						<ExtendedTooltip name="ЗапасыФлажкиРасширеннаяПодсказка" id="287"/>
 						<ChildItems>
 							<Button name="ПланДоставкиУстановитьФлажки" id="288">
@@ -411,7 +422,7 @@
 								<Title>
 									<v8:item>
 										<v8:lang>ru</v8:lang>
-										<v8:content>Изменить выделенные</v8:content>
+										<v8:content>Изменить</v8:content>
 									</v8:item>
 								</Title>
 								<ToolTip>
@@ -424,16 +435,6 @@
 							</Popup>
 						</ChildItems>
 					</ButtonGroup>
-					<Button name="ФормаОбновить" id="64">
-						<Type>CommandBarButton</Type>
-						<CommandName>Form.Command.Обновить</CommandName>
-						<ExtendedTooltip name="ФормаОбновитьРасширеннаяПодсказка" id="65"/>
-					</Button>
-					<Button name="ПланДоставкиКнопка1" id="295">
-						<Type>CommandBarButton</Type>
-						<CommandName>Form.Item.ПланДоставки.StandardCommand.Add</CommandName>
-						<ExtendedTooltip name="ПланДоставкиКнопка1РасширеннаяПодсказка" id="296"/>
-					</Button>
 					<ButtonGroup name="Группа2" id="276">
 						<Representation>Compact</Representation>
 						<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="277"/>

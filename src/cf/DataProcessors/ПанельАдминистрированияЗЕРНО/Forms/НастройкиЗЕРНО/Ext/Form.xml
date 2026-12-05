@@ -343,6 +343,20 @@
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
+								<Button name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="210">
+									<Type>Hyperlink</Type>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<CommandName>Form.Command.УстановитьСтандартныеНастройкиКлассификатораВидовПродукции</CommandName>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedTooltip name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукцииРасширеннаяПодсказка" id="211">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Настройки ведения учета по товарным категориям (например, даты начала учета, контроль статусов и владельцев кодов маркировки) будут приведены к стандартным значениям классификатора видов продукции.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</Button>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="ГруппаСправочникиПраво" id="179">
@@ -645,6 +659,15 @@
 				</v8:item>
 			</Title>
 			<Action>ОткрытьСписокКлючейРеквизитовОрганизаций</Action>
+		</Command>
+		<Command name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить стандартные настройки классификатора видов продукции</v8:content>
+				</v8:item>
+			</Title>
+			<Action>УстановитьСтандартныеНастройкиКлассификатораВидовПродукции</Action>
 		</Command>
 	</Commands>
 </Form>

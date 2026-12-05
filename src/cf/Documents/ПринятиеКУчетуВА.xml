@@ -237,8 +237,8 @@
 			<FullTextSearchOnInputByString>DontUse</FullTextSearchOnInputByString>
 			<ChoiceDataGetModeOnInputByString>Directly</ChoiceDataGetModeOnInputByString>
 			<DefaultObjectForm>Document.ПринятиеКУчетуВА.Form.ФормаДокумента</DefaultObjectForm>
-			<DefaultListForm/>
-			<DefaultChoiceForm/>
+			<DefaultListForm>Document.ПринятиеКУчетуВА.Form.ФормаСписка</DefaultListForm>
+			<DefaultChoiceForm>Document.ПринятиеКУчетуВА.Form.ФормаВыбора</DefaultChoiceForm>
 			<AuxiliaryObjectForm/>
 			<AuxiliaryListForm/>
 			<AuxiliaryChoiceForm/>
@@ -1014,6 +1014,8 @@
 				</Properties>
 			</Attribute>
 			<Form>ФормаДокумента</Form>
+			<Form>ФормаСписка</Form>
+			<Form>ФормаВыбора</Form>
 			<TabularSection uuid="ab0ce2a7-445b-4bc2-a335-182952c1dc45">
 				<InternalInfo>
 					<xr:GeneratedType name="DocumentTabularSection.ПринятиеКУчетуВА.ВнеоборотныеАктивы" category="TabularSection">

@@ -300,6 +300,7 @@
 		<Event name="BeforeWrite">ПередЗаписью</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -309,6 +310,23 @@
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаШапкаСтаницыПодвалРасширеннаяПодсказка" id="4383"/>
 			<ChildItems>
+				<UsualGroup name="ГруппаВажныеСообщения" id="4800">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа важные сообщения</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа важные сообщения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВажныеСообщенияРасширеннаяПодсказка" id="4801"/>
+				</UsualGroup>
 				<UsualGroup name="Шапка" id="2683">
 					<Title>
 						<v8:item>
@@ -595,6 +613,9 @@
 											</ChoiceParameterLinks>
 											<ContextMenu name="СчетПлательщикаКонтекстноеМеню" id="1839"/>
 											<ExtendedTooltip name="СчетПлательщикаРасширеннаяПодсказка" id="1840"/>
+											<Events>
+												<Event name="OnChange">СчетПлательщикаПриИзменении</Event>
+											</Events>
 										</InputField>
 										<InputField name="Касса" id="1841">
 											<DataPath>Объект.Касса</DataPath>
@@ -1500,7 +1521,7 @@
 												<Table name="РасшифровкаПлатежа" id="50">
 													<Representation>List</Representation>
 													<SkipOnInput>false</SkipOnInput>
-													<HeightInTableRows>1</HeightInTableRows>
+													<HeightInTableRows>5</HeightInTableRows>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
 													<InitialRowActivation>Activate</InitialRowActivation>
@@ -2771,7 +2792,7 @@
 							<ExtendedTooltip name="РасчетыПрочиеРасширеннаяПодсказка" id="845"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаПрочиеРасчеты" id="1133">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2990,7 +3011,7 @@
 							<ExtendedTooltip name="РасчетыПоЭквайрингуРасширеннаяПодсказка" id="1033"/>
 							<ChildItems>
 								<Table name="ЭквайринговыеОперации" id="1034">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3405,7 +3426,7 @@
 							<ExtendedTooltip name="РасчетыПоКредитамРасширеннаяПодсказка" id="1174"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаРасчетыПоКредитам" id="1183">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3654,7 +3675,7 @@
 									<ExtendedTooltip name="ГруппаРасчетыСАгентомРасширеннаяПодсказка" id="1866"/>
 									<ChildItems>
 										<Table name="РасшифровкаПлатежаОтАгента" id="1933">
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3876,7 +3897,7 @@
 							<ChildItems>
 								<Table name="ДокументыПланированияРасшифровкаПлатежа" id="321">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -6616,6 +6637,17 @@
 					<v8:Length>0</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидОперацииДепозит" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции депозит</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыОперацийПоступлениеНаСчет</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

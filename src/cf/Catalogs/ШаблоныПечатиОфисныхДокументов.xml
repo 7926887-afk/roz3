@@ -28,7 +28,7 @@
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Шаблоны КП и договоров</v8:content>
+					<v8:content>Шаблоны печати КП и договоров</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -308,7 +308,7 @@
 			<DefaultObjectForm>Catalog.ШаблоныПечатиОфисныхДокументов.Form.ФормаЭлемента</DefaultObjectForm>
 			<DefaultFolderForm/>
 			<DefaultListForm>Catalog.ШаблоныПечатиОфисныхДокументов.Form.ФормаСписка</DefaultListForm>
-			<DefaultChoiceForm/>
+			<DefaultChoiceForm>Catalog.ШаблоныПечатиОфисныхДокументов.Form.ФормаСписка</DefaultChoiceForm>
 			<DefaultFolderChoiceForm/>
 			<AuxiliaryObjectForm/>
 			<AuxiliaryFolderForm/>
@@ -323,7 +323,7 @@
 			<ObjectPresentation>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Шаблон КП и договора</v8:content>
+					<v8:content>Шаблон печати КП и договора</v8:content>
 				</v8:item>
 			</ObjectPresentation>
 			<ExtendedObjectPresentation/>
@@ -626,6 +626,94 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
+			<Attribute uuid="40384d20-5e6e-499e-a16f-83914f08cb0c">
+				<Properties>
+					<Name>РежимСоздания</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Режим создания</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:string"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c09889da-7fbb-40b4-be34-ad0a06ef6b9f">
+				<Properties>
+					<Name>ИмяСтандартногоМакета</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя стандартного макета</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>300</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:string"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
 			<TabularSection uuid="32bf4d35-ff45-4654-a970-e1ac4c8e1845">
 				<InternalInfo>
 					<xr:GeneratedType name="CatalogTabularSection.ШаблоныПечатиОфисныхДокументов.СвойстваПараметровШаблона" category="TabularSection">
@@ -768,14 +856,30 @@
 			<Form>ФормаЭлемента</Form>
 			<Form>ФормаСписка</Form>
 			<Form>ФормаПечати</Form>
+			<Form>ВыборСтандартногоШаблона</Form>
 			<Template>ФоновоеИзображениеЭлементаКартинкаДокумента_png</Template>
+			<Template>ПустойФайл_docx</Template>
+			<Template>ПустойФайл_odt</Template>
+			<Template>ПустойФайл_pdf</Template>
+			<Template>АктВыполненныхРабот_docx</Template>
+			<Template>АктВыполненныхРабот_odt</Template>
+			<Template>АктВыполненныхРабот_pdf</Template>
+			<Template>ДоговорКуплиПродажиВариант2_docx</Template>
+			<Template>ДоговорКуплиПродажиВариант2_odt</Template>
+			<Template>ДоговорКуплиПродажиВариант2_pdf</Template>
+			<Template>ДоговорОказанияУслугВариант2_docx</Template>
+			<Template>ДоговорОказанияУслугВариант2_odt</Template>
+			<Template>ДоговорОказанияУслугВариант2_pdf</Template>
+			<Template>СчетДоговор_docx</Template>
+			<Template>СчетДоговор_odt</Template>
+			<Template>СчетДоговор_pdf</Template>
 			<Command uuid="ed69dbcf-2cb3-42da-940e-aa5b8e866321">
 				<Properties>
 					<Name>ШаблоныКПДоговоров</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Шаблоны КП и договоров</v8:content>
+							<v8:content>Шаблоны печати КП и договоров</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

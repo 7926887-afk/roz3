@@ -1355,40 +1355,6 @@
 												<Event name="OnChange">ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятияЖурналЗаписиПриИзменении</Event>
 											</Events>
 										</CheckBoxField>
-										<CheckBoxField name="ИспользоватьЧатботов" id="323">
-											<DataPath>ИспользоватьЧатботов</DataPath>
-											<Title>
-												<v8:item>
-													<v8:lang>ru</v8:lang>
-													<v8:content>Использовать чат-бот</v8:content>
-												</v8:item>
-											</Title>
-											<TitleLocation>Right</TitleLocation>
-											<ToolTipRepresentation>Button</ToolTipRepresentation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
-											<CheckBoxType>Switcher</CheckBoxType>
-											<ContextMenu name="ИспользоватьЧатботовКонтекстноеМеню" id="324"/>
-											<ExtendedTooltip name="ИспользоватьЧатботовРасширеннаяПодсказка" id="325">
-												<Title formatted="false">
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Подключить чат-бот Telegram для записи клиентов на ваши услуги. 
-
-Для использования данной возможности необходимо включить опцию «Планировать загрузку ресурсов» в разделе «Работы». 
-
-
-См. "Чат-бот для записи" в разделе CRM - Каналы продаж.
-
-ВАЖНО! Для работы чат-бота в файловой информационной базе, необходимо запустить его в отдельном сеансе приложения. 
-Данная функциональность недоступна для Базовой версии.</v8:content>
-													</v8:item>
-												</Title>
-											</ExtendedTooltip>
-											<Events>
-												<Event name="OnChange">ИспользоватьЧатботовПриИзменении</Event>
-											</Events>
-										</CheckBoxField>
 									</ChildItems>
 								</UsualGroup>
 								<UsualGroup name="СтраницаCRMГруппаСмТакжеИнтеграции" id="8261">
@@ -2401,6 +2367,106 @@
 																				<Event name="OnChange">АрхивироватьЧекиККМПриЗакрытииКассовойСменыПриИзменении</Event>
 																			</Events>
 																		</CheckBoxField>
+																		<UsualGroup name="ГруппаАрхивироватьЧекиККМОтступ" id="9887">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Архивация чеков ККМ</v8:content>
+																				</v8:item>
+																			</Title>
+																			<Group>AlwaysHorizontal</Group>
+																			<Behavior>Usual</Behavior>
+																			<Representation>None</Representation>
+																			<ShowTitle>false</ShowTitle>
+																			<ExtendedTooltip name="ГруппаАрхивироватьЧекиККМОтступРасширеннаяПодсказка" id="9888"/>
+																			<ChildItems>
+																				<LabelDecoration name="АрхивироватьЧекиККМОтступ" id="9889">
+																					<Width>2</Width>
+																					<HorizontalStretch>false</HorizontalStretch>
+																					<ContextMenu name="АрхивироватьЧекиККМОтступКонтекстноеМеню" id="9890"/>
+																					<ExtendedTooltip name="АрхивироватьЧекиККМОтступРасширеннаяПодсказка" id="9891"/>
+																				</LabelDecoration>
+																				<UsualGroup name="ГруппаАрхивироватьЧекиККМПодчиненные" id="9892">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Группа архивировать чеки ККМ подчиненные</v8:content>
+																						</v8:item>
+																					</Title>
+																					<Group>Vertical</Group>
+																					<Behavior>Usual</Behavior>
+																					<Representation>None</Representation>
+																					<ShowTitle>false</ShowTitle>
+																					<ExtendedTooltip name="ГруппаАрхивироватьЧекиККМПодчиненныеРасширеннаяПодсказка" id="9893"/>
+																					<ChildItems>
+																						<CheckBoxField name="АрхивироватьЧекиККМПоРасписанию" id="9894">
+																							<DataPath>АрхивироватьЧекиККМПоРасписанию</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Автоматически по расписанию</v8:content>
+																								</v8:item>
+																							</Title>
+																							<TitleLocation>Right</TitleLocation>
+																							<ToolTipRepresentation>Button</ToolTipRepresentation>
+																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
+																							<CheckBoxType>Switcher</CheckBoxType>
+																							<ContextMenu name="АрхивироватьЧекиККМПоРасписаниюКонтекстноеМеню" id="9895"/>
+																							<ExtendedTooltip name="АрхивироватьЧекиККМПоРасписаниюРасширеннаяПодсказка" id="9896">
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>При включенной опции, начиная с указанной даты, для проведенных отчетов о розничных продажах со статусом смены "Закрыта" будет выполнена архивация.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<Events>
+																								<Event name="OnChange">АрхивироватьЧекиККМПоРасписаниюПриИзменении</Event>
+																							</Events>
+																						</CheckBoxField>
+																						<InputField name="ДатаНачалаАрхивацииЧековККМ" id="10063">
+																							<DataPath>ДатаНачалаАрхивацииЧековККМ</DataPath>
+																							<Title>
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Дата начала</v8:content>
+																								</v8:item>
+																							</Title>
+																							<ToolTipRepresentation>Button</ToolTipRepresentation>
+																							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																							<ContextMenu name="ДатаНачалаАрхивацииЧековККМКонтекстноеМеню" id="10064"/>
+																							<ExtendedTooltip name="ДатаНачалаАрхивацииЧековККМРасширеннаяПодсказка" id="10065">
+																								<Title formatted="false">
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Дата начала архивации отчетов о розничных продажах.</v8:content>
+																									</v8:item>
+																								</Title>
+																							</ExtendedTooltip>
+																							<Events>
+																								<Event name="OnChange">ДатаНачалаАрхивацииЧековККМПриИзменении</Event>
+																							</Events>
+																						</InputField>
+																						<LabelDecoration name="РасписаниеАрхивацииЧековККМ" id="9898">
+																							<AutoMaxWidth>false</AutoMaxWidth>
+																							<Title formatted="false">
+																								<v8:item>
+																									<v8:lang>ru</v8:lang>
+																									<v8:content>Расписание</v8:content>
+																								</v8:item>
+																							</Title>
+																							<Hyperlink>true</Hyperlink>
+																							<ContextMenu name="РасписаниеАрхивацииЧековККМКонтекстноеМеню" id="9899"/>
+																							<ExtendedTooltip name="РасписаниеАрхивацииЧековККМРасширеннаяПодсказка" id="9900"/>
+																							<Events>
+																								<Event name="Click">РасписаниеАрхивацииЧековККМНажатие</Event>
+																							</Events>
+																						</LabelDecoration>
+																					</ChildItems>
+																				</UsualGroup>
+																			</ChildItems>
+																		</UsualGroup>
 																		<CheckBoxField name="УдалятьНепробитыеЧекиПриЗакрытииКассовойСмены" id="404">
 																			<DataPath>УдалятьНепробитыеЧекиПриЗакрытииКассовойСмены</DataPath>
 																			<Title>
@@ -6876,6 +6942,49 @@
 										<Event name="OnChange">ФункциональнаяОпцияИспользоватьРегламентированныйУчетЗарплатыИКадровПриИзменении</Event>
 									</Events>
 								</CheckBoxField>
+								<UsualGroup name="ГруппаФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавку" id="9730">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа функциональная опция использовать работу на неполную ставку</v8:content>
+										</v8:item>
+									</Title>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавкуРасширеннаяПодсказка" id="9731"/>
+									<ChildItems>
+										<LabelDecoration name="ФункциональнаяОпцияИспользоватьРаботуНаНеполнойСтавкеОтступ" id="9727">
+											<Width>2</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="ФункциональнаяОпцияИспользоватьРаботуНаНеполнойСтавкеОтступКонтекстноеМеню" id="9728"/>
+											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьРаботуНаНеполнойСтавкеОтступРасширеннаяПодсказка" id="9729"/>
+										</LabelDecoration>
+										<CheckBoxField name="ФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавку" id="9732">
+											<DataPath>ФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавку</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Неполная ставка</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Оформление сотрудников на неполный рабочий день. При заполнении "Начисления зарплаты" отработанные часы и оплата труда будут рассчитываться в соответствии с количеством ставок.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Switcher</CheckBoxType>
+											<ContextMenu name="ФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавкуКонтекстноеМеню" id="9733"/>
+											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавкуРасширеннаяПодсказка" id="9734"/>
+											<Events>
+												<Event name="OnChange">ФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавкуПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</Page>
 						<Page name="СтраницаКомпания" id="676">
@@ -9050,17 +9159,6 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="ИспользоватьЧатботов" id="62">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Использовать чат-бот</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:boolean</v8:Type>
-			</Type>
-		</Attribute>
 		<Attribute name="ФункциональнаяОпцияИспользоватьАвтоматическиеСкидкиНаценки" id="64">
 			<Title>
 				<v8:item>
@@ -10351,6 +10449,42 @@
 			</Title>
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФункциональнаяОпцияИспользоватьРаботуНаНеполнуюСтавку" id="6088">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Функциональная опция использовать работу на неполную ставку</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АрхивироватьЧекиККМПоРасписанию" id="126">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Архивировать чеки ККМ по расписанию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаНачалаАрхивацииЧековККМ" id="145">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата начала архивации чеков ККМ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
 			</Type>
 		</Attribute>
 	</Attributes>

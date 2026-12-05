@@ -64,9 +64,17 @@
 			<DataPath>Пароль</DataPath>
 			<HorizontalStretch>false</HorizontalStretch>
 			<PasswordMode>true</PasswordMode>
+			<ChoiceButton>true</ChoiceButton>
 			<AutoMarkIncomplete>true</AutoMarkIncomplete>
+			<ChoiceButtonPicture>
+				<xr:Ref>CommonPicture.ВводимыеСимволыВидны</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</ChoiceButtonPicture>
 			<ContextMenu name="ПарольКонтекстноеМеню" id="13"/>
 			<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="14"/>
+			<Events>
+				<Event name="StartChoice">ПарольНачалоВыбора</Event>
+			</Events>
 		</InputField>
 		<Button name="ЗапуститьАвтоматическоеПолучениеВыписки" id="15">
 			<Type>UsualButton</Type>

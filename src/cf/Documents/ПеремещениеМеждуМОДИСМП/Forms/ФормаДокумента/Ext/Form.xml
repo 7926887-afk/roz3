@@ -430,7 +430,6 @@
 													</ExtendedTooltip>
 													<Events>
 														<Event name="OnChange">ГрузоотправительСтрокойПриИзменении</Event>
-														<Event name="AutoComplete">ГрузоотправительСтрокойАвтоПодбор</Event>
 														<Event name="StartChoice">ГрузоотправительСтрокойНачалоВыбора</Event>
 														<Event name="ChoiceProcessing">ГрузоотправительСтрокойОбработкаВыбора</Event>
 													</Events>
@@ -471,11 +470,6 @@
 													<ContextMenu name="ОтправительКодФИАСКонтекстноеМеню" id="893"/>
 													<ExtendedTooltip name="ОтправительКодФИАСРасширеннаяПодсказка" id="894"/>
 												</InputField>
-												<Button name="ЗаполнитьДоступныеМОДОтправителя" id="880">
-													<Type>UsualButton</Type>
-													<CommandName>Form.Command.ЗаполнитьДоступныеМОДОтправителя</CommandName>
-													<ExtendedTooltip name="ЗаполнитьДоступныеМОДОтправителяРасширеннаяПодсказка" id="881"/>
-												</Button>
 											</ChildItems>
 										</UsualGroup>
 										<InputField name="ОтправительСтрокой" id="952">
@@ -544,7 +538,6 @@
 													<ExtendedTooltip name="ГрузополучательСтрокойРасширеннаяПодсказка" id="356"/>
 													<Events>
 														<Event name="OnChange">ГрузополучательСтрокойПриИзменении</Event>
-														<Event name="AutoComplete">ГрузополучательСтрокойАвтоПодбор</Event>
 														<Event name="StartChoice">ГрузополучательСтрокойНачалоВыбора</Event>
 														<Event name="ChoiceProcessing">ГрузополучательСтрокойОбработкаВыбора</Event>
 													</Events>
@@ -584,11 +577,6 @@
 													<ContextMenu name="ПолучательКодФИАСКонтекстноеМеню" id="898"/>
 													<ExtendedTooltip name="ПолучательКодФИАСРасширеннаяПодсказка" id="899"/>
 												</InputField>
-												<Button name="ЗаполнитьДоступныеМОДПолучателя" id="882">
-													<Type>UsualButton</Type>
-													<CommandName>Form.Command.ЗаполнитьДоступныеМОДПолучателя</CommandName>
-													<ExtendedTooltip name="ЗаполнитьДоступныеМОДПолучателяРасширеннаяПодсказка" id="883"/>
-												</Button>
 											</ChildItems>
 										</UsualGroup>
 										<InputField name="ПолучательСтрокой" id="955">
@@ -1853,36 +1841,6 @@
 			<Action>ПерезаполнитьПоОснованию</Action>
 			<ModifiesSavedData>true</ModifiesSavedData>
 			<CurrentRowUse>DontUse</CurrentRowUse>
-			<SelectedRowsUse>Use</SelectedRowsUse>
-		</Command>
-		<Command name="ЗаполнитьДоступныеМОДОтправителя" id="19">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Заполнить доступные МОД отправителя</v8:content>
-				</v8:item>
-			</Title>
-			<Picture>
-				<xr:Ref>CommonPicture.ЗаполнитьПоДаннымГосИС</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ЗаполнитьДоступныеМОДОтправителя</Action>
-			<Representation>Picture</Representation>
-			<SelectedRowsUse>Use</SelectedRowsUse>
-		</Command>
-		<Command name="ЗаполнитьДоступныеМОДПолучателя" id="20">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Заполнить доступные МОД получателя</v8:content>
-				</v8:item>
-			</Title>
-			<Picture>
-				<xr:Ref>CommonPicture.ЗаполнитьПоДаннымГосИС</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ЗаполнитьДоступныеМОДПолучателя</Action>
-			<Representation>Picture</Representation>
 			<SelectedRowsUse>Use</SelectedRowsUse>
 		</Command>
 		<Command name="ВыгрузитьДанныеВТСД" id="22">

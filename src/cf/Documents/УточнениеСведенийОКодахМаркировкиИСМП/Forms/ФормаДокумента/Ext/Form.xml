@@ -551,6 +551,22 @@
 																	<TextSize>Enlarged</TextSize>
 																	<ContextMenu name="ДатаПроизводстваКонтекстноеМеню" id="403"/>
 																	<ExtendedTooltip name="ДатаПроизводстваРасширеннаяПодсказка" id="404"/>
+																	<Events>
+																		<Event name="OnChange">ДатаПроизводстваПриИзменении</Event>
+																	</Events>
+																</InputField>
+																<InputField name="НомерПартии" id="506">
+																	<DataPath>Объект.НомерПартии</DataPath>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>28</MaxWidth>
+																	<ChoiceButton>true</ChoiceButton>
+																	<TextSize>Enlarged</TextSize>
+																	<ContextMenu name="НомерПартииКонтекстноеМеню" id="507"/>
+																	<ExtendedTooltip name="НомерПартииРасширеннаяПодсказка" id="508"/>
+																	<Events>
+																		<Event name="StartChoice">НомерПартииНачалоВыбора</Event>
+																		<Event name="ChoiceProcessing">НомерПартииОбработкаВыбора</Event>
+																	</Events>
 																</InputField>
 																<InputField name="КодТНВЭД" id="399">
 																	<DataPath>Объект.КодТНВЭД</DataPath>
@@ -993,6 +1009,7 @@
 								<Table name="Товары" id="260">
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<AutoAddIncomplete>false</AutoAddIncomplete>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
 									<DataPath>Объект.Товары</DataPath>
@@ -1195,6 +1212,21 @@
 											<TextSize>Enlarged</TextSize>
 											<ContextMenu name="ТоварыДатаПроизводстваКонтекстноеМеню" id="430"/>
 											<ExtendedTooltip name="ТоварыДатаПроизводстваРасширеннаяПодсказка" id="431"/>
+											<Events>
+												<Event name="OnChange">ТоварыДатаПроизводстваПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ТоварыНомерПартии" id="500">
+											<DataPath>Объект.Товары.НомерПартии</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ChoiceButton>true</ChoiceButton>
+											<TextSize>Enlarged</TextSize>
+											<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="501"/>
+											<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="502"/>
+											<Events>
+												<Event name="StartChoice">ТоварыНомерПартииНачалоВыбора</Event>
+												<Event name="ChoiceProcessing">ТоварыНомерПартииОбработкаВыбора</Event>
+											</Events>
 										</InputField>
 									</ChildItems>
 								</Table>
@@ -1704,6 +1736,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
+					<TitleDataPath>Объект.ШтрихкодыУпаковок.RowsCount</TitleDataPath>
 					<ExtendedTooltip name="СтраницаШтрихкодыУпаковокРасширеннаяПодсказка" id="326"/>
 					<ChildItems>
 						<Table name="ШтрихкодыУпаковок" id="327">
@@ -1766,6 +1799,21 @@
 									<TextSize>Enlarged</TextSize>
 									<ContextMenu name="ШтрихкодыУпаковокИдентификаторПроисхожденияВЕТИСКонтекстноеМеню" id="446"/>
 									<ExtendedTooltip name="ШтрихкодыУпаковокИдентификаторПроисхожденияВЕТИСРасширеннаяПодсказка" id="447"/>
+								</InputField>
+								<InputField name="ШтрихкодыУпаковокДатаПроизводства" id="564">
+									<DataPath>Объект.ШтрихкодыУпаковок.ДатаПроизводства</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<TextSize>Enlarged</TextSize>
+									<ContextMenu name="ШтрихкодыУпаковокДатаПроизводстваКонтекстноеМеню" id="565"/>
+									<ExtendedTooltip name="ШтрихкодыУпаковокДатаПроизводстваРасширеннаяПодсказка" id="566"/>
+								</InputField>
+								<InputField name="ШтрихкодыУпаковокНомерПартии" id="561">
+									<DataPath>Объект.ШтрихкодыУпаковок.НомерПартии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<TextSize>Enlarged</TextSize>
+									<ContextMenu name="ШтрихкодыУпаковокНомерПартииКонтекстноеМеню" id="562"/>
+									<ExtendedTooltip name="ШтрихкодыУпаковокНомерПартииРасширеннаяПодсказка" id="563"/>
 								</InputField>
 							</ChildItems>
 						</Table>

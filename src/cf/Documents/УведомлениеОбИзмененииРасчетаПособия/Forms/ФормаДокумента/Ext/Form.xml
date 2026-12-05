@@ -2,7 +2,6 @@
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<Group>Vertical</Group>
-	<ShowTitle>true</ShowTitle>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -165,17 +164,12 @@
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаОрганизацияРасширеннаяПодсказка" id="91"/>
 			<ChildItems>
-				<InputField name="Страхователь" id="13">
-					<DataPath>Объект.Страхователь</DataPath>
+				<InputField name="Организация" id="214">
+					<DataPath>Объект.Организация</DataPath>
 					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<HorizontalStretch>true</HorizontalStretch>
-					<ContextMenu name="СтраховательКонтекстноеМеню" id="14"/>
-					<ExtendedTooltip name="СтраховательРасширеннаяПодсказка" id="15"/>
-					<Events>
-						<Event name="OnChange">СтраховательПриИзменении</Event>
-					</Events>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="215"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="216"/>
 				</InputField>
 				<InputField name="Дата" id="4">
 					<DataPath>Объект.Date</DataPath>
@@ -183,7 +177,7 @@
 					<EditMode>EnterOnInput</EditMode>
 					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
-					<MaxWidth>10</MaxWidth>
+					<MaxWidth>8</MaxWidth>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
@@ -261,7 +255,6 @@
 							</Title>
 							<Group>Vertical</Group>
 							<VerticalSpacing>None</VerticalSpacing>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаТребуетсяПодтверждениеРасширеннаяПодсказка" id="150"/>
 							<ChildItems>
@@ -298,7 +291,6 @@
 							</ToolTip>
 							<Group>AlwaysHorizontal</Group>
 							<VerticalSpacing>Half</VerticalSpacing>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаПодтверждениеОтправленоНоНеПолученоРасширеннаяПодсказка" id="155"/>
 							<ChildItems>
@@ -316,16 +308,18 @@
 									<ContextMenu name="НадписьПодтверждениеОтправленоНоНеПолученоКонтекстноеМеню" id="157"/>
 									<ExtendedTooltip name="НадписьПодтверждениеОтправленоНоНеПолученоРасширеннаяПодсказка" id="158"/>
 								</LabelDecoration>
-								<Button name="КнопкаПроверитьПолучение" id="159">
+								<Button name="КнопкаПроверитьПолучение" id="217">
 									<Type>Hyperlink</Type>
-									<CommandName>Form.Command.ПолучитьИзФСС</CommandName>
+									<Representation>Text</Representation>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<CommandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьНовыеСообщенияСЭДОФСС</CommandName>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
 											<v8:content>Проверить получение</v8:content>
 										</v8:item>
 									</Title>
-									<ExtendedTooltip name="КнопкаПроверитьПолучениеРасширеннаяПодсказка" id="160"/>
+									<ExtendedTooltip name="КнопкаПроверитьПолучениеРасширеннаяПодсказка" id="218"/>
 								</Button>
 							</ChildItems>
 						</Page>
@@ -344,7 +338,6 @@
 							</ToolTip>
 							<Group>Vertical</Group>
 							<VerticalSpacing>Half</VerticalSpacing>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаПодтверждениеОтправленоИПолученоРасширеннаяПодсказка" id="162"/>
 							<ChildItems>
@@ -370,7 +363,6 @@
 								</v8:item>
 							</Title>
 							<Group>Vertical</Group>
-							<ShowTitle>true</ShowTitle>
 							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаНетПодтвержденияПолученияРасширеннаяПодсказка" id="167"/>
 							<ChildItems>
@@ -388,8 +380,6 @@
 			<DataPath>Объект.ВидУведомления</DataPath>
 			<ReadOnly>true</ReadOnly>
 			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="ВидУведомленияКонтекстноеМеню" id="193"/>
 			<ExtendedTooltip name="ВидУведомленияРасширеннаяПодсказка" id="194"/>
 			<Events>
@@ -427,7 +417,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>HorizontalIfPossible</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="Страница0РасширеннаяПодсказка" id="115"/>
 					<ChildItems>
@@ -464,7 +453,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="Страница1РасширеннаяПодсказка" id="103"/>
 					<ChildItems>
@@ -504,7 +492,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="Страница2РасширеннаяПодсказка" id="105"/>
 					<ChildItems>
@@ -525,16 +512,12 @@
 								<InputField name="РасчетныйГод1" id="119">
 									<DataPath>Объект.РасчетныйГод1</DataPath>
 									<ReadOnly>true</ReadOnly>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РасчетныйГод1КонтекстноеМеню" id="120"/>
 									<ExtendedTooltip name="РасчетныйГод1РасширеннаяПодсказка" id="121"/>
 								</InputField>
 								<InputField name="РасчетныйГод2" id="122">
 									<DataPath>Объект.РасчетныйГод2</DataPath>
 									<ReadOnly>true</ReadOnly>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РасчетныйГод2КонтекстноеМеню" id="123"/>
 									<ExtendedTooltip name="РасчетныйГод2РасширеннаяПодсказка" id="124"/>
 								</InputField>
@@ -556,7 +539,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>AlwaysHorizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="Страница3РасширеннаяПодсказка" id="206"/>
 					<ChildItems>
@@ -573,10 +555,10 @@
 							<ContextMenu name="НадписьТребуетсяПолучитьКонтекстноеМеню" id="208"/>
 							<ExtendedTooltip name="НадписьТребуетсяПолучитьРасширеннаяПодсказка" id="209"/>
 						</LabelDecoration>
-						<Button name="ПолучитьИзФСС" id="210">
+						<Button name="ПолучитьНовыеСообщенияСЭДОФСС" id="219">
 							<Type>Hyperlink</Type>
-							<CommandName>Form.Command.ПолучитьИзФСС</CommandName>
-							<ExtendedTooltip name="ПолучитьИзФССРасширеннаяПодсказка" id="211"/>
+							<CommandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьНовыеСообщенияСЭДОФСС</CommandName>
+							<ExtendedTooltip name="ПолучитьНовыеСообщенияСЭДОФССРасширеннаяПодсказка" id="220"/>
 						</Button>
 					</ChildItems>
 				</Page>
@@ -600,7 +582,6 @@
 			<Behavior>Collapsible</Behavior>
 			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаСвязанныеДокументыРасширеннаяПодсказка" id="136"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаФизическоеЛицо" id="133">
@@ -645,15 +626,11 @@
 				<InputField name="Сотрудник" id="137">
 					<DataPath>Объект.Сотрудник</DataPath>
 					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СотрудникКонтекстноеМеню" id="138"/>
 					<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="139"/>
 				</InputField>
 				<InputField name="ВходящийЗапрос" id="127">
 					<DataPath>Объект.ВходящийЗапрос</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ВходящийЗапросКонтекстноеМеню" id="128"/>
 					<ExtendedTooltip name="ВходящийЗапросРасширеннаяПодсказка" id="129"/>
 					<Events>
@@ -662,8 +639,6 @@
 				</InputField>
 				<InputField name="ОтветНаЗапрос" id="130">
 					<DataPath>Объект.ОтветНаЗапрос</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветНаЗапросКонтекстноеМеню" id="131"/>
 					<ExtendedTooltip name="ОтветНаЗапросРасширеннаяПодсказка" id="132"/>
 					<Events>
@@ -686,114 +661,6 @@
 			<ContextMenu name="ОбработанКонтекстноеМеню" id="201"/>
 			<ExtendedTooltip name="ОбработанРасширеннаяПодсказка" id="202"/>
 		</CheckBoxField>
-		<UsualGroup name="ГруппаСлужебныеПоля" id="94">
-			<UserVisible>
-				<xr:Common>false</xr:Common>
-			</UserVisible>
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Служебные поля</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Группа служебные поля</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Group>Vertical</Group>
-			<Behavior>Collapsible</Behavior>
-			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
-			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаСлужебныеПоляРасширеннаяПодсказка" id="95"/>
-			<ChildItems>
-				<InputField name="ИдентификаторСообщения" id="7">
-					<DataPath>Объект.ИдентификаторСообщения</DataPath>
-					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="8"/>
-					<ExtendedTooltip name="ИдентификаторСообщенияРасширеннаяПодсказка" id="9"/>
-				</InputField>
-				<InputField name="ГоловнаяОрганизация" id="10">
-					<DataPath>Объект.ГоловнаяОрганизация</DataPath>
-					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<ContextMenu name="ГоловнаяОрганизацияКонтекстноеМеню" id="11"/>
-					<ExtendedTooltip name="ГоловнаяОрганизацияРасширеннаяПодсказка" id="12"/>
-				</InputField>
-				<UsualGroup name="ГруппаПодтверждениеПолучения" id="171">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Группа подтверждение получения</v8:content>
-						</v8:item>
-					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Группа подтверждение получения</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Group>HorizontalIfPossible</Group>
-					<Representation>None</Representation>
-					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаПодтверждениеПолученияРасширеннаяПодсказка" id="172"/>
-					<ChildItems>
-						<CheckBoxField name="ТребуетсяПодтверждение" id="173">
-							<DataPath>Объект.ТребуетсяПодтверждение</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<TitleLocation>Right</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
-							<ContextMenu name="ТребуетсяПодтверждениеКонтекстноеМеню" id="174"/>
-							<ExtendedTooltip name="ТребуетсяПодтверждениеРасширеннаяПодсказка" id="175"/>
-						</CheckBoxField>
-						<InputField name="ДатаОтправкиПодтверждения" id="176">
-							<DataPath>Объект.ДатаОтправкиПодтверждения</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Дата отправки</v8:content>
-								</v8:item>
-							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
-							<ContextMenu name="ДатаОтправкиПодтвержденияКонтекстноеМеню" id="177"/>
-							<ExtendedTooltip name="ДатаОтправкиПодтвержденияРасширеннаяПодсказка" id="178"/>
-						</InputField>
-						<CheckBoxField name="ПодтверждениеПолученоСФР" id="179">
-							<DataPath>Объект.ПодтверждениеПолученоСФР</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Получено СФР</v8:content>
-								</v8:item>
-							</Title>
-							<TitleLocation>Right</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
-							<ContextMenu name="ПодтверждениеПолученоСФРКонтекстноеМеню" id="180"/>
-							<ExtendedTooltip name="ПодтверждениеПолученоСФРРасширеннаяПодсказка" id="181"/>
-						</CheckBoxField>
-					</ChildItems>
-				</UsualGroup>
-				<InputField name="МаксимальнаяДатаПодтверждения" id="182">
-					<DataPath>Объект.МаксимальнаяДатаПодтверждения</DataPath>
-					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<ContextMenu name="МаксимальнаяДатаПодтвержденияКонтекстноеМеню" id="183"/>
-					<ExtendedTooltip name="МаксимальнаяДатаПодтвержденияРасширеннаяПодсказка" id="184"/>
-				</InputField>
-			</ChildItems>
-		</UsualGroup>
 		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="106">
 			<Title>
 				<v8:item>
@@ -804,8 +671,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="107"/>
+			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыExtendedTooltip" id="107"/>
 		</UsualGroup>
 		<UsualGroup name="ГруппаКомментарийОтветственный" id="98">
 			<Title>
@@ -845,6 +711,157 @@
 						<Event name="StartChoice">КомментарийНачалоВыбора</Event>
 					</Events>
 				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСлужебныеПоля" id="94">
+			<UserVisible>
+				<xr:Common>false</xr:Common>
+			</UserVisible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Служебные поля</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа служебные поля</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Button</ControlRepresentation>
+			<Representation>None</Representation>
+			<ExtendedTooltip name="ГруппаСлужебныеПоляРасширеннаяПодсказка" id="95"/>
+			<ChildItems>
+				<UsualGroup name="Группа2" id="221">
+					<Group>HorizontalIfPossible</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="222"/>
+					<ChildItems>
+						<InputField name="ТипСообщения" id="223">
+							<DataPath>Объект.ТипСообщения</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ТипСообщенияКонтекстноеМеню" id="224"/>
+							<ExtendedTooltip name="ТипСообщенияРасширеннаяПодсказка" id="225"/>
+						</InputField>
+						<InputField name="ИдентификаторСообщения" id="7">
+							<DataPath>Объект.ИдентификаторСообщения</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Идентификатор</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ИдентификаторСообщенияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<CheckBoxField name="Загружен" id="228">
+							<DataPath>Объект.Загружен</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ContextMenu name="ЗагруженКонтекстноеМеню" id="229"/>
+							<ExtendedTooltip name="ЗагруженРасширеннаяПодсказка" id="230"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="ДатаСоздания" id="231">
+					<DataPath>Объект.ДатаСоздания</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаСозданияКонтекстноеМеню" id="232"/>
+					<ExtendedTooltip name="ДатаСозданияРасширеннаяПодсказка" id="233"/>
+				</InputField>
+				<InputField name="Страхователь" id="13">
+					<DataPath>Объект.Страхователь</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="СтраховательКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="СтраховательРасширеннаяПодсказка" id="15"/>
+					<Events>
+						<Event name="OnChange">СтраховательПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ГоловнаяОрганизация" id="10">
+					<DataPath>Объект.ГоловнаяОрганизация</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ГоловнаяОрганизацияКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ГоловнаяОрганизацияРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<UsualGroup name="ГруппаПодтверждениеПолучения" id="171">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа подтверждение получения</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа подтверждение получения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>HorizontalIfPossible</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПодтверждениеПолученияРасширеннаяПодсказка" id="172"/>
+					<ChildItems>
+						<CheckBoxField name="ТребуетсяПодтверждение" id="173">
+							<DataPath>Объект.ТребуетсяПодтверждение</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<TitleLocation>Right</TitleLocation>
+							<ContextMenu name="ТребуетсяПодтверждениеКонтекстноеМеню" id="174"/>
+							<ExtendedTooltip name="ТребуетсяПодтверждениеРасширеннаяПодсказка" id="175"/>
+						</CheckBoxField>
+						<InputField name="МаксимальнаяДатаПодтверждения" id="182">
+							<DataPath>Объект.МаксимальнаяДатаПодтверждения</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>До</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="МаксимальнаяДатаПодтвержденияКонтекстноеМеню" id="183"/>
+							<ExtendedTooltip name="МаксимальнаяДатаПодтвержденияРасширеннаяПодсказка" id="184"/>
+						</InputField>
+						<InputField name="ДатаОтправкиПодтверждения" id="176">
+							<DataPath>Объект.ДатаОтправкиПодтверждения</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата отправки</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДатаОтправкиПодтвержденияКонтекстноеМеню" id="177"/>
+							<ExtendedTooltip name="ДатаОтправкиПодтвержденияРасширеннаяПодсказка" id="178"/>
+						</InputField>
+						<CheckBoxField name="ПодтверждениеПолученоСФР" id="179">
+							<DataPath>Объект.ПодтверждениеПолученоСФР</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получено СФР</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<ContextMenu name="ПодтверждениеПолученоСФРКонтекстноеМеню" id="180"/>
+							<ExtendedTooltip name="ПодтверждениеПолученоСФРРасширеннаяПодсказка" id="181"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
 	</ChildItems>
@@ -913,25 +930,6 @@
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
 			<Action>ВопросВПоддержку</Action>
-		</Command>
-		<Command name="ПолучитьИзФСС" id="3">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получить из ФСС</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получить из ФСС</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Picture>
-				<xr:Ref>CommonPicture.ВКонвертПодписатьИОтправить</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ПолучитьИзФСС</Action>
 		</Command>
 		<Command name="ОтменитьИзменения" id="4">
 			<Title>

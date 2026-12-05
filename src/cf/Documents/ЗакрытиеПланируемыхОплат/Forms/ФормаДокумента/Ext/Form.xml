@@ -126,6 +126,7 @@
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -359,6 +360,7 @@
 					<ChildItems>
 						<Table name="ЗакрываемыеДокументы" id="236">
 							<Width>100</Width>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<FooterHeight>3</FooterHeight>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -494,7 +496,7 @@
 					<HorizontalSpacing>OneAndHalf</HorizontalSpacing>
 					<VerticalSpacing>OneAndHalf</VerticalSpacing>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>false</ScrollOnCompress>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="302"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаДополнительноОбщая" id="303">

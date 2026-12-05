@@ -575,6 +575,12 @@
 								</InputField>
 								<InputField name="Операция" id="337">
 									<DataPath>Список.Операция</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Операция</v8:content>
+										</v8:item>
+									</Title>
 									<TextSize>Enlarged</TextSize>
 									<ContextMenu name="ОперацияКонтекстноеМеню" id="338"/>
 									<ExtendedTooltip name="ОперацияРасширеннаяПодсказка" id="339"/>
@@ -932,8 +938,8 @@
 								<Event name="OnGetDataAtServer">СписокКОформлениюПриПолученииДанныхНаСервере</Event>
 							</Events>
 							<ChildItems>
-								<InputField name="СписокКОформлениюСсылка" id="227">
-									<DataPath>СписокКОформлению.Ссылка</DataPath>
+								<InputField name="СписокКОформлениюДокументОснование" id="227">
+									<DataPath>СписокКОформлению.ДокументОснование</DataPath>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -941,8 +947,8 @@
 										</v8:item>
 									</Title>
 									<TextSize>Enlarged</TextSize>
-									<ContextMenu name="СписокКОформлениюСсылкаКонтекстноеМеню" id="228"/>
-									<ExtendedTooltip name="СписокКОформлениюСсылкаРасширеннаяПодсказка" id="229"/>
+									<ContextMenu name="СписокКОформлениюДокументОснованиеКонтекстноеМеню" id="228"/>
+									<ExtendedTooltip name="СписокКОформлениюДокументОснованиеРасширеннаяПодсказка" id="229"/>
 								</InputField>
 								<InputField name="СписокКОформлениюСтатусОформления" id="354">
 									<DataPath>СписокКОформлению.СтатусОформления</DataPath>
@@ -1403,9 +1409,9 @@
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>
 			<UseAlways>
+				<Field>СписокКОформлению.ДокументОснование</Field>
 				<Field>СписокКОформлению.Организация</Field>
 				<Field>СписокКОформлению.ОрганизацияСАТУРН</Field>
-				<Field>СписокКОформлению.Ссылка</Field>
 				<Field>СписокКОформлению.ТипДокумента</Field>
 			</UseAlways>
 			<Settings xsi:type="DynamicList">
@@ -1414,7 +1420,7 @@
 				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ
 	4                                                 КАК Картинка,
 	0                                                 КАК ТипДокумента,
-	ИмпортируемаяПартияСАТУРН.Ссылка                  КАК Ссылка,
+	ИмпортируемаяПартияСАТУРН.Ссылка                  КАК ДокументОснование,
 	ИмпортируемаяПартияСАТУРН.ОрганизацияСАТУРН       КАК ОрганизацияСАТУРН,
 	СписокОрганизацийСАТУРН.Контрагент                КАК Организация,
 	ВЫРАЗИТЬ("" КАК СТРОКА(255))                      КАК ПредставлениеОрганизации,
@@ -1447,7 +1453,7 @@
 ВЫБРАТЬ РАЗЛИЧНЫЕ
 	7                                 КАК Картинка,
 	1                                 КАК ТипДокумента,
-	Таблица.Основание                 КАК Ссылка,
+	Таблица.Основание                 КАК ДокументОснование,
 	НЕОПРЕДЕЛЕНО                      КАК ОрганизацияСАТУРН,
 	Таблица.Контрагент                КАК Организация,
 	ВЫРАЗИТЬ("" КАК СТРОКА(255))      КАК ПредставлениеОрганизации,
@@ -1472,10 +1478,6 @@
 //%ОтборПоДоступнымОснованиям%
 	)
 </QueryText>
-				<Field xsi:type="dcssch:DataSetFieldField">
-					<dcssch:dataPath>Ссылка</dcssch:dataPath>
-					<dcssch:field>Ссылка</dcssch:field>
-				</Field>
 				<Field xsi:type="dcssch:DataSetFieldField">
 					<dcssch:dataPath>Картинка</dcssch:dataPath>
 					<dcssch:field>Картинка</dcssch:field>
@@ -1565,6 +1567,16 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Представление организации</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументОснование</dcssch:dataPath>
+					<dcssch:field>ДокументОснование</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ основание</v8:content>
 						</v8:item>
 					</dcssch:title>
 				</Field>

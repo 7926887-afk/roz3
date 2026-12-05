@@ -10,7 +10,7 @@
 		</languageInfo>
 	</languageSettings>
 	<columns>
-		<size>12</size>
+		<size>16</size>
 		<columnsItem>
 			<index>0</index>
 			<column>
@@ -252,15 +252,148 @@
 					</note>
 				</c>
 			</c>
+			<c>
+				<c>
+					<f>18</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ВремяЖизниСессии</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Comment</drawingType>
+						<id>0</id>
+						<formatIndex>19</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Время жизни авторизованной сессии на стороне банк.сервиса в секундах
+Возможные значения:
+0 или пусто (пустая ячейка) - нет данных о времени жизни авторизованной сессии.
+1 - 300 - время жизни сесссии установленное банком.</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>0</endRow>
+						<endRowOffset>177</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>12</endColumn>
+						<endColumnOffset>1323</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>20</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ПериодЗапросаВыписки</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Comment</drawingType>
+						<id>0</id>
+						<formatIndex>19</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Максимальное количество дней, за которые можно загрузить документы при подключении автоматической выписки. Если не указано, будет подставляться 14 дней.</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>0</endRow>
+						<endRowOffset>186</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>-684</beginColumnOffset>
+						<endColumn>13</endColumn>
+						<endColumnOffset>720</endColumnOffset>
+						<autoSize>false</autoSize>
+						<pictureSize>Stretch</pictureSize>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>21</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Интегратор</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Comment</drawingType>
+						<id>0</id>
+						<formatIndex>19</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Интегратор - это банк, который позволяет загружать выписки других банков.
+Номер интегратора задается произвольно, но должен быть уникальным.</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>0</endRow>
+						<endRowOffset>207</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>-177</beginColumnOffset>
+						<endColumn>14</endColumn>
+						<endColumnOffset>945</endColumnOffset>
+						<autoSize>false</autoSize>
+						<pictureSize>Stretch</pictureSize>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>22</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДоступныеИнтеграторы</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Comment</drawingType>
+						<id>0</id>
+						<formatIndex>19</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Номера банков-интеграторов перечисляются через запятую. Это банки, через которые загружается банковская выписка для текущего БИК.
+Номер банка-интегратора указан в колонке "Интегратор"</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>0</endRow>
+						<endRowOffset>300</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>15</endColumn>
+						<endColumnOffset>741</endColumnOffset>
+						<autoSize>false</autoSize>
+						<pictureSize>Stretch</pictureSize>
+					</note>
+				</c>
+			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
 		<index>1</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -271,7 +404,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -282,7 +415,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -293,7 +426,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -304,24 +437,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -346,10 +479,10 @@
 	<rowsItem>
 		<index>2</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -360,7 +493,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -371,7 +504,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -382,7 +515,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -393,24 +526,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -435,10 +568,10 @@
 	<rowsItem>
 		<index>3</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -449,7 +582,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -460,7 +593,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -471,7 +604,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -482,24 +615,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -524,10 +657,10 @@
 	<rowsItem>
 		<index>4</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -538,7 +671,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -549,7 +682,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -560,7 +693,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -571,24 +704,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -613,10 +746,10 @@
 	<rowsItem>
 		<index>5</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -627,7 +760,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -638,7 +771,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -649,7 +782,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -660,24 +793,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -702,10 +835,10 @@
 	<rowsItem>
 		<index>6</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -716,7 +849,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -727,7 +860,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -738,7 +871,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -749,24 +882,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -791,10 +924,10 @@
 	<rowsItem>
 		<index>7</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -805,7 +938,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -816,7 +949,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -827,7 +960,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -838,24 +971,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -880,10 +1013,10 @@
 	<rowsItem>
 		<index>8</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -894,7 +1027,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -905,7 +1038,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -916,7 +1049,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -927,24 +1060,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -969,10 +1102,10 @@
 	<rowsItem>
 		<index>9</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -983,7 +1116,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -994,7 +1127,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1005,7 +1138,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1016,24 +1149,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1058,10 +1191,10 @@
 	<rowsItem>
 		<index>10</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1072,7 +1205,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1083,7 +1216,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1094,7 +1227,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1105,24 +1238,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1147,10 +1280,10 @@
 	<rowsItem>
 		<index>11</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1161,7 +1294,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1172,7 +1305,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1183,7 +1316,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1194,24 +1327,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1236,10 +1369,10 @@
 	<rowsItem>
 		<index>12</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1250,7 +1383,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1261,7 +1394,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1272,7 +1405,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1283,24 +1416,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1325,10 +1458,10 @@
 	<rowsItem>
 		<index>13</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1339,7 +1472,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1350,7 +1483,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1361,7 +1494,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1372,24 +1505,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1414,10 +1547,10 @@
 	<rowsItem>
 		<index>14</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1428,7 +1561,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1439,7 +1572,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1450,7 +1583,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1461,24 +1594,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1503,10 +1636,10 @@
 	<rowsItem>
 		<index>15</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1517,7 +1650,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1528,7 +1661,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1539,7 +1672,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1550,24 +1683,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1592,10 +1725,10 @@
 	<rowsItem>
 		<index>16</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1606,7 +1739,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1617,7 +1750,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1628,7 +1761,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1639,24 +1772,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1681,10 +1814,10 @@
 	<rowsItem>
 		<index>17</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1695,7 +1828,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1706,7 +1839,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1717,7 +1850,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1728,24 +1861,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1770,10 +1903,10 @@
 	<rowsItem>
 		<index>18</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1784,7 +1917,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1795,7 +1928,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1806,7 +1939,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1817,24 +1950,24 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>20</f>
-					<tl/>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>22</f>
-					<tl/>
+					<f>23</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>23</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1859,10 +1992,10 @@
 	<rowsItem>
 		<index>19</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1873,7 +2006,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1884,7 +2017,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1895,7 +2028,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1906,19 +2039,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1929,7 +2062,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1949,10 +2082,10 @@
 	<rowsItem>
 		<index>20</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1963,7 +2096,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1974,7 +2107,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1985,7 +2118,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1996,19 +2129,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2019,7 +2152,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2039,10 +2172,10 @@
 	<rowsItem>
 		<index>21</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2053,7 +2186,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2064,7 +2197,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2075,7 +2208,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2086,19 +2219,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2109,7 +2242,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2129,10 +2262,10 @@
 	<rowsItem>
 		<index>22</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2143,7 +2276,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2154,7 +2287,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2165,7 +2298,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2176,19 +2309,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2199,7 +2332,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2219,10 +2352,10 @@
 	<rowsItem>
 		<index>23</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2233,7 +2366,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2244,7 +2377,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2255,7 +2388,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2266,19 +2399,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2289,7 +2422,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2309,10 +2442,10 @@
 	<rowsItem>
 		<index>24</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2323,7 +2456,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2334,7 +2467,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2345,7 +2478,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2356,19 +2489,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2379,7 +2512,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2399,10 +2532,10 @@
 	<rowsItem>
 		<index>25</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2413,7 +2546,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2424,7 +2557,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2435,7 +2568,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2446,19 +2579,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2469,7 +2602,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2489,10 +2622,10 @@
 	<rowsItem>
 		<index>26</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2503,7 +2636,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2514,7 +2647,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2525,7 +2658,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2536,19 +2669,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2559,7 +2692,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2579,10 +2712,10 @@
 	<rowsItem>
 		<index>27</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2593,7 +2726,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2604,7 +2737,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2615,7 +2748,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2626,19 +2759,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2649,7 +2782,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2669,10 +2802,10 @@
 	<rowsItem>
 		<index>28</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2683,7 +2816,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2694,7 +2827,7 @@
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2705,7 +2838,7 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2716,19 +2849,19 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>23</f>
 					<tl/>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2739,7 +2872,7 @@
 			</c>
 			<c>
 				<c>
-					<f>23</f>
+					<f>26</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2759,7 +2892,7 @@
 	<rowsItem>
 		<index>29</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -2823,7 +2956,7 @@
 	<rowsItem>
 		<index>30</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -2887,7 +3020,7 @@
 	<rowsItem>
 		<index>31</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -2951,7 +3084,7 @@
 	<rowsItem>
 		<index>32</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3015,7 +3148,7 @@
 	<rowsItem>
 		<index>33</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3079,7 +3212,7 @@
 	<rowsItem>
 		<index>34</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3143,7 +3276,7 @@
 	<rowsItem>
 		<index>35</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3207,7 +3340,7 @@
 	<rowsItem>
 		<index>36</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3271,7 +3404,7 @@
 	<rowsItem>
 		<index>37</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3335,7 +3468,7 @@
 	<rowsItem>
 		<index>38</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3399,7 +3532,7 @@
 	<rowsItem>
 		<index>39</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
 					<f>1</f>
@@ -3463,10 +3596,10 @@
 	<rowsItem>
 		<index>40</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3527,10 +3660,10 @@
 	<rowsItem>
 		<index>41</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3591,10 +3724,10 @@
 	<rowsItem>
 		<index>42</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3655,10 +3788,10 @@
 	<rowsItem>
 		<index>43</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3719,10 +3852,10 @@
 	<rowsItem>
 		<index>44</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3783,10 +3916,10 @@
 	<rowsItem>
 		<index>45</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3847,10 +3980,10 @@
 	<rowsItem>
 		<index>46</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3911,10 +4044,10 @@
 	<rowsItem>
 		<index>47</index>
 		<row>
-			<formatIndex>20</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3978,7 +4111,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3989,7 +4122,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4000,7 +4133,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4011,7 +4144,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4022,7 +4155,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4053,7 +4186,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4076,7 +4209,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4087,7 +4220,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4098,7 +4231,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4109,7 +4242,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4120,7 +4253,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4151,7 +4284,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4174,7 +4307,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4185,7 +4318,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4196,7 +4329,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4207,7 +4340,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4218,7 +4351,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4249,7 +4382,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4272,7 +4405,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4283,7 +4416,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4294,7 +4427,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4305,7 +4438,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4316,7 +4449,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4347,7 +4480,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4370,7 +4503,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4381,7 +4514,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4392,7 +4525,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4403,7 +4536,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4414,7 +4547,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4445,7 +4578,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4468,7 +4601,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4479,7 +4612,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4490,7 +4623,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4501,7 +4634,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4512,7 +4645,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4543,7 +4676,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4566,7 +4699,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4577,7 +4710,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4588,7 +4721,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4599,7 +4732,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4610,7 +4743,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4641,7 +4774,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4664,7 +4797,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4675,7 +4808,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4686,7 +4819,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4697,7 +4830,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4708,7 +4841,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4739,7 +4872,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4762,7 +4895,7 @@
 			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4773,7 +4906,7 @@
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4784,7 +4917,7 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4795,7 +4928,7 @@
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4806,7 +4939,7 @@
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 				</c>
 			</c>
 			<c>
@@ -4837,7 +4970,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>1,3</v8:content>
+							<v8:content>1,3,4</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4873,7 +5006,7 @@
 		<f>2</f>
 	</rightFooter>
 	<templateMode>true</templateMode>
-	<defaultFormatIndex>20</defaultFormatIndex>
+	<defaultFormatIndex>23</defaultFormatIndex>
 	<height>57</height>
 	<vgRows>57</vgRows>
 	<line width="1" gap="false">
@@ -4960,6 +5093,30 @@
 		<verticalAlignment>Top</verticalAlignment>
 		<textColor>style:ToolTipTextColor</textColor>
 		<backColor>style:ToolTipBackColor</backColor>
+	</format>
+	<format>
+		<font>0</font>
+		<border>0</border>
+		<width>59</width>
+		<backColor>style:FormBackColor</backColor>
+	</format>
+	<format>
+		<font>0</font>
+		<border>0</border>
+		<width>89</width>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<verticalAlignment>Bottom</verticalAlignment>
+		<backColor>style:FormBackColor</backColor>
+		<textPlacement>Auto</textPlacement>
+	</format>
+	<format>
+		<font>0</font>
+		<border>0</border>
+		<width>176</width>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<verticalAlignment>Bottom</verticalAlignment>
+		<backColor>style:FormBackColor</backColor>
+		<textPlacement>Auto</textPlacement>
 	</format>
 	<format/>
 	<format>

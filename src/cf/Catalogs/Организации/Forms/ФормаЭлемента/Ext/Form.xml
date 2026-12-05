@@ -12,6 +12,11 @@
 				<CommandName>Form.Command.ЗаполнитьРеквизитыПоДаннымЕГР</CommandName>
 				<ExtendedTooltip name="ФормаЗаполнитьРеквизитыПоДаннымЕГРРасширеннаяПодсказка" id="405"/>
 			</Button>
+			<Button name="ФормаРеквизитыОрганизации" id="1990">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.РеквизитыОрганизации</CommandName>
+				<ExtendedTooltip name="ФормаРеквизитыОрганизацииРасширеннаяПодсказка" id="1991"/>
+			</Button>
 			<Popup name="ПодменюПечать" id="199">
 				<Title>
 					<v8:item>
@@ -3655,6 +3660,13 @@
 														<Event name="OnChange">РегистрационныйНомерПФРПриИзменении</Event>
 													</Events>
 												</InputField>
+												<LabelField name="ПредставлениеПроверкиРегистрационногоНомераПФР" id="1995">
+													<DataPath>ПредставлениеПроверкиРегистрационногоНомераПФР</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<VerticalStretch>false</VerticalStretch>
+													<ContextMenu name="ПредставлениеПроверкиРегистрационногоНомераПФРКонтекстноеМеню" id="1996"/>
+													<ExtendedTooltip name="ПредставлениеПроверкиРегистрационногоНомераПФРРасширеннаяПодсказка" id="1997"/>
+												</LabelField>
 											</ChildItems>
 										</UsualGroup>
 										<UsualGroup name="ГруппаКодПФР" id="325">
@@ -3800,6 +3812,12 @@
 											<ChildItems>
 												<InputField name="РегистрационныйНомерФСС" id="373">
 													<DataPath>Объект.РегистрационныйНомерФСС</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Регистрационный номер в ФСС</v8:content>
+														</v8:item>
+													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="РегистрационныйНомерФССКонтекстноеМеню" id="374"/>
@@ -6219,6 +6237,17 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="ПредставлениеПроверкиРегистрационногоНомераПФР" id="100">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Представление проверки регистрационного номера ПФР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:FormattedString</v8:Type>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ДобавитьИзображениеЛоготипа" id="1">
@@ -6798,6 +6827,27 @@
 			</Picture>
 			<Action>ИсторияКПП</Action>
 			<Representation>Picture</Representation>
+		</Command>
+		<Command name="РеквизитыОрганизации" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать реквизитов организации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Print</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>РеквизитыОрганизации</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>Use</CurrentRowUse>
 		</Command>
 	</Commands>
 	<Parameters>

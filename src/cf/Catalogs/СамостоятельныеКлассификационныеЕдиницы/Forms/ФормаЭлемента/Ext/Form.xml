@@ -15,7 +15,6 @@
 		<ExcludedCommand>Write</ExcludedCommand>
 		<ExcludedCommand>WriteAndClose</ExcludedCommand>
 	</CommandSet>
-	<ShowTitle>true</ShowTitle>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -66,8 +65,6 @@
 					<v8:content>Организация</v8:content>
 				</v8:item>
 			</Title>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
 			<ContextMenu name="ВладелецКонтекстноеМеню" id="47"/>
@@ -89,8 +86,6 @@
 		</InputField>
 		<InputField name="НаименованиеОКВЭД2" id="98">
 			<DataPath>Объект.НаименованиеОКВЭД2</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="НаименованиеОКВЭД2КонтекстноеМеню" id="99"/>
 			<ExtendedTooltip name="НаименованиеОКВЭД2РасширеннаяПодсказка" id="100"/>
 		</InputField>
@@ -108,8 +103,6 @@
 		</InputField>
 		<InputField name="КлассПрофессиональногоРиска" id="65">
 			<DataPath>Объект.КлассПрофессиональногоРиска</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<HorizontalStretch>false</HorizontalStretch>
 			<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
@@ -126,7 +119,6 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>WeakSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="79"/>
 		</UsualGroup>
 		<UsualGroup name="ГруппаСтавкаФСС_НС" id="80">
@@ -140,29 +132,76 @@
 			<Behavior>Usual</Behavior>
 			<Representation>NormalSeparation</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаСтавкаФСС_НСРасширеннаяПодсказка" id="81"/>
+			<ExtendedTooltip name="ГруппаСтавкаФСС_НСExtendedTooltip" id="81"/>
 			<ChildItems>
-				<InputField name="Ставка" id="82">
-					<DataPath>СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаев.Ставка</DataPath>
+				<UsualGroup name="ГруппаСтавок" id="101">
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Ставка взносов в ФСС НС и ПЗ</v8:content>
+							<v8:content>Группа ставок</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
-					<ContextMenu name="СтавкаКонтекстноеМеню" id="83"/>
-					<ExtendedTooltip name="СтавкаРасширеннаяПодсказка" id="84"/>
-					<Events>
-						<Event name="OnChange">СтавкаПриИзменении</Event>
-					</Events>
-				</InputField>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтавокРасширеннаяПодсказка" id="102"/>
+					<ChildItems>
+						<InputField name="Ставка" id="82">
+							<DataPath>СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаев.Ставка</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ставка взносов в ФСС НС и ПЗ</v8:content>
+								</v8:item>
+							</Title>
+							<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+							<ContextMenu name="СтавкаКонтекстноеМеню" id="83"/>
+							<ExtendedTooltip name="СтавкаExtendedTooltip" id="84"/>
+							<Events>
+								<Event name="OnChange">СтавкаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОргаанизацииСкидка" id="103">
+							<DataPath>СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОрганизации.Скидка</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Скидка по организации, в %</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОргаанизацииСкидкаКонтекстноеМеню" id="104"/>
+							<ExtendedTooltip name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОргаанизацииСкидкаРасширеннаяПодсказка" id="105"/>
+						</InputField>
+						<InputField name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОргаанизацииНадбавка" id="106">
+							<DataPath>СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОрганизации.Надбавка</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Надбавка по организации, в %</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОргаанизацииНадбавкаКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОргаанизацииНадбавкаРасширеннаяПодсказка" id="108"/>
+						</InputField>
+						<LabelDecoration name="ДекорацияИтоговыйТариф" id="109">
+							<TextColor>style:ПоясняющийТекст</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Итоговый тариф: 0%.</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияИтоговыйТарифКонтекстноеМеню" id="110"/>
+							<ExtendedTooltip name="ДекорацияИтоговыйТарифРасширеннаяПодсказка" id="111"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
 				<InputField name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевПериодСтрокой" id="85">
 					<DataPath>СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевПериодСтрокой</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ChoiceButton>true</ChoiceButton>
@@ -170,7 +209,7 @@
 					<ChoiceListButton>true</ChoiceListButton>
 					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
 					<ContextMenu name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевПериодСтрокойКонтекстноеМеню" id="86"/>
-					<ExtendedTooltip name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевПериодСтрокойРасширеннаяПодсказка" id="87"/>
+					<ExtendedTooltip name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевПериодСтрокойExtendedTooltip" id="87"/>
 					<Events>
 						<Event name="OnChange">СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевПериодСтрокойПриИзменении</Event>
 						<Event name="AutoComplete">СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевПериодСтрокойАвтоПодбор</Event>
@@ -244,6 +283,11 @@
 		<Attribute name="СсылкаНаОбъект" id="9">
 			<Type>
 				<v8:Type>cfg:CatalogRef.СамостоятельныеКлассификационныеЕдиницы</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаевОрганизации" id="10">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаев</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

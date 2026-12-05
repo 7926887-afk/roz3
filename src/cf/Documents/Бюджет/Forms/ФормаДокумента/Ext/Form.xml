@@ -392,6 +392,7 @@
 											<ChildItems>
 												<Table name="ДеревоПоказателейДоходыРасходы" id="426">
 													<Representation>Tree</Representation>
+													<HeightInTableRows>5</HeightInTableRows>
 													<SelectionMode>SingleRow</SelectionMode>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<HorizontalLinesBWA>true</HorizontalLinesBWA>
@@ -544,6 +545,7 @@
 											<ChildItems>
 												<Table name="ДеревоПоказателейДенежныйПоток" id="551">
 													<Representation>Tree</Representation>
+													<HeightInTableRows>5</HeightInTableRows>
 													<SelectionMode>SingleRow</SelectionMode>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<HorizontalLinesBWA>true</HorizontalLinesBWA>
@@ -697,6 +699,7 @@
 												<Table name="ДеревоПоказателейБаланс" id="621">
 													<Representation>Tree</Representation>
 													<ReadOnly>true</ReadOnly>
+													<HeightInTableRows>5</HeightInTableRows>
 													<SelectionMode>SingleRow</SelectionMode>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<HorizontalLinesBWA>true</HorizontalLinesBWA>
@@ -2685,7 +2688,7 @@
 													</ContextMenu>
 													<ExtendedTooltip name="КомментарийПродвинутыйРежимРасширеннаяПодсказка" id="1030"/>
 													<Events>
-														<Event name="StartChoice">КомментарийНачалоВыбора</Event>
+														<Event name="StartChoice">КомментарийПродвинутыйРежимНачалоВыбора</Event>
 													</Events>
 												</InputField>
 											</ChildItems>
@@ -3361,6 +3364,7 @@
 				<Column name="ИсточникДанных" id="8">
 					<Type>
 						<v8:Type>cfg:CatalogRef.СтатьиДвиженияДенежныхСредств</v8:Type>
+						<v8:Type>cfg:ChartOfAccountsRef.Управленческий</v8:Type>
 					</Type>
 				</Column>
 				<Column name="НомерКартинкиСтроки" id="5">
@@ -3420,6 +3424,17 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Не использовать в итогах</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПолучатьОстатокНаНачалоПериода" id="31">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Получать остаток на начало периода</v8:content>
 						</v8:item>
 					</Title>
 					<Type>
@@ -4366,6 +4381,15 @@
 				<v8:Type>v8:ValueListType</v8:Type>
 			</Type>
 			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
+		<Attribute name="СоответствиеПоказателейОстатков" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Соответствие показателей остатков</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
 		</Attribute>
 	</Attributes>
 	<Commands>

@@ -150,6 +150,16 @@
 					<ContextMenu name="ДатаКонтекстноеМеню" id="44"/>
 					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="45"/>
 				</LabelField>
+				<LabelField name="Ссылка" id="49">
+					<DataPath>Список.Ref</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="51"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
@@ -159,6 +169,9 @@
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>
 			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.Ref</Field>
+			</UseAlways>
 			<Settings xsi:type="DynamicList">
 				<ManualQuery>false</ManualQuery>
 				<DynamicDataRead>true</DynamicDataRead>

@@ -3,7 +3,6 @@
 	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<Group>Vertical</Group>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowTitle>true</ShowTitle>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -42,8 +41,6 @@
 			<ChildItems>
 				<InputField name="БуквенныйКодБюджетный" id="23">
 					<DataPath>Объект.БуквенныйКодБюджетный</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="БуквенныйКодБюджетныйКонтекстноеМеню" id="24"/>
 					<ExtendedTooltip name="БуквенныйКодБюджетныйРасширеннаяПодсказка" id="25"/>
 				</InputField>
@@ -55,8 +52,6 @@
 							<v8:content>...до 2010 г.</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="БуквенныйКодБюджетный2009КонтекстноеМеню" id="27"/>
 					<ExtendedTooltip name="БуквенныйКодБюджетный2009РасширеннаяПодсказка" id="28"/>
 				</InputField>
@@ -104,8 +99,6 @@
 		<CheckBoxField name="НеИспользуется" id="13">
 			<DataPath>Объект.НеИспользуется</DataPath>
 			<TitleLocation>Right</TitleLocation>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="НеИспользуетсяКонтекстноеМеню" id="14"/>
 			<ExtendedTooltip name="НеИспользуетсяРасширеннаяПодсказка" id="22"/>
 		</CheckBoxField>

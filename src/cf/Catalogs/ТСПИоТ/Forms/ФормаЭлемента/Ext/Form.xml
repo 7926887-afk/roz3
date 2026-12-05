@@ -30,9 +30,29 @@
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
 		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
 		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<LabelDecoration name="ЭкземплярЗапущен" id="596">
+			<Visible>false</Visible>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<HorizontalStretch>true</HorizontalStretch>
+			<TextColor>style:SpecialTextColor</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content> Экземпляр ТС ПИоТ запущен. Изменение настроек доступно при остановленном ТС ПИоТ.
+ Для изменения настроек необходимо перегрузить «1С:Предприятие».  </v8:content>
+				</v8:item>
+			</Title>
+			<BackColor>style:ReportGroup1BackColor</BackColor>
+			<Border width="1">
+				<v8ui:style xsi:type="v8ui:ControlBorderType">Single</v8ui:style>
+			</Border>
+			<ContextMenu name="ЭкземплярЗапущенКонтекстноеМеню" id="597"/>
+			<ExtendedTooltip name="ЭкземплярЗапущенРасширеннаяПодсказка" id="598"/>
+		</LabelDecoration>
 		<InputField name="Наименование" id="4">
 			<DataPath>Объект.Description</DataPath>
 			<EditMode>EnterOnInput</EditMode>
@@ -60,18 +80,50 @@
 				<Event name="OnChange">ФискальноеУстройсвоПриИзменении</Event>
 			</Events>
 		</InputField>
-		<InputField name="Тип" id="7">
-			<DataPath>Объект.Тип</DataPath>
-			<AutoMaxWidth>false</AutoMaxWidth>
-			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-			<BackColor>style:NavigationColor</BackColor>
-			<ContextMenu name="ТипКонтекстноеМеню" id="8"/>
-			<ExtendedTooltip name="ТипРасширеннаяПодсказка" id="9"/>
-			<Events>
-				<Event name="OnChange">ТипПриИзменении</Event>
-			</Events>
-		</InputField>
-		<UsualGroup name="ВнутреннийТСПИоТ" id="82">
+		<UsualGroup name="ГруппаТип" id="908">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа тип</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа тип</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаТипРасширеннаяПодсказка" id="909"/>
+			<ChildItems>
+				<InputField name="Тип" id="7">
+					<DataPath>Объект.Тип</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>style:NavigationColor</BackColor>
+					<ContextMenu name="ТипКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ТипРасширеннаяПодсказка" id="9"/>
+					<Events>
+						<Event name="OnChange">ТипПриИзменении</Event>
+					</Events>
+				</InputField>
+				<LabelField name="ТипПлатформыКлиента" id="910">
+					<DataPath>Объект.ТипПлатформыКлиента</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Платформа</v8:content>
+						</v8:item>
+					</Title>
+					<Width>20</Width>
+					<ContextMenu name="ТипПлатформыКлиентаКонтекстноеМеню" id="911"/>
+					<ExtendedTooltip name="ТипПлатформыКлиентаРасширеннаяПодсказка" id="912"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ВнутреннийТСПИоТ" id="106">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -88,7 +140,7 @@
 			<Representation>WeakSeparation</Representation>
 			<United>false</United>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ВнутреннийТСПИоТРасширеннаяПодсказка" id="83"/>
+			<ExtendedTooltip name="ВнутреннийТСПИоТРасширеннаяПодсказка" id="107"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаПутьДанныхЭкземпляра" id="78">
 					<Title>
@@ -215,7 +267,636 @@
 					<ContextMenu name="УровеньЛогаКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="УровеньЛогаРасширеннаяПодсказка" id="18"/>
 				</InputField>
-				<LabelField name="ПредставлениеПроксиСервера" id="173">
+				<Pages name="ГруппаНастройки" id="431">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="432"/>
+					<ChildItems>
+						<Page name="ГИСМТ" id="433">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ГИС МТ</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ГИСМТ</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГИСМТРасширеннаяПодсказка" id="434"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаДополнительно" id="251">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дополнительно</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дополнительно</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>WeakSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="252"/>
+									<ChildItems>
+										<InputField name="АдресУзлаГИСМТ" id="245">
+											<DataPath>Объект.АдресУзлаГИСМТ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Адрес узла</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Если не указан, используется адрес узла по умолчанию. Для тестирования необходимо указывать cdn01.am.crptech.ru.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content> am.crptech.ru</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="АдресУзлаГИСМТКонтекстноеМеню" id="246"/>
+											<ExtendedTooltip name="АдресУзлаГИСМТРасширеннаяПодсказка" id="247" DisplayImportance="Usual">
+												<AutoMaxWidth>false</AutoMaxWidth>
+											</ExtendedTooltip>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ВремяОтветаГИСМТГруппа" id="256">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Время ответа ГИСМТГруппа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Время ответа ГИСМТГруппа</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>WeakSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ВремяОтветаГИСМТГруппаРасширеннаяПодсказка" id="257"/>
+									<ChildItems>
+										<InputField name="ВремяОтветаГИСМТ" id="253">
+											<DataPath>Объект.ВремяОтветаГИСМТ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Время ответа</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Минимальное время ожидания ответа ГИС МТ в режиме онлайн. Если значение 0, то используются значения из настроек 1.5 сек.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ВремяОтветаГИСМТКонтекстноеМеню" id="254"/>
+											<ExtendedTooltip name="ВремяОтветаГИСМТРасширеннаяПодсказка" id="255"/>
+										</InputField>
+										<LabelDecoration name="ВремяОтветаГИСМТСек" id="258">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>сек.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ВремяОтветаГИСМТСекКонтекстноеМеню" id="259"/>
+											<ExtendedTooltip name="ВремяОтветаГИСМТСекРасширеннаяПодсказка" id="260"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ИнтервалПосылкиСобытийЭксплуатацииГруппа" id="422">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Интервал посылки событий эксплуатации группа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Время ответа ГИСМТГруппа</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>WeakSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ИнтервалПосылкиСобытийЭксплуатацииГруппаРасширеннаяПодсказка" id="423"/>
+									<ChildItems>
+										<InputField name="ИнтервалПосылкиСобытийЭксплуатации" id="424">
+											<DataPath>Объект.ИнтервалПосылкиСобытийЭксплуатации</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Интервал отправки событий</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Интервал отправки событий эксплуатации в ГИС МТ 
+Если значение 0 то используется значение по умолчанию 5 мин.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ИнтервалПосылкиСобытийЭксплуатацииКонтекстноеМеню" id="425"/>
+											<ExtendedTooltip name="ИнтервалПосылкиСобытийЭксплуатацииРасширеннаяПодсказка" id="426"/>
+										</InputField>
+										<LabelDecoration name="ИнтервалПосылкиСобытийЭксплуатацииСек" id="428">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>сек.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ИнтервалПосылкиСобытийЭксплуатацииСекКонтекстноеМеню" id="429"/>
+											<ExtendedTooltip name="ИнтервалПосылкиСобытийЭксплуатацииСекРасширеннаяПодсказка" id="430"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="ЛМЧестныйЗнак" id="435">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЛМ "Честный знак"</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЛМЧестный знак</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ЛМЧестныйЗнакРасширеннаяПодсказка" id="436"/>
+							<ChildItems>
+								<CheckBoxField name="ЛМЧЗПроверкаОтключена" id="388">
+									<DataPath>Объект.ЛМЧЗПроверкаОтключена</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<ContextMenu name="ЛМЧЗПроверкаОтключенаКонтекстноеМеню" id="389"/>
+									<ExtendedTooltip name="ЛМЧЗПроверкаОтключенаРасширеннаяПодсказка" id="390"/>
+									<Events>
+										<Event name="OnChange">ЛМЧЗПроверкаОтключенаПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<LabelField name="АдресПодключенияЛМЧЗВнутреннийПИоТ" id="206">
+									<DataPath>АдресПодключенияЛМЧЗ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЛМ "Честный знак"</v8:content>
+										</v8:item>
+									</Title>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Hiperlink>true</Hiperlink>
+									<ContextMenu name="АдресПодключенияЛМЧЗВнутреннийПИоТКонтекстноеМеню" id="207"/>
+									<ExtendedTooltip name="АдресПодключенияЛМЧЗВнутреннийПИоТРасширеннаяПодсказка" id="208"/>
+									<Events>
+										<Event name="Click">АдресПодключенияЛМЧЗВнутреннийПИоТНажатие</Event>
+									</Events>
+								</LabelField>
+								<UsualGroup name="ЧестныйЗнак" id="50">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройки подключения ЛМ "Честный знак"
+</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Честный знак</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ЧестныйЗнакРасширеннаяПодсказка" id="51"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаЧестныйЗнакВерхняя" id="64">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа честный знак верхняя</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа честный знак верхняя</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>AlwaysHorizontal</Group>
+											<Representation>WeakSeparation</Representation>
+											<United>false</United>
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ГруппаЧестныйЗнакВерхняяРасширеннаяПодсказка" id="65"/>
+											<ChildItems>
+												<InputField name="ЛМЧЗАдрес" id="52">
+													<DataPath>Объект.ЛМЧЗАдрес</DataPath>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ЛМЧЗАдресКонтекстноеМеню" id="53"/>
+													<ExtendedTooltip name="ЛМЧЗАдресРасширеннаяПодсказка" id="54"/>
+												</InputField>
+												<InputField name="ЛМЧЗПорт" id="55">
+													<DataPath>Объект.ЛМЧЗПорт</DataPath>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ЛМЧЗПортКонтекстноеМеню" id="56"/>
+													<ExtendedTooltip name="ЛМЧЗПортРасширеннаяПодсказка" id="57"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаЧестныйЗнакНижняя" id="66">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа честный знак нижняя</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа честный знак нижняя</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Representation>WeakSeparation</Representation>
+											<United>false</United>
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ГруппаЧестныйЗнакНижняяРасширеннаяПодсказка" id="67"/>
+											<ChildItems>
+												<InputField name="ЛМЧЗПользователь" id="58">
+													<DataPath>Объект.ЛМЧЗПользователь</DataPath>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ЛМЧЗПользовательКонтекстноеМеню" id="59"/>
+													<ExtendedTooltip name="ЛМЧЗПользовательРасширеннаяПодсказка" id="60"/>
+												</InputField>
+												<InputField name="ЛМЧЗПароль" id="61">
+													<DataPath>Объект.ЛМЧЗПароль</DataPath>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ЛМЧЗПарольКонтекстноеМеню" id="62"/>
+													<ExtendedTooltip name="ЛМЧЗПарольРасширеннаяПодсказка" id="63"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ПериодОбновленияТокенаЛМЧЗГруппа" id="261">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Период обновления токена ЛМЧЗГруппа</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Период обновления токена ЛМЧЗГруппа</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Representation>WeakSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ПериодОбновленияТокенаЛМЧЗГруппаРасширеннаяПодсказка" id="262"/>
+											<ChildItems>
+												<InputField name="ПериодОбновленияТокенаЛМЧЗ" id="248">
+													<DataPath>Объект.ПериодОбновленияТокенаЛМЧЗ</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Период обновления токена</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Если не указан, используется значение 4320 мин (72 часа)</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ПериодОбновленияТокенаЛМЧЗКонтекстноеМеню" id="249"/>
+													<ExtendedTooltip name="ПериодОбновленияТокенаЛМЧЗРасширеннаяПодсказка" id="250"/>
+												</InputField>
+												<LabelDecoration name="ПериодОбновленияТокенаЛМЧЗМин" id="263">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>мин.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПериодОбновленияТокенаЛМЧЗМинКонтекстноеМеню" id="264"/>
+													<ExtendedTooltip name="ПериодОбновленияТокенаЛМЧЗМинРасширеннаяПодсказка" id="265"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="ПроверкаОИСМ" id="439">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Проверка ОИСМ</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Проверка ОИСМ</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ПроверкаОИСМРасширеннаяПодсказка" id="440"/>
+							<ChildItems>
+								<CheckBoxField name="ОИСМПроверка" id="441">
+									<DataPath>Объект.ОИСМПроверка</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<ContextMenu name="ОИСМПроверкаКонтекстноеМеню" id="442"/>
+									<ExtendedTooltip name="ОИСМПроверкаРасширеннаяПодсказка" id="443"/>
+									<Events>
+										<Event name="OnChange">ОИСМПроверкаПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<UsualGroup name="ОИСМНастройки" id="453">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОИСМНастройки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОИСМНастройки</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ОИСМНастройкиРасширеннаяПодсказка" id="454"/>
+									<ChildItems>
+										<UsualGroup name="Группа2" id="455">
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="456"/>
+											<ChildItems>
+												<InputField name="ОИСМТаймаутПроверки" id="445">
+													<DataPath>Объект.ОИСМТаймаутПроверки</DataPath>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Если не указан, используется значение по умолчанию.</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ОИСМТаймаутПроверкиКонтекстноеМеню" id="446"/>
+													<ExtendedTooltip name="ОИСМТаймаутПроверкиРасширеннаяПодсказка" id="447"/>
+												</InputField>
+												<LabelDecoration name="Декорация1" id="457">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>сек.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация1КонтекстноеМеню" id="458"/>
+													<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="459"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ОИСМПоведениеЕслиОтветНеполучен" id="449">
+											<DataPath>Объект.ОИСМПоведениеЕслиОтветНеполучен</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Если ответ не получен</v8:content>
+												</v8:item>
+											</Title>
+											<ListChoiceMode>true</ListChoiceMode>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>запрещать продажу</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:decimal">1</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>разрешать продажу</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:decimal">2</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ContextMenu name="ОИСМПоведениеЕслиОтветНеполученКонтекстноеМеню" id="450"/>
+											<ExtendedTooltip name="ОИСМПоведениеЕслиОтветНеполученРасширеннаяПодсказка" id="451"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="Прокси" id="437">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прокси сервер</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прокси</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ПроксиРасширеннаяПодсказка" id="438"/>
+							<ChildItems>
+								<UsualGroup name="Прокси2" id="29">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Прокси2</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Прокси2</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>WeakSeparation</Representation>
+									<United>false</United>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="Прокси2РасширеннаяПодсказка" id="30"/>
+									<ChildItems>
+										<InputField name="ПроксиПользователь" id="31">
+											<DataPath>Объект.ПроксиПользователь</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Пользователь</v8:content>
+												</v8:item>
+											</Title>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ПроксиПользовательКонтекстноеМеню" id="32"/>
+											<ExtendedTooltip name="ПроксиПользовательРасширеннаяПодсказка" id="33"/>
+										</InputField>
+										<InputField name="ПроксиПароль" id="34">
+											<DataPath>Объект.ПроксиПароль</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Пароль</v8:content>
+												</v8:item>
+											</Title>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ПроксиПарольКонтекстноеМеню" id="35"/>
+											<ExtendedTooltip name="ПроксиПарольРасширеннаяПодсказка" id="36"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Прокси1" id="21">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Прокси1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Прокси1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>WeakSeparation</Representation>
+									<United>false</United>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="Прокси1РасширеннаяПодсказка" id="22"/>
+									<ChildItems>
+										<InputField name="ПроксиСервер" id="23">
+											<DataPath>Объект.ПроксиСервер</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сервер</v8:content>
+												</v8:item>
+											</Title>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ПроксиСерверКонтекстноеМеню" id="24"/>
+											<ExtendedTooltip name="ПроксиСерверРасширеннаяПодсказка" id="25"/>
+										</InputField>
+										<InputField name="ПроксиПорт" id="26">
+											<DataPath>Объект.ПроксиПорт</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Порт</v8:content>
+												</v8:item>
+											</Title>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ПроксиПортКонтекстноеМеню" id="27"/>
+											<ExtendedTooltip name="ПроксиПортРасширеннаяПодсказка" id="28"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<CheckBoxField name="ИсключитьПроверкуКорневыхСертификатов" id="68">
+									<DataPath>Объект.ИсключитьПроверкуКорневыхСертификатов</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Исключение требуется только для отладочных работ на тестовых стендах.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="ИсключитьПроверкуКорневыхСертификатовКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="ИсключитьПроверкуКорневыхСертификатовРасширеннаяПодсказка" id="70">
+										<AutoMaxWidth>false</AutoMaxWidth>
+									</ExtendedTooltip>
+								</CheckBoxField>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+				<LabelField name="ПредставлениеПроксиСервера" id="234">
 					<DataPath>ПредставлениеПроксиСервера</DataPath>
 					<Title>
 						<v8:item>
@@ -226,265 +907,15 @@
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<HorizontalStretch>true</HorizontalStretch>
 					<Hiperlink>true</Hiperlink>
-					<ContextMenu name="ПредставлениеПроксиСервераКонтекстноеМеню" id="174"/>
-					<ExtendedTooltip name="ПредставлениеПроксиСервераРасширеннаяПодсказка" id="175"/>
+					<ContextMenu name="ПредставлениеПроксиСервераКонтекстноеМеню" id="235"/>
+					<ExtendedTooltip name="ПредставлениеПроксиСервераРасширеннаяПодсказка" id="236"/>
 					<Events>
 						<Event name="Click">ПредставлениеПроксиСервераНажатие</Event>
 					</Events>
 				</LabelField>
-				<LabelField name="АдресПодключенияЛМЧЗВнутреннийПИоТ" id="176">
-					<DataPath>АдресПодключенияЛМЧЗ</DataPath>
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>ЛМ "Честный знак"</v8:content>
-						</v8:item>
-					</Title>
-					<AutoMaxWidth>false</AutoMaxWidth>
-					<HorizontalStretch>true</HorizontalStretch>
-					<Hiperlink>true</Hiperlink>
-					<ContextMenu name="АдресПодключенияЛМЧЗВнутреннийПИоТКонтекстноеМеню" id="177"/>
-					<ExtendedTooltip name="АдресПодключенияЛМЧЗВнутреннийПИоТРасширеннаяПодсказка" id="178"/>
-					<Events>
-						<Event name="Click">АдресПодключенияЛМЧЗВнутреннийПИоТНажатие</Event>
-					</Events>
-				</LabelField>
-				<CheckBoxField name="ИсключитьПроверкуКорневыхСертификатов" id="68">
-					<DataPath>Объект.ИсключитьПроверкуКорневыхСертификатов</DataPath>
-					<TitleLocation>Right</TitleLocation>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Исключение требуется только для отладочных работ на тестовых стендах.</v8:content>
-						</v8:item>
-					</ToolTip>
-					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-					<ContextMenu name="ИсключитьПроверкуКорневыхСертификатовКонтекстноеМеню" id="69"/>
-					<ExtendedTooltip name="ИсключитьПроверкуКорневыхСертификатовРасширеннаяПодсказка" id="70">
-						<AutoMaxWidth>false</AutoMaxWidth>
-					</ExtendedTooltip>
-				</CheckBoxField>
-				<UsualGroup name="Прокси" id="19" DisplayImportance="Usual">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Настройки прокси сервера</v8:content>
-						</v8:item>
-					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Прокси</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Group>Vertical</Group>
-					<Representation>WeakSeparation</Representation>
-					<ThroughAlign>Use</ThroughAlign>
-					<ExtendedTooltip name="ПроксиРасширеннаяПодсказка" id="20"/>
-					<ChildItems>
-						<UsualGroup name="Прокси1" id="21">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Прокси1</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Прокси1</v8:content>
-								</v8:item>
-							</ToolTip>
-							<Group>AlwaysHorizontal</Group>
-							<Representation>WeakSeparation</Representation>
-							<United>false</United>
-							<ShowTitle>false</ShowTitle>
-							<ThroughAlign>Use</ThroughAlign>
-							<ExtendedTooltip name="Прокси1РасширеннаяПодсказка" id="22"/>
-							<ChildItems>
-								<InputField name="ПроксиСервер" id="23">
-									<DataPath>Объект.ПроксиСервер</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Сервер</v8:content>
-										</v8:item>
-									</Title>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ПроксиСерверКонтекстноеМеню" id="24"/>
-									<ExtendedTooltip name="ПроксиСерверРасширеннаяПодсказка" id="25"/>
-								</InputField>
-								<InputField name="ПроксиПорт" id="26">
-									<DataPath>Объект.ПроксиПорт</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Порт</v8:content>
-										</v8:item>
-									</Title>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ПроксиПортКонтекстноеМеню" id="27"/>
-									<ExtendedTooltip name="ПроксиПортРасширеннаяПодсказка" id="28"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-						<UsualGroup name="Прокси2" id="29">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Прокси2</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Прокси2</v8:content>
-								</v8:item>
-							</ToolTip>
-							<Group>AlwaysHorizontal</Group>
-							<Representation>WeakSeparation</Representation>
-							<United>false</United>
-							<ShowTitle>false</ShowTitle>
-							<ThroughAlign>Use</ThroughAlign>
-							<ExtendedTooltip name="Прокси2РасширеннаяПодсказка" id="30"/>
-							<ChildItems>
-								<InputField name="ПроксиПользователь" id="31">
-									<DataPath>Объект.ПроксиПользователь</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Пользователь</v8:content>
-										</v8:item>
-									</Title>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ПроксиПользовательКонтекстноеМеню" id="32"/>
-									<ExtendedTooltip name="ПроксиПользовательРасширеннаяПодсказка" id="33"/>
-								</InputField>
-								<InputField name="ПроксиПароль" id="34">
-									<DataPath>Объект.ПроксиПароль</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Пароль</v8:content>
-										</v8:item>
-									</Title>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ПроксиПарольКонтекстноеМеню" id="35"/>
-									<ExtendedTooltip name="ПроксиПарольРасширеннаяПодсказка" id="36"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-					</ChildItems>
-				</UsualGroup>
-				<UsualGroup name="ЧестныйЗнак" id="50">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Настройки подключения ЛМ "Честный знак"
-</v8:content>
-						</v8:item>
-					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Честный знак</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Group>Vertical</Group>
-					<Representation>WeakSeparation</Representation>
-					<ThroughAlign>Use</ThroughAlign>
-					<ExtendedTooltip name="ЧестныйЗнакРасширеннаяПодсказка" id="51"/>
-					<ChildItems>
-						<UsualGroup name="ГруппаЧестныйЗнакВерхняя" id="64">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа честный знак верхняя</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа честный знак верхняя</v8:content>
-								</v8:item>
-							</ToolTip>
-							<HorizontalStretch>true</HorizontalStretch>
-							<Group>AlwaysHorizontal</Group>
-							<Representation>WeakSeparation</Representation>
-							<United>false</United>
-							<ShowTitle>false</ShowTitle>
-							<ThroughAlign>Use</ThroughAlign>
-							<ExtendedTooltip name="ГруппаЧестныйЗнакВерхняяРасширеннаяПодсказка" id="65"/>
-							<ChildItems>
-								<InputField name="ЛМЧЗАдрес" id="52">
-									<DataPath>Объект.ЛМЧЗАдрес</DataPath>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ЛМЧЗАдресКонтекстноеМеню" id="53"/>
-									<ExtendedTooltip name="ЛМЧЗАдресРасширеннаяПодсказка" id="54"/>
-								</InputField>
-								<InputField name="ЛМЧЗПорт" id="55">
-									<DataPath>Объект.ЛМЧЗПорт</DataPath>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ЛМЧЗПортКонтекстноеМеню" id="56"/>
-									<ExtendedTooltip name="ЛМЧЗПортРасширеннаяПодсказка" id="57"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-						<UsualGroup name="ГруппаЧестныйЗнакНижняя" id="66">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа честный знак нижняя</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа честный знак нижняя</v8:content>
-								</v8:item>
-							</ToolTip>
-							<Group>AlwaysHorizontal</Group>
-							<Representation>WeakSeparation</Representation>
-							<United>false</United>
-							<ShowTitle>false</ShowTitle>
-							<ThroughAlign>Use</ThroughAlign>
-							<ExtendedTooltip name="ГруппаЧестныйЗнакНижняяРасширеннаяПодсказка" id="67"/>
-							<ChildItems>
-								<InputField name="ЛМЧЗПользователь" id="58">
-									<DataPath>Объект.ЛМЧЗПользователь</DataPath>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ЛМЧЗПользовательКонтекстноеМеню" id="59"/>
-									<ExtendedTooltip name="ЛМЧЗПользовательРасширеннаяПодсказка" id="60"/>
-								</InputField>
-								<InputField name="ЛМЧЗПароль" id="61">
-									<DataPath>Объект.ЛМЧЗПароль</DataPath>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ЛМЧЗПарольКонтекстноеМеню" id="62"/>
-									<ExtendedTooltip name="ЛМЧЗПарольРасширеннаяПодсказка" id="63"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-					</ChildItems>
-				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
-		<UsualGroup name="ВнешнийТСПИоТ" id="84">
+		<UsualGroup name="ВнешнийТСПИоТ" id="82">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -503,9 +934,9 @@
 			<United>false</United>
 			<ShowTitle>false</ShowTitle>
 			<ThroughAlign>Use</ThroughAlign>
-			<ExtendedTooltip name="ВнешнийТСПИоТРасширеннаяПодсказка" id="85"/>
+			<ExtendedTooltip name="ВнешнийТСПИоТРасширеннаяПодсказка" id="83"/>
 			<ChildItems>
-				<UsualGroup name="ГруппаПодключение" id="86">
+				<UsualGroup name="ГруппаПодключение" id="84">
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -516,9 +947,9 @@
 					<Group>AlwaysHorizontal</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаПодключениеРасширеннаяПодсказка" id="87"/>
+					<ExtendedTooltip name="ГруппаПодключениеРасширеннаяПодсказка" id="85"/>
 					<ChildItems>
-						<InputField name="ЗащищенноеСоединение" id="88">
+						<InputField name="ЗащищенноеСоединение" id="86">
 							<DataPath>Объект.ЗащищенноеСоединение</DataPath>
 							<Title>
 								<v8:item>
@@ -533,13 +964,13 @@
 									<v8:content>БЛ=HTTP; БИ=HTTPS</v8:content>
 								</v8:item>
 							</EditFormat>
-							<ContextMenu name="ЗащищенноеСоединениеКонтекстноеМеню" id="89"/>
-							<ExtendedTooltip name="ЗащищенноеСоединениеРасширеннаяПодсказка" id="90"/>
+							<ContextMenu name="ЗащищенноеСоединениеКонтекстноеМеню" id="87"/>
+							<ExtendedTooltip name="ЗащищенноеСоединениеРасширеннаяПодсказка" id="88"/>
 							<Events>
 								<Event name="OnChange">ЗащищенноеСоединениеПриИзменении</Event>
 							</Events>
 						</InputField>
-						<InputField name="Сервер" id="91">
+						<InputField name="Сервер" id="89">
 							<DataPath>Объект.Сервер</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<AutoMaxWidth>false</AutoMaxWidth>
@@ -549,25 +980,69 @@
 									<v8:content>localhost</v8:content>
 								</v8:item>
 							</InputHint>
-							<ContextMenu name="СерверКонтекстноеМеню" id="92"/>
-							<ExtendedTooltip name="СерверРасширеннаяПодсказка" id="93"/>
+							<ContextMenu name="СерверКонтекстноеМеню" id="90"/>
+							<ExtendedTooltip name="СерверРасширеннаяПодсказка" id="91"/>
 							<Events>
 								<Event name="OnChange">СерверПодключенияПриИзменении</Event>
 							</Events>
 						</InputField>
-						<InputField name="Порт" id="94">
+						<InputField name="Порт" id="92">
 							<DataPath>Объект.Порт</DataPath>
 							<AutoMaxWidth>false</AutoMaxWidth>
-							<ContextMenu name="ПортКонтекстноеМеню" id="95"/>
-							<ExtendedTooltip name="ПортРасширеннаяПодсказка" id="96"/>
+							<ContextMenu name="ПортКонтекстноеМеню" id="93"/>
+							<ExtendedTooltip name="ПортРасширеннаяПодсказка" id="94"/>
 							<Events>
 								<Event name="OnChange">ПортПодключенияПриИзменении</Event>
 							</Events>
 						</InputField>
 					</ChildItems>
 				</UsualGroup>
-				<RadioButtonField name="ОбменНаСервере" id="97">
+				<UsualGroup name="ГруппаВерсияAPI" id="240">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа версия API</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<BackColor>style:ToolTipBackColor</BackColor>
+					<ExtendedTooltip name="ГруппаВерсияAPIРасширеннаяПодсказка" id="241"/>
+					<ChildItems>
+						<InputField name="ВерсияAPI" id="242">
+							<DataPath>Объект.ВерсияAPI</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Рекомендуем переключиться на актуальную версию формата.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>V1</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="ВерсияAPIКонтекстноеМеню" id="243"/>
+							<ExtendedTooltip name="ВерсияAPIРасширеннаяПодсказка" id="244"/>
+							<Events>
+								<Event name="OnChange">ВерсияAPIПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<RadioButtonField name="ОбменНаСервере" id="95">
 					<DataPath>ОбменНаСервере</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка "На сервере 1С:Предприятия" используется при работе в файловой базе для ускорения работы ТС ПИоТ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 					<RadioButtonType>Auto</RadioButtonType>
 					<ChoiceList>
 						<xr:Item>
@@ -597,13 +1072,15 @@
 							</xr:Value>
 						</xr:Item>
 					</ChoiceList>
-					<ContextMenu name="ОбменНаСервереКонтекстноеМеню" id="98"/>
-					<ExtendedTooltip name="ОбменНаСервереРасширеннаяПодсказка" id="99"/>
+					<ContextMenu name="ОбменНаСервереКонтекстноеМеню" id="96"/>
+					<ExtendedTooltip name="ОбменНаСервереРасширеннаяПодсказка" id="97">
+						<AutoMaxWidth>false</AutoMaxWidth>
+					</ExtendedTooltip>
 					<Events>
 						<Event name="OnChange">ОбменНаСервереПриИзменении</Event>
 					</Events>
 				</RadioButtonField>
-				<UsualGroup name="ГруппаТаймаутПодключения" id="100">
+				<UsualGroup name="ГруппаТаймаутПодключения" id="98">
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
@@ -611,9 +1088,9 @@
 					<Group>AlwaysHorizontal</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаТаймаутПодключенияРасширеннаяПодсказка" id="101"/>
+					<ExtendedTooltip name="ГруппаТаймаутПодключенияРасширеннаяПодсказка" id="99"/>
 					<ChildItems>
-						<InputField name="Таймаут" id="102">
+						<InputField name="Таймаут" id="100">
 							<DataPath>Объект.Таймаут</DataPath>
 							<Title>
 								<v8:item>
@@ -623,22 +1100,22 @@
 							</Title>
 							<Width>6</Width>
 							<SpinButton>true</SpinButton>
-							<ContextMenu name="ТаймаутКонтекстноеМеню" id="103"/>
-							<ExtendedTooltip name="ТаймаутРасширеннаяПодсказка" id="104"/>
+							<ContextMenu name="ТаймаутКонтекстноеМеню" id="101"/>
+							<ExtendedTooltip name="ТаймаутРасширеннаяПодсказка" id="102"/>
 						</InputField>
-						<LabelDecoration name="ПодписьТаймаут" id="105">
+						<LabelDecoration name="ПодписьТаймаут" id="103">
 							<Title formatted="false">
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>секунд</v8:content>
 								</v8:item>
 							</Title>
-							<ContextMenu name="ПодписьТаймаутКонтекстноеМеню" id="106"/>
-							<ExtendedTooltip name="ПодписьТаймаутРасширеннаяПодсказка" id="107"/>
+							<ContextMenu name="ПодписьТаймаутКонтекстноеМеню" id="104"/>
+							<ExtendedTooltip name="ПодписьТаймаутРасширеннаяПодсказка" id="105"/>
 						</LabelDecoration>
 					</ChildItems>
 				</UsualGroup>
-				<LabelField name="АдресПодключенияЛМЧЗВнешнийПИоТ" id="108">
+				<LabelField name="АдресПодключенияЛМЧЗВнешнийПИоТ" id="182">
 					<DataPath>АдресПодключенияЛМЧЗ</DataPath>
 					<Title>
 						<v8:item>
@@ -648,13 +1125,13 @@
 					</Title>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Hiperlink>true</Hiperlink>
-					<ContextMenu name="АдресПодключенияЛМЧЗВнешнийПИоТКонтекстноеМеню" id="109"/>
-					<ExtendedTooltip name="АдресПодключенияЛМЧЗВнешнийПИоТРасширеннаяПодсказка" id="110"/>
+					<ContextMenu name="АдресПодключенияЛМЧЗВнешнийПИоТКонтекстноеМеню" id="183"/>
+					<ExtendedTooltip name="АдресПодключенияЛМЧЗВнешнийПИоТРасширеннаяПодсказка" id="184"/>
 					<Events>
 						<Event name="Click">АдресПодключенияЛМЧЗВнешнийПИоТНажатие</Event>
 					</Events>
 				</LabelField>
-				<CheckBoxField name="ПроверятьКорневыеСертификатыВнешнийПИоТ" id="179">
+				<CheckBoxField name="ПроверятьКорневыеСертификатыВнешнийПИоТ" id="237">
 					<DataPath>Объект.ИсключитьПроверкуКорневыхСертификатов</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTip>
@@ -664,22 +1141,81 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-					<ContextMenu name="ПроверятьКорневыеСертификатыВнешнийПИоТКонтекстноеМеню" id="180"/>
-					<ExtendedTooltip name="ПроверятьКорневыеСертификатыВнешнийПИоТРасширеннаяПодсказка" id="181">
+					<ContextMenu name="ПроверятьКорневыеСертификатыВнешнийПИоТКонтекстноеМеню" id="238"/>
+					<ExtendedTooltip name="ПроверятьКорневыеСертификатыВнешнийПИоТРасширеннаяПодсказка" id="239">
 						<AutoMaxWidth>false</AutoMaxWidth>
+						<Title formatted="true">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Исключение требуется только для отладочных работ на тестовых стендах.
+Во всех иных случаях установите сертификаты безопасности из папки установки ТС ПИоТа в список &lt;b&gt;доверенных корневых сертификатов&lt;/&gt; Windows.
+Пример названия корневых сертификатов для установки - &lt;b&gt;ca.crt&lt;/&gt; и &lt;b&gt;server.crt&lt;/&gt;.</v8:content>
+							</v8:item>
+						</Title>
 					</ExtendedTooltip>
 					<Events>
 						<Event name="OnChange">ПроверятьКорневыеСертификатыВнешнийПИоТПриИзменении</Event>
 					</Events>
 				</CheckBoxField>
-				<UsualGroup name="ГруппаТекущееСостояниеСистемы" id="111">
+				<UsualGroup name="ПериодОбновленияТокенаЛМЧЗГруппа1" id="350">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период обновления токена ЛМЧЗГруппа</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период обновления токена ЛМЧЗГруппа</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Representation>WeakSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="ПериодОбновленияТокенаЛМЧЗГруппа1РасширеннаяПодсказка" id="351"/>
+					<ChildItems>
+						<InputField name="ПериодОбновленияТокенаЛМЧЗ1" id="352">
+							<DataPath>Объект.ПериодОбновленияТокенаЛМЧЗ</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Период обновления токена</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Если не указан, используется значение 4320 мин (72 часа)</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПериодОбновленияТокенаЛМЧЗ1КонтекстноеМеню" id="353"/>
+							<ExtendedTooltip name="ПериодОбновленияТокенаЛМЧЗ1РасширеннаяПодсказка" id="354"/>
+						</InputField>
+						<LabelDecoration name="ПериодОбновленияТокенаЛМЧЗМин1" id="356">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>мин.</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПериодОбновленияТокенаЛМЧЗМин1КонтекстноеМеню" id="357"/>
+							<ExtendedTooltip name="ПериодОбновленияТокенаЛМЧЗМин1РасширеннаяПодсказка" id="358"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаТекущееСостояниеСистемы" id="108">
 					<Group>AlwaysHorizontal</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
 					<ThroughAlign>Use</ThroughAlign>
-					<ExtendedTooltip name="ГруппаТекущееСостояниеСистемыРасширеннаяПодсказка" id="112"/>
+					<ExtendedTooltip name="ГруппаТекущееСостояниеСистемыРасширеннаяПодсказка" id="109"/>
 					<ChildItems>
-						<Pages name="СтраницыПроверкаПодключения" id="113">
+						<Pages name="СтраницыПроверкаПодключения" id="110">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -693,9 +1229,9 @@
 								</v8:item>
 							</ToolTip>
 							<PagesRepresentation>None</PagesRepresentation>
-							<ExtendedTooltip name="СтраницыПроверкаПодключенияРасширеннаяПодсказка" id="114"/>
+							<ExtendedTooltip name="СтраницыПроверкаПодключенияРасширеннаяПодсказка" id="111"/>
 							<ChildItems>
-								<Page name="СтраницаПроверкаНеВыполнялась" id="115">
+								<Page name="СтраницаПроверкаНеВыполнялась" id="112">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -710,9 +1246,9 @@
 									</ToolTip>
 									<Group>Vertical</Group>
 									<ScrollOnCompress>false</ScrollOnCompress>
-									<ExtendedTooltip name="СтраницаПроверкаНеВыполняласьРасширеннаяПодсказка" id="116"/>
+									<ExtendedTooltip name="СтраницаПроверкаНеВыполняласьРасширеннаяПодсказка" id="113"/>
 									<ChildItems>
-										<UsualGroup name="ГруппаПроверкаНеВыполнялась" id="117">
+										<UsualGroup name="ГруппаПроверкаНеВыполнялась" id="114">
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -730,9 +1266,9 @@
 											<Behavior>Usual</Behavior>
 											<Representation>NormalSeparation</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="ГруппаПроверкаНеВыполняласьРасширеннаяПодсказка" id="118"/>
+											<ExtendedTooltip name="ГруппаПроверкаНеВыполняласьРасширеннаяПодсказка" id="115"/>
 											<ChildItems>
-												<PictureDecoration name="КартинкаПроверкаНеВыполнялась" id="119">
+												<PictureDecoration name="КартинкаПроверкаНеВыполнялась" id="116">
 													<Width>2</Width>
 													<Height>1</Height>
 													<Title formatted="false">
@@ -746,10 +1282,10 @@
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
 													<FileDragMode>AsFile</FileDragMode>
-													<ContextMenu name="КартинкаПроверкаНеВыполняласьКонтекстноеМеню" id="120"/>
-													<ExtendedTooltip name="КартинкаПроверкаНеВыполняласьРасширеннаяПодсказка" id="121"/>
+													<ContextMenu name="КартинкаПроверкаНеВыполняласьКонтекстноеМеню" id="117"/>
+													<ExtendedTooltip name="КартинкаПроверкаНеВыполняласьРасширеннаяПодсказка" id="118"/>
 												</PictureDecoration>
-												<LabelDecoration name="НадписьПроверкаНеВыполнялась" id="122">
+												<LabelDecoration name="НадписьПроверкаНеВыполнялась" id="119">
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<Title formatted="true">
 														<v8:item>
@@ -757,8 +1293,8 @@
 															<v8:content>Проверка подключения к ТС ПИоТ не выполнялась. &lt;link ПроверитьПодключениеТСПИоТ&gt;Проверить&lt;/&gt;</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="НадписьПроверкаНеВыполняласьКонтекстноеМеню" id="123"/>
-													<ExtendedTooltip name="НадписьПроверкаНеВыполняласьРасширеннаяПодсказка" id="124"/>
+													<ContextMenu name="НадписьПроверкаНеВыполняласьКонтекстноеМеню" id="120"/>
+													<ExtendedTooltip name="НадписьПроверкаНеВыполняласьРасширеннаяПодсказка" id="121"/>
 													<Events>
 														<Event name="URLProcessing">НадписьПроверкаНеВыполняласьОбработкаНавигационнойСсылки</Event>
 													</Events>
@@ -767,7 +1303,7 @@
 										</UsualGroup>
 									</ChildItems>
 								</Page>
-								<Page name="СтраницаПроверкаВыполняется" id="125">
+								<Page name="СтраницаПроверкаВыполняется" id="122">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -782,9 +1318,9 @@
 									</ToolTip>
 									<Group>Vertical</Group>
 									<ScrollOnCompress>false</ScrollOnCompress>
-									<ExtendedTooltip name="СтраницаПроверкаВыполняетсяРасширеннаяПодсказка" id="126"/>
+									<ExtendedTooltip name="СтраницаПроверкаВыполняетсяРасширеннаяПодсказка" id="123"/>
 									<ChildItems>
-										<UsualGroup name="ГруппаПроверкаВыполняется" id="127">
+										<UsualGroup name="ГруппаПроверкаВыполняется" id="124">
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -802,9 +1338,9 @@
 											<Behavior>Usual</Behavior>
 											<Representation>NormalSeparation</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="ГруппаПроверкаВыполняетсяРасширеннаяПодсказка" id="128"/>
+											<ExtendedTooltip name="ГруппаПроверкаВыполняетсяРасширеннаяПодсказка" id="125"/>
 											<ChildItems>
-												<PictureDecoration name="КартинкаПроверкаВыполняется" id="129">
+												<PictureDecoration name="КартинкаПроверкаВыполняется" id="126">
 													<Width>2</Width>
 													<Height>1</Height>
 													<Title formatted="false">
@@ -818,10 +1354,10 @@
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
 													<FileDragMode>AsFile</FileDragMode>
-													<ContextMenu name="КартинкаПроверкаВыполняетсяКонтекстноеМеню" id="130"/>
-													<ExtendedTooltip name="КартинкаПроверкаВыполняетсяРасширеннаяПодсказка" id="131"/>
+													<ContextMenu name="КартинкаПроверкаВыполняетсяКонтекстноеМеню" id="127"/>
+													<ExtendedTooltip name="КартинкаПроверкаВыполняетсяРасширеннаяПодсказка" id="128"/>
 												</PictureDecoration>
-												<LabelDecoration name="НадписьПроверкаВыполняется" id="132">
+												<LabelDecoration name="НадписьПроверкаВыполняется" id="129">
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<Title formatted="true">
 														<v8:item>
@@ -829,14 +1365,14 @@
 															<v8:content>Выполняется проверка подключения к ТС ПИоТ</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="НадписьПроверкаВыполняетсяКонтекстноеМеню" id="133"/>
-													<ExtendedTooltip name="НадписьПроверкаВыполняетсяРасширеннаяПодсказка" id="134"/>
+													<ContextMenu name="НадписьПроверкаВыполняетсяКонтекстноеМеню" id="130"/>
+													<ExtendedTooltip name="НадписьПроверкаВыполняетсяРасширеннаяПодсказка" id="131"/>
 												</LabelDecoration>
 											</ChildItems>
 										</UsualGroup>
 									</ChildItems>
 								</Page>
-								<Page name="СтраницаПроверкаНеВыполнена" id="135">
+								<Page name="СтраницаПроверкаНеВыполнена" id="132">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -851,9 +1387,9 @@
 									</ToolTip>
 									<Group>Vertical</Group>
 									<ScrollOnCompress>false</ScrollOnCompress>
-									<ExtendedTooltip name="СтраницаПроверкаНеВыполненаРасширеннаяПодсказка" id="136"/>
+									<ExtendedTooltip name="СтраницаПроверкаНеВыполненаРасширеннаяПодсказка" id="133"/>
 									<ChildItems>
-										<UsualGroup name="ГруппаПроверкаНеВыполнена" id="137">
+										<UsualGroup name="ГруппаПроверкаНеВыполнена" id="134">
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -871,9 +1407,9 @@
 											<Behavior>Usual</Behavior>
 											<Representation>NormalSeparation</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="ГруппаПроверкаНеВыполненаРасширеннаяПодсказка" id="138"/>
+											<ExtendedTooltip name="ГруппаПроверкаНеВыполненаРасширеннаяПодсказка" id="135"/>
 											<ChildItems>
-												<PictureDecoration name="КартинкаПроверкаНеВыполнена" id="139">
+												<PictureDecoration name="КартинкаПроверкаНеВыполнена" id="136">
 													<Width>2</Width>
 													<Height>1</Height>
 													<Title formatted="false">
@@ -887,19 +1423,19 @@
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
 													<FileDragMode>AsFile</FileDragMode>
-													<ContextMenu name="КартинкаПроверкаНеВыполненаКонтекстноеМеню" id="140"/>
-													<ExtendedTooltip name="КартинкаПроверкаНеВыполненаРасширеннаяПодсказка" id="141"/>
+													<ContextMenu name="КартинкаПроверкаНеВыполненаКонтекстноеМеню" id="137"/>
+													<ExtendedTooltip name="КартинкаПроверкаНеВыполненаРасширеннаяПодсказка" id="138"/>
 												</PictureDecoration>
-												<LabelDecoration name="НадписьПроверкаНеВыполнена" id="142">
+												<LabelDecoration name="НадписьПроверкаНеВыполнена" id="769">
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<Title formatted="true">
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Подключение настроено некорректно. &lt;link ПроверитьПодключениеТСПИоТ&gt;Повторить проверку&lt;/&gt;</v8:content>
+															<v8:content>Подключение настроено некорректно. &lt;link ПроверитьПодключениеТСПИоТ&gt;Повторить проверку&lt;/&gt; или &lt;link ПоказатьПолныйТекстОшибки&gt;показать&lt;/&gt; полный текст ошибки</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="НадписьПроверкаНеВыполненаКонтекстноеМеню" id="143"/>
-													<ExtendedTooltip name="НадписьПроверкаНеВыполненаРасширеннаяПодсказка" id="144"/>
+													<ContextMenu name="НадписьПроверкаНеВыполненаКонтекстноеМеню" id="770"/>
+													<ExtendedTooltip name="НадписьПроверкаНеВыполненаРасширеннаяПодсказка" id="771"/>
 													<Events>
 														<Event name="URLProcessing">НадписьПроверкаНеВыполненаОбработкаНавигационнойСсылки</Event>
 													</Events>
@@ -908,7 +1444,7 @@
 										</UsualGroup>
 									</ChildItems>
 								</Page>
-								<Page name="СтраницаПроверкаВыполнена" id="145">
+								<Page name="СтраницаПроверкаВыполнена" id="142">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -917,9 +1453,9 @@
 									</Title>
 									<Group>AlwaysHorizontal</Group>
 									<ScrollOnCompress>false</ScrollOnCompress>
-									<ExtendedTooltip name="СтраницаПроверкаВыполненаРасширеннаяПодсказка" id="146"/>
+									<ExtendedTooltip name="СтраницаПроверкаВыполненаРасширеннаяПодсказка" id="143"/>
 									<ChildItems>
-										<Pages name="СтраницыРезультатНастройки" id="147">
+										<Pages name="СтраницыРезультатНастройки" id="144">
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -927,9 +1463,9 @@
 												</v8:item>
 											</Title>
 											<PagesRepresentation>None</PagesRepresentation>
-											<ExtendedTooltip name="СтраницыРезультатНастройкиРасширеннаяПодсказка" id="148"/>
+											<ExtendedTooltip name="СтраницыРезультатНастройкиРасширеннаяПодсказка" id="145"/>
 											<ChildItems>
-												<Page name="СтраницаНастройкаЗавершенаКорректно" id="149">
+												<Page name="СтраницаНастройкаЗавершенаКорректно" id="146">
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -938,9 +1474,9 @@
 													</Title>
 													<Group>AlwaysHorizontal</Group>
 													<ScrollOnCompress>false</ScrollOnCompress>
-													<ExtendedTooltip name="СтраницаНастройкаЗавершенаКорректноРасширеннаяПодсказка" id="150"/>
+													<ExtendedTooltip name="СтраницаНастройкаЗавершенаКорректноРасширеннаяПодсказка" id="147"/>
 													<ChildItems>
-														<PictureDecoration name="КартинкаПроверкаВыполнена" id="151">
+														<PictureDecoration name="КартинкаПроверкаВыполнена" id="148">
 															<Width>2</Width>
 															<Height>1</Height>
 															<Title formatted="false">
@@ -954,10 +1490,10 @@
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</Picture>
 															<FileDragMode>AsFile</FileDragMode>
-															<ContextMenu name="КартинкаПроверкаВыполненаКонтекстноеМеню" id="152"/>
-															<ExtendedTooltip name="КартинкаПроверкаВыполненаРасширеннаяПодсказка" id="153"/>
+															<ContextMenu name="КартинкаПроверкаВыполненаКонтекстноеМеню" id="149"/>
+															<ExtendedTooltip name="КартинкаПроверкаВыполненаРасширеннаяПодсказка" id="150"/>
 														</PictureDecoration>
-														<LabelDecoration name="НадписьПроверкаВыполнена" id="154">
+														<LabelDecoration name="НадписьПроверкаВыполнена" id="151">
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<Title formatted="true">
 																<v8:item>
@@ -966,12 +1502,12 @@
 																</v8:item>
 															</Title>
 															<GroupVerticalAlign>Center</GroupVerticalAlign>
-															<ContextMenu name="НадписьПроверкаВыполненаКонтекстноеМеню" id="155"/>
-															<ExtendedTooltip name="НадписьПроверкаВыполненаРасширеннаяПодсказка" id="156"/>
+															<ContextMenu name="НадписьПроверкаВыполненаКонтекстноеМеню" id="152"/>
+															<ExtendedTooltip name="НадписьПроверкаВыполненаРасширеннаяПодсказка" id="153"/>
 														</LabelDecoration>
 													</ChildItems>
 												</Page>
-												<Page name="СтраницаНомерФННеСовпадаетСНастройками" id="157">
+												<Page name="СтраницаНомерФННеСовпадаетСНастройками" id="154">
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -980,9 +1516,9 @@
 													</Title>
 													<Group>AlwaysHorizontal</Group>
 													<ScrollOnCompress>false</ScrollOnCompress>
-													<ExtendedTooltip name="СтраницаНомерФННеСовпадаетСНастройкамиРасширеннаяПодсказка" id="158"/>
+													<ExtendedTooltip name="СтраницаНомерФННеСовпадаетСНастройкамиРасширеннаяПодсказка" id="155"/>
 													<ChildItems>
-														<PictureDecoration name="КартинкаПроверкаФННеВыполнена" id="159">
+														<PictureDecoration name="КартинкаПроверкаФННеВыполнена" id="156">
 															<Width>2</Width>
 															<Height>1</Height>
 															<Title formatted="false">
@@ -996,10 +1532,10 @@
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</Picture>
 															<FileDragMode>AsFile</FileDragMode>
-															<ContextMenu name="КартинкаПроверкаФННеВыполненаКонтекстноеМеню" id="160"/>
-															<ExtendedTooltip name="КартинкаПроверкаФННеВыполненаРасширеннаяПодсказка" id="161"/>
+															<ContextMenu name="КартинкаПроверкаФННеВыполненаКонтекстноеМеню" id="157"/>
+															<ExtendedTooltip name="КартинкаПроверкаФННеВыполненаРасширеннаяПодсказка" id="158"/>
 														</PictureDecoration>
-														<LabelDecoration name="НадписьПроверкаФННеВыполнена" id="162">
+														<LabelDecoration name="НадписьПроверкаФННеВыполнена" id="159">
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<Title formatted="true">
 																<v8:item>
@@ -1008,15 +1544,15 @@
 Номер ФН по данным ТС ПИоТ - 111.</v8:content>
 																</v8:item>
 															</Title>
-															<ContextMenu name="НадписьПроверкаФННеВыполненаКонтекстноеМеню" id="163"/>
-															<ExtendedTooltip name="НадписьПроверкаФННеВыполненаРасширеннаяПодсказка" id="164"/>
+															<ContextMenu name="НадписьПроверкаФННеВыполненаКонтекстноеМеню" id="160"/>
+															<ExtendedTooltip name="НадписьПроверкаФННеВыполненаРасширеннаяПодсказка" id="161"/>
 															<Events>
-																<Event name="URLProcessing">НадписьНастройкаНеВыполненаОбработкаНавигационнойСсылки</Event>
+																<Event name="URLProcessing">НадписьПроверкаФННеВыполненаОбработкаНавигационнойСсылки</Event>
 															</Events>
 														</LabelDecoration>
 													</ChildItems>
 												</Page>
-												<Page name="СтраницаИНННеСовпадаетСНастройками" id="165">
+												<Page name="СтраницаИНННеСовпадаетСНастройками" id="162">
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -1025,9 +1561,9 @@
 													</Title>
 													<Group>AlwaysHorizontal</Group>
 													<ScrollOnCompress>false</ScrollOnCompress>
-													<ExtendedTooltip name="СтраницаИНННеСовпадаетСНастройкамиРасширеннаяПодсказка" id="166"/>
+													<ExtendedTooltip name="СтраницаИНННеСовпадаетСНастройкамиРасширеннаяПодсказка" id="163"/>
 													<ChildItems>
-														<PictureDecoration name="КартинкаПроверкаИНННеВыполнена" id="167">
+														<PictureDecoration name="КартинкаПроверкаИНННеВыполнена" id="164">
 															<Width>2</Width>
 															<Height>1</Height>
 															<Title formatted="false">
@@ -1041,10 +1577,10 @@
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</Picture>
 															<FileDragMode>AsFile</FileDragMode>
-															<ContextMenu name="КартинкаПроверкаИНННеВыполненаКонтекстноеМеню" id="168"/>
-															<ExtendedTooltip name="КартинкаПроверкаИНННеВыполненаРасширеннаяПодсказка" id="169"/>
+															<ContextMenu name="КартинкаПроверкаИНННеВыполненаКонтекстноеМеню" id="165"/>
+															<ExtendedTooltip name="КартинкаПроверкаИНННеВыполненаРасширеннаяПодсказка" id="166"/>
 														</PictureDecoration>
-														<LabelDecoration name="НадписьПроверкаИНННеВыполнена" id="170">
+														<LabelDecoration name="НадписьПроверкаИНННеВыполнена" id="167">
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<Title formatted="true">
 																<v8:item>
@@ -1053,10 +1589,10 @@
 ИНН по данным ТС ПИоТ - 111.</v8:content>
 																</v8:item>
 															</Title>
-															<ContextMenu name="НадписьПроверкаИНННеВыполненаКонтекстноеМеню" id="171"/>
-															<ExtendedTooltip name="НадписьПроверкаИНННеВыполненаРасширеннаяПодсказка" id="172"/>
+															<ContextMenu name="НадписьПроверкаИНННеВыполненаКонтекстноеМеню" id="168"/>
+															<ExtendedTooltip name="НадписьПроверкаИНННеВыполненаРасширеннаяПодсказка" id="169"/>
 															<Events>
-																<Event name="URLProcessing">НадписьНастройкаНеВыполненаОбработкаНавигационнойСсылки</Event>
+																<Event name="URLProcessing">НадписьПроверкаИНННеВыполненаОбработкаНавигационнойСсылки</Event>
 															</Events>
 														</LabelDecoration>
 													</ChildItems>
@@ -1106,70 +1642,24 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="АдресПодключенияЛМЧЗ" id="4">
+		<Attribute name="ОбменНаСервере" id="4">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Адрес подключения Локального модуля Честный знак</v8:content>
+					<v8:content>Выполнять обмен</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>0</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
 			</Type>
+			<SavedData>true</SavedData>
 		</Attribute>
-		<Attribute name="ДоступностьИспользованияВнутреннегоТСПИоТ" id="5">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Доступность использования внутреннего ТС ПИоТ</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:boolean</v8:Type>
-			</Type>
-		</Attribute>
-		<Attribute name="ЕстьПодсистемаБСП" id="6">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Есть подсистема БСП</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:boolean</v8:Type>
-			</Type>
-		</Attribute>
-		<Attribute name="ЕстьПодсистемаГосИС" id="7">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Есть подсистема ГосИС</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:boolean</v8:Type>
-			</Type>
-		</Attribute>
-		<Attribute name="ИННОрганизации" id="8">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>ИНН организации</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>12</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
-			</Type>
-		</Attribute>
-		<Attribute name="ИННПоДаннымТСПИоТ" id="9">
+		<Attribute name="ИННПоДаннымТСПИоТ" id="5">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1184,33 +1674,22 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="НастроеноПодключениеЛМЧЗ" id="10">
+		<Attribute name="ИННОрганизации" id="6">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Настроено подключение ЛМ ЧЗ</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>xs:boolean</v8:Type>
-			</Type>
-		</Attribute>
-		<Attribute name="НомерФискальногоНакопителя" id="11">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Номер фискального накопителя</v8:content>
+					<v8:content>ИНН организации</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
 				<v8:Type>xs:string</v8:Type>
 				<v8:StringQualifiers>
-					<v8:Length>0</v8:Length>
+					<v8:Length>12</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="НомерФискальногоНакопителяПоДаннымТСПИоТ" id="12">
+		<Attribute name="НомерФискальногоНакопителяПоДаннымТСПИоТ" id="7">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1225,23 +1704,92 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="ОбменНаСервере" id="13">
+		<Attribute name="НомерФискальногоНакопителя" id="8">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Обмен на сервере</v8:content>
+					<v8:content>Номер фискального накопителя</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:decimal</v8:Type>
-				<v8:NumberQualifiers>
-					<v8:Digits>1</v8:Digits>
-					<v8:FractionDigits>0</v8:FractionDigits>
-					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
-				</v8:NumberQualifiers>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="Организация" id="14">
+		<Attribute name="ЦветВажногоТекста" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цвет важного текста</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДоступностьИспользованияВнутреннегоТСПИоТ" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступность использования внутреннего ТС ПИоТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьПодсистемаБСП" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть подсистема БСП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьПодсистемаГосИС" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть подсистема ГосИС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресПодключенияЛМЧЗ" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес подключения Локального модуля Честный знак</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НастроеноПодключениеЛМЧЗ" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроено подключение ЛМ ЧЗ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Организация" id="15">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1252,7 +1800,29 @@
 				<v8:TypeSet>cfg:DefinedType.ОрганизацияБПО</v8:TypeSet>
 			</Type>
 		</Attribute>
-		<Attribute name="ПредставлениеПроксиСервера" id="15">
+		<Attribute name="РабочееМесто" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рабочее место</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.РабочиеМеста</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЦветНеактивнойГиперссылки" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цвет неактивной гиперссылки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПредставлениеПроксиСервера" id="18">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1267,39 +1837,6 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="РабочееМесто" id="16">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Рабочее место</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>cfg:CatalogRef.РабочиеМеста</v8:Type>
-			</Type>
-		</Attribute>
-		<Attribute name="ЦветВажногоТекста" id="17">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Цвет важного текста</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>v8ui:Color</v8:Type>
-			</Type>
-		</Attribute>
-		<Attribute name="ЦветНеактивнойГиперссылки" id="18">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Цвет неактивной гиперссылки</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>v8ui:Color</v8:Type>
-			</Type>
-		</Attribute>
 		<Attribute name="НастройкаЛокальногоМодуля" id="19">
 			<Title>
 				<v8:item>
@@ -1308,6 +1845,100 @@
 				</v8:item>
 			</Title>
 			<Type/>
+		</Attribute>
+		<Attribute name="ЦветПодсказки" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цвет подсказки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДоступноИзменениеНастроек" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступно изменение настроек</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекущийПользователь" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущий пользователь</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВерсияБГосИС" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия БГосИС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НастройкаЛокальногоМодуляПоДаннымТСПИоТ" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка локального модуля по данным ТС ПИоТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ПолученыДанныеТСПИоТ" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получены данные ТС ПИоТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстОшибкиПодключенияТСПИоТ" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст ошибки подключения ТС ПИоТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:FormattedString</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ШрифтВажногоТекста" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шрифт важного текста</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:Font</v8:Type>
+			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>

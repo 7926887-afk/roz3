@@ -4,6 +4,7 @@
 	<Group>Vertical</Group>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<ShowTitle>false</ShowTitle>
+	<CollapseItemsByImportanceVariant>DontUse</CollapseItemsByImportanceVariant>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
@@ -50,7 +51,7 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Группа левое меню таблица</v8:content>
+							<v8:content>Раздел</v8:content>
 						</v8:item>
 					</Title>
 					<ToolTip>
@@ -112,7 +113,6 @@
 							</CommandSet>
 							<SearchControlLocation>None</SearchControlLocation>
 							<CurrentRowUse>SelectionPresentation</CurrentRowUse>
-							<HierarchyPanelLocation>None</HierarchyPanelLocation>
 							<ShowCommandBar>false</ShowCommandBar>
 							<ContextMenu name="МенюРазделовКонтекстноеМеню" id="1837"/>
 							<AutoCommandBar name="МенюРазделовКоманднаяПанель" id="1838"/>
@@ -1180,7 +1180,7 @@
 																	<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="1427"/>
 																	<ChildItems>
 																		<Table name="УсловияПредоставленияПоДокументу" id="233">
-																			<Representation>List</Representation>
+																			<Representation>Tree</Representation>
 																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<AutoMaxHeight>false</AutoMaxHeight>
 																			<HeightInTableRows>4</HeightInTableRows>
@@ -1189,6 +1189,7 @@
 																			<Header>false</Header>
 																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<AutoInsertNewRow>true</AutoInsertNewRow>
+																			<RowActionsShowType>DontShow</RowActionsShowType>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -1199,10 +1200,64 @@
 																					<v8:content>Условия на документ в целом</v8:content>
 																				</v8:item>
 																			</Title>
-																			<RowFilter xsi:nil="true"/>
 																			<ContextMenu name="УсловияПредоставленияПоДокументуКонтекстноеМеню" id="234"/>
 																			<AutoCommandBar name="УсловияПредоставленияПоДокументуКоманднаяПанель" id="235">
 																				<ChildItems>
+																					<Popup name="УсловияПредоставленияСтрокДобавитьГруппуПодменю1" id="2480">
+																						<Title>
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>Добавить группу</v8:content>
+																							</v8:item>
+																						</Title>
+																						<ExtendedTooltip name="УсловияПредоставленияСтрокДобавитьГруппуПодменю1РасширеннаяПодсказка" id="2481"/>
+																						<ChildItems>
+																							<Button name="ДобавитьГруппуПоДокументуИ" id="2482">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоДокументуИ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Выполнены все</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуПоДокументуИРасширеннаяПодсказка" id="2483"/>
+																							</Button>
+																							<Button name="ДобавитьГруппуПоДокументуИЛИ" id="2484">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоДокументуИЛИ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Выполнено любое</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуПоДокументуИЛИРасширеннаяПодсказка" id="2485"/>
+																							</Button>
+																							<Button name="ДобавитьГруппуПоДокументуНЕ" id="2486">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоДокументуНЕ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Не выполнены все</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуПоДокументуНЕРасширеннаяПодсказка" id="2487"/>
+																							</Button>
+																							<Button name="ДобавитьГруппуПоДокументуНЕИЛИ" id="2488">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоДокументуНЕИЛИ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Не выполнено любое</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуПоДокументуНЕИЛИРасширеннаяПодсказка" id="2489"/>
+																							</Button>
+																						</ChildItems>
+																					</Popup>
 																					<ButtonGroup name="УсловияПредоставленияПоДокументуГруппа1" id="1684">
 																						<ExtendedTooltip name="УсловияПредоставленияПоДокументуГруппа1РасширеннаяПодсказка" id="1685"/>
 																						<ChildItems>
@@ -1257,25 +1312,47 @@
 																				<ExtendedTooltip name="УсловияПредоставленияПоДокументуУправлениеПоискомРасширеннаяПодсказка" id="251"/>
 																			</SearchControlAddition>
 																			<Events>
+																				<Event name="DragCheck">УсловияПредоставленияПоДокументуПроверкаПеретаскивания</Event>
+																				<Event name="BeforeAddRow">УсловияПредоставленияПоДокументуПередНачаломДобавления</Event>
+																				<Event name="Drag">УсловияПредоставленияПоДокументуПеретаскивание</Event>
 																				<Event name="OnChange">УсловияПредоставленияПоДокументуПриИзменении</Event>
 																			</Events>
 																			<ChildItems>
-																				<InputField name="УсловияПредоставленияПоДокументуУсловиеПредоставления" id="1648">
-																					<DataPath>УсловияПредоставленияПоДокументу.УсловиеПредоставления</DataPath>
-																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
-																					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																					<ChoiceParameters>
-																						<app:item name="Отбор.ОбластьОграничения">
-																							<app:value xsi:type="FormChoiceListDesTimeValue">
-																								<Presentation/>
-																								<Value xsi:type="xr:DesignTimeRef">Enum.ВариантыОбластейОграниченияСкидокНаценок.EnumValue.ВДокументе</Value>
-																							</app:value>
-																						</app:item>
-																					</ChoiceParameters>
-																					<ContextMenu name="УсловияПредоставленияПоДокументуУсловиеПредоставленияКонтекстноеМеню" id="1649"/>
-																					<ExtendedTooltip name="УсловияПредоставленияПоДокументуУсловиеПредоставленияРасширеннаяПодсказка" id="1650"/>
-																				</InputField>
+																				<ColumnGroup name="УсловияПредоставленияПоДокументуГруппа" id="2458">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Условия предоставления по документу группа</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ShowInHeader>true</ShowInHeader>
+																					<ExtendedTooltip name="УсловияПредоставленияПоДокументуГруппаРасширеннаяПодсказка" id="2459"/>
+																					<ChildItems>
+																						<InputField name="УсловияПредоставленияПоДокументуУсловиеПредоставления" id="1648">
+																							<DataPath>УсловияПредоставленияПоДокументу.УсловиеПредоставления</DataPath>
+																							<TitleLocation>None</TitleLocation>
+																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
+																							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																							<ChoiceParameters>
+																								<app:item name="Отбор.ОбластьОграничения">
+																									<app:value xsi:type="FormChoiceListDesTimeValue">
+																										<Presentation/>
+																										<Value xsi:type="xr:DesignTimeRef">Enum.ВариантыОбластейОграниченияСкидокНаценок.EnumValue.ВДокументе</Value>
+																									</app:value>
+																								</app:item>
+																							</ChoiceParameters>
+																							<ContextMenu name="УсловияПредоставленияПоДокументуУсловиеПредоставленияКонтекстноеМеню" id="1649"/>
+																							<ExtendedTooltip name="УсловияПредоставленияПоДокументуУсловиеПредоставленияРасширеннаяПодсказка" id="1650"/>
+																						</InputField>
+																						<InputField name="УсловияПредоставленияПоДокументуТипГруппировки" id="2465">
+																							<DataPath>УсловияПредоставленияПоДокументу.ТипГруппировки</DataPath>
+																							<TitleLocation>None</TitleLocation>
+																							<ContextMenu name="УсловияПредоставленияПоДокументуТипГруппировкиКонтекстноеМеню" id="2466"/>
+																							<ExtendedTooltip name="УсловияПредоставленияПоДокументуТипГруппировкиРасширеннаяПодсказка" id="2467"/>
+																						</InputField>
+																					</ChildItems>
+																				</ColumnGroup>
 																			</ChildItems>
 																		</Table>
 																		<LabelDecoration name="Декорация1" id="1491">
@@ -1341,7 +1418,7 @@
 																	<ExtendedTooltip name="Группа13РасширеннаяПодсказка" id="1603"/>
 																	<ChildItems>
 																		<Table name="УсловияПредоставленияСтрок" id="1604">
-																			<Representation>List</Representation>
+																			<Representation>Tree</Representation>
 																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<AutoMaxHeight>false</AutoMaxHeight>
 																			<HeightInTableRows>4</HeightInTableRows>
@@ -1350,6 +1427,7 @@
 																			<Header>false</Header>
 																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<AutoInsertNewRow>true</AutoInsertNewRow>
+																			<RowActionsShowType>DontShow</RowActionsShowType>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -1360,10 +1438,64 @@
 																					<v8:content>Условия на строку документа</v8:content>
 																				</v8:item>
 																			</Title>
-																			<RowFilter xsi:nil="true"/>
 																			<ContextMenu name="УсловияПредоставленияСтрокКонтекстноеМеню" id="1605"/>
 																			<AutoCommandBar name="УсловияПредоставленияСтрокКоманднаяПанель" id="1606">
 																				<ChildItems>
+																					<Popup name="УсловияПредоставленияСтрокДобавитьГруппуПодменю" id="2472">
+																						<Title>
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>Добавить группу</v8:content>
+																							</v8:item>
+																						</Title>
+																						<ExtendedTooltip name="УсловияПредоставленияСтрокДобавитьГруппуПодменюРасширеннаяПодсказка" id="2473"/>
+																						<ChildItems>
+																							<Button name="ДобавитьГруппуВСтрокеИ" id="2474">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоСтрокеИ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Выполнены все</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуВСтрокеИРасширеннаяПодсказка" id="2475"/>
+																							</Button>
+																							<Button name="ДобавитьГруппуВСтрокеИЛИ" id="2470">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоСтрокеИЛИ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Выполнено любое</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуВСтрокеИЛИРасширеннаяПодсказка" id="2471"/>
+																							</Button>
+																							<Button name="ДобавитьГруппуВСтрокеНЕ" id="2476">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоСтрокеНЕ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Не выполнены все</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуВСтрокеНЕРасширеннаяПодсказка" id="2477"/>
+																							</Button>
+																							<Button name="ДобавитьГруппуВСтрокеНЕИЛИ" id="2478">
+																								<Type>CommandBarButton</Type>
+																								<CommandName>Form.Command.ДобавитьГруппуУсловийПоСтрокеНЕИЛИ</CommandName>
+																								<Title>
+																									<v8:item>
+																										<v8:lang>ru</v8:lang>
+																										<v8:content>Не выполнено любое</v8:content>
+																									</v8:item>
+																								</Title>
+																								<ExtendedTooltip name="ДобавитьГруппуВСтрокеНЕИЛИРасширеннаяПодсказка" id="2479"/>
+																							</Button>
+																						</ChildItems>
+																					</Popup>
 																					<ButtonGroup name="УсловияПредоставленияСтрокГруппа1" id="1692">
 																						<ExtendedTooltip name="УсловияПредоставленияСтрокГруппа1РасширеннаяПодсказка" id="1693"/>
 																						<ChildItems>
@@ -1418,25 +1550,48 @@
 																				<ExtendedTooltip name="УсловияПредоставленияСтрокУправлениеПоискомРасширеннаяПодсказка" id="1616"/>
 																			</SearchControlAddition>
 																			<Events>
+																				<Event name="DragCheck">УсловияПредоставленияСтрокПроверкаПеретаскивания</Event>
+																				<Event name="BeforeAddRow">УсловияПредоставленияСтрокПередНачаломДобавления</Event>
+																				<Event name="Drag">УсловияПредоставленияСтрокПеретаскивание</Event>
+																				<Event name="BeforeRowChange">УсловияПредоставленияСтрокПередНачаломИзменения</Event>
 																				<Event name="OnChange">УсловияПредоставленияСтрокПриИзменении</Event>
 																			</Events>
 																			<ChildItems>
-																				<InputField name="УсловияПредоставленияСтрокУсловиеПредоставления" id="1644">
-																					<DataPath>УсловияПредоставленияВСтроке.УсловиеПредоставления</DataPath>
-																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
-																					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																					<ChoiceParameters>
-																						<app:item name="Отбор.ОбластьОграничения">
-																							<app:value xsi:type="FormChoiceListDesTimeValue">
-																								<Presentation/>
-																								<Value xsi:type="xr:DesignTimeRef">Enum.ВариантыОбластейОграниченияСкидокНаценок.EnumValue.ВСтроке</Value>
-																							</app:value>
-																						</app:item>
-																					</ChoiceParameters>
-																					<ContextMenu name="УсловияПредоставленияСтрокУсловиеПредоставленияКонтекстноеМеню" id="1645"/>
-																					<ExtendedTooltip name="УсловияПредоставленияСтрокУсловиеПредоставленияРасширеннаяПодсказка" id="1646"/>
-																				</InputField>
+																				<ColumnGroup name="УсловияПредоставленияСтрокГруппа" id="2460">
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>Условие</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ShowInHeader>true</ShowInHeader>
+																					<ExtendedTooltip name="УсловияПредоставленияСтрокГруппаРасширеннаяПодсказка" id="2461"/>
+																					<ChildItems>
+																						<InputField name="УсловияПредоставленияСтрокУсловиеПредоставления" id="1644">
+																							<DataPath>УсловияПредоставленияВСтроке.УсловиеПредоставления</DataPath>
+																							<TitleLocation>None</TitleLocation>
+																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
+																							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																							<ChoiceParameters>
+																								<app:item name="Отбор.ОбластьОграничения">
+																									<app:value xsi:type="FormChoiceListDesTimeValue">
+																										<Presentation/>
+																										<Value xsi:type="xr:DesignTimeRef">Enum.ВариантыОбластейОграниченияСкидокНаценок.EnumValue.ВСтроке</Value>
+																									</app:value>
+																								</app:item>
+																							</ChoiceParameters>
+																							<ContextMenu name="УсловияПредоставленияСтрокУсловиеПредоставленияКонтекстноеМеню" id="1645"/>
+																							<ExtendedTooltip name="УсловияПредоставленияСтрокУсловиеПредоставленияРасширеннаяПодсказка" id="1646"/>
+																						</InputField>
+																						<InputField name="УсловияПредоставленияСтрокТипГруппировки" id="2462">
+																							<DataPath>УсловияПредоставленияВСтроке.ТипГруппировки</DataPath>
+																							<TitleLocation>None</TitleLocation>
+																							<ContextMenu name="УсловияПредоставленияСтрокТипГруппировкиКонтекстноеМеню" id="2463"/>
+																							<ExtendedTooltip name="УсловияПредоставленияСтрокТипГруппировкиРасширеннаяПодсказка" id="2464"/>
+																						</InputField>
+																					</ChildItems>
+																				</ColumnGroup>
 																			</ChildItems>
 																		</Table>
 																		<LabelDecoration name="Декорация7" id="1627">
@@ -2336,7 +2491,7 @@
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Применить на</v8:content>
+																			<v8:content>Применение</v8:content>
 																		</v8:item>
 																	</Title>
 																	<ToolTip>
@@ -2365,16 +2520,10 @@
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Повторение кратности</v8:content>
+																			<v8:content>Повторение</v8:content>
 																		</v8:item>
 																	</Title>
-																	<ToolTip>
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>Скидка может быть предоставлена за каждое выполнение кратных условий, либо только один раз, независимо от кратности выполнения условий.</v8:content>
-																		</v8:item>
-																	</ToolTip>
-																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<ToolTipRepresentation>ShowAuto</ToolTipRepresentation>
 																	<EditMode>EnterOnInput</EditMode>
 																	<AutoEditMode>true</AutoEditMode>
 																	<MaxWidth>10</MaxWidth>
@@ -2388,7 +2537,7 @@
 																				<Presentation>
 																					<v8:item>
 																						<v8:lang>ru</v8:lang>
-																						<v8:content>один раз</v8:content>
+																						<v8:content>однажды</v8:content>
 																					</v8:item>
 																				</Presentation>
 																				<Value xsi:type="xs:boolean">false</Value>
@@ -2409,13 +2558,16 @@
 																		</xr:Item>
 																	</ChoiceList>
 																	<ContextMenu name="КратноКоличествуКонтекстноеМеню" id="1129"/>
-																	<ExtendedTooltip name="КратноКоличествуРасширеннаяПодсказка" id="1130"/>
+																	<ExtendedTooltip name="КратноКоличествуРасширеннаяПодсказка" id="1130">
+																		<HorizontalAlign>Right</HorizontalAlign>
+																	</ExtendedTooltip>
 																	<Events>
 																		<Event name="OnChange">КратноКоличествуПриИзменении</Event>
 																	</Events>
 																</InputField>
 																<LabelField name="ТекстОписанияКратныхУсловий" id="1142">
 																	<DataPath>ТекстКратныхУсловий</DataPath>
+																	<Visible>false</Visible>
 																	<TitleTextColor>pal:ТекстВторостепеннойНадписиУНФ</TitleTextColor>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
@@ -2482,7 +2634,7 @@
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Область окгуления</v8:content>
+																			<v8:content>Область округления</v8:content>
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
@@ -4156,7 +4308,6 @@
 						</Type>
 					</Column>
 				</AdditionalColumns>
-				<AdditionalColumns table="Объект.УсловияПредоставления"/>
 			</Columns>
 		</Attribute>
 		<Attribute name="ИспользуетсяАвтоНаименование" id="2">
@@ -4928,7 +5079,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>v8:ValueTable</v8:Type>
+				<v8:Type>v8:ValueTree</v8:Type>
 			</Type>
 			<Columns>
 				<Column name="УсловиеПредоставления" id="1">
@@ -4942,6 +5093,32 @@
 						<v8:Type>cfg:CatalogRef.УсловияПредоставленияСкидокНаценок</v8:Type>
 					</Type>
 				</Column>
+				<Column name="ТипГруппировки" id="61">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип группировки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыГруппировкиУсловийСкидок</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ИдентификаторСтроки" id="63">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификатор строки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="УсловияПредоставленияПоДокументу" id="47">
@@ -4952,7 +5129,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>v8:ValueTable</v8:Type>
+				<v8:Type>v8:ValueTree</v8:Type>
 			</Type>
 			<Columns>
 				<Column name="УсловиеПредоставления" id="1">
@@ -4964,6 +5141,32 @@
 					</Title>
 					<Type>
 						<v8:Type>cfg:CatalogRef.УсловияПредоставленияСкидокНаценок</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТипГруппировки" id="60">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип группировки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыГруппировкиУсловийСкидок</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ИдентификаторСтроки" id="64">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификатор строки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
 					</Type>
 				</Column>
 			</Columns>
@@ -5480,6 +5683,102 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ПерейтиКПодаркам</Action>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоДокументуИ" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоДокументуИ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияПоДокументу</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоСтрокеИ" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоСтрокеИ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияСтрок</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоСтрокеИЛИ" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоСтрокеИЛИ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияСтрок</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоСтрокеНЕ" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоСтрокеНЕ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияСтрок</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоСтрокеНЕИЛИ" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоСтрокеНЕИЛИ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияСтрок</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоДокументуНЕИЛИ" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоДокументуНЕИЛИ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияПоДокументу</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоДокументуНЕ" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоДокументуНЕ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияПоДокументу</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
+		</Command>
+		<Command name="ДобавитьГруппуУсловийПоДокументуИЛИ" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить группу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьГруппуУсловийПоДокументуИЛИ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+			<AssociatedTableElementId xsi:type="xs:string">УсловияПредоставленияПоДокументу</AssociatedTableElementId>
+			<SelectedRowsUse>DontUse</SelectedRowsUse>
 		</Command>
 	</Commands>
 </Form>

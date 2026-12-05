@@ -5,7 +5,6 @@
 	<AutoTitle>false</AutoTitle>
 	<AutoURL>false</AutoURL>
 	<Group>Vertical</Group>
-	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -111,8 +110,6 @@
 								<InputField name="ГоловнаяОрганизация" id="179">
 									<DataPath>ГоловнаяОрганизация</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ClearButton>true</ClearButton>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ContextMenu name="ГоловнаяОрганизацияКонтекстноеМеню" id="180"/>
@@ -156,8 +153,6 @@
 								<InputField name="Организация" id="221">
 									<DataPath>Организация</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ClearButton>true</ClearButton>
 									<ChoiceParameterLinks>
 										<xr:Link>
@@ -291,8 +286,6 @@
 								<InputField name="Подразделение" id="395">
 									<DataPath>Подразделение</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ClearButton>true</ClearButton>
 									<ContextMenu name="ПодразделениеКонтекстноеМеню" id="396">
 										<ChildItems>
@@ -462,8 +455,6 @@
 										<RadioButtonField name="СостояниеСведенийФильтр" id="276">
 											<DataPath>СостояниеСведений</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<RadioButtonType>Tumbler</RadioButtonType>
 											<ChoiceList>
 												<xr:Item>
@@ -578,8 +569,6 @@
 								<RadioButtonField name="СостояниеСотрудников" id="482">
 									<DataPath>СостояниеСотрудников</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<RadioButtonType>Tumbler</RadioButtonType>
 									<ChoiceList>
 										<xr:Item>
@@ -817,7 +806,7 @@
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Проверить наличие ответов ФСС</v8:content>
+									<v8:content>Проверить наличие ответов</v8:content>
 								</v8:item>
 							</Title>
 							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
@@ -943,7 +932,7 @@
 					<Title formatted="false">
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Ожидается 5 сообщений ФСС о регистрации сведений о застрахованных лицах</v8:content>
+							<v8:content>Ожидается 5 сообщений о регистрации сведений о застрахованных лицах</v8:content>
 						</v8:item>
 					</Title>
 					<ContextMenu name="НадписьСообщенияОжидаемыеОтФССКонтекстноеМеню" id="377"/>
@@ -956,7 +945,7 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Проверить наличие ответов ФСС</v8:content>
+							<v8:content>Проверить наличие ответов</v8:content>
 						</v8:item>
 					</Title>
 					<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
@@ -1063,22 +1052,16 @@
 			<ChildItems>
 				<LabelField name="Страхователь" id="485">
 					<DataPath>Список.Страхователь</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СтраховательКонтекстноеМеню" id="486"/>
 					<ExtendedTooltip name="СтраховательРасширеннаяПодсказка" id="487"/>
 				</LabelField>
 				<LabelField name="СписокФИО" id="505">
 					<DataPath>Список.ФИО</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СписокФИОКонтекстноеМеню" id="506"/>
 					<ExtendedTooltip name="СписокФИОРасширеннаяПодсказка" id="507"/>
 				</LabelField>
 				<LabelField name="СписокСНИЛС" id="508">
 					<DataPath>Список.СНИЛС</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СписокСНИЛСКонтекстноеМеню" id="509"/>
 					<ExtendedTooltip name="СписокСНИЛСРасширеннаяПодсказка" id="510"/>
 				</LabelField>
@@ -1088,12 +1071,10 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<TitleLocation>None</TitleLocation>
-					<EditMode>EnterOnInput</EditMode>
 					<HeaderPicture>
 						<xr:Ref>StdPicture.Document</xr:Ref>
 						<xr:LoadTransparent>true</xr:LoadTransparent>
 					</HeaderPicture>
-					<AutoEditMode>true</AutoEditMode>
 					<ValuesPicture>
 						<xr:Ref>CommonPicture.СостоянияДокументовСЭДОФСС</xr:Ref>
 						<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1115,7 +1096,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Horizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ShowInHeader>true</ShowInHeader>
 					<ExtendedTooltip name="ГруппаПоследниеСведенияРасширеннаяПодсказка" id="337"/>
 					<ChildItems>
@@ -1127,9 +1107,7 @@
 									<v8:content>№</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<MaxWidth>8</MaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
@@ -1144,9 +1122,7 @@
 									<v8:content>Дата</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>8</Width>
 							<MaxWidth>6</MaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
@@ -1175,7 +1151,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>InCell</Group>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="ГруппаСостояниеСведенийРасширеннаяПодсказка" id="198"/>
 					<ChildItems>
 						<LabelField name="СписокСостояниеСведений" id="315">
@@ -1186,8 +1161,6 @@
 									<v8:content>Состояние</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокСостояниеСведенийКонтекстноеМеню" id="316"/>
 							<ExtendedTooltip name="СписокСостояниеСведенийРасширеннаяПодсказка" id="317"/>
 						</LabelField>
@@ -1195,8 +1168,6 @@
 				</ColumnGroup>
 				<LabelField name="СписокОсталосьДней" id="270">
 					<DataPath>Список.ОсталосьДней</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>4</Width>
 					<MaxWidth>13</MaxWidth>
 					<HorizontalStretch>false</HorizontalStretch>
@@ -1211,17 +1182,13 @@
 							<v8:content>Поля, требующие актуализации</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>23</Width>
 					<ContextMenu name="СписокПоляТребующиеАктуализацииКонтекстноеМеню" id="244"/>
 					<ExtendedTooltip name="СписокПоляТребующиеАктуализацииРасширеннаяПодсказка" id="245"/>
 				</LabelField>
 				<LabelField name="СписокНесоответствие" id="513">
 					<DataPath>Список.Несоответствие</DataPath>
-					<EditMode>EnterOnInput</EditMode>
 					<CellHyperlink>true</CellHyperlink>
-					<AutoEditMode>true</AutoEditMode>
 					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
 					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 					<Width>13</Width>
@@ -1232,13 +1199,11 @@
 				<LabelField name="СписокКоличествоВходящихДокументов" id="516">
 					<DataPath>Список.КоличествоВходящихДокументов</DataPath>
 					<TitleLocation>None</TitleLocation>
-					<EditMode>EnterOnInput</EditMode>
 					<CellHyperlink>true</CellHyperlink>
 					<HeaderPicture>
 						<xr:Ref>StdPicture.EventLog</xr:Ref>
 						<xr:LoadTransparent>true</xr:LoadTransparent>
 					</HeaderPicture>
-					<AutoEditMode>true</AutoEditMode>
 					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
 					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 					<Width>3</Width>
@@ -1252,12 +1217,10 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<TitleLocation>None</TitleLocation>
-					<EditMode>EnterOnInput</EditMode>
 					<HeaderPicture>
 						<xr:Ref>CommonPicture.ОрганФСС</xr:Ref>
 						<xr:LoadTransparent>false</xr:LoadTransparent>
 					</HeaderPicture>
-					<AutoEditMode>true</AutoEditMode>
 					<ValuesPicture>
 						<xr:Ref>CommonPicture.СостоянияДокументовСЭДОФСС</xr:Ref>
 						<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1279,7 +1242,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Horizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ShowInHeader>true</ShowInHeader>
 					<ExtendedTooltip name="ГруппаОтправленныеСведенияРасширеннаяПодсказка" id="339"/>
 					<ChildItems>
@@ -1294,9 +1256,7 @@
 									<v8:content>№</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>11</Width>
 							<MaxWidth>8</MaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
@@ -1308,9 +1268,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>8</Width>
 							<MaxWidth>6</MaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
@@ -1339,7 +1297,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>InCell</Group>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="ГруппаСостояниеОтправкиРасширеннаяПодсказка" id="325"/>
 					<ChildItems>
 						<LabelField name="СостояниеОтправки" id="318">
@@ -1353,8 +1310,6 @@
 									<v8:content>Состояние</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СостояниеОтправкиКонтекстноеМеню" id="319"/>
 							<ExtendedTooltip name="СостояниеОтправкиРасширеннаяПодсказка" id="320"/>
 						</LabelField>
@@ -1377,7 +1332,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Horizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="РеквизитыСотрудникаРасширеннаяПодсказка" id="489"/>
 					<ChildItems>
 						<LabelField name="СписокСотрудник" id="140">
@@ -1385,8 +1339,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>35</MaxWidth>
@@ -1398,8 +1350,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокФизическоеЛицоКонтекстноеМеню" id="150"/>
 							<ExtendedTooltip name="СписокФизическоеЛицоРасширеннаяПодсказка" id="151"/>
 						</LabelField>
@@ -1408,8 +1358,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокДатаУвольненияКонтекстноеМеню" id="491"/>
 							<ExtendedTooltip name="СписокДатаУвольненияРасширеннаяПодсказка" id="492"/>
 						</LabelField>
@@ -1418,8 +1366,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокРаботаетКонтекстноеМеню" id="500"/>
 							<ExtendedTooltip name="СписокРаботаетРасширеннаяПодсказка" id="501"/>
 						</CheckBoxField>
@@ -1428,8 +1374,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокУволенКонтекстноеМеню" id="503"/>
 							<ExtendedTooltip name="СписокУволенРасширеннаяПодсказка" id="504"/>
 						</CheckBoxField>
@@ -1438,8 +1382,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокЕстьКадровыеДанныеСотрудникаКонтекстноеМеню" id="494"/>
 							<ExtendedTooltip name="СписокЕстьКадровыеДанныеСотрудникаРасширеннаяПодсказка" id="495"/>
 						</CheckBoxField>
@@ -1450,8 +1392,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СписокОтправленныеСведенияКонтекстноеМеню" id="235"/>
 					<ExtendedTooltip name="СписокОтправленныеСведенияРасширеннаяПодсказка" id="236"/>
 				</LabelField>
@@ -1460,8 +1400,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СписокПодразделениеКонтекстноеМеню" id="126"/>
 					<ExtendedTooltip name="СписокПодразделениеРасширеннаяПодсказка" id="127"/>
 				</LabelField>
@@ -1470,8 +1408,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СписокОрганизацияКонтекстноеМеню" id="123"/>
 					<ExtendedTooltip name="СписокОрганизацияРасширеннаяПодсказка" id="124"/>
 				</LabelField>
@@ -1480,8 +1416,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СписокГоловнаяОрганизацияКонтекстноеМеню" id="114"/>
 					<ExtendedTooltip name="СписокГоловнаяОрганизацияРасширеннаяПодсказка" id="115"/>
 				</LabelField>
@@ -1490,8 +1424,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СписокПоследниеСведенияКонтекстноеМеню" id="322"/>
 					<ExtendedTooltip name="СписокПоследниеСведенияРасширеннаяПодсказка" id="323"/>
 				</LabelField>

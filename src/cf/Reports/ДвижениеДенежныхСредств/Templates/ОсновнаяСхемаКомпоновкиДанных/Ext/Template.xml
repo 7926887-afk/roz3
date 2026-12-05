@@ -39,8 +39,26 @@
 				</dcscor:item>
 			</appearance>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+			<role>
+				<dcscom:periodNumber>2</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерСтроки</dataPath>
+			<field>НомерСтроки</field>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ДенежныеСредства.Регистратор,
+	ДенежныеСредства.НомерСтроки,
 	ДенежныеСредства.Организация,
 	ДенежныеСредства.Статья КАК СтатьяПриход,
 	СУММА(ДенежныеСредства.Сумма) КАК СуммаПриход
@@ -56,6 +74,8 @@
 		КОНЕЦ
 
 СГРУППИРОВАТЬ ПО
+	ДенежныеСредства.Регистратор,
+	ДенежныеСредства.НомерСтроки,
 	ДенежныеСредства.Организация,
 	ДенежныеСредства.Статья</query>
 	</dataSet>
@@ -118,14 +138,55 @@
 			<dataPath>ДоговорКонтрагента</dataPath>
 			<field>ДоговорКонтрагента</field>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаПриход</dataPath>
+			<field>СуммаПриход</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаРасход</dataPath>
+			<field>СуммаРасход</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+			<role>
+				<dcscom:periodNumber>2</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерСтроки</dataPath>
+			<field>НомерСтроки</field>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
-	ДенежныеСредстваОстаткиИОбороты.Организация,
-	ДенежныеСредстваОстаткиИОбороты.СуммаНачальныйОстаток,
-	ДенежныеСредстваОстаткиИОбороты.СуммаОборот,
-	ДенежныеСредстваОстаткиИОбороты.СуммаКонечныйОстаток
+	ДенежныеСредстваОстаткиИОбороты.Организация КАК Организация,
+	ДенежныеСредстваОстаткиИОбороты.СуммаНачальныйОстаток КАК СуммаНачальныйОстаток,
+	ДенежныеСредстваОстаткиИОбороты.СуммаКонечныйОстаток КАК СуммаКонечныйОстаток
+ПОМЕСТИТЬ ВременнаяТаблицаОстатки
 ИЗ
-	РегистрНакопления.ДенежныеСредства.ОстаткиИОбороты(, , Период, Движения, ) КАК ДенежныеСредстваОстаткиИОбороты</query>
+	РегистрНакопления.ДенежныеСредства.ОстаткиИОбороты(, , Период, Движения, ) КАК ДенежныеСредстваОстаткиИОбороты
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ДенежныеСредстваОбороты.Регистратор КАК Регистратор,
+	ДенежныеСредстваОбороты.НомерСтроки КАК НомерСтроки,
+	ДенежныеСредстваОбороты.Организация КАК Организация,
+	ДенежныеСредстваОбороты.СуммаОборот КАК СуммаОборот,
+	ДенежныеСредстваОбороты.СуммаПриход КАК СуммаПриход,
+	ДенежныеСредстваОбороты.СуммаРасход КАК СуммаРасход,
+	ВременнаяТаблицаОстатки.СуммаНачальныйОстаток КАК СуммаНачальныйОстаток,
+	ВременнаяТаблицаОстатки.СуммаКонечныйОстаток КАК СуммаКонечныйОстаток
+ИЗ
+	РегистрНакопления.ДенежныеСредства.Обороты(, , Запись, ) КАК ДенежныеСредстваОбороты
+		ПОЛНОЕ СОЕДИНЕНИЕ ВременнаяТаблицаОстатки КАК ВременнаяТаблицаОстатки
+		ПО (ДенежныеСредстваОбороты.Организация = ВременнаяТаблицаОстатки.Организация)
+</query>
 	</dataSet>
 	<dataSet xsi:type="DataSetQuery">
 		<name>НаборДанных3</name>
@@ -162,8 +223,26 @@
 				</dcscor:item>
 			</appearance>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+			<role>
+				<dcscom:periodNumber>2</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерСтроки</dataPath>
+			<field>НомерСтроки</field>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ДенежныеСредства.Регистратор,
+	ДенежныеСредства.НомерСтроки,
 	ДенежныеСредства.Организация,
 	ДенежныеСредства.Статья КАК СтатьяРасход,
 	СУММА(ДенежныеСредства.Сумма) КАК СуммаРасход
@@ -179,6 +258,8 @@
 		КОНЕЦ
 
 СГРУППИРОВАТЬ ПО
+	ДенежныеСредства.Регистратор,
+	ДенежныеСредства.НомерСтроки,
 	ДенежныеСредства.Организация,
 	ДенежныеСредства.Статья</query>
 	</dataSet>
@@ -190,9 +271,33 @@
 	</dataSetLink>
 	<dataSetLink>
 		<sourceDataSet>НаборДанных2</sourceDataSet>
+		<destinationDataSet>НаборДанных1</destinationDataSet>
+		<sourceExpression>Регистратор</sourceExpression>
+		<destinationExpression>Регистратор</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных2</sourceDataSet>
+		<destinationDataSet>НаборДанных1</destinationDataSet>
+		<sourceExpression>НомерСтроки</sourceExpression>
+		<destinationExpression>НомерСтроки</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных2</sourceDataSet>
 		<destinationDataSet>НаборДанных3</destinationDataSet>
 		<sourceExpression>Организация</sourceExpression>
 		<destinationExpression>Организация</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных2</sourceDataSet>
+		<destinationDataSet>НаборДанных3</destinationDataSet>
+		<sourceExpression>Регистратор</sourceExpression>
+		<destinationExpression>Регистратор</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных2</sourceDataSet>
+		<destinationDataSet>НаборДанных3</destinationDataSet>
+		<sourceExpression>НомерСтроки</sourceExpression>
+		<destinationExpression>НомерСтроки</destinationExpression>
 	</dataSetLink>
 	<totalField>
 		<dataPath>СуммаКонечныйОстаток</dataPath>

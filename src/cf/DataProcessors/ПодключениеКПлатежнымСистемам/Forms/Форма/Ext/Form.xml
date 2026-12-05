@@ -494,6 +494,77 @@
 								</LabelDecoration>
 							</ChildItems>
 						</UsualGroup>
+						<UsualGroup name="ГруппаДополнительныеНастройки" id="244">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дополнительные настройки</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаДополнительныеНастройкиРасширеннаяПодсказка" id="245"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаШаблоныНазначений" id="246">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа шаблоны назначений</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаШаблоныНазначенийРасширеннаяПодсказка" id="247"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияНастройкиШаблонов" id="248">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Шаблоны назначения</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTipRepresentation>ShowLeft</ToolTipRepresentation>
+											<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="ДекорацияНастройкиШаблоновКонтекстноеМеню" id="249"/>
+											<ExtendedTooltip name="ДекорацияНастройкиШаблоновРасширеннаяПодсказка" id="250"/>
+											<Events>
+												<Event name="Click">ДекорацияНастройкиШаблоновНажатие</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаСозданиеКассовыхСсылок" id="251">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа создание кассовых ссылок после закрытия мастера</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСозданиеКассовыхСсылокРасширеннаяПодсказка" id="252"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияКассовыеСсылки" id="253">
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Кассовые QR-коды</v8:content>
+												</v8:item>
+											</Title>
+											<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="ДекорацияКассовыеСсылкиКонтекстноеМеню" id="254"/>
+											<ExtendedTooltip name="ДекорацияКассовыеСсылкиРасширеннаяПодсказка" id="255"/>
+											<Events>
+												<Event name="Click">ДекорацияКассовыеСсылкиНажатие</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
 					</ChildItems>
 				</Page>
 			</ChildItems>
@@ -707,6 +778,17 @@
 				<v8:Type>cfg:DataProcessorObject.ПодключениеКПлатежнымСистемам</v8:Type>
 			</Type>
 			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ЕстьДополнительныеПараметры" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть дополнительные параметры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
 		</Attribute>
 		<Attribute name="РежимРаботы" id="4">
 			<Title>

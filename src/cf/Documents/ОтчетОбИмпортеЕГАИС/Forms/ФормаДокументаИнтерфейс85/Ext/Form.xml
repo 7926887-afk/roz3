@@ -1108,6 +1108,11 @@
 																	<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="86"/>
 																	<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="87"/>
 																</InputField>
+																<InputField name="ТоварыКрепость" id="638">
+																	<DataPath>Объект.Товары.Крепость</DataPath>
+																	<ContextMenu name="ТоварыКрепостьКонтекстноеМеню" id="639"/>
+																	<ExtendedTooltip name="ТоварыКрепостьРасширеннаяПодсказка" id="640"/>
+																</InputField>
 																<InputField name="ТоварыПредставлениеКрепости" id="381">
 																	<DataPath>Объект.Товары.ПредставлениеКрепости</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
@@ -1251,6 +1256,11 @@
 														<Event name="OnChange">ШапкаАлкогольнаяПродукцияПриИзменении</Event>
 														<Event name="StartChoice">ШапкаАлкогольнаяПродукцияНачалоВыбора</Event>
 													</Events>
+												</InputField>
+												<InputField name="ШапкаКрепость" id="642">
+													<DataPath>Items.Товары.CurrentData.Крепость</DataPath>
+													<ContextMenu name="ШапкаКрепостьКонтекстноеМеню" id="643"/>
+													<ExtendedTooltip name="ШапкаКрепостьРасширеннаяПодсказка" id="647"/>
 												</InputField>
 												<InputField name="ШапкаПредставлениеКрепости" id="503">
 													<DataPath>Items.Товары.CurrentData.ПредставлениеКрепости</DataPath>
@@ -2243,6 +2253,28 @@
 				</v8:item>
 			</Title>
 			<Type/>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИНН</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>

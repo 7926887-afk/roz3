@@ -681,7 +681,7 @@
 						<Table name="Запасы" id="20">
 							<Representation>List</Representation>
 							<SkipOnInput>false</SkipOnInput>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<HeaderHeight>2</HeaderHeight>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -729,6 +729,11 @@
 							</ContextMenu>
 							<AutoCommandBar name="ЗапасыКоманднаяПанель" id="22">
 								<ChildItems>
+									<Button name="ЗапасыДобавить" id="1566">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ЗапасыДобавитьРасширеннаяПодсказка" id="1567"/>
+									</Button>
 									<ButtonGroup name="ГруппаЗапасыФлажки" id="1552">
 										<Title>
 											<v8:item>
@@ -736,6 +741,7 @@
 												<v8:content>Запасы флажки</v8:content>
 											</v8:item>
 										</Title>
+										<Representation>Compact</Representation>
 										<ExtendedTooltip name="ГруппаЗапасыФлажкиРасширеннаяПодсказка" id="1553"/>
 										<ChildItems>
 											<Button name="ЗапасыУстановитьФлажки" id="1554">
@@ -754,7 +760,7 @@
 												<Title>
 													<v8:item>
 														<v8:lang>ru</v8:lang>
-														<v8:content>Изменить выделенные</v8:content>
+														<v8:content>Изменить</v8:content>
 													</v8:item>
 												</Title>
 												<ToolTip>
@@ -767,11 +773,6 @@
 											</Popup>
 										</ChildItems>
 									</ButtonGroup>
-									<Button name="ЗапасыДобавить" id="1566">
-										<Type>CommandBarButton</Type>
-										<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
-										<ExtendedTooltip name="ЗапасыДобавитьРасширеннаяПодсказка" id="1567"/>
-									</Button>
 									<ButtonGroup name="ЗапасыКомандыПеремещенияСтрокКП" id="1522">
 										<Title>
 											<v8:item>
@@ -1311,7 +1312,7 @@
 								<Table name="Расходы" id="50">
 									<Representation>List</Representation>
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1678,7 +1679,7 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>false</ScrollOnCompress>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="243"/>
 					<ChildItems>
 						<UsualGroup name="Дополнительно" id="340">

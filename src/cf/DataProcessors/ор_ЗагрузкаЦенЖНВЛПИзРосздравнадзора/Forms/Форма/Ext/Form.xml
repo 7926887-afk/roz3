@@ -1,0 +1,720 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаЗаписатьИЗакрыть" id="305">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="306"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаУказаниеФайлаИЗагрузка" id="111">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа указание файла и загрузка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа указание файла и загрузка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>HorizontalIfPossible</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаУказаниеФайлаИЗагрузкаРасширеннаяПодсказка" id="112"/>
+			<ChildItems>
+				<LabelDecoration name="Декорация1" id="397">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузка данных из файла:</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<ContextMenu name="Декорация1КонтекстноеМеню" id="398"/>
+					<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="399"/>
+				</LabelDecoration>
+				<RadioButtonField name="ВидЗагрузки" id="105">
+					<DataPath>Объект.ВидЗагрузки</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузить данные</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Сайт</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Сайт</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Файл</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:string">Файл</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ВидЗагрузкиКонтекстноеМеню" id="106"/>
+					<ExtendedTooltip name="ВидЗагрузкиРасширеннаяПодсказка" id="107">
+						<Title formatted="true">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Загрузить данные можно непосредственно с сайта http://grls.rosminzdrav.ru/ или из предварительно загруженного файла архива. &lt;link http://grls.rosminzdrav.ru/pricelims.aspx&gt;Перейти для загрузки файла на компьютер&lt;/&gt;</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+					<Events>
+						<Event name="OnChange">ВидЗагрузкиПриИзменении</Event>
+					</Events>
+				</RadioButtonField>
+				<InputField name="ФайлДанных" id="113">
+					<DataPath>ФайлДанных</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<MarkRequiredComplete>true</MarkRequiredComplete>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>25</MaxWidth>
+					<ChoiceButton>true</ChoiceButton>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<IncompleteChoiceMode>OnActivate</IncompleteChoiceMode>
+					<ContextMenu name="ФайлДанныхКонтекстноеМеню" id="114"/>
+					<ExtendedTooltip name="ФайлДанныхРасширеннаяПодсказка" id="115"/>
+					<Events>
+						<Event name="StartChoice">ФайлДанныхНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<Button name="Загрузить" id="116">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Загрузить</CommandName>
+					<ExtendedTooltip name="ЗагрузитьРасширеннаяПодсказка" id="117"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<LabelDecoration name="ДекорацияНадписьОСайтеДляСкачивания" id="400">
+			<Width>53</Width>
+			<Title formatted="true">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Для Загрузки данных необходимо предварительно загрузить архив с сайта http://grls.rosminzdrav.ru/. &lt;link http://grls.rosminzdrav.ru/pricelims.aspx&gt;Перейти для загрузки файла на компьютер&lt;/&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДекорацияНадписьОСайтеДляСкачиванияКонтекстноеМеню" id="401"/>
+			<ExtendedTooltip name="ДекорацияНадписьОСайтеДляСкачиванияРасширеннаяПодсказка" id="402"/>
+		</LabelDecoration>
+		<UsualGroup name="ГруппаПараметрыЛистов" id="533">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры листов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры листов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПараметрыЛистовРасширеннаяПодсказка" id="534"/>
+			<ChildItems>
+				<InputField name="НомерЛистаИзмененныхЦен" id="415">
+					<DataPath>НомерЛистаИзмененныхЦен</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>2</MaxWidth>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<TextEdit>false</TextEdit>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>1</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">1</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>2</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">2</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>3</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">3</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="НомерЛистаИзмененныхЦенКонтекстноеМеню" id="416"/>
+					<ExtendedTooltip name="НомерЛистаИзмененныхЦенРасширеннаяПодсказка" id="417"/>
+				</InputField>
+				<InputField name="НомерЛистаДействующихЦен" id="412">
+					<DataPath>НомерЛистаДействующихЦен</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>2</MaxWidth>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<TextEdit>false</TextEdit>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>1</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">1</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>2</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">2</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>3</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">3</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="НомерЛистаДействующихЦенКонтекстноеМеню" id="413"/>
+					<ExtendedTooltip name="НомерЛистаДействующихЦенРасширеннаяПодсказка" id="414"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ДатаАктуальностиЦены" id="307">
+			<DataPath>Объект.ДатаАктуальностиЦены</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Актуальность цен на</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДатаАктуальностиЦеныКонтекстноеМеню" id="308"/>
+			<ExtendedTooltip name="ДатаАктуальностиЦеныРасширеннаяПодсказка" id="309"/>
+		</InputField>
+		<CheckBoxField name="ОчиститьРеестр" id="406">
+			<DataPath>Объект.ОчиститьРеестр</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Switcher</CheckBoxType>
+			<ContextMenu name="ОчиститьРеестрКонтекстноеМеню" id="407"/>
+			<ExtendedTooltip name="ОчиститьРеестрРасширеннаяПодсказка" id="408"/>
+		</CheckBoxField>
+		<Table name="ЗагруженныеДанные" id="310">
+			<RowSelectionMode>Cell</RowSelectionMode>
+			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ЗагруженныеДанные</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загруженные данные</v8:content>
+				</v8:item>
+			</Title>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>Delete</ExcludedCommand>
+			</CommandSet>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗагруженныеДанныеКонтекстноеМеню" id="311"/>
+			<AutoCommandBar name="ЗагруженныеДанныеКоманднаяПанель" id="312">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ЗагруженныеДанныеНайти" id="385">
+						<Type>CommandBarButton</Type>
+						<Representation>PictureAndText</Representation>
+						<CommandName>Form.Item.ЗагруженныеДанные.StandardCommand.Find</CommandName>
+						<ExtendedTooltip name="ЗагруженныеДанныеНайтиРасширеннаяПодсказка" id="386"/>
+					</Button>
+					<Button name="ЗагруженныеДанныеОтменитьПоиск" id="387">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>Form.Item.ЗагруженныеДанные.StandardCommand.CancelSearch</CommandName>
+						<ExtendedTooltip name="ЗагруженныеДанныеОтменитьПоискРасширеннаяПодсказка" id="388"/>
+					</Button>
+					<ButtonGroup name="ГруппаКнопокСортировать" id="383">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Кнопок сортировать</v8:content>
+							</v8:item>
+						</Title>
+						<Representation>Compact</Representation>
+						<ExtendedTooltip name="ГруппаКнопокСортироватьРасширеннаяПодсказка" id="384"/>
+						<ChildItems>
+							<Button name="ЗагруженныеДанныеСортироватьСписокПоВозрастанию" id="379">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.ЗагруженныеДанные.StandardCommand.SortListAsc</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ЗагруженныеДанныеСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="380"/>
+							</Button>
+							<Button name="ЗагруженныеДанныеСортироватьСписокПоУбыванию" id="381">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.ЗагруженныеДанные.StandardCommand.SortListDesc</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ЗагруженныеДанныеСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="382"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="ЗагруженныеДанныеВывестиСписок" id="389">
+						<Type>CommandBarButton</Type>
+						<Representation>PictureAndText</Representation>
+						<CommandName>Form.Item.ЗагруженныеДанные.StandardCommand.OutputList</CommandName>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ЗагруженныеДанныеВывестиСписокРасширеннаяПодсказка" id="390"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ЗагруженныеДанныеРасширеннаяПодсказка" id="313"/>
+			<SearchStringAddition name="ЗагруженныеДанныеСтрокаПоиска" id="314">
+				<AdditionSource>
+					<Item>ЗагруженныеДанные</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗагруженныеДанныеСтрокаПоискаКонтекстноеМеню" id="315"/>
+				<ExtendedTooltip name="ЗагруженныеДанныеСтрокаПоискаРасширеннаяПодсказка" id="316"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗагруженныеДанныеСостояниеПросмотра" id="317">
+				<AdditionSource>
+					<Item>ЗагруженныеДанные</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗагруженныеДанныеСостояниеПросмотраКонтекстноеМеню" id="318"/>
+				<ExtendedTooltip name="ЗагруженныеДанныеСостояниеПросмотраРасширеннаяПодсказка" id="319"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗагруженныеДанныеУправлениеПоиском" id="320">
+				<AdditionSource>
+					<Item>ЗагруженныеДанные</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗагруженныеДанныеУправлениеПоискомКонтекстноеМеню" id="321"/>
+				<ExtendedTooltip name="ЗагруженныеДанныеУправлениеПоискомРасширеннаяПодсказка" id="322"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ЗагруженныеДанныеШтрихКод" id="326">
+					<DataPath>Объект.ЗагруженныеДанные.ШтрихКод</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>14</MaxWidth>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ЗагруженныеДанныеШтрихКодКонтекстноеМеню" id="327"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеШтрихКодРасширеннаяПодсказка" id="328"/>
+				</InputField>
+				<ColumnGroup name="ГруппаТорговоеНаименованиеМНН" id="362">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Торговое наименование МНН</v8:content>
+						</v8:item>
+					</Title>
+					<Width>25</Width>
+					<ExtendedTooltip name="ГруппаТорговоеНаименованиеМННРасширеннаяПодсказка" id="363"/>
+					<ChildItems>
+						<InputField name="ЗагруженныеДанныеТорговоеНаименование" id="338">
+							<DataPath>Объект.ЗагруженныеДанные.ТорговоеНаименование</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Бренд (Марка)</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<TextEdit>false</TextEdit>
+							<ContextMenu name="ЗагруженныеДанныеТорговоеНаименованиеКонтекстноеМеню" id="339"/>
+							<ExtendedTooltip name="ЗагруженныеДанныеТорговоеНаименованиеРасширеннаяПодсказка" id="340"/>
+						</InputField>
+						<InputField name="ЗагруженныеДанныеДействующееВеществоМНН" id="335">
+							<DataPath>Объект.ЗагруженныеДанные.МНН</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>МНН</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<TextEdit>false</TextEdit>
+							<ContextMenu name="ЗагруженныеДанныеДействующееВеществоМННКонтекстноеМеню" id="336"/>
+							<ExtendedTooltip name="ЗагруженныеДанныеДействующееВеществоМННРасширеннаяПодсказка" id="337"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаДанныеНоменклатура" id="364">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Данные номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаДанныеНоменклатураРасширеннаяПодсказка" id="365"/>
+					<ChildItems>
+						<InputField name="ЗагруженныеДанныеНоменклатура" id="359">
+							<DataPath>Объект.ЗагруженныеДанные.Номенклатура</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ЗагруженныеДанныеНоменклатураКонтекстноеМеню" id="360"/>
+							<ExtendedTooltip name="ЗагруженныеДанныеНоменклатураРасширеннаяПодсказка" id="361"/>
+						</InputField>
+						<ColumnGroup name="ДанныеНоменклатура" id="372">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Данные номенклатура</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ДанныеНоменклатураРасширеннаяПодсказка" id="373"/>
+							<ChildItems>
+								<LabelField name="ЗагруженныеДанныеНоменклатураор_ТорговоеНаименование" id="366">
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="ЗагруженныеДанныеНоменклатураор_ТорговоеНаименованиеКонтекстноеМеню" id="367"/>
+									<ExtendedTooltip name="ЗагруженныеДанныеНоменклатураор_ТорговоеНаименованиеРасширеннаяПодсказка" id="368"/>
+								</LabelField>
+								<LabelField name="ЗагруженныеДанныеНоменклатураор_ДействующиеВеществаМНН" id="369">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>МНН</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="ЗагруженныеДанныеНоменклатураор_ДействующиеВеществаМННКонтекстноеМеню" id="370"/>
+									<ExtendedTooltip name="ЗагруженныеДанныеНоменклатураор_ДействующиеВеществаМННРасширеннаяПодсказка" id="371"/>
+								</LabelField>
+							</ChildItems>
+						</ColumnGroup>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ЗагруженныеДанныеПроизводитель" id="418">
+					<DataPath>Объект.ЗагруженныеДанные.Производитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЗагруженныеДанныеПроизводительКонтекстноеМеню" id="419"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеПроизводительРасширеннаяПодсказка" id="420"/>
+				</InputField>
+				<InputField name="ЗагруженныеДанныеФормаВыпуска" id="341">
+					<DataPath>Объект.ЗагруженныеДанные.ФормаВыпуска</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Форма выпуска</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>20</MaxWidth>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ЗагруженныеДанныеФормаВыпускаКонтекстноеМеню" id="342"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеФормаВыпускаРасширеннаяПодсказка" id="343"/>
+				</InputField>
+				<InputField name="ЗагруженныеДанныеДанныеОПроизводителях" id="344">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Владелец РУ/ производитель/ упаковщик/ Выпускающий контроль</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>20</MaxWidth>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ЗагруженныеДанныеДанныеОПроизводителяхКонтекстноеМеню" id="345"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеДанныеОПроизводителяхРасширеннаяПодсказка" id="346"/>
+				</InputField>
+				<InputField name="ЗагруженныеДанныеЦена" id="353">
+					<DataPath>Объект.ЗагруженныеДанные.Цена</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>8</MaxWidth>
+					<ContextMenu name="ЗагруженныеДанныеЦенаКонтекстноеМеню" id="354"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеЦенаРасширеннаяПодсказка" id="355"/>
+				</InputField>
+				<CheckBoxField name="ЗагруженныеДанныеЦенаПервичнойУпаковки" id="356">
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Упак</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ЗагруженныеДанныеЦенаПервичнойУпаковкиКонтекстноеМеню" id="357"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеЦенаПервичнойУпаковкиРасширеннаяПодсказка" id="358"/>
+				</CheckBoxField>
+				<InputField name="ЗагруженныеДанныеКоличествоВУпаковке" id="350">
+					<DataPath>Объект.ЗагруженныеДанные.КоличествоВУпаковке</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кол-во</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>5</MaxWidth>
+					<ContextMenu name="ЗагруженныеДанныеКоличествоВУпаковкеКонтекстноеМеню" id="351"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеКоличествоВУпаковкеРасширеннаяПодсказка" id="352"/>
+				</InputField>
+				<ColumnGroup name="ЗагруженныеДанныеРегистрации" id="374">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загруженные данные регистрации</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ЗагруженныеДанныеРегистрацииРасширеннаяПодсказка" id="375"/>
+					<ChildItems>
+						<InputField name="ЗагруженныеДанныеДатаРегистрацииЦены" id="347">
+							<DataPath>Объект.ЗагруженныеДанные.ДатаРегистрацииЦены</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата рег.</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>6</MaxWidth>
+							<TextEdit>false</TextEdit>
+							<ContextMenu name="ЗагруженныеДанныеДатаРегистрацииЦеныКонтекстноеМеню" id="348"/>
+							<ExtendedTooltip name="ЗагруженныеДанныеДатаРегистрацииЦеныРасширеннаяПодсказка" id="349"/>
+						</InputField>
+						<InputField name="ЗагруженныеДанныеНомерРешенияРегистрации" id="376">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>№ решения</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>12</MaxWidth>
+							<TextEdit>false</TextEdit>
+							<ContextMenu name="ЗагруженныеДанныеНомерРешенияРегистрацииКонтекстноеМеню" id="377"/>
+							<ExtendedTooltip name="ЗагруженныеДанныеНомерРешенияРегистрацииРасширеннаяПодсказка" id="378"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ЗагруженныеДанныеНомерРУ" id="329">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№ РУ</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>16</MaxWidth>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ЗагруженныеДанныеНомерРУКонтекстноеМеню" id="330"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеНомерРУРасширеннаяПодсказка" id="331"/>
+				</InputField>
+				<InputField name="ЗагруженныеДанныеАТХКлассификация" id="332">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТХ</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>14</MaxWidth>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="ЗагруженныеДанныеАТХКлассификацияКонтекстноеМеню" id="333"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеАТХКлассификацияРасширеннаяПодсказка" id="334"/>
+				</InputField>
+				<InputField name="ЗагруженныеДанныеДатаВступленияВСилу" id="391">
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ЗагруженныеДанныеДатаВступленияВСилуКонтекстноеМеню" id="392"/>
+					<ExtendedTooltip name="ЗагруженныеДанныеДатаВступленияВСилуРасширеннаяПодсказка" id="393"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ор_ЗагрузкаЦенЖНВЛПИзРосздравнадзора</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ФайлДанных" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Файл данных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НомерЛистаДействующихЦен" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер листа действующих цен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НомерЛистаИзмененныхЦен" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер листа измененных цен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Загрузить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Загрузить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаписатьИЗакрыть" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьИЗакрыть</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

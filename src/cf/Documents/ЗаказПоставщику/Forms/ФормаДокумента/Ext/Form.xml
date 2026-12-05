@@ -770,7 +770,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="271"/>
 					<ChildItems>
 						<UsualGroup name="ЗапасыОтбор" id="806">
@@ -897,12 +897,13 @@
 										</v8:item>
 									</ToolTip>
 									<ShowTitle>true</ShowTitle>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаЗапасыРасширеннаяПодсказка" id="1296"/>
 									<ChildItems>
 										<Table name="Запасы" id="14">
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -956,6 +957,11 @@
 											</ContextMenu>
 											<AutoCommandBar name="ЗапасыКоманднаяПанель" id="16">
 												<ChildItems>
+													<Button name="Добавить" id="498">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="499"/>
+													</Button>
 													<ButtonGroup name="ЗапасыФлажки" id="1313">
 														<Title>
 															<v8:item>
@@ -969,6 +975,7 @@
 																<v8:content>Запасы флажки</v8:content>
 															</v8:item>
 														</ToolTip>
+														<Representation>Compact</Representation>
 														<ExtendedTooltip name="ЗапасыФлажкиРасширеннаяПодсказка" id="1314"/>
 														<ChildItems>
 															<Button name="ЗапасыУстановитьФлажки" id="1315">
@@ -987,7 +994,7 @@
 																<Title>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
-																		<v8:content>Изменить выделенные</v8:content>
+																		<v8:content>Изменить</v8:content>
 																	</v8:item>
 																</Title>
 																<ToolTip>
@@ -1000,11 +1007,6 @@
 															</Popup>
 														</ChildItems>
 													</ButtonGroup>
-													<Button name="Добавить" id="498">
-														<Type>CommandBarButton</Type>
-														<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
-														<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="499"/>
-													</Button>
 													<ButtonGroup name="ГруппаЗапасыПеремещениеСтрок" id="512">
 														<Title>
 															<v8:item>
@@ -1655,6 +1657,7 @@
 										</v8:item>
 									</ToolTip>
 									<ShowTitle>true</ShowTitle>
+									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаОтмененныеЗапасыРасширеннаяПодсказка" id="1298"/>
 									<ChildItems>
 										<UsualGroup name="ГруппаОтмененныеТоварыУслуги" id="888">
@@ -1685,7 +1688,7 @@
 													<ExtendedTooltip name="ДекорацияРежимРедактированияРасширеннаяПодсказка" id="892"/>
 												</LabelDecoration>
 												<Table name="ОтмененныеЗапасы" id="893">
-													<HeightInTableRows>1</HeightInTableRows>
+													<HeightInTableRows>5</HeightInTableRows>
 													<MultipleChoice>true</MultipleChoice>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -1877,7 +1880,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Материалы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаМатериалыРасширеннаяПодсказка" id="289"/>
 					<ChildItems>
 						<InputField name="СтруктурнаяЕдиницаРезерв" id="95">
@@ -1895,7 +1898,7 @@
 						<Table name="Материалы" id="44">
 							<Representation>List</Representation>
 							<SkipOnInput>false</SkipOnInput>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2441,7 +2444,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДоставкаРасширеннаяПодсказка" id="839"/>
 					<ChildItems>
 						<LabelField name="СервисДоставки" id="840">
@@ -2506,7 +2509,7 @@
 					<HorizontalSpacing>Double</HorizontalSpacing>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>ЗаголовокСтраницыПлатежныйКалендарь</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаПлатежныйКалендарьРасширеннаяПодсказка" id="674"/>
 					<ChildItems>
 						<UsualGroup name="ПлатежныйКалендарьШапка" id="1535">
@@ -2946,7 +2949,7 @@
 							</ChildItems>
 						</UsualGroup>
 						<Table name="СписокПлатежныйКалендарь" id="709">
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3226,7 +3229,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.ВариантЗавершения</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаЗавершениеЗаказаРасширеннаяПодсказка" id="661"/>
 					<ChildItems>
 						<RadioButtonField name="ВариантЗавершения" id="662">

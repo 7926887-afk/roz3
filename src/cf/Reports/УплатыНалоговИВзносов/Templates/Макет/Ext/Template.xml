@@ -59,29 +59,14 @@
 	ВзаиморасчетыСБюджетомОбороты.СуммаРасход КАК СуммаРасход,
 	ВзаиморасчетыСБюджетомОбороты.Регистратор КАК Регистратор
 ИЗ
-	РегистрНакопления.РасчетыПоНалогам.Обороты(&amp;ПериодН, &amp;ПериодК, Авто, ВидНалога В (&amp;ВидыНалогов)) КАК
+	РегистрНакопления.РасчетыПоНалогам.Обороты(,, Авто, (Организация = &amp;Организация
+		ИЛИ &amp;Организация = ЗНАЧЕНИЕ(Справочник.Организации.ПустаяСсылка)) {ВидНалога В (&amp;ВидыНалогов)}) КАК
 		ВзаиморасчетыСБюджетомОбороты</query>
 	</dataSet>
 	<totalField>
 		<dataPath>СуммаРасход</dataPath>
 		<expression>Сумма(СуммаРасход)</expression>
 	</totalField>
-	<parameter>
-		<name>Период</name>
-		<title xsi:type="v8:LocalStringType">
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Период</v8:content>
-			</v8:item>
-		</title>
-		<valueType>
-			<v8:Type>v8:StandardPeriod</v8:Type>
-		</valueType>
-		<value xsi:type="v8:StandardPeriod">
-			<v8:variant xsi:type="v8:StandardPeriodVariant">LastYear</v8:variant>
-		</value>
-		<useRestriction>false</useRestriction>
-	</parameter>
 	<parameter>
 		<name>НачалоПериода</name>
 		<title xsi:type="v8:LocalStringType">
@@ -98,6 +83,7 @@
 		</valueType>
 		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
 		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаНачала</expression>
 		<availableAsField>false</availableAsField>
 	</parameter>
 	<parameter>
@@ -116,45 +102,53 @@
 		</valueType>
 		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
 		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаОкончания</expression>
 		<availableAsField>false</availableAsField>
 	</parameter>
 	<parameter>
-		<name>ПериодН</name>
+		<name>ЗадачиКалендаря</name>
 		<title xsi:type="v8:LocalStringType">
 			<v8:item>
 				<v8:lang>ru</v8:lang>
-				<v8:content>Период Н</v8:content>
+				<v8:content>ЗадачиКалендаря1</v8:content>
 			</v8:item>
 		</title>
 		<valueType>
-			<v8:Type>xs:dateTime</v8:Type>
-			<v8:DateQualifiers>
-				<v8:DateFractions>Date</v8:DateFractions>
-			</v8:DateQualifiers>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ЗадачиКалендаряПодготовкиОтчетности</v8:Type>
 		</valueType>
-		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
 		<useRestriction>true</useRestriction>
-		<expression>&amp;Период.ДатаНачала</expression>
+		<valueListAllowed>true</valueListAllowed>
 		<availableAsField>false</availableAsField>
 	</parameter>
 	<parameter>
-		<name>ПериодК</name>
+		<name>Период</name>
 		<title xsi:type="v8:LocalStringType">
 			<v8:item>
 				<v8:lang>ru</v8:lang>
-				<v8:content>Период К</v8:content>
+				<v8:content>Период</v8:content>
 			</v8:item>
 		</title>
 		<valueType>
-			<v8:Type>xs:dateTime</v8:Type>
-			<v8:DateQualifiers>
-				<v8:DateFractions>DateTime</v8:DateFractions>
-			</v8:DateQualifiers>
+			<v8:Type>v8:StandardPeriod</v8:Type>
 		</valueType>
-		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
-		<useRestriction>true</useRestriction>
-		<expression>КОНЕЦПЕРИОДА(&amp;Период.ДатаОкончания,"ДЕНЬ")</expression>
-		<availableAsField>false</availableAsField>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>Организация</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Организация</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Организации</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<use>Always</use>
 	</parameter>
 	<parameter>
 		<name>ВидыНалогов</name>
@@ -169,29 +163,6 @@
 		</valueType>
 		<value xsi:nil="true"/>
 		<useRestriction>false</useRestriction>
-		<expression>ОтчетыУНФВызовСервера.СписокВидовНалоговПоЗадачамКалендаря(&amp;ЗадачиКалендаря, &amp;Период.ДатаНачала) </expression>
-		<valueListAllowed>true</valueListAllowed>
-	</parameter>
-	<parameter>
-		<name>ЗадачиКалендаря</name>
-		<title xsi:type="v8:LocalStringType">
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>ЗадачиКалендаря1</v8:content>
-			</v8:item>
-		</title>
-		<valueType>
-			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.ЗадачиКалендаряПодготовкиОтчетности</v8:Type>
-		</valueType>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.АУСН</value>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.НДФЛ</value>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.Патент</value>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.ПФРиФСС</value>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.Прочее</value>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.Росстат</value>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.УСН</value>
-		<value xsi:type="dcscor:DesignTimeValue">Справочник.ЗадачиКалендаряПодготовкиОтчетности.ФСРАР</value>
-		<useRestriction>true</useRestriction>
 		<valueListAllowed>true</valueListAllowed>
 	</parameter>
 	<settingsVariant>
@@ -214,48 +185,44 @@
 				<dcsset:viewMode>Normal</dcsset:viewMode>
 			</dcsset:selection>
 			<dcsset:filter>
-				<dcsset:item xsi:type="dcsset:FilterItemComparison">
-					<dcsset:left xsi:type="dcscor:Field">Организация</dcsset:left>
-					<dcsset:comparisonType>Equal</dcsset:comparisonType>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.Организации.ПустаяСсылка</dcsset:right>
-					<dcsset:userSettingID>3b27849c-7491-46a2-84f6-520c55392002</dcsset:userSettingID>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:FilterItemComparison">
-					<dcsset:left xsi:type="dcscor:Field">ВидВзаиморасчетов</dcsset:left>
-					<dcsset:comparisonType>InList</dcsset:comparisonType>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.АвансовыйПлатежПриУСН</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ПФРСвыше300ТР</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ЕдиныйНалогПриУСН</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.АУСН</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.Патент</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.НДФЛСотрудники</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.НДФЛДоходыСвышеПредельнойВеличины</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ПФРСтраховаяСотрудники</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ПФРНакопительнаяСотрудники</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ФСССотрудники</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ФССТравматизмСотрудники</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ФОМССотрудники</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ТорговыйСбор</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ПФРСтраховая</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ПФРНакопительная</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ТФОМС</dcsset:right>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Справочник.ВидыНалогов.ФФОМС</dcsset:right>
-					<dcsset:userSettingID>191caf77-62e0-4c92-b549-8a719e93c062</dcsset:userSettingID>
-				</dcsset:item>
 				<dcsset:viewMode>Normal</dcsset:viewMode>
 			</dcsset:filter>
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Период</dcscor:parameter>
 					<dcscor:value xsi:type="v8:StandardPeriod">
-						<v8:variant xsi:type="v8:StandardPeriodVariant">LastYear</v8:variant>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">LastMonth</v8:variant>
 					</dcscor:value>
-					<dcsset:userSettingID>d0e8a218-7749-4284-b396-1a4fffce0b32</dcsset:userSettingID>
+					<dcsset:userSettingID>2880e045-4bbf-4e2c-a7a0-df0e93e6a90f</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Организация</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DesignTimeValue">Справочник.Организации.ОсновнаяОрганизация</dcscor:value>
+					<dcsset:userSettingID>bdc452b5-14aa-457c-9514-39999add6bd6</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:use>false</dcscor:use>
-					<dcscor:parameter>ПериодН</dcscor:parameter>
-					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					<dcscor:parameter>ВидыНалогов</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>0c99d9d9-5efd-40ea-b382-7c4c0d5a04a5</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Виды налогов</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:outputParameters>

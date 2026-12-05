@@ -37,6 +37,11 @@
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<LabelDecoration name="ДекорацияНаименованиеБанка" id="68">
+			<Visible>false</Visible>
+			<ContextMenu name="ДекорацияНаименованиеБанкаКонтекстноеМеню" id="69"/>
+			<ExtendedTooltip name="ДекорацияНаименованиеБанкаРасширеннаяПодсказка" id="70"/>
+		</LabelDecoration>
 		<LabelField name="ИдентификаторСессии" id="37">
 			<DataPath>ИдентификаторСессии</DataPath>
 			<Title>

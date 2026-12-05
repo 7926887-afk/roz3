@@ -1211,6 +1211,17 @@
 												<Event name="StartChoice">ТоварыGTINНачалоВыбора</Event>
 											</Events>
 										</InputField>
+										<InputField name="ТоварыНомерПартии" id="676">
+											<DataPath>Объект.Товары.НомерПартии</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="677"/>
+											<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="678"/>
+											<Events>
+												<Event name="StartChoice">ТоварыНомерПартииНачалоВыбора</Event>
+												<Event name="ChoiceProcessing">ТоварыНомерПартииОбработкаВыбора</Event>
+											</Events>
+										</InputField>
 										<InputField name="ТоварыКоличествоПотребительскихУпаковок" id="457">
 											<DataPath>Объект.Товары.КоличествоПотребительскихУпаковок</DataPath>
 											<EditMode>EnterOnInput</EditMode>
@@ -2187,6 +2198,17 @@
 			</Title>
 			<Type>
 				<v8:Type>v8ui:FormattedString</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПодразделенияИспользуются" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделения используются</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

@@ -427,7 +427,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСодержаниеРасширеннаяПодсказка" id="64"/>
 					<ChildItems>
 						<CommandBar name="КоманднаяПанельСодержания" id="103">
@@ -983,13 +983,13 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>КоличествоВложений</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаВложенияРасширеннаяПодсказка" id="128"/>
 					<ChildItems>
 						<Table name="Вложения" id="129" DisplayImportance="High">
 							<Representation>List</Representation>
 							<CommandBarLocation>Top</CommandBarLocation>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<SelectionMode>SingleRow</SelectionMode>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<Header>false</Header>
@@ -1109,12 +1109,12 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>КоличествоПолучателей</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПолучателиРасширеннаяПодсказка" id="62"/>
 					<ChildItems>
 						<Table name="Получатели" id="34">
 							<Representation>List</Representation>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1441,7 +1441,7 @@
 						</v8:item>
 					</ToolTip>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаОбработкаОшибокРасширеннаяПодсказка" id="673"/>
 					<ChildItems>
 						<UsualGroup name="Баннер" id="674">

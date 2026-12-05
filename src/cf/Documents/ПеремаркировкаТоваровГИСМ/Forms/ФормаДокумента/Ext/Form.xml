@@ -211,6 +211,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаОсновноеРасширеннаяПодсказка" id="117"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаШапка" id="123">
@@ -493,10 +494,12 @@
 						</v8:item>
 					</Format>
 					<ShowTitle>true</ShowTitle>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаТоварыРасширеннаяПодсказка" id="119"/>
 					<ChildItems>
 						<Table name="Товары" id="10">
 							<Representation>List</Representation>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<AutoAddIncomplete>false</AutoAddIncomplete>

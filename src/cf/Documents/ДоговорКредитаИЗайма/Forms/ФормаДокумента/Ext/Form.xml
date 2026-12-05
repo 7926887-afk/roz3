@@ -94,6 +94,7 @@
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -853,7 +854,7 @@
 							</ChildItems>
 						</UsualGroup>
 						<Table name="ГрафикПлатежейИНачислений" id="163">
-							<HeightInTableRows>2</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1265,7 +1266,7 @@
 					<HorizontalSpacing>OneAndHalf</HorizontalSpacing>
 					<VerticalSpacing>OneAndHalf</VerticalSpacing>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>false</ScrollOnCompress>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаДополнительноРасширеннаяПодсказка" id="247"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаДополнительноОбщая" id="404">

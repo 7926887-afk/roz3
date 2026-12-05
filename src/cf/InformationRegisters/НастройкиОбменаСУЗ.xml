@@ -705,11 +705,11 @@
 			</Resource>
 			<Resource uuid="43a99285-179d-4dd5-8ed6-2f7dfde08203">
 				<Properties>
-					<Name>ПроизводственныйОбъектАдрес</Name>
+					<Name>УдалитьПроизводственныйОбъектАдрес</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Адрес</v8:content>
+							<v8:content>(не используется) Адрес</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment>Внутренние значения полей адреса доставки (контактная информация)</Comment>
@@ -753,11 +753,11 @@
 			</Resource>
 			<Resource uuid="80ce849a-eb81-470d-abe3-6c55ba41d92a">
 				<Properties>
-					<Name>ПроизводственныйОбъектАдресСтрокой</Name>
+					<Name>УдалитьПроизводственныйОбъектАдресСтрокой</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Адрес производственного объекта</v8:content>
+							<v8:content>(не используется) Адрес производственного объекта</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -780,7 +780,7 @@
 					<MaxValue xsi:nil="true"/>
 					<FillFromFillingValue>false</FillFromFillingValue>
 					<FillValue xsi:type="xs:string"/>
-					<FillChecking>ShowError</FillChecking>
+					<FillChecking>DontCheck</FillChecking>
 					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
 					<ChoiceParameterLinks/>
 					<ChoiceParameters/>
@@ -796,11 +796,11 @@
 			</Resource>
 			<Resource uuid="87f1140b-8d5d-4960-a02d-f9c8fc687fb0">
 				<Properties>
-					<Name>КодФИАС</Name>
+					<Name>УдалитьКодФИАС</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Код ФИАС</v8:content>
+							<v8:content>(не используется) Код ФИАС</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -992,7 +992,7 @@
 					<MaxValue xsi:nil="true"/>
 					<FillFromFillingValue>false</FillFromFillingValue>
 					<FillValue xsi:nil="true"/>
-					<FillChecking>ShowError</FillChecking>
+					<FillChecking>DontCheck</FillChecking>
 					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
 					<ChoiceParameterLinks/>
 					<ChoiceParameters/>
@@ -1007,7 +1007,7 @@
 					<Indexing>DontIndex</Indexing>
 					<FullTextSearch>Use</FullTextSearch>
 					<DataHistory>Use</DataHistory>
-					<TypeReductionMode>TransformValues</TypeReductionMode>
+					<TypeReductionMode>DeleteData</TypeReductionMode>
 				</Properties>
 			</Dimension>
 			<Form>ФормаЗаписи</Form>

@@ -673,6 +673,9 @@
 											<MaxWidth>28</MaxWidth>
 											<ContextMenu name="ПодразделениеТоваропроизводителяКонтекстноеМеню" id="585"/>
 											<ExtendedTooltip name="ПодразделениеТоваропроизводителяРасширеннаяПодсказка" id="586"/>
+											<Events>
+												<Event name="OnChange">ПодразделениеТоваропроизводителяПриИзменении</Event>
+											</Events>
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
@@ -883,6 +886,7 @@
 																	<Events>
 																		<Event name="OnChange">ТоварыБезРазбиенияСерияПриИзменении</Event>
 																		<Event name="StartChoice">ТоварыБезРазбиенияСерияНачалоВыбора</Event>
+																		<Event name="Creating">ТоварыБезРазбиенияСерияСоздание</Event>
 																	</Events>
 																</InputField>
 															</ChildItems>
@@ -1571,6 +1575,7 @@
 															<Events>
 																<Event name="OnChange">ТоварыСерияПриИзменении</Event>
 																<Event name="StartChoice">ТоварыСерияНачалоВыбора</Event>
+																<Event name="Creating">ТоварыСерияСоздание</Event>
 															</Events>
 														</InputField>
 														<InputField name="ТоварыОКПД2" id="54">
@@ -2733,6 +2738,43 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Данные документа адрес</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИНН</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="67">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресРезультатаОбменаВоВременномХранилище" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес результата обмена во временном хранилище</v8:content>
 				</v8:item>
 			</Title>
 			<Type>

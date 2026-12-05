@@ -457,22 +457,9 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<AutoEditMode>true</AutoEditMode>
 																	<MaxWidth>31</MaxWidth>
-																	<ContextMenu name="ОтправительКодФИАСКонтекстноеМеню" id="893">
-																		<ChildItems>
-																			<Button name="ЗаполнитьДоступныеМОДОтправителя85" id="880">
-																				<Type>CommandBarButton</Type>
-																				<CommandName>Form.Command.ЗаполнитьДоступныеМОДОтправителя</CommandName>
-																				<ExtendedTooltip name="ЗаполнитьДоступныеМОДОтправителя85РасширеннаяПодсказка" id="881"/>
-																			</Button>
-																		</ChildItems>
-																	</ContextMenu>
+																	<ContextMenu name="ОтправительКодФИАСКонтекстноеМеню" id="893"/>
 																	<ExtendedTooltip name="ОтправительКодФИАСРасширеннаяПодсказка" id="894"/>
 																</InputField>
-																<Button name="ЗаполнитьДоступныеМОДОтправителя" id="1067">
-																	<Type>UsualButton</Type>
-																	<CommandName>Form.Command.ЗаполнитьДоступныеМОДОтправителя</CommandName>
-																	<ExtendedTooltip name="ЗаполнитьДоступныеМОДОтправителяРасширеннаяПодсказка" id="1068"/>
-																</Button>
 															</ChildItems>
 														</UsualGroup>
 														<InputField name="ОтправительСтрокой" id="952">
@@ -530,7 +517,6 @@
 															</ExtendedTooltip>
 															<Events>
 																<Event name="OnChange">ГрузоотправительСтрокойПриИзменении</Event>
-																<Event name="AutoComplete">ГрузоотправительСтрокойАвтоПодбор</Event>
 																<Event name="StartChoice">ГрузоотправительСтрокойНачалоВыбора</Event>
 																<Event name="ChoiceProcessing">ГрузоотправительСтрокойОбработкаВыбора</Event>
 															</Events>
@@ -638,22 +624,9 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<AutoEditMode>true</AutoEditMode>
 																	<MaxWidth>31</MaxWidth>
-																	<ContextMenu name="ПолучательКодФИАСКонтекстноеМеню" id="898">
-																		<ChildItems>
-																			<Button name="ЗаполнитьДоступныеМОДПолучателя85" id="1069">
-																				<Type>CommandBarButton</Type>
-																				<CommandName>Form.Command.ЗаполнитьДоступныеМОДПолучателя</CommandName>
-																				<ExtendedTooltip name="ЗаполнитьДоступныеМОДПолучателя85РасширеннаяПодсказка" id="1070"/>
-																			</Button>
-																		</ChildItems>
-																	</ContextMenu>
+																	<ContextMenu name="ПолучательКодФИАСКонтекстноеМеню" id="898"/>
 																	<ExtendedTooltip name="ПолучательКодФИАСРасширеннаяПодсказка" id="899"/>
 																</InputField>
-																<Button name="ЗаполнитьДоступныеМОДПолучателя" id="882">
-																	<Type>UsualButton</Type>
-																	<CommandName>Form.Command.ЗаполнитьДоступныеМОДПолучателя</CommandName>
-																	<ExtendedTooltip name="ЗаполнитьДоступныеМОДПолучателяРасширеннаяПодсказка" id="883"/>
-																</Button>
 															</ChildItems>
 														</UsualGroup>
 														<InputField name="ПолучательСтрокой" id="955">
@@ -701,7 +674,6 @@
 																	<ExtendedTooltip name="ГрузополучательСтрокойРасширеннаяПодсказка" id="356"/>
 																	<Events>
 																		<Event name="OnChange">ГрузополучательСтрокойПриИзменении</Event>
-																		<Event name="AutoComplete">ГрузополучательСтрокойАвтоПодбор</Event>
 																		<Event name="StartChoice">ГрузополучательСтрокойНачалоВыбора</Event>
 																		<Event name="ChoiceProcessing">ГрузополучательСтрокойОбработкаВыбора</Event>
 																	</Events>
@@ -2114,34 +2086,6 @@
 			</ToolTip>
 			<Action>ПерезаполнитьПоОснованию</Action>
 			<ModifiesSavedData>true</ModifiesSavedData>
-		</Command>
-		<Command name="ЗаполнитьДоступныеМОДОтправителя" id="19">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Заполнить доступные МОД отправителя</v8:content>
-				</v8:item>
-			</Title>
-			<Picture>
-				<xr:Ref>CommonPicture.ЗаполнитьПоДаннымГосИС</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ЗаполнитьДоступныеМОДОтправителя</Action>
-			<Representation>Picture</Representation>
-		</Command>
-		<Command name="ЗаполнитьДоступныеМОДПолучателя" id="20">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Заполнить доступные МОД получателя</v8:content>
-				</v8:item>
-			</Title>
-			<Picture>
-				<xr:Ref>CommonPicture.ЗаполнитьПоДаннымГосИС</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ЗаполнитьДоступныеМОДПолучателя</Action>
-			<Representation>Picture</Representation>
 		</Command>
 		<Command name="ВыгрузитьДанныеВТСД" id="22">
 			<Title>

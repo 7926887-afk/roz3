@@ -2,7 +2,6 @@
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<Group>Vertical</Group>
-	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<ChildItems>
 		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
@@ -72,6 +71,11 @@
 				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="15"/>
 			</SearchControlAddition>
 			<ChildItems>
+				<LabelField name="ПериодСверки" id="93">
+					<DataPath>Список.ПериодСверки</DataPath>
+					<ContextMenu name="ПериодСверкиКонтекстноеМеню" id="94"/>
+					<ExtendedTooltip name="ПериодСверкиРасширеннаяПодсказка" id="95"/>
+				</LabelField>
 				<LabelField name="ИдентификаторРасхождения" id="28">
 					<DataPath>Список.ИдентификаторРасхождения</DataPath>
 					<DefaultItem>true</DefaultItem>
@@ -105,7 +109,6 @@
 							<v8:content>Группа организация контрагент</v8:content>
 						</v8:item>
 					</ToolTip>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="ГруппаОрганизацияКонтрагентРасширеннаяПодсказка" id="80"/>
 					<ChildItems>
 						<LabelField name="Организация" id="16">
@@ -128,7 +131,6 @@
 								</v8:item>
 							</ToolTip>
 							<Group>Horizontal</Group>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаКонтрагентРасширеннаяПодсказка" id="92"/>
 							<ChildItems>
 								<LabelField name="Контрагент" id="19">
@@ -155,6 +157,34 @@
 						</ColumnGroup>
 					</ChildItems>
 				</ColumnGroup>
+				<ColumnGroup name="ГруппаОперация" id="96">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа операция</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа операция</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаОперацияРасширеннаяПодсказка" id="97"/>
+					<ChildItems>
+						<LabelField name="ОперацияОрганизации" id="98">
+							<DataPath>Список.ОперацияОрганизации</DataPath>
+							<Width>19</Width>
+							<ContextMenu name="ОперацияОрганизацииКонтекстноеМеню" id="99"/>
+							<ExtendedTooltip name="ОперацияОрганизацииРасширеннаяПодсказка" id="100"/>
+						</LabelField>
+						<LabelField name="ОперацияКонтрагента" id="101">
+							<DataPath>Список.ОперацияКонтрагента</DataPath>
+							<ContextMenu name="ОперацияКонтрагентаКонтекстноеМеню" id="102"/>
+							<ExtendedTooltip name="ОперацияКонтрагентаРасширеннаяПодсказка" id="103"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
 				<ColumnGroup name="ПервичныйДокумент" id="81">
 					<Title>
 						<v8:item>
@@ -168,7 +198,6 @@
 							<v8:content>Первичный документ</v8:content>
 						</v8:item>
 					</ToolTip>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="ПервичныйДокументРасширеннаяПодсказка" id="82"/>
 					<ChildItems>
 						<LabelField name="ПервичныйДокументОрганизации" id="31">
@@ -198,7 +227,6 @@
 							<v8:content>Счет фактура</v8:content>
 						</v8:item>
 					</ToolTip>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="СчетФактураРасширеннаяПодсказка" id="84"/>
 					<ChildItems>
 						<LabelField name="СчетФактураОрганизации" id="37">
@@ -228,7 +256,6 @@
 							<v8:content>Сумма документа</v8:content>
 						</v8:item>
 					</ToolTip>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="86"/>
 					<ChildItems>
 						<LabelField name="СуммаПоДаннымОрганизации" id="43">
@@ -270,7 +297,6 @@
 							<v8:content>НДС</v8:content>
 						</v8:item>
 					</ToolTip>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="НДСРасширеннаяПодсказка" id="88"/>
 					<ChildItems>
 						<LabelField name="НДСПоДаннымОрганизации" id="49">
@@ -312,7 +338,6 @@
 							<v8:content>Валютная сумма</v8:content>
 						</v8:item>
 					</ToolTip>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="ВалютнаяСуммаРасширеннаяПодсказка" id="90"/>
 					<ChildItems>
 						<LabelField name="СуммаВалПоДаннымОрганизации" id="55">
@@ -347,6 +372,33 @@
 					<ContextMenu name="КонтрагентНеПроизводилСверкуКонтекстноеМеню" id="68"/>
 					<ExtendedTooltip name="КонтрагентНеПроизводилСверкуРасширеннаяПодсказка" id="69"/>
 				</CheckBoxField>
+				<ColumnGroup name="ИдентификаторыСверки" id="110">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификаторы сверки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификаторы сверки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ИдентификаторыСверкиРасширеннаяПодсказка" id="111"/>
+					<ChildItems>
+						<LabelField name="ИдентификаторСверкиПоОрганизации" id="107">
+							<DataPath>Список.ИдентификаторСверкиПоОрганизации</DataPath>
+							<ContextMenu name="ИдентификаторСверкиПоОрганизацииКонтекстноеМеню" id="108"/>
+							<ExtendedTooltip name="ИдентификаторСверкиПоОрганизацииРасширеннаяПодсказка" id="109"/>
+						</LabelField>
+						<LabelField name="ИдентификаторСверкиКонтрагенту" id="104">
+							<DataPath>Список.ИдентификаторСверкиКонтрагенту</DataPath>
+							<ContextMenu name="ИдентификаторСверкиКонтрагентуКонтекстноеМеню" id="105"/>
+							<ExtendedTooltip name="ИдентификаторСверкиКонтрагентуРасширеннаяПодсказка" id="106"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
 			</ChildItems>
 		</Table>
 	</ChildItems>

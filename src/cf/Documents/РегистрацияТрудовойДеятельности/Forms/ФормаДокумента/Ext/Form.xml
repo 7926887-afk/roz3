@@ -643,6 +643,14 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<AutoEditMode>true</AutoEditMode>
+																	<ChoiceParameters>
+																		<app:item name="Отбор.ПоказыватьТрудовыеФункцииДоговоровГПХ">
+																			<app:value xsi:type="FormChoiceListDesTimeValue">
+																				<Presentation/>
+																				<Value xsi:type="xs:boolean">true</Value>
+																			</app:value>
+																		</app:item>
+																	</ChoiceParameters>
 																	<ContextMenu name="МероприятияТрудоваяФункцияКонтекстноеМеню" id="57"/>
 																	<ExtendedTooltip name="МероприятияТрудоваяФункцияРасширеннаяПодсказка" id="58"/>
 																</InputField>

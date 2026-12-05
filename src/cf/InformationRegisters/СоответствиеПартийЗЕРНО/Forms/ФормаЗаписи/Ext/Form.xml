@@ -34,12 +34,6 @@
 				<Event name="StartChoice">ХарактеристикаНачалоВыбора</Event>
 			</Events>
 		</InputField>
-		<InputField name="Продукция" id="22">
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
-			<ContextMenu name="ПродукцияКонтекстноеМеню" id="23"/>
-			<ExtendedTooltip name="ПродукцияРасширеннаяПодсказка" id="24"/>
-		</InputField>
 		<InputField name="Серия" id="16">
 			<DataPath>Объект.Серия</DataPath>
 			<EditMode>EnterOnInput</EditMode>
@@ -52,14 +46,18 @@
 			<Events>
 				<Event name="OnChange">СерияПриИзменении</Event>
 				<Event name="StartChoice">СерияНачалоВыбора</Event>
+				<Event name="Creating">СерияСоздание</Event>
 			</Events>
 		</InputField>
-		<InputField name="ЗаписьСкладскогоЖурнала" id="19">
+		<InputField name="Партия" id="19">
 			<DataPath>Объект.Партия</DataPath>
 			<EditMode>EnterOnInput</EditMode>
 			<AutoEditMode>true</AutoEditMode>
-			<ContextMenu name="ЗаписьСкладскогоЖурналаКонтекстноеМеню" id="20"/>
-			<ExtendedTooltip name="ЗаписьСкладскогоЖурналаРасширеннаяПодсказка" id="21"/>
+			<ContextMenu name="ПартияКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ПартияРасширеннаяПодсказка" id="21"/>
+			<Events>
+				<Event name="OnChange">ПартияПриИзменении</Event>
+			</Events>
 		</InputField>
 		<InputField name="Порядок" id="10">
 			<DataPath>Объект.Порядок</DataPath>
@@ -112,6 +110,42 @@
 			</Title>
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИННПроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПППроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПроизводства" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата производства</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
 			</Type>
 		</Attribute>
 	</Attributes>

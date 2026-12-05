@@ -522,6 +522,9 @@
 									</ToolTip>
 									<Width>35</Width>
 									<ExtendedTooltip name="ПраваяПанельСтраницыРасширеннаяПодсказка" id="439"/>
+									<Events>
+										<Event name="OnCurrentPageChange">ПраваяПанельСтраницыПриСменеСтраницы</Event>
+									</Events>
 									<ChildItems>
 										<Page name="ФильтрыНастройкиИДопИнфо" id="238">
 											<Title>

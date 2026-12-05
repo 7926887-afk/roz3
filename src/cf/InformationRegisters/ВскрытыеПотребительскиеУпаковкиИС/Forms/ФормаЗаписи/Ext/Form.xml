@@ -272,6 +272,7 @@
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<MaxWidth>35</MaxWidth>
+									<DropListButton>true</DropListButton>
 									<ChoiceButton>true</ChoiceButton>
 									<TextEdit>false</TextEdit>
 									<ContextMenu name="АдресПодключенияСтрокойКонтекстноеМеню" id="14"/>
@@ -297,22 +298,9 @@
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<MaxWidth>24</MaxWidth>
-									<ContextMenu name="КодФИАСКонтекстноеМеню" id="107">
-										<ChildItems>
-											<Button name="КонтекстноеМенюПолучитьКодФИАС" id="109">
-												<Type>CommandBarButton</Type>
-												<CommandName>Form.Command.ПолучитьКодФИАС</CommandName>
-												<ExtendedTooltip name="КонтекстноеМенюПолучитьКодФИАСРасширеннаяПодсказка" id="110"/>
-											</Button>
-										</ChildItems>
-									</ContextMenu>
+									<ContextMenu name="КодФИАСКонтекстноеМеню" id="107"/>
 									<ExtendedTooltip name="КодФИАСРасширеннаяПодсказка" id="108"/>
 								</InputField>
-								<Button name="ПолучитьКодФИАС" id="177">
-									<Type>UsualButton</Type>
-									<CommandName>Form.Command.ПолучитьКодФИАС</CommandName>
-									<ExtendedTooltip name="ПолучитьКодФИАСРасширеннаяПодсказка" id="178"/>
-								</Button>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="ГруппаДаты" id="166">
@@ -1089,27 +1077,6 @@
 			</Title>
 			<Action>Записать</Action>
 			<ActionPurpose>Finish</ActionPurpose>
-		</Command>
-		<Command name="ПолучитьКодФИАС" id="7">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получить код ФИАС</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получить код ФИАС из системы "Честный знак"</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Picture>
-				<xr:Ref>CommonPicture.ЗаполнитьПоДаннымГосИС</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ПолучитьКодФИАС</Action>
-			<Representation>Picture</Representation>
-			<ModifiesSavedData>true</ModifiesSavedData>
 		</Command>
 		<Command name="Архивировать" id="8">
 			<Title>

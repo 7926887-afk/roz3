@@ -235,7 +235,7 @@
 														<Title formatted="false">
 															<v8:item>
 																<v8:lang>ru</v8:lang>
-																<v8:content>Сканируйте QR-код СБП с бумажного чека.</v8:content>
+																<v8:content>Сканируйте QR-код оплаты с бумажного чека или введите вручную.</v8:content>
 															</v8:item>
 														</Title>
 														<HorizontalAlign>Center</HorizontalAlign>
@@ -246,6 +246,7 @@
 												</InputField>
 												<InputField name="ПлатежнаяСистема_БанкКлиента" id="381">
 													<DataPath>ПлатежнаяСистема_БанкКлиента</DataPath>
+													<Visible>false</Visible>
 													<SkipOnInput>true</SkipOnInput>
 													<TitleLocation>None</TitleLocation>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
@@ -274,12 +275,13 @@
 												</InputField>
 												<InputField name="ПлатежнаяСистема_ИдентификаторПС" id="624">
 													<DataPath>ПлатежнаяСистема_ИдентификаторПС</DataPath>
-													<Visible>false</Visible>
 													<TitleLocation>Top</TitleLocation>
-													<AutoMaxWidth>false</AutoMaxWidth>
 													<ListChoiceMode>true</ListChoiceMode>
 													<ContextMenu name="ПлатежнаяСистема_ИдентификаторПСКонтекстноеМеню" id="625"/>
 													<ExtendedTooltip name="ПлатежнаяСистема_ИдентификаторПСРасширеннаяПодсказка" id="626"/>
+													<Events>
+														<Event name="OnChange">ПлатежнаяСистема_ИдентификаторПСПриИзменении</Event>
+													</Events>
 												</InputField>
 											</ChildItems>
 										</UsualGroup>
@@ -972,7 +974,7 @@
 							<ContextMenu name="ДекорацияЛинияПодтверждениеОплатыКонтекстноеМеню" id="841"/>
 							<ExtendedTooltip name="ДекорацияЛинияПодтверждениеОплатыРасширеннаяПодсказка" id="842"/>
 						</PictureDecoration>
-						<UsualGroup name="ГруппаПодтверждениеОплатыВозвратаИнформация" id="843">
+						<UsualGroup name="ГруппаПодтверждениеОплатыВозвратаИнформация" id="1013">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -990,9 +992,9 @@
 							<Behavior>Usual</Behavior>
 							<Representation>WeakSeparation</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаПодтверждениеОплатыВозвратаИнформацияРасширеннаяПодсказка" id="844"/>
+							<ExtendedTooltip name="ГруппаПодтверждениеОплатыВозвратаИнформацияРасширеннаяПодсказка" id="1014"/>
 							<ChildItems>
-								<PictureDecoration name="ДекорацияПредупреждениеПодтвержденияОплаты" id="845">
+								<PictureDecoration name="ДекорацияПредупреждениеПодтвержденияОплаты" id="1015">
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -1003,38 +1005,37 @@
 										<xr:Ref>CommonPicture.ДекорацияПредупреждениеЗаменаПрав</xr:Ref>
 										<xr:LoadTransparent>false</xr:LoadTransparent>
 									</Picture>
-									<ContextMenu name="ДекорацияПредупреждениеПодтвержденияОплатыКонтекстноеМеню" id="846"/>
-									<ExtendedTooltip name="ДекорацияПредупреждениеПодтвержденияОплатыРасширеннаяПодсказка" id="847"/>
+									<ContextMenu name="ДекорацияПредупреждениеПодтвержденияОплатыКонтекстноеМеню" id="1016"/>
+									<ExtendedTooltip name="ДекорацияПредупреждениеПодтвержденияОплатыРасширеннаяПодсказка" id="1017"/>
 								</PictureDecoration>
-								<LabelDecoration name="ДекорацияЗаголовокГруппаПодтверждениеОплатыВозврата" id="848">
+								<LabelDecoration name="ДекорацияЗаголовокГруппаПодтверждениеОплатыВозврата" id="1018">
 									<HorizontalStretch>true</HorizontalStretch>
 									<Font ref="style:TitleLevel1" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Попросите администратора подтвердить оплату</v8:content>
+											<v8:content>Проверьте выполнение операции %1 в платежной системе.</v8:content>
 										</v8:item>
 									</Title>
 									<HorizontalAlign>Center</HorizontalAlign>
-									<ContextMenu name="ДекорацияЗаголовокГруппаПодтверждениеОплатыВозвратаКонтекстноеМеню" id="849"/>
-									<ExtendedTooltip name="ДекорацияЗаголовокГруппаПодтверждениеОплатыВозвратаРасширеннаяПодсказка" id="850"/>
+									<ContextMenu name="ДекорацияЗаголовокГруппаПодтверждениеОплатыВозвратаКонтекстноеМеню" id="1019"/>
+									<ExtendedTooltip name="ДекорацияЗаголовокГруппаПодтверждениеОплатыВозвратаРасширеннаяПодсказка" id="1020"/>
 								</LabelDecoration>
-								<LabelDecoration name="ДекорацияТекстГруппаПодтверждениеОплатыВозврата" id="851">
+								<LabelDecoration name="ДекорацияТекстГруппаПодтверждениеОплатыВозврата" id="1021">
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>сканированием карты или введя пароль</v8:content>
+											<v8:content>Операция %1 в платежной системе не выполнена!
+Подтвердить операцию %1 принудительно?
+
+Сумма операции: %2 %3
+
+</v8:content>
 										</v8:item>
 									</Title>
 									<HorizontalAlign>Center</HorizontalAlign>
-									<ContextMenu name="ДекорацияТекстГруппаПодтверждениеОплатыВозвратаКонтекстноеМеню" id="852"/>
-									<ExtendedTooltip name="ДекорацияТекстГруппаПодтверждениеОплатыВозвратаРасширеннаяПодсказка" id="853"/>
-								</LabelDecoration>
-								<LabelDecoration name="ДекорацияТекстПодтверждениеОплатыОшибка" id="858">
-									<TextColor>pal:Red</TextColor>
-									<HorizontalAlign>Center</HorizontalAlign>
-									<ContextMenu name="ДекорацияТекстПодтверждениеОплатыОшибкаКонтекстноеМеню" id="859"/>
-									<ExtendedTooltip name="ДекорацияТекстПодтверждениеОплатыОшибкаРасширеннаяПодсказка" id="860"/>
+									<ContextMenu name="ДекорацияТекстГруппаПодтверждениеОплатыВозвратаКонтекстноеМеню" id="1022"/>
+									<ExtendedTooltip name="ДекорацияТекстГруппаПодтверждениеОплатыВозвратаРасширеннаяПодсказка" id="1023"/>
 								</LabelDecoration>
 							</ChildItems>
 						</UsualGroup>
@@ -1214,17 +1215,6 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="СуммаКОплате" id="17">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сумма к оплате</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:TypeSet>cfg:DefinedType.Число15_2РМК</v8:TypeSet>
-			</Type>
-		</Attribute>
 		<Attribute name="ПлатежнаяСистема_ВидыОплат" id="3">
 			<Title>
 				<v8:item>
@@ -1272,7 +1262,7 @@
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
-							<v8:Length>50</v8:Length>
+							<v8:Length>200</v8:Length>
 							<v8:AllowedLength>Variable</v8:AllowedLength>
 						</v8:StringQualifiers>
 					</Type>
@@ -1364,6 +1354,17 @@
 						</v8:NumberQualifiers>
 					</Type>
 				</Column>
+				<Column name="ТорговыйОбъект" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Торговый объект</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ТорговыйОбъектРМК</v8:TypeSet>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="ПлатежнаяСистема" id="21">
@@ -1374,7 +1375,11 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:TypeSet>cfg:DefinedType.ТипПлатежнойСистемыРМК</v8:TypeSet>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
 		<Attribute name="ТекущийСлойГруппы" id="9">
@@ -1434,6 +1439,72 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Использовать кассовую ссылку</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СуммаОперации" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма операции</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.Число15_2РМК</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидОперацииПродажа" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции продажа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПлатежнаяСистема_СпособОплаты" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Платежная система способ оплаты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.СпособОплатыПлатежныхСистемРМК</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="РазрешитьОплатуВозвратБезПодтвержденияОтПлатежнойСистемы" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить оплату возврат без подтверждения от платежной системы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Оплачивается" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оплачивается</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПечатьQRКодаДоступна" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать QRКода доступна</v8:content>
 				</v8:item>
 			</Title>
 			<Type>

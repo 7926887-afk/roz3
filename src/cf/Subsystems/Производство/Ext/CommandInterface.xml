@@ -127,6 +127,10 @@
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
+		<Command name="DataProcessor.ПечатьЭтикетокИЦенников.Command.ОткрытьПечатьЭтикетокИЦенников">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
 	</CommandsPlacement>
 	<CommandsOrder>
 		<Command name="Document.Событие.StandardCommand.OpenList">
@@ -165,6 +169,18 @@
 		<Command name="DataProcessor.ПанельОбменСАТУРН.StandardCommand.Open">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 		</Command>
+		<Command name="DataProcessor.ПечатьЭтикетокИЦенников.Command.ОткрытьПечатьЭтикетокИЦенников">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
+		<Command name="Constant.ВидЦеныОтходов.StandardCommand.Open">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+		</Command>
+		<Command name="Constant.ФункциональнаяОпцияИспользоватьПараметрическиеСпецификации.StandardCommand.Open">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+		</Command>
+		<Command name="Constant.ФункциональнаяОпцияИспользоватьЭтапыПроизводства.StandardCommand.Open">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+		</Command>
 	</CommandsOrder>
 	<SubsystemsOrder>
 		<Subsystem>Subsystem.Производство.Subsystem.Производство</Subsystem>
@@ -177,5 +193,6 @@
 	<GroupsOrder>
 		<Group>NavigationPanelSeeAlso</Group>
 		<Group>CommandGroup.Сервис</Group>
+		<Group>ActionsPanelTools</Group>
 	</GroupsOrder>
 </CommandInterface>

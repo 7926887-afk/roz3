@@ -3,7 +3,6 @@
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<Group>Vertical</Group>
 	<CommandBarLocation>None</CommandBarLocation>
-	<ShowTitle>true</ShowTitle>
 	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -36,8 +35,6 @@
 		</LabelDecoration>
 		<LabelField name="Страхователь" id="1">
 			<DataPath>Страхователь</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<Hiperlink>true</Hiperlink>
 			<ContextMenu name="СтраховательКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="СтраховательРасширеннаяПодсказка" id="3"/>
@@ -45,8 +42,6 @@
 		<InputField name="ТекущийРегистрационныйНомерСФР" id="10">
 			<DataPath>ТекущийРегистрационныйНомерСФР</DataPath>
 			<ReadOnly>true</ReadOnly>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="ТекущийРегистрационныйНомерСФРКонтекстноеМеню" id="11"/>
 			<ExtendedTooltip name="ТекущийРегистрационныйНомерСФРРасширеннаяПодсказка" id="12"/>
 		</InputField>
@@ -60,8 +55,6 @@
 из входящего документа от Фонда</v8:content>
 				</v8:item>
 			</Title>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="ВходящийДокументРегномерКонтекстноеМеню" id="5"/>
 			<ExtendedTooltip name="ВходящийДокументРегномерРасширеннаяПодсказка" id="6"/>
 		</InputField>
@@ -75,15 +68,11 @@
 из сообщения СЭДО от Фонда</v8:content>
 				</v8:item>
 			</Title>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="СообщениеСЭДОРегномерКонтекстноеМеню" id="49"/>
 			<ExtendedTooltip name="СообщениеСЭДОРегномерРасширеннаяПодсказка" id="50"/>
 		</InputField>
 		<LabelField name="ВходящийДокументОтФонда" id="7">
 			<DataPath>ВходящийДокументОтФонда</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<Hiperlink>true</Hiperlink>
 			<ContextMenu name="ВходящийДокументОтФондаКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="ВходящийДокументОтФондаРасширеннаяПодсказка" id="9"/>
@@ -108,8 +97,6 @@
 			<ChildItems>
 				<LabelField name="ТипСообщения" id="38">
 					<DataPath>ТипСообщения</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>12</MaxWidth>
 					<ContextMenu name="ТипСообщенияКонтекстноеМеню" id="39"/>
@@ -118,8 +105,6 @@
 				<LabelField name="ПредставлениеТипа" id="35">
 					<DataPath>ПредставлениеТипа</DataPath>
 					<TitleLocation>None</TitleLocation>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ПредставлениеТипаКонтекстноеМеню" id="36"/>
 					<ExtendedTooltip name="ПредставлениеТипаРасширеннаяПодсказка" id="37"/>
 				</LabelField>
@@ -146,8 +131,6 @@
 				<InputField name="ИдентификаторСообщения" id="32">
 					<DataPath>ИдентификаторСообщения</DataPath>
 					<ReadOnly>true</ReadOnly>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>25</MaxWidth>
 					<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="33"/>
@@ -161,8 +144,6 @@
 							<v8:content>Дата</v8:content>
 						</v8:item>
 					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДатаСообщенияКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="ДатаСообщенияРасширеннаяПодсказка" id="31"/>
 				</LabelField>

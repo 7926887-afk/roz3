@@ -11,6 +11,31 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.ОприходованиеЗапасовПрисоединенныеФайлы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
+#ДляОбъекта("ВладелецФайла")
+#Иначе
+#ПоЗначениям( "Справочник.ОприходованиеЗапасовПрисоединенныеФайлы","Чтение","",
+"Организации","ВладелецФайла.Организация",
+"Склады","ВладелецФайла.СтруктурнаяЕдиница",
+"","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
+#КонецЕсли</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ОприходованиеЗапасов</name>
 		<right>
 			<name>Read</name>

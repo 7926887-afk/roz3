@@ -83,6 +83,9 @@
 			<Edit>true</Edit>
 			<ContextMenu name="ТабличныйДокументКонтекстноеМеню" id="32"/>
 			<ExtendedTooltip name="ТабличныйДокументРасширеннаяПодсказка" id="110"/>
+			<Events>
+				<Event name="OnChange">ТабличныйДокументПриИзменении</Event>
+			</Events>
 		</SpreadSheetDocumentField>
 		<CheckBoxField name="ФорматBase64" id="117">
 			<DataPath>ФорматBase64</DataPath>
@@ -129,6 +132,17 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Формат base64</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДоступноУказаниеПустогоКоличества" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступно указание пустого количества</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -182,6 +196,11 @@
 			</Type>
 		</Parameter>
 		<Parameter name="ИспользоватьКодУпаковки">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ДоступноУказаниеПустогоКоличества">
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>

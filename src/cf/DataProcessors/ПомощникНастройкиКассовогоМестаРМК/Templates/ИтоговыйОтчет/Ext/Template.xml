@@ -953,16 +953,72 @@
 	<rowsItem>
 		<index>34</index>
 		<row>
-			<empty>true</empty>
+			<formatIndex>32</formatIndex>
+			<c>
+				<i>1</i>
+				<c>
+					<f>51</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>48</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЯндексПэй</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>49</f>
+					<parameter>Интеграция</parameter>
+					<detailParameter>СсылкаПО</detailParameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>52</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>52</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>52</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>52</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>52</f>
+				</c>
+			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
 		<index>35</index>
 		<row>
+			<empty>true</empty>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>36</index>
+		<row>
 			<c>
 				<i>1</i>
 				<c>
-					<f>51</f>
+					<f>53</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1009,24 +1065,24 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>36</index>
+		<index>37</index>
 		<row>
-			<formatIndex>52</formatIndex>
+			<formatIndex>54</formatIndex>
 			<c>
 				<i>1</i>
 				<c>
-					<f>53</f>
+					<f>55</f>
 				</c>
 			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>37</index>
+		<index>38</index>
 		<row>
 			<c>
 				<i>1</i>
 				<c>
-					<f>54</f>
+					<f>56</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1038,7 +1094,7 @@
 			<c>
 				<i>3</i>
 				<c>
-					<f>54</f>
+					<f>56</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1050,19 +1106,19 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>38</index>
+		<index>39</index>
 		<row>
 			<c>
 				<i>1</i>
 				<c>
-					<f>55</f>
+					<f>57</f>
 					<parameter>Кассир</parameter>
 				</c>
 			</c>
 			<c>
 				<i>3</i>
 				<c>
-					<f>55</f>
+					<f>57</f>
 					<parameter>КодДоступа</parameter>
 				</c>
 			</c>
@@ -1070,8 +1126,8 @@
 	</rowsItem>
 	<templateMode>true</templateMode>
 	<defaultFormatIndex>4</defaultFormatIndex>
-	<height>39</height>
-	<vgRows>39</vgRows>
+	<height>40</height>
+	<vgRows>40</vgRows>
 	<merge>
 		<r>1</r>
 		<c>1</c>
@@ -1229,9 +1285,9 @@
 		<w>5</w>
 	</merge>
 	<merge>
-		<r>35</r>
-		<c>1</c>
-		<w>7</w>
+		<r>34</r>
+		<c>3</c>
+		<w>5</w>
 	</merge>
 	<merge>
 		<r>36</r>
@@ -1241,12 +1297,7 @@
 	<merge>
 		<r>37</r>
 		<c>1</c>
-		<w>1</w>
-	</merge>
-	<merge>
-		<r>37</r>
-		<c>3</c>
-		<w>2</w>
+		<w>7</w>
 	</merge>
 	<merge>
 		<r>38</r>
@@ -1255,6 +1306,16 @@
 	</merge>
 	<merge>
 		<r>38</r>
+		<c>3</c>
+		<w>2</w>
+	</merge>
+	<merge>
+		<r>39</r>
+		<c>1</c>
+		<w>1</w>
+	</merge>
+	<merge>
+		<r>39</r>
 		<c>3</c>
 		<w>2</w>
 	</merge>
@@ -1377,8 +1438,8 @@
 		<name>СтрокаТаблицыКассиры</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>38</beginRow>
-			<endRow>38</endRow>
+			<beginRow>39</beginRow>
+			<endRow>39</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -1501,8 +1562,8 @@
 		<name>ШапкаТаблицыКассиры</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>35</beginRow>
-			<endRow>37</endRow>
+			<beginRow>36</beginRow>
+			<endRow>38</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -1544,6 +1605,16 @@
 			<type>Rows</type>
 			<beginRow>33</beginRow>
 			<endRow>33</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ЯндексПэй</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>34</beginRow>
+			<endRow>34</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -1817,6 +1888,15 @@
 		<picIndex>15</picIndex>
 	</format>
 	<format>
+		<height>120</height>
+		<width>53</width>
+		<picIndex>16</picIndex>
+	</format>
+	<format>
+		<height>80</height>
+		<width>72</width>
+	</format>
+	<format>
 		<font>6</font>
 		<leftBorder>0</leftBorder>
 		<topBorder>0</topBorder>
@@ -1898,5 +1978,9 @@
 	<picture>
 		<index>14</index>
 		<picture t="false" ref="v8ui:ЮКассаЛоготипБольшойРМК"/>
+	</picture>
+	<picture>
+		<index>15</index>
+		<picture t="false" ref="v8ui:ЛоготипЯндексПэйРМК"/>
 	</picture>
 </document>

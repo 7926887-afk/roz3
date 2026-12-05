@@ -267,7 +267,7 @@
 								</LabelDecoration>
 							</ChildItems>
 						</UsualGroup>
-						<UsualGroup name="ГруппаНеОтправленныеДокументыСОшибкми" id="101">
+						<UsualGroup name="ГруппаНеОтправленныеДокументыСОшибками" id="101">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -278,9 +278,9 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаНеОтправленныеДокументыСОшибкмиРасширеннаяПодсказка" id="102"/>
+							<ExtendedTooltip name="ГруппаНеОтправленныеДокументыСОшибкамиРасширеннаяПодсказка" id="102"/>
 							<ChildItems>
-								<PictureDecoration name="КартинкаНеОтправленныеДокументыСОшибкми" id="103">
+								<PictureDecoration name="КартинкаНеОтправленныеДокументыСОшибками" id="103">
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -291,10 +291,10 @@
 										<xr:Ref>CommonPicture.ВниманиеКрасный</xr:Ref>
 										<xr:LoadTransparent>false</xr:LoadTransparent>
 									</Picture>
-									<ContextMenu name="КартинкаНеОтправленныеДокументыСОшибкмиКонтекстноеМеню" id="104"/>
-									<ExtendedTooltip name="КартинкаНеОтправленныеДокументыСОшибкмиРасширеннаяПодсказка" id="105"/>
+									<ContextMenu name="КартинкаНеОтправленныеДокументыСОшибкамиКонтекстноеМеню" id="104"/>
+									<ExtendedTooltip name="КартинкаНеОтправленныеДокументыСОшибкамиРасширеннаяПодсказка" id="105"/>
 								</PictureDecoration>
-								<LabelDecoration name="НеОтправленныеДокументыСОшибкми" id="106">
+								<LabelDecoration name="НеОтправленныеДокументыСОшибками" id="106">
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<Title formatted="false">
 										<v8:item>
@@ -303,8 +303,8 @@
 										</v8:item>
 									</Title>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<ContextMenu name="НеОтправленныеДокументыСОшибкмиКонтекстноеМеню" id="107"/>
-									<ExtendedTooltip name="НеОтправленныеДокументыСОшибкмиРасширеннаяПодсказка" id="108">
+									<ContextMenu name="НеОтправленныеДокументыСОшибкамиКонтекстноеМеню" id="107"/>
+									<ExtendedTooltip name="НеОтправленныеДокументыСОшибкамиРасширеннаяПодсказка" id="108">
 										<AutoMaxWidth>false</AutoMaxWidth>
 										<Title formatted="false">
 											<v8:item>
@@ -445,9 +445,9 @@
 												<xr:LoadTransparent>false</xr:LoadTransparent>
 											</Picture>
 											<ContextMenu name="КартинкаОбновлениеКлассификаторовКонтекстноеМеню" id="180"/>
-											<ExtendedTooltip name="КартинкаОбновлениеКлассификаторовРасширеннаяПодсказка" id="181"/>
+											<ExtendedTooltip name="КартинкаОбновлениеКлассификаторовРасширеннаяПодсказка" id="190"/>
 										</PictureDecoration>
-										<LabelDecoration name="ОбновлениеКлассификаторов" id="182">
+										<LabelDecoration name="ОбновлениеКлассификаторов" id="189">
 											<Title formatted="false">
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -462,8 +462,8 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<ContextMenu name="ОбновлениеКлассификаторовКонтекстноеМеню" id="183"/>
-											<ExtendedTooltip name="ОбновлениеКлассификаторовРасширеннаяПодсказка" id="184">
+											<ContextMenu name="ОбновлениеКлассификаторовКонтекстноеМеню" id="191"/>
+											<ExtendedTooltip name="ОбновлениеКлассификаторовРасширеннаяПодсказка" id="192">
 												<AutoMaxWidth>false</AutoMaxWidth>
 											</ExtendedTooltip>
 										</LabelDecoration>
@@ -671,6 +671,50 @@
 												</Title>
 											</ExtendedTooltip>
 										</LabelDecoration>
+										<UsualGroup name="ГруппаНастроитьУдалениеНеиспользованныхКодовМаркировки1" id="193">
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа рекомендуется настроить автоматический обмен</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаНастроитьУдалениеНеиспользованныхКодовМаркировки1РасширеннаяПодсказка" id="194"/>
+											<ChildItems>
+												<PictureDecoration name="КартинкаНастроитьУдалениеНеиспользованныхКодовМаркировки1" id="195">
+													<Picture>
+														<xr:Ref>CommonPicture.Внимание16</xr:Ref>
+														<xr:LoadTransparent>false</xr:LoadTransparent>
+													</Picture>
+													<ContextMenu name="КартинкаНастроитьУдалениеНеиспользованныхКодовМаркировки1КонтекстноеМеню" id="196"/>
+													<ExtendedTooltip name="КартинкаНастроитьУдалениеНеиспользованныхКодовМаркировки1РасширеннаяПодсказка" id="197"/>
+												</PictureDecoration>
+												<LabelDecoration name="НастроитьУдалениеНеиспользованныхКодовМаркировки1" id="198">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Рекомендуется настроить удаление кодов маркировки с истекшим сроком использования</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<ContextMenu name="НастроитьУдалениеНеиспользованныхКодовМаркировки1КонтекстноеМеню" id="199"/>
+													<ExtendedTooltip name="НастроитьУдалениеНеиспользованныхКодовМаркировки1РасширеннаяПодсказка" id="200">
+														<AutoMaxWidth>false</AutoMaxWidth>
+														<MaxWidth>75</MaxWidth>
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Коды маркировки с истекшим сроком использования, находящиеся в пуле, доступны для распечатки, но использовать в дальнейшем их уже не удастся. В системе «Честный знак» такие коды будут уже аннулированы.</v8:content>
+															</v8:item>
+														</Title>
+													</ExtendedTooltip>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
 									</ChildItems>
 								</UsualGroup>
 								<UsualGroup name="ГруппаНастройкаСертификатаНаСервере" id="125">
@@ -936,6 +980,62 @@
 										</LabelDecoration>
 									</ChildItems>
 								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастроитьУдалениеНомеровПартий" id="181">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа настроить удаление номеров партий</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа рекомендуется настроить автоматический обмен</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастроитьУдалениеНомеровПартийРасширеннаяПодсказка" id="182"/>
+							<ChildItems>
+								<PictureDecoration name="КартинкаНастроитьУдалениеНомеровПартий" id="183">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Картинка настроить удаление номеров партий</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.Внимание16</xr:Ref>
+										<xr:LoadTransparent>false</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="КартинкаНастроитьУдалениеНомеровПартийКонтекстноеМеню" id="184"/>
+									<ExtendedTooltip name="КартинкаНастроитьУдалениеНомеровПартийРасширеннаяПодсказка" id="185"/>
+								</PictureDecoration>
+								<LabelDecoration name="НастроитьУдалениеНомеровПартий" id="186">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Рекомендуется настроить удаление номеров партий ГИС МТ с истекшим сроком использования</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="НастроитьУдалениеНомеровПартийКонтекстноеМеню" id="187"/>
+									<ExtendedTooltip name="НастроитьУдалениеНомеровПартийРасширеннаяПодсказка" id="188">
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<MaxWidth>75</MaxWidth>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Номера партий с истекшим сроком использования..</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</LabelDecoration>
 							</ChildItems>
 						</UsualGroup>
 					</ChildItems>

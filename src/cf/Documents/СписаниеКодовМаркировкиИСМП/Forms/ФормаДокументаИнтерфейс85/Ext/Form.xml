@@ -483,57 +483,6 @@
 														<Event name="StartChoice">ПроизводственныйОбъектНачалоВыбора</Event>
 													</Events>
 												</InputField>
-												<InputField name="ПредставлениеАдресаПроизводственногоОбъекта" id="473">
-													<DataPath>Объект.ПроизводственныйОбъектАдресСтрокой</DataPath>
-													<Title>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Адрес объекта</v8:content>
-														</v8:item>
-													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
-													<ChoiceButton>true</ChoiceButton>
-													<ContextMenu name="ПредставлениеАдресаПроизводственногоОбъектаКонтекстноеМеню" id="474"/>
-													<ExtendedTooltip name="ПредставлениеАдресаПроизводственногоОбъектаРасширеннаяПодсказка" id="475"/>
-													<Events>
-														<Event name="OnChange">ПроизводственныйОбъектАдресСтрокойПриИзменении</Event>
-														<Event name="StartChoice">ПроизводственныйОбъектАдресСтрокойНачалоВыбора</Event>
-														<Event name="Clearing">ПроизводственныйОбъектАдресСтрокойОчистка</Event>
-														<Event name="ChoiceProcessing">ПроизводственныйОбъектАдресСтрокойОбработкаВыбора</Event>
-													</Events>
-												</InputField>
-												<UsualGroup name="ГруппаКодФИАС" id="727">
-													<Group>AlwaysHorizontal</Group>
-													<Behavior>Usual</Behavior>
-													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ThroughAlign>Use</ThroughAlign>
-													<ExtendedTooltip name="ГруппаКодФИАСРасширеннаяПодсказка" id="728"/>
-													<ChildItems>
-														<InputField name="КодФИАС" id="724">
-															<DataPath>Объект.КодФИАС</DataPath>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
-															<ContextMenu name="КодФИАСКонтекстноеМеню" id="725">
-																<ChildItems>
-																	<Button name="КодФИАСКонтекстноеМенюПолучитьКодФИАС" id="796">
-																		<Type>CommandBarButton</Type>
-																		<CommandName>Form.Command.ПолучитьКодФИАС</CommandName>
-																		<ExtendedTooltip name="КодФИАСКонтекстноеМенюПолучитьКодФИАСРасширеннаяПодсказка" id="797"/>
-																	</Button>
-																</ChildItems>
-															</ContextMenu>
-															<ExtendedTooltip name="КодФИАСРасширеннаяПодсказка" id="726"/>
-														</InputField>
-														<Button name="ПолучитьКодФИАС" id="732">
-															<Type>UsualButton</Type>
-															<Visible>false</Visible>
-															<CommandName>Form.Command.ПолучитьКодФИАС</CommandName>
-															<ExtendedTooltip name="ПолучитьКодФИАСРасширеннаяПодсказка" id="733"/>
-														</Button>
-													</ChildItems>
-												</UsualGroup>
 												<UsualGroup name="ГруппаПроизводственныйОбъектЛиния" id="465">
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
@@ -717,6 +666,103 @@
 															<ContextMenu name="ДатаПервичногоДокументаКонтекстноеМеню" id="514"/>
 															<ExtendedTooltip name="ДатаПервичногоДокументаРасширеннаяПодсказка" id="515"/>
 														</InputField>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаАдресМОД" id="885">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Место осуществления деятельности</v8:content>
+												</v8:item>
+											</Title>
+											<ShowAsCard>true</ShowAsCard>
+											<ExtendedTooltip name="ГруппаАдресМОДРасширеннаяПодсказка" id="886"/>
+											<ChildItems>
+												<CheckBoxField name="ПередаватьМОД" id="887">
+													<DataPath>Объект.ПередаватьМОД</DataPath>
+													<CheckBoxType>Switcher</CheckBoxType>
+													<ContextMenu name="ПередаватьМОДКонтекстноеМеню" id="888"/>
+													<ExtendedTooltip name="ПередаватьМОДРасширеннаяПодсказка" id="889"/>
+													<Events>
+														<Event name="OnChange">ПередаватьМОДПриИзменении</Event>
+													</Events>
+												</CheckBoxField>
+												<UsualGroup name="ГруппаАдресМОДИдентификаторСтатус" id="890">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Статус проверки</v8:content>
+														</v8:item>
+													</Title>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаАдресМОДИдентификаторСтатусРасширеннаяПодсказка" id="891"/>
+													<ChildItems>
+														<LabelField name="ПодразделениеКПП" id="892">
+															<DataPath>ПодразделениеКПП</DataPath>
+															<UseCopy>true</UseCopy>
+															<ContextMenu name="ПодразделениеКППКонтекстноеМеню" id="893"/>
+															<ExtendedTooltip name="ПодразделениеКППРасширеннаяПодсказка" id="894"/>
+														</LabelField>
+														<InputField name="ПредставлениеАдресаПроизводственногоОбъекта" id="473">
+															<DataPath>Объект.ПроизводственныйОбъектАдресСтрокой</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Адрес объекта</v8:content>
+																</v8:item>
+															</Title>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ChoiceButton>true</ChoiceButton>
+															<ContextMenu name="ПредставлениеАдресаПроизводственногоОбъектаКонтекстноеМеню" id="474"/>
+															<ExtendedTooltip name="ПредставлениеАдресаПроизводственногоОбъектаРасширеннаяПодсказка" id="475"/>
+															<Events>
+																<Event name="OnChange">ПроизводственныйОбъектАдресСтрокойПриИзменении</Event>
+																<Event name="StartChoice">ПроизводственныйОбъектАдресСтрокойНачалоВыбора</Event>
+																<Event name="Clearing">ПроизводственныйОбъектАдресСтрокойОчистка</Event>
+																<Event name="ChoiceProcessing">ПроизводственныйОбъектАдресСтрокойОбработкаВыбора</Event>
+															</Events>
+														</InputField>
+														<LabelField name="КодФИАС" id="724">
+															<DataPath>Объект.КодФИАС</DataPath>
+															<UserVisible>
+																<xr:Common>false</xr:Common>
+															</UserVisible>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Идентификатор ФИАС</v8:content>
+																</v8:item>
+															</Title>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ContextMenu name="КодФИАСКонтекстноеМеню" id="725"/>
+															<ExtendedTooltip name="КодФИАСРасширеннаяПодсказка" id="726"/>
+														</LabelField>
+														<UsualGroup name="ГруппаМОДСтатусПроверки" id="901">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа МОДСтатус проверки</v8:content>
+																</v8:item>
+															</Title>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаМОДСтатусПроверкиРасширеннаяПодсказка" id="902"/>
+															<ChildItems>
+																<LabelField name="СтатусПроверкиМОД" id="898">
+																	<DataPath>СтатусПроверкиМОД</DataPath>
+																	<ContextMenu name="СтатусПроверкиМОДКонтекстноеМеню" id="899"/>
+																	<ExtendedTooltip name="СтатусПроверкиМОДРасширеннаяПодсказка" id="900"/>
+																	<Events>
+																		<Event name="URLProcessing">СтатусПроверкиМОДОбработкаНавигационнойСсылки</Event>
+																	</Events>
+																</LabelField>
+															</ChildItems>
+														</UsualGroup>
 													</ChildItems>
 												</UsualGroup>
 											</ChildItems>
@@ -2353,6 +2399,43 @@
 					<v8:Length>0</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПодразделениеКПП" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>9</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусПроверкиМОД" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус проверки МОД</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:FormattedString</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПодразделенияИспользуются" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделения используются</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

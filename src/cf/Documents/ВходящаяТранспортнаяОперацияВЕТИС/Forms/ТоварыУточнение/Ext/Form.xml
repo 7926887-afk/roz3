@@ -162,11 +162,6 @@
 						<CommandName>Form.Command.РазбитьСтроку</CommandName>
 						<ExtendedTooltip name="РазбитьСтрокуРасширеннаяПодсказка" id="119"/>
 					</Button>
-					<Button name="ТоварыУточнениеСгенерироватьСерии" id="138">
-						<Type>CommandBarButton</Type>
-						<CommandName>Form.Command.СгенерироватьСерии</CommandName>
-						<ExtendedTooltip name="ТоварыУточнениеСгенерироватьСерииРасширеннаяПодсказка" id="139"/>
-					</Button>
 				</ChildItems>
 			</AutoCommandBar>
 			<ExtendedTooltip name="ТоварыУточнениеРасширеннаяПодсказка" id="90"/>
@@ -827,29 +822,6 @@
 			<CurrentRowUse>Use</CurrentRowUse>
 			<AssociatedTableElementId xsi:type="xs:string">ТоварыУточнение</AssociatedTableElementId>
 			<SelectedRowsUse>DontUse</SelectedRowsUse>
-		</Command>
-		<Command name="СгенерироватьСерии" id="5">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сгенерировать серии</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сгенерировать серии</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Picture>
-				<xr:Ref>CommonPicture.СерииНоменклатурыУказаны</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>СгенерироватьСерии</Action>
-			<Representation>TextPicture</Representation>
-			<ModifiesSavedData>true</ModifiesSavedData>
-			<CurrentRowUse>DontUse</CurrentRowUse>
-			<AssociatedTableElementId xsi:type="xs:string">ТоварыУточнение</AssociatedTableElementId>
 		</Command>
 	</Commands>
 	<Parameters>

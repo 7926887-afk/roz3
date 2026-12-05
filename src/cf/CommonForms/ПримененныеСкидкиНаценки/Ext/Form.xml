@@ -200,7 +200,6 @@
 			<RowSelectionMode>Cell</RowSelectionMode>
 			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 			<AutoInsertNewRow>true</AutoInsertNewRow>
-			<VerticalStretch>false</VerticalStretch>
 			<EnableStartDrag>true</EnableStartDrag>
 			<EnableDrag>true</EnableDrag>
 			<FileDragMode>AsFile</FileDragMode>
@@ -301,6 +300,7 @@
 							<ChoiceButtonRepresentation>ShowInDropList</ChoiceButtonRepresentation>
 							<ClearButton>false</ClearButton>
 							<SpinButton>false</SpinButton>
+							<TypeDomainEnabled>false</TypeDomainEnabled>
 							<TextEdit>false</TextEdit>
 							<ChoiceListButton>false</ChoiceListButton>
 							<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
@@ -361,6 +361,8 @@
 					<v8:content>Подвал</v8:content>
 				</v8:item>
 			</Title>
+			<Height>2</Height>
+			<VerticalStretch>false</VerticalStretch>
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
@@ -410,7 +412,7 @@
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаЧерныйРасширеннаяПодсказка" id="227"/>
 									<ChildItems>
-										<LabelDecoration name="ТекстКрасный" id="228">
+										<LabelDecoration name="ТекстЧерный" id="228">
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<AutoMaxHeight>false</AutoMaxHeight>
 											<Title formatted="false">
@@ -419,20 +421,20 @@
 													<v8:content>Сумма</v8:content>
 												</v8:item>
 											</Title>
-											<ContextMenu name="ТекстКрасныйКонтекстноеМеню" id="229"/>
-											<ExtendedTooltip name="ТекстКрасныйРасширеннаяПодсказка" id="230"/>
+											<ContextMenu name="ТекстЧерныйКонтекстноеМеню" id="229"/>
+											<ExtendedTooltip name="ТекстЧерныйРасширеннаяПодсказка" id="230"/>
 										</LabelDecoration>
-										<LabelDecoration name="ТекстКрасныйКомментарий" id="231">
+										<LabelDecoration name="ТекстЧерныйКомментарий" id="231">
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<AutoMaxHeight>false</AutoMaxHeight>
 											<Title formatted="false">
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>- Скидка применена, все условия выполнены</v8:content>
+													<v8:content>- все условия выполнены</v8:content>
 												</v8:item>
 											</Title>
-											<ContextMenu name="ТекстКрасныйКомментарийКонтекстноеМеню" id="232"/>
-											<ExtendedTooltip name="ТекстКрасныйКомментарийРасширеннаяПодсказка" id="233"/>
+											<ContextMenu name="ТекстЧерныйКомментарийКонтекстноеМеню" id="232"/>
+											<ExtendedTooltip name="ТекстЧерныйКомментарийРасширеннаяПодсказка" id="233"/>
 										</LabelDecoration>
 									</ChildItems>
 								</UsualGroup>
@@ -450,7 +452,7 @@
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаЛегендаУправляемыеСкидкиРасширеннаяПодсказка" id="221"/>
 									<ChildItems>
-										<UsualGroup name="ГруппаЗеленыйЗачеркнутый" id="189">
+										<UsualGroup name="ГруппаЗеленый" id="189">
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -462,9 +464,9 @@
 											<Behavior>Usual</Behavior>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="ГруппаЗеленыйЗачеркнутыйРасширеннаяПодсказка" id="190"/>
+											<ExtendedTooltip name="ГруппаЗеленыйРасширеннаяПодсказка" id="190"/>
 											<ChildItems>
-												<LabelDecoration name="ТекстЗеленыйЗачеркнутый" id="191">
+												<LabelDecoration name="ТекстЗеленый" id="191">
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<AutoMaxHeight>false</AutoMaxHeight>
 													<TextColor>pal:Green</TextColor>
@@ -474,24 +476,24 @@
 															<v8:content>Сумма</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="ТекстЗеленыйЗачеркнутыйКонтекстноеМеню" id="192"/>
-													<ExtendedTooltip name="ТекстЗеленыйЗачеркнутыйРасширеннаяПодсказка" id="193"/>
+													<ContextMenu name="ТекстЗеленыйКонтекстноеМеню" id="192"/>
+													<ExtendedTooltip name="ТекстЗеленыйРасширеннаяПодсказка" id="193"/>
 												</LabelDecoration>
-												<LabelDecoration name="ТекстЧерныйЗачеркнутыйКомментарий" id="197">
+												<LabelDecoration name="ТекстЗеленыйКомментарий" id="197">
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<AutoMaxHeight>false</AutoMaxHeight>
 													<Title formatted="false">
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>- Скидка применена, активирована вручную</v8:content>
+															<v8:content>- условие выполнено, активировано вручную</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="ТекстЧерныйЗачеркнутыйКомментарийКонтекстноеМеню" id="198"/>
-													<ExtendedTooltip name="ТекстЧерныйЗачеркнутыйКомментарийРасширеннаяПодсказка" id="199"/>
+													<ContextMenu name="ТекстЗеленыйКомментарийКонтекстноеМеню" id="198"/>
+													<ExtendedTooltip name="ТекстЗеленыйКомментарийРасширеннаяПодсказка" id="199"/>
 												</LabelDecoration>
 											</ChildItems>
 										</UsualGroup>
-										<UsualGroup name="ГруппаЧерныйЗачеркнутый1" id="236">
+										<UsualGroup name="ГруппаЗеленыйЗачеркнутый" id="236">
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -503,9 +505,9 @@
 											<Behavior>Usual</Behavior>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="ГруппаЧерныйЗачеркнутый1РасширеннаяПодсказка" id="237"/>
+											<ExtendedTooltip name="ГруппаЗеленыйЗачеркнутыйРасширеннаяПодсказка" id="237"/>
 											<ChildItems>
-												<LabelDecoration name="ТекстЧерныйЗачеркнутый1" id="238">
+												<LabelDecoration name="ТекстЗеленыйЗачеркнутый" id="238">
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<AutoMaxHeight>false</AutoMaxHeight>
 													<TextColor>pal:Green</TextColor>
@@ -516,20 +518,20 @@
 															<v8:content>Сумма</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="ТекстЧерныйЗачеркнутый1КонтекстноеМеню" id="239"/>
-													<ExtendedTooltip name="ТекстЧерныйЗачеркнутый1РасширеннаяПодсказка" id="240"/>
+													<ContextMenu name="ТекстЗеленыйЗачеркнутыйКонтекстноеМеню" id="239"/>
+													<ExtendedTooltip name="ТекстЗеленыйЗачеркнутыйРасширеннаяПодсказка" id="240"/>
 												</LabelDecoration>
-												<LabelDecoration name="ТекстЧерныйЗачеркнутыйКомментарий1" id="241">
+												<LabelDecoration name="ТекстЗеленыйЗачеркнутыйКомментарий" id="241">
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<AutoMaxHeight>false</AutoMaxHeight>
 													<Title formatted="false">
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>- Скидка не применена, можно активировать вручную</v8:content>
+															<v8:content>- управляемое условие не выполнено, можно активировать вручную</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="ТекстЧерныйЗачеркнутыйКомментарий1КонтекстноеМеню" id="242"/>
-													<ExtendedTooltip name="ТекстЧерныйЗачеркнутыйКомментарий1РасширеннаяПодсказка" id="243"/>
+													<ContextMenu name="ТекстЗеленыйЗачеркнутыйКомментарийКонтекстноеМеню" id="242"/>
+													<ExtendedTooltip name="ТекстЗеленыйЗачеркнутыйКомментарийРасширеннаяПодсказка" id="243"/>
 												</LabelDecoration>
 											</ChildItems>
 										</UsualGroup>
@@ -569,7 +571,7 @@
 											<Title formatted="false">
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>- Скидка не применена, не выполнены условия предоставления</v8:content>
+													<v8:content>- не выполнены условия предоставления</v8:content>
 												</v8:item>
 											</Title>
 											<ContextMenu name="ТекстКрасныйЗачеркнутыйКомментарийКонтекстноеМеню" id="82"/>
@@ -577,7 +579,7 @@
 										</LabelDecoration>
 									</ChildItems>
 								</UsualGroup>
-								<UsualGroup name="ГруппаСерыйЗачеркнутый" id="143">
+								<UsualGroup name="ГруппаСерый" id="143">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -589,9 +591,9 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаСерыйЗачеркнутыйРасширеннаяПодсказка" id="144"/>
+									<ExtendedTooltip name="ГруппаСерыйРасширеннаяПодсказка" id="144"/>
 									<ChildItems>
-										<LabelDecoration name="ТекстСерыйЗачеркнутый" id="145">
+										<LabelDecoration name="ТекстСерый" id="145">
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<AutoMaxHeight>false</AutoMaxHeight>
 											<TextColor>pal:Gray</TextColor>
@@ -601,20 +603,20 @@
 													<v8:content>Сумма</v8:content>
 												</v8:item>
 											</Title>
-											<ContextMenu name="ТекстСерыйЗачеркнутыйКонтекстноеМеню" id="146"/>
-											<ExtendedTooltip name="ТекстСерыйЗачеркнутыйРасширеннаяПодсказка" id="147"/>
+											<ContextMenu name="ТекстСерыйКонтекстноеМеню" id="146"/>
+											<ExtendedTooltip name="ТекстСерыйРасширеннаяПодсказка" id="147"/>
 										</LabelDecoration>
-										<LabelDecoration name="ТекстСерыйЗачеркнутыйКомментарий" id="148">
+										<LabelDecoration name="ТекстСерыйКомментарий" id="148">
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<AutoMaxHeight>false</AutoMaxHeight>
 											<Title formatted="false">
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>- Скидка не применена по условиям совместного применения</v8:content>
+													<v8:content>- условия выполнены, но скидка вытеснена по правилам совместного применения</v8:content>
 												</v8:item>
 											</Title>
-											<ContextMenu name="ТекстСерыйЗачеркнутыйКомментарийКонтекстноеМеню" id="149"/>
-											<ExtendedTooltip name="ТекстСерыйЗачеркнутыйКомментарийРасширеннаяПодсказка" id="150"/>
+											<ContextMenu name="ТекстСерыйКомментарийКонтекстноеМеню" id="149"/>
+											<ExtendedTooltip name="ТекстСерыйКомментарийРасширеннаяПодсказка" id="150"/>
 										</LabelDecoration>
 									</ChildItems>
 								</UsualGroup>
@@ -942,6 +944,7 @@
 					</Title>
 					<Type>
 						<v8:Type>cfg:CatalogRef.УсловияПредоставленияСкидокНаценок</v8:Type>
+						<v8:Type>cfg:EnumRef.ТипыГруппировкиУсловийСкидок</v8:Type>
 						<v8:Type>cfg:CatalogRef.АвтоматическиеСкидки</v8:Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>

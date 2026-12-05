@@ -363,10 +363,11 @@
 					</Title>
 					<Group>Horizontal</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДоходыРасширеннаяПодсказка" id="78"/>
 					<ChildItems>
 						<Table name="СведенияОДоходах" id="79">
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -564,12 +565,12 @@
 					</Title>
 					<Group>AlwaysHorizontal</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаВычетыРасширеннаяПодсказка" id="301"/>
 					<ChildItems>
 						<Table name="СведенияОВычетах" id="112">
 							<TitleLocation>Auto</TitleLocation>
-							<HeightInTableRows>4</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -694,7 +695,7 @@
 						</Table>
 						<Table name="УведомленияНОоПравеНаВычеты" id="197">
 							<TitleLocation>Auto</TitleLocation>
-							<HeightInTableRows>4</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -836,10 +837,11 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаНалогиРасширеннаяПодсказка" id="135"/>
 					<ChildItems>
 						<Table name="СуммыНалогов" id="136">
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>

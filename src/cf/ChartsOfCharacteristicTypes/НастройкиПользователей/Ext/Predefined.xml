@@ -27,6 +27,51 @@
 			</Item>
 		</ChildItems>
 	</Item>
+	<Item id="bb112d9e-7caa-4bce-98bc-ad8977f45a3d">
+		<Name>ор_ВводСерийПоПараметрам</Name>
+		<Code>01054</Code>
+		<Description>Ввод серий по параметрам</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="900b7610-72d2-4176-976d-a7ae4d24383b">
+				<Name>АвтоматическиФормироватьШтрихкодСерииПриСоздании</Name>
+				<Code>01055</Code>
+				<Description>Автоматически формировать штрихкод серии при создании</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="4a206d48-a276-4215-b5d2-e7b06c34d4b1">
+				<Name>ВсегдаФормироватьНовыеСерии</Name>
+				<Code>01056</Code>
+				<Description>Всегда формировать новые серии</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="b333f5f7-b475-46e1-8a0b-b3855247047b">
+				<Name>ЗапрашиватьШтрихкодСерииПриСоздании</Name>
+				<Code>01057</Code>
+				<Description>Запрашивать штрихкод серии при создании</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="82ac73f8-6e8d-4bb7-b27b-33eca7f03e7a">
+				<Name>ИспользоватьВводСерийПоПараметрам</Name>
+				<Code>01058</Code>
+				<Description>Использовать ввод серий по параметрам</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
 	<Item id="4ba5531e-fd6f-4402-85c2-31a413a41d9f">
 		<Name>ВидимостьКолонокВДокументах</Name>
 		<Code/>
@@ -277,6 +322,24 @@
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
+			<Item id="72c0d023-e8a0-4f17-b5a8-96ec36f2b447">
+				<Name>ПоказыватьКолонкуСодержаниеВЗаказеПокупателяМатериалыЗаказчика</Name>
+				<Code/>
+				<Description>Показывать колонку "Содержание" в заказ-наряде (материалы заказчика)</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="77cbd462-eae2-4ef5-a2ea-ccf107d14c06">
+				<Name>ПоказыватьКолонкуСодержаниеВЗаказеПокупателяМатериалы</Name>
+				<Code/>
+				<Description>Показывать колонку "Содержание" в заказ-наряде (материалы)</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
 			<Item id="31f8fe97-c5eb-471e-8524-5246d90c9f03">
 				<Name>ПоказыватьКолонкуСодержаниеВЗаказеПокупателяРаботы</Name>
 				<Code/>
@@ -457,24 +520,6 @@
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
-			<Item id="72c0d023-e8a0-4f17-b5a8-96ec36f2b447">
-				<Name>ПоказыватьКолонкуСодержаниеВЗаказеПокупателяМатериалыЗаказчика</Name>
-				<Code/>
-				<Description>Показывать колонку "Содержание" в заказ-наряде (материалы заказчика)</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="77cbd462-eae2-4ef5-a2ea-ccf107d14c06">
-				<Name>ПоказыватьКолонкуСодержаниеВЗаказеПокупателяМатериалы</Name>
-				<Code/>
-				<Description>Показывать колонку "Содержание" в заказ-наряде (материалы)</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
 			<Item id="fe14e3b3-6fbe-4a53-9306-62a9dc6f8cee">
 				<Name>ПоказыватьПоследнююЦенуЗакупки</Name>
 				<Code/>
@@ -488,33 +533,6 @@
 				<Name>ПоказыватьПоследнююЦенуПродажи</Name>
 				<Code/>
 				<Description>Показывать последнюю цену продажи</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-		</ChildItems>
-	</Item>
-	<Item id="5ba2f96c-02ef-49a0-9008-e4f1b3b31d74">
-		<Name>ВидимостьПредпросмотраВДокументах</Name>
-		<Code/>
-		<Description>Видимость предпросмотра в документах</Description>
-		<Type/>
-		<IsFolder>true</IsFolder>
-		<ChildItems>
-			<Item id="7f3cba15-bb1f-4f2e-aa90-9fb70488da06">
-				<Name>ПоказыватьПредпросмотрЗаказНарядов</Name>
-				<Code/>
-				<Description>Показывать предпросмотр заказ-нарядов</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="9d7141c8-4d94-4cac-b1f8-81593fa1e3bd">
-				<Name>ПоказыватьПредпросмотрЗаказовПокупателей</Name>
-				<Code/>
-				<Description>Показывать предпросмотр заказов покупателей</Description>
 				<Type>
 					<v8:Type>xs:boolean</v8:Type>
 				</Type>
@@ -553,6 +571,60 @@
 				<Description>Способ загрузки данных из внешних источников</Description>
 				<Type>
 					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.СпособЗагрузкиДанныхИзВнешнихИсточников</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="f71fe722-a2c9-4cc9-8619-a603833f2519">
+		<Name>ор_ИнформационныйКиоск</Name>
+		<Code>01005</Code>
+		<Description>Информационный киоск</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="3e62925f-20ec-415a-833e-1bcca9c8a932">
+				<Name>ор_ЗапускатьИнформационныйКиоскПриСтартеСистемы</Name>
+				<Code>01006</Code>
+				<Description>Запускать информационный киоск при старте системы</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="31d59ad8-3b28-4f3e-a2d5-74b07cb4d26f">
+				<Name>ор_РазрешитьЗакрыватьИнформационныйКиоск</Name>
+				<Code>01007</Code>
+				<Description>Разрешить закрывать информационный киоск</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="c8b98357-e5dd-40a7-8338-bfbfa9c3524d">
+		<Name>ор_КонтрольУникальностиВходящихДокументовВПриходнойНакладной</Name>
+		<Code>01002</Code>
+		<Description>Контроль уникальности входящих документов в приходной накладной</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="90fcea1f-ef12-4de6-8d31-00dcd31d05ef">
+				<Name>ор_КонтролироватьУникальностьНомераВходящегоДокументаВПриходнойНакладной</Name>
+				<Code>01003</Code>
+				<Description>Контролировать уникальность номера входящего документа в приходной накладной</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="1becff38-182d-4ba3-bd33-9ccb6607fbb1">
+				<Name>ор_УчитыватьПриКонтролеВПределахГодаДатуВходящегоДокумента</Name>
+				<Code>01004</Code>
+				<Description>Учитывать при контроле в пределах года дату входящего документа</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
@@ -625,6 +697,24 @@
 				<Description>Основная электронная почта</Description>
 				<Type>
 					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.УчетныеЗаписиЭлектроннойПочты</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="ab686533-4a10-4b07-a297-ae87c56f5b87">
+		<Name>ор_ОпциональныйВводХарактеристик</Name>
+		<Code>01060</Code>
+		<Description>Опциональный ввод характеристик</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="72b7994c-9feb-49f6-a484-2ba481d239e3">
+				<Name>ор_РазрешитьОформлениеЗаказовБезХарактеристик</Name>
+				<Code>01061</Code>
+				<Description>Разрешить оформление заказов без характеристик</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
@@ -796,6 +886,15 @@
 				<Description>Основной склад</Description>
 				<Type>
 					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="d479b5f5-098a-4c73-9cdd-afa374884736">
+				<Name>ОсновнойЭквайринговыйТерминал</Name>
+				<Code/>
+				<Description>Основной эквайринговый терминал</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.СпособыОплаты</v8:Type>
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
@@ -1277,21 +1376,21 @@
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
-			<Item id="b96607ff-acfa-4f30-bdf4-de3eef0ba784">
-				<Name>СпособВыводаОстатков</Name>
-				<Code/>
-				<Description>Способ вывода остатков</Description>
-				<Type>
-					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.СпособВыводаОстатковВПодборе</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
 			<Item id="3872ddb4-cfa2-400a-82aa-b670a65101ff">
 				<Name>ор_РазрешитьИспользоватьПриоритетыПоставок</Name>
 				<Code>01053</Code>
 				<Description>Разрешить использовать сортировку по приоритетам</Description>
 				<Type>
 					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="b96607ff-acfa-4f30-bdf4-de3eef0ba784">
+				<Name>СпособВыводаОстатков</Name>
+				<Code/>
+				<Description>Способ вывода остатков</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.СпособВыводаОстатковВПодборе</v8:Type>
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
@@ -1450,6 +1549,177 @@
 			</Item>
 		</ChildItems>
 	</Item>
+	<Item id="5ba2f96c-02ef-49a0-9008-e4f1b3b31d74">
+		<Name>ПоложениеТаблицыДокументаВСписках</Name>
+		<Code/>
+		<Description>Положение таблицы документа в списках</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="7f3cba15-bb1f-4f2e-aa90-9fb70488da06">
+				<Name>УдалитьПоказыватьПредпросмотрЗаказНарядов</Name>
+				<Code/>
+				<Description>(Не используется) Показывать предпросмотр заказ-нарядов</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="9d7141c8-4d94-4cac-b1f8-81593fa1e3bd">
+				<Name>УдалитьПоказыватьПредпросмотрЗаказовПокупателей</Name>
+				<Code/>
+				<Description>(Не используется) Удалить показывать предпросмотр заказов покупателей</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="8bc5fe00-7ebf-4405-b2ab-9de64f6d6bb8">
+				<Name>ПоложениеТаблицыДеталиВИнвентаризацияхЗапасов</Name>
+				<Code/>
+				<Description>Положение таблицы "Запасы" в инвентаризациях запасов</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="a69e606e-a664-4e46-9b0d-54f498b6d76a">
+				<Name>ПоложениеТаблицыДеталиВРасходахПриИмпорте</Name>
+				<Code/>
+				<Description>Положение таблицы "Запасы" в расходах при импорте</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="b9b377db-3c13-4f34-becc-b045bd69bcbb">
+				<Name>ПоложениеТаблицыДеталиВЗаказНарядах</Name>
+				<Code/>
+				<Description>Положение таблицы "Работы, услуги" в заказ-нарядах</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="75fbd796-ece7-408a-8116-42c06b6fe5f1">
+				<Name>ПоложениеТаблицыДеталиВЗаказахПокупателей</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары, услуги" в заказах покупателей</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="f8e156b4-748e-4e51-8ea6-db86169048c7">
+				<Name>ПоложениеТаблицыДеталиВЗаказахПоставщикам</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары, услуги" в заказах поставщикам</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="d2723f3f-419a-452a-a43a-467b1cb218e5">
+				<Name>ПоложениеТаблицыДеталиВКорректировкахРеализаций</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары, услуги" в корректировках реализаций</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="fd11e9f3-1c30-4ea8-ac3c-3a70440de49b">
+				<Name>ПоложениеТаблицыДеталиВРасходныхНакладных</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары, услуги" в расходных накладных</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="b8a816ef-b3c8-4abe-847c-ba327b1b53d3">
+				<Name>ПоложениеТаблицыДеталиВСчетахНаОплату</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары, услуги" в счетах на оплату</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="1d00439e-2cc6-4591-98d4-a5ce91692df0">
+				<Name>ПоложениеТаблицыДеталиВСчетахНаОплатуПолученных</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары, услуги" в счетах на оплату полученных</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="d0e41d74-e51d-4ff6-b7e4-f3c33a1c6f37">
+				<Name>ПоложениеТаблицыДеталиВУстановкахЦенНоменклатуры</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары, услуги" в установках цен номенклатуры</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="27349da8-fed5-4ceb-af58-bbd91bdf4027">
+				<Name>ПоложениеТаблицыДеталиВАктахОРасхождениях</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары" в актах о расхождениях</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="64075f06-26f9-4dd0-9022-064dbeaa002e">
+				<Name>ПоложениеТаблицыДеталиВКорректировкахПоступлений</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары" в корректировках поступлений</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="c226d8ec-664b-44ee-be51-9befdd90ef86">
+				<Name>ПоложениеТаблицыДеталиВПриоритетныхПоставках</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары" в приоритетных поставках</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="266af894-9a25-44aa-bf33-d58fa34928e0">
+				<Name>ПоложениеТаблицыДеталиВПриходныхНакладных</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары" в приходных накладных</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="c3599561-cc4a-4815-8612-49beccf32b2f">
+				<Name>ПоложениеТаблицыДеталиВУстановкахНормЕстественнойУбыли</Name>
+				<Code/>
+				<Description>Положение таблицы "Товары" в установках норм естественной убыли</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="d7d2fbda-4204-49c5-a32a-ffbcba5adba9">
+				<Name>ПоложениеТаблицыДеталиВДополнительныхРасходах</Name>
+				<Code/>
+				<Description>Положение таблицы "Услуги" в дополнительных расходах</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:EnumRef.ПоложениеТаблицыДетали</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
 	<Item id="a8bb858e-d76c-461f-bc0f-3f61d68d42f6">
 		<Name>РабочееМестоКассира</Name>
 		<Code/>
@@ -1457,21 +1727,21 @@
 		<Type/>
 		<IsFolder>true</IsFolder>
 		<ChildItems>
-			<Item id="d407ba2c-0670-42a0-a0a1-0caa513d1dcb">
-				<Name>ОсновнаяГруппаСкладов</Name>
-				<Code/>
-				<Description>Торговый объект</Description>
-				<Type>
-					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.СтруктурныеЕдиницы</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
 			<Item id="f8b07f96-4bd2-4c1a-ad94-394c607dff0c">
 				<Name>ЗапускатьРМКПриВходе</Name>
 				<Code/>
 				<Description>Запускать рабочее место кассира при входе</Description>
 				<Type>
 					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="d407ba2c-0670-42a0-a0a1-0caa513d1dcb">
+				<Name>ОсновнаяГруппаСкладов</Name>
+				<Code/>
+				<Description>Торговый объект</Description>
+				<Type>
+					<v8:Type xmlns:d6p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d6p1:CatalogRef.СтруктурныеЕдиницы</v8:Type>
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
@@ -1524,6 +1794,24 @@
 				<Name>ЗакрытьПомощникБезПодтверждения</Name>
 				<Code/>
 				<Description>Закрыть помощник без подтверждения</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="451b0c23-fe70-479c-87d8-86f5c78491b0">
+				<Name>ор_КонтролироватьПредельнуюНаценкуНаЖНВЛП</Name>
+				<Code>01051</Code>
+				<Description>Контролировать предельную наценку на ЖНВЛП</Description>
+				<Type>
+					<v8:Type>xs:boolean</v8:Type>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="649f2bb6-3945-47bf-9377-1abcf2d4f741">
+				<Name>ор_КонтролироватьЦеныПроизводителяНаЖНВЛС</Name>
+				<Code>01052</Code>
+				<Description>Контролировать цены производителя на ЖНВЛП</Description>
 				<Type>
 					<v8:Type>xs:boolean</v8:Type>
 				</Type>
@@ -1583,24 +1871,6 @@
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
-			<Item id="451b0c23-fe70-479c-87d8-86f5c78491b0">
-				<Name>ор_КонтролироватьПредельнуюНаценкуНаЖНВЛП</Name>
-				<Code>01051</Code>
-				<Description>Контролировать предельную наценку на ЖНВЛП</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="649f2bb6-3945-47bf-9377-1abcf2d4f741">
-				<Name>ор_КонтролироватьЦеныПроизводителяНаЖНВЛС</Name>
-				<Code>01052</Code>
-				<Description>Контролировать цены производителя на ЖНВЛП</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
 		</ChildItems>
 	</Item>
 	<Item id="c28a86d4-f547-4575-8c53-20b82205abe0">
@@ -1647,123 +1917,6 @@
 			<v8:Type>xs:boolean</v8:Type>
 		</Type>
 		<IsFolder>false</IsFolder>
-	</Item>
-	<Item id="f71fe722-a2c9-4cc9-8619-a603833f2519">
-		<Name>ор_ИнформационныйКиоск</Name>
-		<Code>01005</Code>
-		<Description>Информационный киоск</Description>
-		<Type/>
-		<IsFolder>true</IsFolder>
-		<ChildItems>
-			<Item id="3e62925f-20ec-415a-833e-1bcca9c8a932">
-				<Name>ор_ЗапускатьИнформационныйКиоскПриСтартеСистемы</Name>
-				<Code>01006</Code>
-				<Description>Запускать информационный киоск при старте системы</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="31d59ad8-3b28-4f3e-a2d5-74b07cb4d26f">
-				<Name>ор_РазрешитьЗакрыватьИнформационныйКиоск</Name>
-				<Code>01007</Code>
-				<Description>Разрешить закрывать информационный киоск</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-		</ChildItems>
-	</Item>
-	<Item id="c8b98357-e5dd-40a7-8338-bfbfa9c3524d">
-		<Name>ор_КонтрольУникальностиВходящихДокументовВПриходнойНакладной</Name>
-		<Code>01002</Code>
-		<Description>Контроль уникальности входящих документов в приходной накладной</Description>
-		<Type/>
-		<IsFolder>true</IsFolder>
-		<ChildItems>
-			<Item id="90fcea1f-ef12-4de6-8d31-00dcd31d05ef">
-				<Name>ор_КонтролироватьУникальностьНомераВходящегоДокументаВПриходнойНакладной</Name>
-				<Code>01003</Code>
-				<Description>Контролировать уникальность номера входящего документа в приходной накладной</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="1becff38-182d-4ba3-bd33-9ccb6607fbb1">
-				<Name>ор_УчитыватьПриКонтролеВПределахГодаДатуВходящегоДокумента</Name>
-				<Code>01004</Code>
-				<Description>Учитывать при контроле в пределах года дату входящего документа</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-		</ChildItems>
-	</Item>
-	<Item id="bb112d9e-7caa-4bce-98bc-ad8977f45a3d">
-		<Name>ор_ВводСерийПоПараметрам</Name>
-		<Code>01054</Code>
-		<Description>Ввод серий по параметрам</Description>
-		<Type/>
-		<IsFolder>true</IsFolder>
-		<ChildItems>
-			<Item id="900b7610-72d2-4176-976d-a7ae4d24383b">
-				<Name>АвтоматическиФормироватьШтрихкодСерииПриСоздании</Name>
-				<Code>01055</Code>
-				<Description>Автоматически формировать штрихкод серии при создании</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="4a206d48-a276-4215-b5d2-e7b06c34d4b1">
-				<Name>ВсегдаФормироватьНовыеСерии</Name>
-				<Code>01056</Code>
-				<Description>Всегда формировать новые серии</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="b333f5f7-b475-46e1-8a0b-b3855247047b">
-				<Name>ЗапрашиватьШтрихкодСерииПриСоздании</Name>
-				<Code>01057</Code>
-				<Description>Запрашивать штрихкод серии при создании</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-			<Item id="82ac73f8-6e8d-4bb7-b27b-33eca7f03e7a">
-				<Name>ИспользоватьВводСерийПоПараметрам</Name>
-				<Code>01058</Code>
-				<Description>Использовать ввод серий по параметрам</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-		</ChildItems>
-	</Item>
-	<Item id="ab686533-4a10-4b07-a297-ae87c56f5b87">
-		<Name>ор_ОпциональныйВводХарактеристик</Name>
-		<Code>01060</Code>
-		<Description>Опциональный ввод характеристик</Description>
-		<Type/>
-		<IsFolder>true</IsFolder>
-		<ChildItems>
-			<Item id="72b7994c-9feb-49f6-a484-2ba481d239e3">
-				<Name>ор_РазрешитьОформлениеЗаказовБезХарактеристик</Name>
-				<Code>01061</Code>
-				<Description>Разрешить оформление заказов без характеристик</Description>
-				<Type>
-					<v8:Type>xs:boolean</v8:Type>
-				</Type>
-				<IsFolder>false</IsFolder>
-			</Item>
-		</ChildItems>
 	</Item>
 	<Item id="c505d3bc-efc6-42c1-a82d-788e76fb2386">
 		<Name>ор_СообщатьОНаличииТовараПриФиксацииПотребности</Name>

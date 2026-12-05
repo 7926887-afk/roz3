@@ -1952,6 +1952,28 @@
 							</v8:NumberQualifiers>
 						</Type>
 					</Column>
+					<Column name="ИННПроизводителя" id="38">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ИНН производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+						</Type>
+					</Column>
+					<Column name="КПППроизводителя" id="39">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>КПП производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+						</Type>
+					</Column>
 				</AdditionalColumns>
 				<AdditionalColumns table="Объект.Производители">
 					<Column name="НомераПредприятий" id="35">

@@ -41,7 +41,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаПорядокСостоянийРасширеннаяПодсказка" id="60"/>
 					<ChildItems>
 						<UsualGroup name="Баннер" id="387">
@@ -64,6 +64,7 @@
 						</UsualGroup>
 						<Table name="ПорядокСостояний" id="10">
 							<Representation>List</Representation>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowInputMode>AfterCurrentRow</RowInputMode>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -354,7 +355,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаПроцессыРасширеннаяПодсказка" id="117"/>
 					<ChildItems>
 						<Table name="Процессы" id="326">
@@ -362,6 +363,7 @@
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
 							<AutoMaxWidth>false</AutoMaxWidth>
+							<HeightInTableRows>5</HeightInTableRows>
 							<SelectionMode>SingleRow</SelectionMode>
 							<RowSelectionMode>Row</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>

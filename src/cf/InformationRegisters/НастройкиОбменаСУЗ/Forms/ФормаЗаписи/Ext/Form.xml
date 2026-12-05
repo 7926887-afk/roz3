@@ -245,49 +245,6 @@
 								<Event name="OnChange">ПроизводственныйОбъектПриИзменении</Event>
 							</Events>
 						</InputField>
-						<InputField name="ПроизводственныйОбъектАдресСтрокой" id="181">
-							<DataPath>Запись.ПроизводственныйОбъектАдресСтрокой</DataPath>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Адрес объекта</v8:content>
-								</v8:item>
-							</Title>
-							<AutoMaxWidth>false</AutoMaxWidth>
-							<MaxWidth>28</MaxWidth>
-							<ChoiceButton>true</ChoiceButton>
-							<TextSize>Enlarged</TextSize>
-							<ContextMenu name="ПроизводственныйОбъектАдресСтрокойКонтекстноеМеню" id="182"/>
-							<ExtendedTooltip name="ПроизводственныйОбъектАдресСтрокойРасширеннаяПодсказка" id="183"/>
-							<Events>
-								<Event name="OnChange">ПроизводственныйОбъектАдресСтрокойПриИзменении</Event>
-								<Event name="StartChoice">ПроизводственныйОбъектАдресСтрокойНачалоВыбора</Event>
-								<Event name="Clearing">ПроизводственныйОбъектАдресСтрокойОчистка</Event>
-								<Event name="ChoiceProcessing">ПроизводственныйОбъектАдресСтрокойОбработкаВыбора</Event>
-							</Events>
-						</InputField>
-					</ChildItems>
-				</UsualGroup>
-				<UsualGroup name="ГруппаКодФИАС" id="188">
-					<Group>HorizontalIfPossible</Group>
-					<Behavior>Usual</Behavior>
-					<Representation>None</Representation>
-					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаКодФИАСРасширеннаяПодсказка" id="189"/>
-					<ChildItems>
-						<InputField name="КодФИАС" id="190">
-							<DataPath>Запись.КодФИАС</DataPath>
-							<AutoMaxWidth>false</AutoMaxWidth>
-							<MaxWidth>24</MaxWidth>
-							<TextSize>Enlarged</TextSize>
-							<ContextMenu name="КодФИАСКонтекстноеМеню" id="191"/>
-							<ExtendedTooltip name="КодФИАСРасширеннаяПодсказка" id="192"/>
-						</InputField>
-						<Button name="ПолучитьКодФИАС" id="195">
-							<Type>UsualButton</Type>
-							<CommandName>Form.Command.ПолучитьКодФИАС</CommandName>
-							<ExtendedTooltip name="ПолучитьКодФИАСРасширеннаяПодсказка" id="196"/>
-						</Button>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаИдентификаторСоединения" id="184">
@@ -1187,28 +1144,6 @@
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
 			<Action>ПолучитьИдентификаторСоединенияЧерезИнтернетПоддержку</Action>
-			<Representation>Picture</Representation>
-			<ModifiesSavedData>true</ModifiesSavedData>
-			<SelectedRowsUse>Use</SelectedRowsUse>
-		</Command>
-		<Command name="ПолучитьКодФИАС" id="3">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получить код ФИАС</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Получить код ФИАС из системы "Честный знак" или из адресного классификатора</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Picture>
-				<xr:Ref>CommonPicture.ЗаполнитьПоДаннымГосИС</xr:Ref>
-				<xr:LoadTransparent>false</xr:LoadTransparent>
-			</Picture>
-			<Action>ПолучитьКодФИАС</Action>
 			<Representation>Picture</Representation>
 			<ModifiesSavedData>true</ModifiesSavedData>
 			<SelectedRowsUse>Use</SelectedRowsUse>

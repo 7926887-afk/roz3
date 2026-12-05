@@ -260,6 +260,17 @@
 								<Event name="OnChange">ХарактеристикаПриИзменении</Event>
 							</Events>
 						</InputField>
+						<InputField name="Упаковка" id="190">
+							<DataPath>Упаковка</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>28</MaxWidth>
+							<TextSize>Enlarged</TextSize>
+							<ContextMenu name="УпаковкаКонтекстноеМеню" id="191"/>
+							<ExtendedTooltip name="УпаковкаРасширеннаяПодсказка" id="192"/>
+							<Events>
+								<Event name="OnChange">УпаковкаПриИзменении</Event>
+							</Events>
+						</InputField>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаРеквизитыSSCC" id="91">
@@ -837,69 +848,6 @@
 				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
-		<UsualGroup name="ГруппаГрупповаяГенерацияШтрихкодов" id="177">
-			<Group>AutoScreenTypeSensitive</Group>
-			<Behavior>Usual</Behavior>
-			<Representation>None</Representation>
-			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаГрупповаяГенерацияШтрихкодовРасширеннаяПодсказка" id="178"/>
-			<ChildItems>
-				<InputField name="КоличествоШтрихкодов" id="179">
-					<DataPath>КоличествоШтрихкодов</DataPath>
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Сгенерировать штрихкодов</v8:content>
-						</v8:item>
-					</Title>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
-					<MaxWidth>10</MaxWidth>
-					<AutoMarkIncomplete>true</AutoMarkIncomplete>
-					<MinValue xsi:type="xs:decimal">1</MinValue>
-					<ContextMenu name="КоличествоШтрихкодовКонтекстноеМеню" id="180"/>
-					<ExtendedTooltip name="КоличествоШтрихкодовРасширеннаяПодсказка" id="181"/>
-				</InputField>
-				<UsualGroup name="ГруппаПараметрыПечати" id="261">
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Группа параметры печати</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Group>AutoScreenTypeSensitive</Group>
-					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаПараметрыПечатиРасширеннаяПодсказка" id="262"/>
-					<ChildItems>
-						<InputField name="ШаблонЭтикетки" id="187">
-							<DataPath>ШаблонЭтикетки</DataPath>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
-							<MaxWidth>28</MaxWidth>
-							<AutoMarkIncomplete>true</AutoMarkIncomplete>
-							<ContextMenu name="ШаблонЭтикеткиКонтекстноеМеню" id="188"/>
-							<ExtendedTooltip name="ШаблонЭтикеткиРасширеннаяПодсказка" id="189"/>
-						</InputField>
-						<InputField name="КоличествоЭкземпляров" id="184">
-							<DataPath>КоличествоЭкземпляров</DataPath>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Количество экземпляров</v8:content>
-								</v8:item>
-							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
-							<MaxWidth>20</MaxWidth>
-							<AutoMarkIncomplete>true</AutoMarkIncomplete>
-							<MinValue xsi:type="xs:decimal">1</MinValue>
-							<ContextMenu name="КоличествоЭкземпляровКонтекстноеМеню" id="185"/>
-							<ExtendedTooltip name="КоличествоЭкземпляровРасширеннаяПодсказка" id="186"/>
-						</InputField>
-					</ChildItems>
-				</UsualGroup>
-			</ChildItems>
-		</UsualGroup>
 		<Pages name="ГруппаРеквизитыGS1" id="288">
 			<Title>
 				<v8:item>
@@ -1144,6 +1092,69 @@
 				</Page>
 			</ChildItems>
 		</Pages>
+		<UsualGroup name="ГруппаГрупповаяГенерацияШтрихкодов" id="177">
+			<Group>AutoScreenTypeSensitive</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаГрупповаяГенерацияШтрихкодовРасширеннаяПодсказка" id="178"/>
+			<ChildItems>
+				<InputField name="КоличествоШтрихкодов" id="179">
+					<DataPath>КоличествоШтрихкодов</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сгенерировать штрихкодов</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<MaxWidth>10</MaxWidth>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<MinValue xsi:type="xs:decimal">1</MinValue>
+					<ContextMenu name="КоличествоШтрихкодовКонтекстноеМеню" id="180"/>
+					<ExtendedTooltip name="КоличествоШтрихкодовРасширеннаяПодсказка" id="181"/>
+				</InputField>
+				<UsualGroup name="ГруппаПараметрыПечати" id="261">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры печати</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AutoScreenTypeSensitive</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПараметрыПечатиРасширеннаяПодсказка" id="262"/>
+					<ChildItems>
+						<InputField name="ШаблонЭтикетки" id="187">
+							<DataPath>ШаблонЭтикетки</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<MaxWidth>28</MaxWidth>
+							<AutoMarkIncomplete>true</AutoMarkIncomplete>
+							<ContextMenu name="ШаблонЭтикеткиКонтекстноеМеню" id="188"/>
+							<ExtendedTooltip name="ШаблонЭтикеткиРасширеннаяПодсказка" id="189"/>
+						</InputField>
+						<InputField name="КоличествоЭкземпляров" id="184">
+							<DataPath>КоличествоЭкземпляров</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Количество экземпляров</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<MaxWidth>20</MaxWidth>
+							<AutoMarkIncomplete>true</AutoMarkIncomplete>
+							<MinValue xsi:type="xs:decimal">1</MinValue>
+							<ContextMenu name="КоличествоЭкземпляровКонтекстноеМеню" id="185"/>
+							<ExtendedTooltip name="КоличествоЭкземпляровРасширеннаяПодсказка" id="186"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
@@ -1774,6 +1785,39 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
+		<Attribute name="Упаковка" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Упаковка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.Упаковка</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="УпаковкиИспользуются" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Упаковки используются</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроверятьЗаполнениеКоличестваВложенныхЕдиниц" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять заполнение количества вложенных единиц</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
 		<ConditionalAppearance>
 			<dcsset:item>
 				<dcsset:selection>
@@ -2060,6 +2104,14 @@
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
+		</Parameter>
+		<Parameter name="ПроверятьЗаполнениеКоличестваВложенныхЕдиниц">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="Упаковка">
+			<Type/>
 		</Parameter>
 	</Parameters>
 </Form>

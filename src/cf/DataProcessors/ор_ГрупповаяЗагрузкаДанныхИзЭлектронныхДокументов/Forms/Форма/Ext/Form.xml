@@ -430,7 +430,7 @@
 									<v8:content>Группа отбор</v8:content>
 								</v8:item>
 							</ToolTip>
-							<Group>Horizontal</Group>
+							<Group>AlwaysHorizontal</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
@@ -474,15 +474,6 @@
 												<Event name="OnChange">КонтрагентПриИзменении</Event>
 											</Events>
 										</InputField>
-										<InputField name="ОбъектОтбора" id="227">
-											<DataPath>ОбъектОтбора</DataPath>
-											<ClearButton>true</ClearButton>
-											<ContextMenu name="ОбъектОтбораКонтекстноеМеню" id="228"/>
-											<ExtendedTooltip name="ОбъектОтбораРасширеннаяПодсказка" id="229"/>
-											<Events>
-												<Event name="OnChange">ОбъектОтбораПриИзменении</Event>
-											</Events>
-										</InputField>
 									</ChildItems>
 								</UsualGroup>
 								<UsualGroup name="ГруппаОтборПраво" id="235">
@@ -523,6 +514,21 @@
 												<Event name="OnChange">ОтображатьТолькоФоновыеПриИзменении</Event>
 											</Events>
 										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаОтборДополнительная" id="863">
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОтборДополнительнаяРасширеннаяПодсказка" id="864"/>
+									<ChildItems>
+										<InputField name="ОбъектОтбора" id="227">
+											<DataPath>ОбъектОтбора</DataPath>
+											<ClearButton>true</ClearButton>
+											<ContextMenu name="ОбъектОтбораКонтекстноеМеню" id="228"/>
+											<ExtendedTooltip name="ОбъектОтбораРасширеннаяПодсказка" id="229"/>
+											<Events>
+												<Event name="OnChange">ОбъектОтбораПриИзменении</Event>
+											</Events>
+										</InputField>
 									</ChildItems>
 								</UsualGroup>
 							</ChildItems>
@@ -771,43 +777,55 @@
 				</Page>
 			</ChildItems>
 		</Pages>
-		<LabelField name="ОбрабатываемыйФайл" id="266">
-			<DataPath>ОбрабатываемыйФайл</DataPath>
-			<TitleFont ref="sys:DefaultGUIFont" bold="false" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
-			<TextColor>style:ПоясняющийТекст</TextColor>
-			<ContextMenu name="ОбрабатываемыйФайлКонтекстноеМеню" id="267"/>
-			<ExtendedTooltip name="ОбрабатываемыйФайлРасширеннаяПодсказка" id="268"/>
-		</LabelField>
-		<CommandBar name="ГруппаПодвал" id="44">
-			<HorizontalLocation>Right</HorizontalLocation>
-			<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="45"/>
+		<UsualGroup name="ГруппаПодвал" id="813">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подвал</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="814"/>
 			<ChildItems>
-				<ButtonGroup name="ГруппаСправка" id="46">
-					<ExtendedTooltip name="ГруппаСправкаРасширеннаяПодсказка" id="47"/>
+				<LabelField name="ОбрабатываемыйФайл" id="266">
+					<DataPath>ОбрабатываемыйФайл</DataPath>
+					<TitleFont ref="sys:DefaultGUIFont" bold="false" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<ContextMenu name="ОбрабатываемыйФайлКонтекстноеМеню" id="267"/>
+					<ExtendedTooltip name="ОбрабатываемыйФайлРасширеннаяПодсказка" id="268"/>
+				</LabelField>
+				<CommandBar name="ГруппаКомандыПодвала" id="44">
+					<HorizontalLocation>Right</HorizontalLocation>
+					<ExtendedTooltip name="ГруппаКомандыПодвалаРасширеннаяПодсказка" id="45"/>
 					<ChildItems>
-						<Button name="Справка" id="30">
+						<ButtonGroup name="ГруппаСправка" id="46">
+							<ExtendedTooltip name="ГруппаСправкаРасширеннаяПодсказка" id="47"/>
+							<ChildItems>
+								<Button name="Справка" id="30">
+									<Type>CommandBarButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.StandardCommand.Help</CommandName>
+									<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="31"/>
+								</Button>
+							</ChildItems>
+						</ButtonGroup>
+						<Button name="Загрузить" id="42">
 							<Type>CommandBarButton</Type>
-							<Representation>Picture</Representation>
-							<CommandName>Form.StandardCommand.Help</CommandName>
-							<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="31"/>
+							<DefaultButton>true</DefaultButton>
+							<CommandName>Form.Command.Загрузить</CommandName>
+							<ButtonImportance>Main</ButtonImportance>
+							<ExtendedTooltip name="ЗагрузитьРасширеннаяПодсказка" id="43"/>
+						</Button>
+						<Button name="Закрыть" id="48">
+							<Type>CommandBarButton</Type>
+							<Representation>PictureAndText</Representation>
+							<CommandName>Form.StandardCommand.Close</CommandName>
+							<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="49"/>
 						</Button>
 					</ChildItems>
-				</ButtonGroup>
-				<Button name="Загрузить" id="42">
-					<Type>CommandBarButton</Type>
-					<DefaultButton>true</DefaultButton>
-					<CommandName>Form.Command.Загрузить</CommandName>
-					<ButtonImportance>Main</ButtonImportance>
-					<ExtendedTooltip name="ЗагрузитьРасширеннаяПодсказка" id="43"/>
-				</Button>
-				<Button name="Закрыть" id="48">
-					<Type>CommandBarButton</Type>
-					<Representation>PictureAndText</Representation>
-					<CommandName>Form.StandardCommand.Close</CommandName>
-					<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="49"/>
-				</Button>
+				</CommandBar>
 			</ChildItems>
-		</CommandBar>
+		</UsualGroup>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">

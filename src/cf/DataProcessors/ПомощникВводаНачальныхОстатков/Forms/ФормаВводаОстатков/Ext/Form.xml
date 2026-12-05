@@ -5991,6 +5991,107 @@
 												</InputField>
 											</ChildItems>
 										</Table>
+										<UsualGroup name="ПрямыеЗатратыНиз" id="4297">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Шаг 2 (низ)</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Собственные товары низ</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПрямыеЗатратыНизРасширеннаяПодсказка" id="4298"/>
+											<ChildItems>
+												<UsualGroup name="ПрямыеЗатратыИтоги" id="4299">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Принятые товары итоги</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<HorizontalSpacing>Double</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ПрямыеЗатратыИтогиРасширеннаяПодсказка" id="4300"/>
+													<ChildItems>
+														<UsualGroup name="ПрямыеЗатратыИтогСуммаОтступ" id="4301">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог количество отступ</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ПрямыеЗатратыИтогСуммаОтступРасширеннаяПодсказка" id="4302"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковТоварыПрямыеЗатратыИтогСумма" id="4313">
+																	<DataPath>ВводНачальныхОстатковТовары.ПрямыеЗатраты.TotalСумма</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сумма</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковТоварыПрямыеЗатратыИтогСуммаКонтекстноеМеню" id="4314"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковТоварыПрямыеЗатратыИтогСуммаРасширеннаяПодсказка" id="4315"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ПрямыеЗатратыИтогСуммаБезНДС" id="4307">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог сумма валюта</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ПрямыеЗатратыИтогСуммаБезНДСРасширеннаяПодсказка" id="4308"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковТоварыПрямыеЗатратыИтогСуммаБезНДС" id="4317">
+																	<DataPath>ВводНачальныхОстатковТовары.ПрямыеЗатраты.TotalСуммаБезНДС</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сумма без НДС</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковТоварыПрямыеЗатратыИтогСуммаБезНДСКонтекстноеМеню" id="4318"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковТоварыПрямыеЗатратыИтогСуммаБезНДСРасширеннаяПодсказка" id="4319"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
 									</ChildItems>
 								</Page>
 								<Page name="СтраницаПрочиеРазделы" id="1339">
@@ -6160,6 +6261,108 @@
 												</InputField>
 											</ChildItems>
 										</Table>
+										<UsualGroup name="ПрочиеРазделыНиз" id="4321">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Шаг 2 (низ)</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Собственные товары низ</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПрочиеРазделыНизРасширеннаяПодсказка" id="4322"/>
+											<ChildItems>
+												<UsualGroup name="ПрочиеРазделыИтоги" id="4323">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Принятые товары итоги</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<HorizontalSpacing>Double</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ПрочиеРазделыИтогиРасширеннаяПодсказка" id="4324"/>
+													<ChildItems>
+														<UsualGroup name="ПрочиеРазделыИтогСуммаОтступ" id="4325">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог количество отступ</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ПрочиеРазделыИтогСуммаОтступРасширеннаяПодсказка" id="4326"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковПрочееПрочиеРазделыИтогСумма" id="4666">
+																	<DataPath>ВводНачальныхОстатковПрочее.ПрочиеРазделы.TotalСумма</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сумма</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковПрочееПрочиеРазделыИтогСуммаКонтекстноеМеню" id="4667"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковПрочееПрочиеРазделыИтогСуммаРасширеннаяПодсказка" id="4668"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ПрочиеРазделыИтогСуммаВалюта" id="4331">
+															<Visible>false</Visible>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог сумма валюта</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ПрочиеРазделыИтогСуммаВалютаРасширеннаяПодсказка" id="4332"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковПрочееПрочиеРазделыИтогСуммаВал" id="4670">
+																	<DataPath>ВводНачальныхОстатковПрочее.ПрочиеРазделы.TotalСуммаВал</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сумма в валюте учета</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковПрочееПрочиеРазделыИтогСуммаВалКонтекстноеМеню" id="4671"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковПрочееПрочиеРазделыИтогСуммаВалРасширеннаяПодсказка" id="4672"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
 									</ChildItems>
 								</Page>
 								<Page name="СтраницаРасчетыСФондамиПоСтраховымВзносам" id="1563">
@@ -6372,6 +6575,64 @@
 												</InputField>
 											</ChildItems>
 										</Table>
+										<UsualGroup name="РасчетыСФондамиПоСтраховымВзносамНиз" id="4674">
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="РасчетыСФондамиПоСтраховымВзносамНизРасширеннаяПодсказка" id="4675"/>
+											<ChildItems>
+												<UsualGroup name="РасчетыСФондамиПоСтраховымВзносамИтоги" id="4676">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Принятые товары итоги</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<HorizontalSpacing>Double</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="РасчетыСФондамиПоСтраховымВзносамИтогиРасширеннаяПодсказка" id="4677"/>
+													<ChildItems>
+														<UsualGroup name="РасчетыСФондамиПоСтраховымВзносамИтогСумма" id="4678">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог сумма валюта</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="РасчетыСФондамиПоСтраховымВзносамИтогСуммаРасширеннаяПодсказка" id="4679"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковРасчетыСФондамиПоСтраховымВзносамРасчетыСФондамиПоСтраховымВзносамИтогСумма" id="4684">
+																	<DataPath>ВводНачальныхОстатковРасчетыСФондамиПоСтраховымВзносам.РасчетыСФондамиПоСтраховымВзносам.TotalСумма</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сумма</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковРасчетыСФондамиПоСтраховымВзносамРасчетыСФондамиПоСтраховымВзносамИтогСуммаКонтекстноеМеню" id="4685"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковРасчетыСФондамиПоСтраховымВзносамРасчетыСФондамиПоСтраховымВзносамИтогСуммаРасширеннаяПодсказка" id="4686"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
 									</ChildItems>
 								</Page>
 								<Page name="СтраницаБонусы" id="1949">
@@ -6381,12 +6642,6 @@
 											<v8:content>Бонусы</v8:content>
 										</v8:item>
 									</Title>
-									<ToolTip>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Страница прочие разделы</v8:content>
-										</v8:item>
-									</ToolTip>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<ScrollOnCompress>false</ScrollOnCompress>
@@ -6530,6 +6785,95 @@
 												</InputField>
 											</ChildItems>
 										</Table>
+										<UsualGroup name="БонусыНиз" id="4688">
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="БонусыНизРасширеннаяПодсказка" id="4689"/>
+											<ChildItems>
+												<UsualGroup name="БонусыИтоги" id="4690">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Принятые товары итоги</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<HorizontalSpacing>Double</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="БонусыИтогиРасширеннаяПодсказка" id="4691"/>
+													<ChildItems>
+														<UsualGroup name="БонусыИтогНачислено" id="4692">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог сумма валюта</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="БонусыИтогНачисленоРасширеннаяПодсказка" id="4693"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковСкидкиБонусыБонусныеБаллыИтогНачислено" id="4700">
+																	<DataPath>ВводНачальныхОстатковСкидкиБонусы.БонусныеБаллы.TotalНачислено</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Начислено</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковСкидкиБонусыБонусныеБаллыИтогНачисленоКонтекстноеМеню" id="4701"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковСкидкиБонусыБонусныеБаллыИтогНачисленоРасширеннаяПодсказка" id="4702"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="БонусыИтогКСписанию" id="4698">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог количество отступ</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="БонусыИтогКСписаниюРасширеннаяПодсказка" id="4699"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковСкидкиБонусыБонусныеБаллыИтогКСписанию" id="4704">
+																	<DataPath>ВводНачальныхОстатковСкидкиБонусы.БонусныеБаллы.TotalКСписанию</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>К списанию</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковСкидкиБонусыБонусныеБаллыИтогКСписаниюКонтекстноеМеню" id="4705"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковСкидкиБонусыБонусныеБаллыИтогКСписаниюРасширеннаяПодсказка" id="4706"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
 									</ChildItems>
 								</Page>
 								<Page name="СтраницаПодарочныеСертификаты" id="2014">
@@ -6681,6 +7025,64 @@
 												</InputField>
 											</ChildItems>
 										</Table>
+										<UsualGroup name="ПодарочныеСертификатыНиз" id="4708">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подарочные сертификаты низ</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПодарочныеСертификатыНизРасширеннаяПодсказка" id="4709"/>
+											<ChildItems>
+												<UsualGroup name="ПодарочныеСертификатыИтоги" id="4710">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Принятые товары итоги</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<HorizontalSpacing>Double</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ПодарочныеСертификатыИтогиРасширеннаяПодсказка" id="4711"/>
+													<ChildItems>
+														<UsualGroup name="ПодарочныеСертификатыИтогСумма" id="4712">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Принятые товары итог сумма валюта</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ПодарочныеСертификатыИтогСуммаРасширеннаяПодсказка" id="4713"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковСкидкиБонусыПодарочныеСертификатыИтогСумма" id="4714">
+																	<DataPath>ВводНачальныхОстатковСкидкиБонусы.ПодарочныеСертификаты.TotalСумма</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковСкидкиБонусыПодарочныеСертификатыИтогСуммаКонтекстноеМеню" id="4715"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковСкидкиБонусыПодарочныеСертификатыИтогСуммаРасширеннаяПодсказка" id="4716"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
 									</ChildItems>
 								</Page>
 								<Page name="СтраницаНакопленныеПродажиПоДК" id="2043">
@@ -6690,12 +7092,6 @@
 											<v8:content>Продажи по ДК</v8:content>
 										</v8:item>
 									</Title>
-									<ToolTip>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Страница прочие разделы</v8:content>
-										</v8:item>
-									</ToolTip>
 									<Group>Vertical</Group>
 									<ShowTitle>true</ShowTitle>
 									<ScrollOnCompress>false</ScrollOnCompress>
@@ -6877,6 +7273,83 @@
 												</InputField>
 											</ChildItems>
 										</Table>
+										<UsualGroup name="НакопленныеПродажиПоДКНиз" id="4718">
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Собственные товары низ</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="НакопленныеПродажиПоДКНизРасширеннаяПодсказка" id="4719"/>
+											<ChildItems>
+												<UsualGroup name="НакопленныеПродажиПоДКИтоги" id="4720">
+													<Group>Horizontal</Group>
+													<HorizontalSpacing>Double</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="НакопленныеПродажиПоДКИтогиРасширеннаяПодсказка" id="4721"/>
+													<ChildItems>
+														<UsualGroup name="НакопленныеПродажиПоДКИтогКоличествоОтступ" id="4722">
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="НакопленныеПродажиПоДКИтогКоличествоОтступРасширеннаяПодсказка" id="4723"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковСкидкиБонусыНакопленныеПродажиПоДисконтнымКартамИтогКоличество" id="4730">
+																	<DataPath>ВводНачальныхОстатковСкидкиБонусы.НакопленныеПродажиПоДисконтнымКартам.TotalКоличество</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Количество</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковСкидкиБонусыНакопленныеПродажиПоДисконтнымКартамИтогКоличествоКонтекстноеМеню" id="4731"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковСкидкиБонусыНакопленныеПродажиПоДисконтнымКартамИтогКоличествоРасширеннаяПодсказка" id="4732"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="НакопленныеПродажиПоДКИтогСумма" id="4728">
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="НакопленныеПродажиПоДКИтогСуммаРасширеннаяПодсказка" id="4729"/>
+															<ChildItems>
+																<InputField name="ВводНачальныхОстатковСкидкиБонусыНакопленныеПродажиПоДисконтнымКартамИтогСумма" id="4734">
+																	<DataPath>ВводНачальныхОстатковСкидкиБонусы.НакопленныеПродажиПоДисконтнымКартам.TotalСумма</DataPath>
+																	<ReadOnly>true</ReadOnly>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сумма</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>10</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ВводНачальныхОстатковСкидкиБонусыНакопленныеПродажиПоДисконтнымКартамИтогСуммаКонтекстноеМеню" id="4735"/>
+																	<ExtendedTooltip name="ВводНачальныхОстатковСкидкиБонусыНакопленныеПродажиПоДисконтнымКартамИтогСуммаРасширеннаяПодсказка" id="4736"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
 									</ChildItems>
 								</Page>
 							</ChildItems>

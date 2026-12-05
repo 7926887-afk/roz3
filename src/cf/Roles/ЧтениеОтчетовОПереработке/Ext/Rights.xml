@@ -489,6 +489,32 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.ОтчетОПереработкеПрисоединенныеФайлы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
+#ДляОбъекта("ВладелецФайла")
+#Иначе
+#ПоЗначениям( "Справочник.ОтчетОПереработкеПрисоединенныеФайлы","Чтение","",
+"Организации","ВладелецФайла.Организация",
+"ГруппыКонтрагентов","ВладелецФайла.Контрагент",
+"Склады","ВладелецФайла.СтруктурнаяЕдиница",
+"","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
+#КонецЕсли</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ОтчетОПереработке.Attribute.Организация</name>
 		<right>
 			<name>Edit</name>

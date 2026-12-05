@@ -70,14 +70,7 @@
 								<LabelDecoration name="ДекорацияКодМаркировки" id="234">
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
-									<Title formatted="true">
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>
-
-</v8:content>
-										</v8:item>
-									</Title>
+									<Title formatted="true"/>
 									<ContextMenu name="ДекорацияКодМаркировкиКонтекстноеМеню" id="235"/>
 									<ExtendedTooltip name="ДекорацияКодМаркировкиРасширеннаяПодсказка" id="236"/>
 									<Events>
@@ -1448,11 +1441,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>0</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="ИндексКартинкиВидаПродукции" id="74">
@@ -1509,11 +1498,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>0</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="Владелец" id="78">
@@ -1757,11 +1742,7 @@
 						</v8:item>
 					</Title>
 					<Type>
-						<v8:Type>xs:string</v8:Type>
-						<v8:StringQualifiers>
-							<v8:Length>0</v8:Length>
-							<v8:AllowedLength>Variable</v8:AllowedLength>
-						</v8:StringQualifiers>
+						<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 					</Type>
 				</Column>
 				<Column name="НаименованиеАгента" id="105">
@@ -2235,6 +2216,15 @@
 							<v8:AllowedLength>Variable</v8:AllowedLength>
 						</v8:StringQualifiers>
 					</Type>
+				</Column>
+				<Column name="ДанныеПродукции" id="160">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Данные продукции</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
 				</Column>
 			</Columns>
 		</Attribute>

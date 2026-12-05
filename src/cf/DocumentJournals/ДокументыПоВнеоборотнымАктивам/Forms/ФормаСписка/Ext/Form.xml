@@ -3,68 +3,60 @@
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<Group>Vertical</Group>
-	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<MobileDeviceCommandBarContent>
 		<xr:Item>
 			<xr:Presentation/>
 			<xr:CheckState>0</xr:CheckState>
-			<xr:Value xsi:type="xs:string">КоманднаяПанель</xr:Value>
+			<xr:Value xsi:type="xs:string"/>
 		</xr:Item>
 	</MobileDeviceCommandBarContent>
-	<ShowCommandBar>false</ShowCommandBar>
-	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Popup name="ГруппаУправлениеОборудованием" id="114">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Оборудование</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ГруппаУправлениеОборудованиемРасширеннаяПодсказка" id="115"/>
+				<ChildItems>
+					<Button name="ОткрытьУправлениеФискальнымРегистратором" id="116">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.УправлениеФискальнымУстройством</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ОткрытьУправлениеФискальнымРегистраторомРасширеннаяПодсказка" id="117"/>
+					</Button>
+					<Button name="ОткрытьУправлениеЭквайринговымТерминалом" id="118">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.УправлениеЭквайринговымТерминалом</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ОткрытьУправлениеЭквайринговымТерминаломРасширеннаяПодсказка" id="119"/>
+					</Button>
+				</ChildItems>
+			</Popup>
+			<Popup name="ГруппаВажныеКоманды" id="179">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа важные команды</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ГруппаВажныеКомандыРасширеннаяПодсказка" id="180"/>
+			</Popup>
+			<Button name="ФормаИзменитьФорму" id="339">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+				<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="340"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 		<Event name="OnClose">ПриЗакрытии</Event>
 	</Events>
 	<ChildItems>
-		<CommandBar name="КоманднаяПанель" id="57">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Командная панель</v8:content>
-				</v8:item>
-			</Title>
-			<CommandSource>Form</CommandSource>
-			<ExtendedTooltip name="КоманднаяПанельРасширеннаяПодсказка" id="58"/>
-			<ChildItems>
-				<Popup name="ГруппаУправлениеОборудованием" id="114">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Оборудование</v8:content>
-						</v8:item>
-					</Title>
-					<ExtendedTooltip name="ГруппаУправлениеОборудованиемРасширеннаяПодсказка" id="115"/>
-					<ChildItems>
-						<Button name="ОткрытьУправлениеФискальнымРегистратором" id="116">
-							<Type>CommandBarButton</Type>
-							<CommandName>CommonCommand.УправлениеФискальнымУстройством</CommandName>
-							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-							<ExtendedTooltip name="ОткрытьУправлениеФискальнымРегистраторомРасширеннаяПодсказка" id="117"/>
-						</Button>
-						<Button name="ОткрытьУправлениеЭквайринговымТерминалом" id="118">
-							<Type>CommandBarButton</Type>
-							<CommandName>CommonCommand.УправлениеЭквайринговымТерминалом</CommandName>
-							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-							<ExtendedTooltip name="ОткрытьУправлениеЭквайринговымТерминаломРасширеннаяПодсказка" id="119"/>
-						</Button>
-					</ChildItems>
-				</Popup>
-				<Button name="ФормаИзменитьФорму" id="64">
-					<Type>CommandBarButton</Type>
-					<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
-					<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="65"/>
-				</Button>
-				<Button name="ФормаСправка" id="59">
-					<Type>CommandBarButton</Type>
-					<CommandName>Form.StandardCommand.Help</CommandName>
-					<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-					<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="60"/>
-				</Button>
-			</ChildItems>
-		</CommandBar>
 		<UsualGroup name="ГруппаСписокИПанель" id="66">
 			<Title>
 				<v8:item>
@@ -80,10 +72,10 @@
 			<ChildItems>
 				<Table name="Список" id="1">
 					<Representation>List</Representation>
-					<CommandBarLocation>Top</CommandBarLocation>
 					<SkipOnInput>false</SkipOnInput>
-					<DefaultItem>true</DefaultItem>
 					<RowSelectionMode>Cell</RowSelectionMode>
+					<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+					<InitialRowActivation>Activate</InitialRowActivation>
 					<EnableStartDrag>true</EnableStartDrag>
 					<FileDragMode>AsFile</FileDragMode>
 					<DataPath>Список</DataPath>
@@ -97,7 +89,7 @@
 					<SearchStringLocation>CommandBar</SearchStringLocation>
 					<ViewStatusLocation>Top</ViewStatusLocation>
 					<SearchControlLocation>CommandBar</SearchControlLocation>
-					<ShowCommandBar>true</ShowCommandBar>
+					<ShowCommandBar>auto</ShowCommandBar>
 					<AutoRefresh>false</AutoRefresh>
 					<AutoRefreshPeriod>60</AutoRefreshPeriod>
 					<Period>
@@ -114,11 +106,17 @@
 					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
 					<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
 					<AutoCommandBar name="СписокКоманднаяПанель" id="3">
-						<Autofill>false</Autofill>
+						<ChildItems>
+							<Button name="СписокОбновить" id="341">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Refresh</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="СписокОбновитьРасширеннаяПодсказка" id="342"/>
+							</Button>
+						</ChildItems>
 					</AutoCommandBar>
 					<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="39"/>
 					<SearchStringAddition name="СписокСтрокаПоиска" id="48">
-						<Enabled>false</Enabled>
 						<AdditionSource>
 							<Item>Список</Item>
 							<Type>SearchStringRepresentation</Type>
@@ -127,7 +125,6 @@
 						<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="50"/>
 					</SearchStringAddition>
 					<ViewStatusAddition name="СписокСостояниеПросмотра" id="51">
-						<Enabled>false</Enabled>
 						<AdditionSource>
 							<Item>Список</Item>
 							<Type>ViewStatusRepresentation</Type>
@@ -136,7 +133,6 @@
 						<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="53"/>
 					</ViewStatusAddition>
 					<SearchControlAddition name="СписокУправлениеПоиском" id="54">
-						<Enabled>false</Enabled>
 						<AdditionSource>
 							<Item>Список</Item>
 							<Type>SearchControl</Type>
@@ -404,24 +400,6 @@
 										</UsualGroup>
 									</ChildItems>
 								</UsualGroup>
-								<PictureDecoration name="ЗначокДетали" id="170">
-									<Title formatted="false">
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Значок детали</v8:content>
-										</v8:item>
-									</Title>
-									<Hyperlink>true</Hyperlink>
-									<Picture>
-										<xr:Ref>StdPicture.ListViewModeList</xr:Ref>
-										<xr:LoadTransparent>true</xr:LoadTransparent>
-									</Picture>
-									<ContextMenu name="ЗначокДеталиКонтекстноеМеню" id="171"/>
-									<ExtendedTooltip name="ЗначокДеталиРасширеннаяПодсказка" id="172"/>
-									<Events>
-										<Event name="Click">ЗначокДеталиНажатие</Event>
-									</Events>
-								</PictureDecoration>
 							</ChildItems>
 						</UsualGroup>
 						<PictureDecoration name="ДекорацияРазвернутьОтборы" id="75">

@@ -2471,7 +2471,7 @@
 													<ExtendedTooltip name="ГруппаБезналичнаяОплатаРасширеннаяПодсказка" id="1038"/>
 													<ChildItems>
 														<InputField name="ИтогБезналичная" id="1001">
-															<DataPath>Объект.БезналичнаяОплата.TotalСумма</DataPath>
+															<DataPath>ИтогСуммаБезналичныхОплат</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<Title>
 																<v8:item>
@@ -2493,6 +2493,7 @@
 															<Width>11</Width>
 															<MaxWidth>9</MaxWidth>
 															<HorizontalStretch>false</HorizontalStretch>
+															<TypeDomainEnabled>false</TypeDomainEnabled>
 															<TextEdit>false</TextEdit>
 															<ChoiceListButton>false</ChoiceListButton>
 															<ContextMenu name="ИтогБезналичнаяКонтекстноеМеню" id="1002"/>
@@ -3753,6 +3754,22 @@
 				</v8:item>
 			</Title>
 			<Type/>
+		</Attribute>
+		<Attribute name="ИтогСуммаБезналичныхОплат" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Итог сумма безналичных оплат</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
 		</Attribute>
 		<ConditionalAppearance>
 			<dcsset:item>

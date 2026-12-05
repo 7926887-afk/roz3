@@ -259,7 +259,7 @@
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Сведения будут доступны всем пользователям программных продуктов 1С актуальных версий.</v8:content>
+											<v8:content>Сведения будут доступны контрагентам.</v8:content>
 										</v8:item>
 									</Title>
 									<GroupVerticalAlign>Center</GroupVerticalAlign>
@@ -353,6 +353,7 @@
 															<v8:content>Назначение</v8:content>
 														</v8:item>
 													</Title>
+													<MarkRequiredComplete>true</MarkRequiredComplete>
 													<AutoWidthInTable>None</AutoWidthInTable>
 													<Width>10</Width>
 													<ContextMenu name="ИнформацияДляКонтрагентовНазначениеУчетнойЗаписиКонтекстноеМеню" id="178"/>
@@ -413,7 +414,11 @@
 												</v8:item>
 											</Title>
 											<TitleHeight>2</TitleHeight>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<MaxHeight>3</MaxHeight>
+											<MultiLine>true</MultiLine>
 											<InputHint>
 												<v8:item>
 													<v8:lang>ru</v8:lang>

@@ -336,7 +336,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>КоличествоКонтактов</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаУчастникиРасширеннаяПодсказка" id="402"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаКонтрагент" id="233" DisplayImportance="Usual">
@@ -378,6 +378,7 @@
 						</UsualGroup>
 						<Table name="Контакты" id="514">
 							<Representation>List</Representation>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -576,10 +577,11 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РесурсыПредприятия.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаРесурсыРасширеннаяПодсказка" id="404"/>
 					<ChildItems>
 						<Table name="РесурсыПредприятия" id="405">
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1225,6 +1227,7 @@
 					<Group>AutoScreenTypeSensitive</Group>
 					<HorizontalSpacing>Double</HorizontalSpacing>
 					<ShowTitle>true</ShowTitle>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="ДополнительноРасширеннаяПодсказка" id="649"/>
 					<ChildItems>
 						<UsualGroup name="ПодвалЛево" id="588">

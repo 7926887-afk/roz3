@@ -43,6 +43,14 @@
 								<Event name="OnChange">НастройкаЮКассаПриИзменении</Event>
 							</Events>
 						</CheckBoxField>
+						<CheckBoxField name="НастройкаЯндексПэй" id="64">
+							<DataPath>НастройкаЯндексПэй</DataPath>
+							<ContextMenu name="НастройкаЯндексПэйКонтекстноеМеню" id="65"/>
+							<ExtendedTooltip name="НастройкаЯндексПэйРасширеннаяПодсказка" id="66"/>
+							<Events>
+								<Event name="OnChange">НастройкаЯндексПэйПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
 						<UsualGroup name="ГруппаКомандСоздание" id="57">
 							<Title>
 								<v8:item>
@@ -234,6 +242,92 @@
 										</UsualGroup>
 									</ChildItems>
 								</UsualGroup>
+								<UsualGroup name="ГруппаПодключениеЯндексПэй" id="68">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подключение к Яндекс Пэй</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа подключение яндекс пэй</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПодключениеЯндексПэйРасширеннаяПодсказка" id="69"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияЛоготип" id="70">
+											<Width>11</Width>
+											<Height>3</Height>
+											<PictureSize>Proportionally</PictureSize>
+											<Picture>
+												<xr:Ref>CommonPicture.ЛоготипЯндексПэйРМК</xr:Ref>
+												<xr:LoadTransparent>false</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияЛоготипКонтекстноеМеню" id="71"/>
+											<ExtendedTooltip name="ДекорацияЛоготипРасширеннаяПодсказка" id="72"/>
+										</PictureDecoration>
+										<UsualGroup name="ГруппаОписаниеЯндексПэй" id="73">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа описание Яндекс Пэй</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа описание яндекс пэй</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаОписаниеЯндексПэйРасширеннаяПодсказка" id="74"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияОписаниеЯндексПэй" id="75">
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;font Roboto&gt;&lt;fontsize 11&gt;&lt;b&gt;&lt;bgcolor #ffffff&gt;&lt;color #4d4d54&gt;Яндекс Пэй&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;font Roboto&gt;&lt;fontsize 11&gt;&lt;bgcolor #ffffff&gt;&lt;color #4d4d54&gt; - платежный сервис, разработанный Яндексом, предназначенный для быстрых и безопасных покупок в интернете и офлайн-точках продаж. &lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;font Roboto&gt;&lt;fontsize 11&gt;&lt;bgcolor #ffffff&gt;&lt;color #4d4d54&gt;За покупки предусмотрен кешбэк. Есть возможность использовать сплит – оформлять покупки в рассрочку без процентов.&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;
+&lt;link https://pay.yandex.ru/business/payments/qr&gt;Подробнее о сервисе.&lt;/&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияОписаниеЯндексПэйКонтекстноеМеню" id="76"/>
+													<ExtendedTooltip name="ДекорацияОписаниеЯндексПэйРасширеннаяПодсказка" id="77"/>
+												</LabelDecoration>
+												<UsualGroup name="ГруппаКомандыЯндексПэй" id="78">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команды Яндекс Пэй</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команды яндекс пэй</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>AlwaysHorizontal</Group>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаКомандыЯндексПэйРасширеннаяПодсказка" id="79"/>
+													<ChildItems>
+														<Button name="ПодключитьЯндексПэй" id="80">
+															<Type>UsualButton</Type>
+															<CommandName>Form.Command.ПодключитьЯндексПэй</CommandName>
+															<ButtonImportance>Supplementary</ButtonImportance>
+															<ExtendedTooltip name="ПодключитьЯндексПэйРасширеннаяПодсказка" id="81"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
 					</ChildItems>
@@ -370,6 +464,17 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
+		<Attribute name="НастройкаЯндексПэй" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Яндекс Пэй</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ПодключитьСБП" id="1">
@@ -407,6 +512,21 @@
 				</v8:item>
 			</Title>
 			<Action>ПерейтиКНастройке</Action>
+		</Command>
+		<Command name="ПодключитьЯндексПэй" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подключить Яндекс Пэй</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подключить Яндекс Пэй</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодключитьЯндексПэй</Action>
 		</Command>
 	</Commands>
 </Form>

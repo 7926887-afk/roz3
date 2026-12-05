@@ -197,12 +197,31 @@
 									<v8:content>Способ получения</v8:content>
 								</v8:item>
 							</Title>
+							<ListChoiceMode>true</ListChoiceMode>
 							<ContextMenu name="СпособПолученияДанныхИсточникаКонтекстноеМеню" id="48"/>
 							<ExtendedTooltip name="СпособПолученияДанныхИсточникаРасширеннаяПодсказка" id="49"/>
 							<Events>
 								<Event name="OnChange">СпособПолученияДанныхИсточникаПриИзменении</Event>
 							</Events>
 						</InputField>
+						<CheckBoxField name="ПолучатьОстатокНаНачалоПериода" id="166">
+							<DataPath>Объект.ПолучатьОстатокНаНачалоПериода</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид остатка</v8:content>
+								</v8:item>
+							</Title>
+							<CheckBoxType>Tumbler</CheckBoxType>
+							<EditFormat>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>БЛ='На конец периода'; БИ='На начало периода'</v8:content>
+								</v8:item>
+							</EditFormat>
+							<ContextMenu name="ПолучатьОстатокНаНачалоПериодаКонтекстноеМеню" id="167"/>
+							<ExtendedTooltip name="ПолучатьОстатокНаНачалоПериодаРасширеннаяПодсказка" id="168"/>
+						</CheckBoxField>
 						<InputField name="Коэффициент" id="104">
 							<DataPath>Объект.Коэффициент</DataPath>
 							<ToolTip>
@@ -498,4 +517,21 @@
 			<Action>РедактироватьОписание</Action>
 		</Command>
 	</Commands>
+	<Parameters>
+		<Parameter name="ТекущийЭлемент">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПоказателиБизнеса</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ВидОтчета">
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыФинансовыхОтчетов</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="СоздатьГруппу">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
 </Form>

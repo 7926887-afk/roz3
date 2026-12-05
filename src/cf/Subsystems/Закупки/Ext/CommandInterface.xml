@@ -121,6 +121,11 @@
 				<xr:Common>true</xr:Common>
 			</Visibility>
 		</Command>
+		<Command name="DataProcessor.ор_ЗагрузкаЦенЖНВЛПИзРосздравнадзора.StandardCommand.Open">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
 		<Command name="DataProcessor.ор_ЗагрузкаАналогов.StandardCommand.Open">
 			<Visibility>
 				<xr:Common>true</xr:Common>
@@ -196,6 +201,10 @@
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
+		<Command name="DataProcessor.ор_ЗагрузкаЦенЖНВЛПИзРосздравнадзора.StandardCommand.Open">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
 		<Command name="DataProcessor.ор_ЗагрузкаАналогов.StandardCommand.Open">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 			<Placement>Auto</Placement>
@@ -265,6 +274,9 @@
 		<Command name="DataProcessor.ор_МониторингЦенРосздравнадзора.StandardCommand.Open">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 		</Command>
+		<Command name="DataProcessor.ор_ЗагрузкаЦенЖНВЛПИзРосздравнадзора.StandardCommand.Open">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
 		<Command name="DataProcessor.ор_ЗагрузкаАналогов.StandardCommand.Open">
 			<CommandGroup>CommandGroup.Сервис</CommandGroup>
 		</Command>
@@ -283,6 +295,7 @@
 		<Subsystem>Subsystem.Закупки.Subsystem.Аналитика</Subsystem>
 		<Subsystem>Subsystem.Закупки.Subsystem.Взаиморасчеты</Subsystem>
 		<Subsystem>Subsystem.Закупки.Subsystem.ГИСМ</Subsystem>
+		<Subsystem>Subsystem.Закупки.Subsystem.НДС</Subsystem>
 		<Subsystem>Subsystem.Закупки.Subsystem.ор_ВыгрузкаЗагрузкаДанных</Subsystem>
 	</SubsystemsOrder>
 	<GroupsOrder>

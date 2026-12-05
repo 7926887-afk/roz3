@@ -305,7 +305,7 @@
 									<ExtendedTooltip name="СостояниеОтправкиРасширеннаяПодсказка" id="528"/>
 									<ChildItems>
 										<LabelDecoration name="НаименованиеЭтапа" id="529">
-											<Font faceName="Arial" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+											<Font ref="style:TitleLevel3" kind="StyleItem"/>
 											<Title formatted="false">
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -380,55 +380,6 @@
 										</LabelDecoration>
 									</ChildItems>
 								</UsualGroup>
-							</ChildItems>
-						</UsualGroup>
-						<UsualGroup name="ГруппаБухгалтерскаяОтчетностьВФТС" id="308">
-							<EnableContentChange>true</EnableContentChange>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа бухгалтерская отчетность в ФТС</v8:content>
-								</v8:item>
-							</Title>
-							<ToolTip>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Группа бухгалтерская отчетность в ФТС</v8:content>
-								</v8:item>
-							</ToolTip>
-							<ToolTipRepresentation>None</ToolTipRepresentation>
-							<Group>Horizontal</Group>
-							<Behavior>Usual</Behavior>
-							<Representation>None</Representation>
-							<ShowTitle>false</ShowTitle>
-							<BackColor>style:ЦветФонаТекущейОтправки</BackColor>
-							<ExtendedTooltip name="ГруппаБухгалтерскаяОтчетностьВФТСРасширеннаяПодсказка" id="309"/>
-							<ChildItems>
-								<LabelDecoration name="СоздатьСтатформуВФТС" id="310">
-									<Width>12</Width>
-									<HorizontalStretch>false</HorizontalStretch>
-									<VerticalStretch>false</VerticalStretch>
-									<Title formatted="false">
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Статформа</v8:content>
-										</v8:item>
-									</Title>
-									<ToolTip>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Представление статистической формы учета перемещения товаров в Федеральную таможенную службу.</v8:content>
-										</v8:item>
-									</ToolTip>
-									<ToolTipRepresentation>Button</ToolTipRepresentation>
-									<Hyperlink>true</Hyperlink>
-									<HorizontalAlign>Center</HorizontalAlign>
-									<ContextMenu name="СоздатьСтатформуВФТСКонтекстноеМеню" id="311"/>
-									<ExtendedTooltip name="СоздатьСтатформуВФТСРасширеннаяПодсказка" id="312"/>
-									<Events>
-										<Event name="Click">СоздатьСтатформуВФТСНажатие</Event>
-									</Events>
-								</LabelDecoration>
 							</ChildItems>
 						</UsualGroup>
 					</ChildItems>
@@ -790,6 +741,51 @@
 								<Event name="Click">НастроитьПараметрыВыгрузки</Event>
 							</Events>
 						</LabelDecoration>
+						<UsualGroup name="ГруппаБухгалтерскаяОтчетностьВФТС" id="308">
+							<EnableContentChange>true</EnableContentChange>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа бухгалтерская отчетность в ФТС</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа бухгалтерская отчетность в ФТС</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>None</ToolTipRepresentation>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаБухгалтерскаяОтчетностьВФТСРасширеннаяПодсказка" id="309"/>
+							<ChildItems>
+								<LabelDecoration name="СоздатьСтатформуВФТС" id="310">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статформа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Представление статистической формы учета перемещения товаров в Федеральную таможенную службу.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<Hyperlink>true</Hyperlink>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<ContextMenu name="СоздатьСтатформуВФТСКонтекстноеМеню" id="311"/>
+									<ExtendedTooltip name="СоздатьСтатформуВФТСРасширеннаяПодсказка" id="312"/>
+									<Events>
+										<Event name="Click">СоздатьСтатформуВФТСНажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
 					</ChildItems>
 				</UsualGroup>
 			</ChildItems>

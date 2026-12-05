@@ -581,7 +581,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Продукция.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПродукцияРасширеннаяПодсказка" id="173"/>
 					<ChildItems>
 						<Table name="Продукция" id="26">
@@ -630,50 +630,6 @@
 							</ContextMenu>
 							<AutoCommandBar name="ПродукцияКоманднаяПанель" id="28">
 								<ChildItems>
-									<ButtonGroup name="ГруппаПродукцияФлажки" id="900">
-										<Title>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Группа продукция флажки</v8:content>
-											</v8:item>
-										</Title>
-										<ToolTip>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Группа продукция флажки</v8:content>
-											</v8:item>
-										</ToolTip>
-										<ExtendedTooltip name="ГруппаПродукцияФлажкиРасширеннаяПодсказка" id="901"/>
-										<ChildItems>
-											<Button name="ПродукцияУстановитьФлажки" id="904">
-												<Type>CommandBarButton</Type>
-												<Visible>false</Visible>
-												<CommandName>Form.Command.ПродукцияУстановитьФлажки</CommandName>
-												<ExtendedTooltip name="ПродукцияУстановитьФлажкиРасширеннаяПодсказка" id="905"/>
-											</Button>
-											<Button name="ПродукцияСнятьФлажки" id="902">
-												<Type>CommandBarButton</Type>
-												<Visible>false</Visible>
-												<CommandName>Form.Command.ПродукцияСнятьФлажки</CommandName>
-												<ExtendedTooltip name="ПродукцияСнятьФлажкиРасширеннаяПодсказка" id="903"/>
-											</Button>
-											<Popup name="ПродукцияИзменитьВыделенные" id="906">
-												<Title>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Изменить выделенные</v8:content>
-													</v8:item>
-												</Title>
-												<ToolTip>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Продукция изменить выделенные</v8:content>
-													</v8:item>
-												</ToolTip>
-												<ExtendedTooltip name="ПродукцияИзменитьВыделенныеРасширеннаяПодсказка" id="907"/>
-											</Popup>
-										</ChildItems>
-									</ButtonGroup>
 									<ButtonGroup name="ГруппаСтандартныеКомандыПродукция" id="822">
 										<ToolTip>
 											<v8:item>
@@ -688,6 +644,51 @@
 												<CommandName>Form.Item.Продукция.StandardCommand.Add</CommandName>
 												<ExtendedTooltip name="ДобавитьПродукцияРасширеннаяПодсказка" id="917"/>
 											</Button>
+											<ButtonGroup name="ГруппаПродукцияФлажки" id="900">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа продукция флажки</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа продукция флажки</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Representation>Compact</Representation>
+												<ExtendedTooltip name="ГруппаПродукцияФлажкиРасширеннаяПодсказка" id="901"/>
+												<ChildItems>
+													<Button name="ПродукцияУстановитьФлажки" id="904">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Command.ПродукцияУстановитьФлажки</CommandName>
+														<ExtendedTooltip name="ПродукцияУстановитьФлажкиРасширеннаяПодсказка" id="905"/>
+													</Button>
+													<Button name="ПродукцияСнятьФлажки" id="902">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Command.ПродукцияСнятьФлажки</CommandName>
+														<ExtendedTooltip name="ПродукцияСнятьФлажкиРасширеннаяПодсказка" id="903"/>
+													</Button>
+													<Popup name="ПродукцияИзменитьВыделенные" id="906">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Изменить</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Продукция изменить выделенные</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="ПродукцияИзменитьВыделенныеРасширеннаяПодсказка" id="907"/>
+													</Popup>
+												</ChildItems>
+											</ButtonGroup>
 											<ButtonGroup name="ГруппаПродукцияПереместить" id="824">
 												<Representation>Compact</Representation>
 												<ExtendedTooltip name="ГруппаПродукцияПереместитьРасширеннаяПодсказка" id="825"/>
@@ -1152,7 +1153,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="194"/>
 					<ChildItems>
 						<Table name="Запасы" id="56">
@@ -1185,50 +1186,6 @@
 							</ContextMenu>
 							<AutoCommandBar name="ЗапасыКоманднаяПанель" id="58">
 								<ChildItems>
-									<ButtonGroup name="ГруппаЗапасыФлажки" id="908">
-										<Title>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Группа запасы флажки</v8:content>
-											</v8:item>
-										</Title>
-										<ToolTip>
-											<v8:item>
-												<v8:lang>ru</v8:lang>
-												<v8:content>Группа запасы флажки</v8:content>
-											</v8:item>
-										</ToolTip>
-										<ExtendedTooltip name="ГруппаЗапасыФлажкиРасширеннаяПодсказка" id="909"/>
-										<ChildItems>
-											<Button name="ЗапасыУстановитьФлажки" id="910">
-												<Type>CommandBarButton</Type>
-												<Visible>false</Visible>
-												<CommandName>Form.Command.ЗапасыУстановитьФлажки</CommandName>
-												<ExtendedTooltip name="ЗапасыУстановитьФлажкиРасширеннаяПодсказка" id="911"/>
-											</Button>
-											<Button name="ЗапасыСнятьФлажки" id="912">
-												<Type>CommandBarButton</Type>
-												<Visible>false</Visible>
-												<CommandName>Form.Command.ЗапасыСнятьФлажки</CommandName>
-												<ExtendedTooltip name="ЗапасыСнятьФлажкиРасширеннаяПодсказка" id="913"/>
-											</Button>
-											<Popup name="ЗапасыИзменитьВыделенные" id="914">
-												<Title>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Изменить выделенные</v8:content>
-													</v8:item>
-												</Title>
-												<ToolTip>
-													<v8:item>
-														<v8:lang>ru</v8:lang>
-														<v8:content>Запасы изменить выделенные</v8:content>
-													</v8:item>
-												</ToolTip>
-												<ExtendedTooltip name="ЗапасыИзменитьВыделенныеРасширеннаяПодсказка" id="915"/>
-											</Popup>
-										</ChildItems>
-									</ButtonGroup>
 									<ButtonGroup name="ГруппаСтандартныеКомандыЗапасы" id="844">
 										<ToolTip>
 											<v8:item>
@@ -1243,6 +1200,51 @@
 												<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
 												<ExtendedTooltip name="ДобавитьЗапасыРасширеннаяПодсказка" id="919"/>
 											</Button>
+											<ButtonGroup name="ГруппаЗапасыФлажки" id="908">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа запасы флажки</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа запасы флажки</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Representation>Compact</Representation>
+												<ExtendedTooltip name="ГруппаЗапасыФлажкиРасширеннаяПодсказка" id="909"/>
+												<ChildItems>
+													<Button name="ЗапасыУстановитьФлажки" id="910">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Command.ЗапасыУстановитьФлажки</CommandName>
+														<ExtendedTooltip name="ЗапасыУстановитьФлажкиРасширеннаяПодсказка" id="911"/>
+													</Button>
+													<Button name="ЗапасыСнятьФлажки" id="912">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Command.ЗапасыСнятьФлажки</CommandName>
+														<ExtendedTooltip name="ЗапасыСнятьФлажкиРасширеннаяПодсказка" id="913"/>
+													</Button>
+													<Popup name="ЗапасыИзменитьВыделенные" id="914">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Изменить</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Запасы изменить выделенные</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="ЗапасыИзменитьВыделенныеРасширеннаяПодсказка" id="915"/>
+													</Popup>
+												</ChildItems>
+											</ButtonGroup>
 											<ButtonGroup name="ГруппаПереместитьЗапасы" id="846">
 												<ToolTip>
 													<v8:item>
@@ -1550,7 +1552,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Отходы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаОтходыРасширеннаяПодсказка" id="211"/>
 					<ChildItems>
 						<Table name="Отходы" id="105">
@@ -1758,7 +1760,7 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПредоплатаРасширеннаяПодсказка" id="318"/>
 					<ChildItems>
 						<Table name="Предоплата" id="280">

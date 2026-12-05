@@ -7,6 +7,7 @@
 	<Events>
 		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
 		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -37,6 +38,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>КоличествоСтрокНоменклатура</TitleDataPath>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаНоменклатураРасширеннаяПодсказка" id="31"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаНоменклатураПлановая" id="212">
@@ -55,7 +57,7 @@
 								<Table name="УчетНоменклатуры" id="142">
 									<Representation>List</Representation>
 									<TitleLocation>Auto</TitleLocation>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<HeaderHeight>2</HeaderHeight>
 									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
@@ -375,6 +377,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>КоличествоСтрокЗатраты</TitleDataPath>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаЗатратыРасширеннаяПодсказка" id="85"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаЗатратыПлановые" id="220">
@@ -393,7 +396,7 @@
 								<Table name="УчетЗатрат" id="86">
 									<Representation>List</Representation>
 									<TitleLocation>Auto</TitleLocation>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<HeaderHeight>2</HeaderHeight>
 									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
@@ -654,6 +657,7 @@
 					</Title>
 					<Group>HorizontalIfPossible</Group>
 					<HorizontalSpacing>Double</HorizontalSpacing>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ВнеплановыеПозицииРасширеннаяПодсказка" id="324"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаУчетРаботУслугВнеплановые" id="117">

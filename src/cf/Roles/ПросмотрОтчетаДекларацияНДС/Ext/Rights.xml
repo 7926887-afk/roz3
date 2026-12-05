@@ -126,6 +126,13 @@
 		</right>
 	</object>
 	<object>
+		<name>CommonCommand.Налоги_НДС</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ФормированиеЗаписейРаздела7ДекларацииНДС.TabularSection.НеоблагаемыеНДСОперации.Attribute.КодОперации</name>
 		<right>
 			<name>Edit</name>
@@ -160,6 +167,13 @@
 			<name>Read</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>CommonCommand.Налоги_ДекларацияНДС</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -495,6 +509,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ОтражениеДОППВДекларацииПоКосвеннымНалогам</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Subsystem.НДСприУСНВнедрение</name>
 		<right>
 			<name>View</name>
@@ -672,6 +697,17 @@
 	</object>
 	<object>
 		<name>AccumulationRegister.НДСЗаписиРаздела7Декларации</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодакцизнымиТоварами</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>

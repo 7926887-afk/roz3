@@ -44,6 +44,17 @@
 						<CommandName>Form.Command.ЗагрузитьС1СНоменклатура</CommandName>
 						<ExtendedTooltip name="ФормаЗагрузитьС1СНоменклатураРасширеннаяПодсказка" id="82"/>
 					</Button>
+					<Button name="ВыполнитьЗагрузкаРосздравнадзор" id="123">
+						<Type>CommandBarButton</Type>
+						<CommandName>DataProcessor.ор_ЗагрузкаЦенЖНВЛПИзРосздравнадзора.StandardCommand.Open</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Выполнить загрузку с roszdravnadzor.ru </v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ВыполнитьЗагрузкаРосздравнадзорРасширеннаяПодсказка" id="124"/>
+					</Button>
 				</ChildItems>
 			</Popup>
 			<Popup name="Сервис" id="34">

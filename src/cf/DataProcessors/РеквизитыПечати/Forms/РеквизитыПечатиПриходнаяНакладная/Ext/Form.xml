@@ -313,57 +313,6 @@
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
-		<UsualGroup name="ГруппаЕАЭС" id="130">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Ввоз товаров из ЕАЭС</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Группа подписи ответственных</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Group>Vertical</Group>
-			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Button</ControlRepresentation>
-			<ShowLeftMargin>false</ShowLeftMargin>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаЕАЭСРасширеннаяПодсказка" id="131"/>
-			<ChildItems>
-				<InputField name="КонтекстПечатиДОПП" id="126">
-					<DataPath>КонтекстПечати.ДОПП</DataPath>
-					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ChoiceParameterLinks>
-						<xr:Link>
-							<xr:Name>Отбор.Контрагент</xr:Name>
-							<xr:DataPath xsi:type="xs:string">КонтекстПечати.Контрагент</xr:DataPath>
-							<xr:ValueChange>Clear</xr:ValueChange>
-						</xr:Link>
-						<xr:Link>
-							<xr:Name>Отбор.Организация</xr:Name>
-							<xr:DataPath xsi:type="xs:string">КонтекстПечати.Организация</xr:DataPath>
-							<xr:ValueChange>Clear</xr:ValueChange>
-						</xr:Link>
-					</ChoiceParameterLinks>
-					<ChoiceParameters>
-						<app:item name="Отбор.ВидОперации">
-							<app:value xsi:type="FormChoiceListDesTimeValue">
-								<Presentation/>
-								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОперацийВвозТоваровИзЕАЭС.EnumValue.ДОПП</Value>
-							</app:value>
-						</app:item>
-					</ChoiceParameters>
-					<ContextMenu name="КонтекстПечатиДОППКонтекстноеМеню" id="127"/>
-					<ExtendedTooltip name="КонтекстПечатиДОППРасширеннаяПодсказка" id="128"/>
-					<Events>
-						<Event name="OnChange">КонтекстПечатиДОПППриИзменении</Event>
-					</Events>
-				</InputField>
-			</ChildItems>
-		</UsualGroup>
 		<UsualGroup name="ГруппаКоманднаяПанельТакси" id="112">
 			<Title>
 				<v8:item>

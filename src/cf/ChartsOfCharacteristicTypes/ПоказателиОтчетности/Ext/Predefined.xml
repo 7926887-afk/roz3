@@ -282,6 +282,20 @@
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
+			<Item id="93326def-a54b-47be-af97-dd51c48542f2">
+				<Name>СуммаПодлежащихУплатеВзносовАП</Name>
+				<Code>СуммаПодлежащихУплатеВзносовАП</Code>
+				<Description>Сумма подлежащих уплате взносов АП</Description>
+				<Type>
+					<v8:Type>xs:decimal</v8:Type>
+					<v8:NumberQualifiers>
+						<v8:Digits>15</v8:Digits>
+						<v8:FractionDigits>4</v8:FractionDigits>
+						<v8:AllowedSign>Any</v8:AllowedSign>
+					</v8:NumberQualifiers>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
 		</ChildItems>
 	</Item>
 	<Item id="47053763-9103-47b8-8c92-3b9275060920">
@@ -885,6 +899,20 @@
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>
+			<Item id="2df8050d-1b4c-4832-abc7-6f234d5a1c4b">
+				<Name>СуммаПодлежащихУплатеВзносовЕН</Name>
+				<Code>СуммаПодлежащихУплатеВзносовЕН</Code>
+				<Description>Сумма подлежащих уплате взносов ЕН</Description>
+				<Type>
+					<v8:Type>xs:decimal</v8:Type>
+					<v8:NumberQualifiers>
+						<v8:Digits>15</v8:Digits>
+						<v8:FractionDigits>4</v8:FractionDigits>
+						<v8:AllowedSign>Any</v8:AllowedSign>
+					</v8:NumberQualifiers>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
 		</ChildItems>
 	</Item>
 	<Item id="9afd5858-a0c3-4948-9a21-5cdb32411696">
@@ -1275,6 +1303,43 @@
 					<v8:DateQualifiers>
 						<v8:DateFractions>Date</v8:DateFractions>
 					</v8:DateQualifiers>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="92d72af4-c92a-47d1-a86f-eda7686b0b99">
+		<Name>НДС</Name>
+		<Code>НДС</Code>
+		<Description>НДС</Description>
+		<Type/>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="0e1f230e-018b-4001-ada7-b591614d3466">
+				<Name>ВсегоКУплатеНДС</Name>
+				<Code>ВсегоКУплатеНДС</Code>
+				<Description>Всего к уплате НДС</Description>
+				<Type>
+					<v8:Type>xs:decimal</v8:Type>
+					<v8:NumberQualifiers>
+						<v8:Digits>14</v8:Digits>
+						<v8:FractionDigits>2</v8:FractionDigits>
+						<v8:AllowedSign>Any</v8:AllowedSign>
+					</v8:NumberQualifiers>
+				</Type>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="178c981b-0b45-4cec-b63d-a6719731516c">
+				<Name>СуммаПлатежаНДС</Name>
+				<Code>СуммаПлатежаНДС</Code>
+				<Description>Сумма платежа НДС</Description>
+				<Type>
+					<v8:Type>xs:decimal</v8:Type>
+					<v8:NumberQualifiers>
+						<v8:Digits>14</v8:Digits>
+						<v8:FractionDigits>2</v8:FractionDigits>
+						<v8:AllowedSign>Any</v8:AllowedSign>
+					</v8:NumberQualifiers>
 				</Type>
 				<IsFolder>false</IsFolder>
 			</Item>

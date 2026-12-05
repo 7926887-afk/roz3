@@ -1222,6 +1222,20 @@
 							<ContextMenu name="ОтступДокументыРеализацииПолномочийНОКонтекстноеМеню" id="970"/>
 							<ExtendedTooltip name="ОтступДокументыРеализацииПолномочийНОРасширеннаяПодсказка" id="971"/>
 						</LabelDecoration>
+						<LabelDecoration name="КвитанцияОПрисвоенииСтатусаДОПП" id="1075">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Квитанция о присвоении статуса ДОПП</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="КвитанцияОПрисвоенииСтатусаДОППКонтекстноеМеню" id="1076"/>
+							<ExtendedTooltip name="КвитанцияОПрисвоенииСтатусаДОППРасширеннаяПодсказка" id="1077"/>
+							<Events>
+								<Event name="Click">КвитанцияОПрисвоенииСтатусаДОППНажатие</Event>
+							</Events>
+						</LabelDecoration>
 						<LabelDecoration name="ДокументыРеализацииПолномочийНО" id="972">
 							<Title formatted="false">
 								<v8:item>
@@ -1234,6 +1248,21 @@
 							<ExtendedTooltip name="ДокументыРеализацииПолномочийНОРасширеннаяПодсказка" id="974"/>
 							<Events>
 								<Event name="Click">ДокументыРеализацииПолномочийНОНажатие</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="КвитанцияОПрисвоенииИдентификатораСопроводительногоДокумента" id="1078">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Квитанция о присвоении уникального идентификатора сопроводительного документа</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="КвитанцияОПрисвоенииИдентификатораСопроводительногоДокументаКонтекстноеМеню" id="1079"/>
+							<ExtendedTooltip name="КвитанцияОПрисвоенииИдентификатораСопроводительногоДокументаРасширеннаяПодсказка" id="1080"/>
+							<Events>
+								<Event name="Click">КвитанцияОПрисвоенииИдентификатораСопроводительногоДокументаНажатие</Event>
 							</Events>
 						</LabelDecoration>
 					</ChildItems>
@@ -1640,6 +1669,30 @@
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
+		</Attribute>
+		<Attribute name="КвитанцииОПрисвоенииИдентификатораСопроводительногоДокумента" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Квитанция о присвоении уникального идентификатора сопроводительного документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
+		<Attribute name="КвитанцииОПрисвоенииСтатусаДОПП" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Квитанции о присвоении статуса ДОПП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription"/>
 		</Attribute>
 	</Attributes>
 	<Commands>

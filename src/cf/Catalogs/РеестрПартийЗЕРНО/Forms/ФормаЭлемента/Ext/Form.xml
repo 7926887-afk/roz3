@@ -126,6 +126,9 @@
 							<TextSize>Enlarged</TextSize>
 							<ContextMenu name="ПроизводительКонтекстноеМеню" id="173"/>
 							<ExtendedTooltip name="ПроизводительРасширеннаяПодсказка" id="174"/>
+							<Events>
+								<Event name="OnChange">ПроизводительПриИзменении</Event>
+							</Events>
 						</InputField>
 						<InputField name="НазначениеПартии" id="10">
 							<DataPath>Объект.НазначениеПартии</DataPath>
@@ -388,6 +391,7 @@
 							<Events>
 								<Event name="OnChange">СерияПриИзменении</Event>
 								<Event name="StartChoice">СерияНачалоВыбора</Event>
+								<Event name="Creating">СерияСоздание</Event>
 							</Events>
 						</InputField>
 						<LabelField name="СопоставлениеПредставление" id="268">
@@ -1324,6 +1328,28 @@
 					<v8:FractionDigits>3</v8:FractionDigits>
 					<v8:AllowedSign>Any</v8:AllowedSign>
 				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="79">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИНН</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="80">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПППроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
 			</Type>
 		</Attribute>
 	</Attributes>

@@ -34,7 +34,6 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="СписокНастройкиОтбораРасширеннаяПодсказка" id="26"/>
 		</UsualGroup>
 		<CommandBar name="КоманднаяПанельФормы" id="27">
@@ -115,22 +114,16 @@
 				<LabelField name="Наименование" id="4">
 					<DataPath>Список.Description</DataPath>
 					<DefaultItem>true</DefaultItem>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="11"/>
 				</LabelField>
 				<InputField name="ОГРН" id="6">
 					<DataPath>Список.ОГРН</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОГРНКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="ОГРНРасширеннаяПодсказка" id="12"/>
 				</InputField>
 				<LabelField name="Адрес" id="8">
 					<DataPath>Список.Адрес</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="АдресКонтекстноеМеню" id="9"/>
 					<ExtendedTooltip name="АдресРасширеннаяПодсказка" id="13"/>
 				</LabelField>
@@ -139,8 +132,6 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СсылкаКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="31"/>
 				</LabelField>

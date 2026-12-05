@@ -617,6 +617,19 @@
 													<DataPath>Объект.ДатаПроизводства</DataPath>
 													<ContextMenu name="ДатаПроизводстваКонтекстноеМеню" id="403"/>
 													<ExtendedTooltip name="ДатаПроизводстваРасширеннаяПодсказка" id="404"/>
+													<Events>
+														<Event name="OnChange">ДатаПроизводстваПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="НомерПартии" id="637">
+													<DataPath>Объект.НомерПартии</DataPath>
+													<ChoiceButton>true</ChoiceButton>
+													<ContextMenu name="НомерПартииКонтекстноеМеню" id="638"/>
+													<ExtendedTooltip name="НомерПартииРасширеннаяПодсказка" id="639"/>
+													<Events>
+														<Event name="StartChoice">НомерПартииНачалоВыбора</Event>
+														<Event name="ChoiceProcessing">НомерПартииОбработкаВыбора</Event>
+													</Events>
 												</InputField>
 												<InputField name="КодТНВЭД" id="399">
 													<DataPath>Объект.КодТНВЭД</DataPath>
@@ -830,6 +843,7 @@
 								<Table name="Товары" id="260">
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<AutoAddIncomplete>false</AutoAddIncomplete>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
 									<DataPath>Объект.Товары</DataPath>
@@ -1106,6 +1120,19 @@
 											<DataPath>Объект.Товары.ДатаПроизводства</DataPath>
 											<ContextMenu name="ТоварыДатаПроизводстваКонтекстноеМеню" id="430"/>
 											<ExtendedTooltip name="ТоварыДатаПроизводстваРасширеннаяПодсказка" id="431"/>
+											<Events>
+												<Event name="OnChange">ТоварыДатаПроизводстваПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ТоварыНомерПартии" id="631">
+											<DataPath>Объект.Товары.НомерПартии</DataPath>
+											<ChoiceButton>true</ChoiceButton>
+											<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="632"/>
+											<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="633"/>
+											<Events>
+												<Event name="StartChoice">ТоварыНомерПартииНачалоВыбора</Event>
+												<Event name="ChoiceProcessing">ТоварыНомерПартииОбработкаВыбора</Event>
+											</Events>
 										</InputField>
 									</ChildItems>
 								</Table>
@@ -1529,6 +1556,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
+					<TitleDataPath>Объект.ШтрихкодыУпаковок.RowsCount</TitleDataPath>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаШтрихкодыУпаковокРасширеннаяПодсказка" id="326"/>
 					<ChildItems>
@@ -1589,6 +1617,16 @@
 									<DataPath>Объект.ШтрихкодыУпаковок.ИдентификаторПроисхожденияВЕТИС</DataPath>
 									<ContextMenu name="ШтрихкодыУпаковокИдентификаторПроисхожденияВЕТИСКонтекстноеМеню" id="446"/>
 									<ExtendedTooltip name="ШтрихкодыУпаковокИдентификаторПроисхожденияВЕТИСРасширеннаяПодсказка" id="447"/>
+								</InputField>
+								<InputField name="ШтрихкодыУпаковокДатаПроизводства" id="643">
+									<DataPath>Объект.ШтрихкодыУпаковок.ДатаПроизводства</DataPath>
+									<ContextMenu name="ШтрихкодыУпаковокДатаПроизводстваКонтекстноеМеню" id="644"/>
+									<ExtendedTooltip name="ШтрихкодыУпаковокДатаПроизводстваРасширеннаяПодсказка" id="645"/>
+								</InputField>
+								<InputField name="ШтрихкодыУпаковокНомерПартии" id="634">
+									<DataPath>Объект.ШтрихкодыУпаковок.НомерПартии</DataPath>
+									<ContextMenu name="ШтрихкодыУпаковокНомерПартииКонтекстноеМеню" id="635"/>
+									<ExtendedTooltip name="ШтрихкодыУпаковокНомерПартииРасширеннаяПодсказка" id="636"/>
 								</InputField>
 							</ChildItems>
 						</Table>

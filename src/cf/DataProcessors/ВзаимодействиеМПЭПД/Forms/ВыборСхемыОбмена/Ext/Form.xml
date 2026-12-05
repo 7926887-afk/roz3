@@ -125,55 +125,6 @@
 						<AutoMaxWidth>false</AutoMaxWidth>
 					</ExtendedTooltip>
 				</RadioButtonField>
-				<UsualGroup name="ГруппаИнформацияОДокументах" id="37">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Группа информация о документах</v8:content>
-						</v8:item>
-					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Группа информация о документах</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Group>HorizontalIfPossible</Group>
-					<Representation>WeakSeparation</Representation>
-					<ShowTitle>false</ShowTitle>
-					<BackColor>pal:LightBlue</BackColor>
-					<ShowAsCard>true</ShowAsCard>
-					<ExtendedTooltip name="ГруппаИнформацияОДокументахРасширеннаяПодсказка" id="38"/>
-					<ChildItems>
-						<PictureDecoration name="ДекорацияКартинкаИнформация" id="39">
-							<Height>1</Height>
-							<Title formatted="false">
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Декорация картинка информация</v8:content>
-								</v8:item>
-							</Title>
-							<PictureSize>Proportionally</PictureSize>
-							<Picture>
-								<xr:Ref>StdPicture.Information</xr:Ref>
-								<xr:LoadTransparent>true</xr:LoadTransparent>
-							</Picture>
-							<ContextMenu name="ДекорацияКартинкаИнформацияКонтекстноеМеню" id="40"/>
-							<ExtendedTooltip name="ДекорацияКартинкаИнформацияРасширеннаяПодсказка" id="41"/>
-						</PictureDecoration>
-						<LabelDecoration name="ДекорацияИнформацияОДокументах" id="42">
-							<Width>60</Width>
-							<Title formatted="false">
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Отправка документов другим участникам из мобильного приложения в этой версии программы доступна только для электронных путевых листов. Электронные транспортные накладные будут отправляться как проекты титулов внутри организации.</v8:content>
-								</v8:item>
-							</Title>
-							<ContextMenu name="ДекорацияИнформацияОДокументахКонтекстноеМеню" id="43"/>
-							<ExtendedTooltip name="ДекорацияИнформацияОДокументахРасширеннаяПодсказка" id="44"/>
-						</LabelDecoration>
-					</ChildItems>
-				</UsualGroup>
 				<LabelDecoration name="ДекорацияОписаниеДляДругихУчастников" id="16">
 					<Width>60</Width>
 					<TextColor>pal:ПоясняющийТекстБЭД</TextColor>

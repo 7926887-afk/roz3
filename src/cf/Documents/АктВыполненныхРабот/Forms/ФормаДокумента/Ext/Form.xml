@@ -758,12 +758,13 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.РаботыИУслуги.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаРаботыИУслугиРасширеннаяПодсказка" id="125"/>
 					<ChildItems>
 						<Table name="РаботыИУслуги" id="24">
 							<Representation>List</Representation>
 							<SkipOnInput>false</SkipOnInput>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -794,6 +795,11 @@
 							</ContextMenu>
 							<AutoCommandBar name="РаботыИУслугиКоманднаяПанель" id="26">
 								<ChildItems>
+									<Button name="РаботыИУслугиДобавить" id="1092">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.РаботыИУслуги.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="РаботыИУслугиДобавитьРасширеннаяПодсказка" id="1093"/>
+									</Button>
 									<ButtonGroup name="РаботыИУслугиФлажки" id="1072">
 										<Title>
 											<v8:item>
@@ -807,6 +813,7 @@
 												<v8:content>Флажки</v8:content>
 											</v8:item>
 										</ToolTip>
+										<Representation>Compact</Representation>
 										<ExtendedTooltip name="РаботыИУслугиФлажкиРасширеннаяПодсказка" id="1073"/>
 										<ChildItems>
 											<Button name="РаботыИУслугиУстановитьФлажки" id="351">
@@ -825,7 +832,7 @@
 												<Title>
 													<v8:item>
 														<v8:lang>ru</v8:lang>
-														<v8:content>Изменить выделенные</v8:content>
+														<v8:content>Изменить</v8:content>
 													</v8:item>
 												</Title>
 												<ToolTip>
@@ -838,11 +845,6 @@
 											</Popup>
 										</ChildItems>
 									</ButtonGroup>
-									<Button name="РаботыИУслугиДобавить" id="1092">
-										<Type>CommandBarButton</Type>
-										<CommandName>Form.Item.РаботыИУслуги.StandardCommand.Add</CommandName>
-										<ExtendedTooltip name="РаботыИУслугиДобавитьРасширеннаяПодсказка" id="1093"/>
-									</Button>
 									<ButtonGroup name="РаботыИУслугиКомандыПеремещенияСтрокКП" id="1094">
 										<Title>
 											<v8:item>
@@ -1369,7 +1371,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Подарки.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПодаркиРасширеннаяПодсказка" id="679"/>
 					<ChildItems>
 						<Table name="Подарки" id="680">
@@ -1551,7 +1553,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПредоплатаРасширеннаяПодсказка" id="181"/>
 					<ChildItems>
 						<Pages name="СтраницыРасчетовСКонтрагентом" id="550">
@@ -1706,7 +1708,7 @@
 													<Type>CommandBarButton</Type>
 													<Representation>Text</Representation>
 													<CommandName>Form.Command.ОткрытьОтчетВзаиморасчетыСКонтрагентом</CommandName>
-													<TextColor>style:FieldSelectionBackColor</TextColor>
+													<TextColor>style:ЦветГиперссылки</TextColor>
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -1916,7 +1918,7 @@
 																<Type>CommandBarButton</Type>
 																<Representation>Text</Representation>
 																<CommandName>Form.Command.ОткрытьОтчетВзаиморасчетыСКонтрагентом</CommandName>
-																<TextColor>style:ГиперссылкаЦвет</TextColor>
+																<TextColor>style:ЦветГиперссылки</TextColor>
 																<Title>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
@@ -2099,7 +2101,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.БонусныеБаллыКНачислению.TotalКоличествоБонусныхБаллов</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаБонусыРасширеннаяПодсказка" id="819"/>
 					<ChildItems>
 						<LabelDecoration name="ДекорацияБонусы" id="820">
@@ -2236,7 +2238,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаОтчетПоСкидкамРасширеннаяПодсказка" id="933"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаСкидок" id="934">

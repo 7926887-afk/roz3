@@ -170,6 +170,7 @@
 		<Event name="BeforeWrite">ПередЗаписью</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -1031,7 +1032,7 @@
 							<ChildItems>
 								<Table name="ТаблицаОписьСдаваемыхНаличныхДенег" id="2490">
 									<Representation>List</Representation>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1179,7 +1180,7 @@
 							<ChildItems>
 								<Table name="ДокументыПланированияРасшифровкаПлатежа" id="459">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1506,7 +1507,7 @@
 													<Representation>List</Representation>
 													<CommandBarLocation>Top</CommandBarLocation>
 													<SkipOnInput>false</SkipOnInput>
-													<HeightInTableRows>1</HeightInTableRows>
+													<HeightInTableRows>5</HeightInTableRows>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
 													<InitialRowActivation>Activate</InitialRowActivation>
@@ -2180,7 +2181,7 @@
 							<ExtendedTooltip name="РасчетыПрочиеРасширеннаяПодсказка" id="969"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаПрочиеРасчеты" id="1278">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2397,7 +2398,7 @@
 								<Table name="ВыплатаЗаработнойПлаты" id="73">
 									<Representation>List</Representation>
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2506,6 +2507,19 @@
 												<Event name="OnChange">ВыплатаЗаработнойПлатыВедомостьПриИзменении</Event>
 											</Events>
 										</InputField>
+										<InputField name="ВыплатаЗаработнойПлатыСтатьяДДС" id="5301">
+											<DataPath>Объект.ВыплатаЗаработнойПлаты.СтатьяДДС</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статья</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ВыплатаЗаработнойПлатыСтатьяДДСКонтекстноеМеню" id="5302"/>
+											<ExtendedTooltip name="ВыплатаЗаработнойПлатыСтатьяДДСРасширеннаяПодсказка" id="5303"/>
+										</InputField>
 										<InputField name="ВыплатаЗаработнойПлатыПодразделение" id="2415">
 											<DataPath>Объект.ВыплатаЗаработнойПлаты.Подразделение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
@@ -2557,7 +2571,7 @@
 							<ExtendedTooltip name="ВыплатыРегламентированнойЗаработнойПлатыРасширеннаяПодсказка" id="2575"/>
 							<ChildItems>
 								<Table name="ВыплатаРегламентированнойЗаработнойПлаты" id="2576">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2683,7 +2697,7 @@
 							<ExtendedTooltip name="РасчетыПоКредитамРасширеннаяПодсказка" id="1319"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаРасчетыПоКредитам" id="1328">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>

@@ -4,17 +4,6 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.Запасы.Attribute.НомерГТД</name>
 		<right>
 			<name>Edit</name>
@@ -58,29 +47,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.Attribute.ЕстьКомиссионныеСписания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -94,144 +61,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.Запасы.Attribute.ЕдиницаИзмеренияОприходование</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>false</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям("Справочник.ИнвентаризацияЗапасовПрисоединенныеФайлы","","",
-"Организации", "ВладелецФайла.Организация", "Склады", "ВладелецФайла.СтруктурнаяЕдиница",
-"", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "")
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.PredefinedDataName</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.Predefined</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.Ref</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.DeletionMark</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.IsFolder</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.Owner</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.Parent</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.Description</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.StandardAttribute.Code</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -314,17 +144,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.Attribute.Корреспонденция</name>
 		<right>
 			<name>Edit</name>
@@ -347,17 +166,6 @@
 	</object>
 	<object>
 		<name>Catalog.ПересортицаЗапасовПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -433,28 +241,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПересортицаЗапасовПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
 		<right>
 			<name>View</name>
@@ -474,17 +260,6 @@
 	</object>
 	<object>
 		<name>Catalog.ПересортицаЗапасовПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -566,29 +341,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПересортицаЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Описание</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -606,40 +359,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.Attribute.СтруктурнаяЕдиница</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -686,28 +406,6 @@
 	</object>
 	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.Запасы.Attribute.Количество</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -791,17 +489,6 @@
 	</object>
 	<object>
 		<name>Catalog.ПересортицаЗапасовПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Зашифрован</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
@@ -929,17 +616,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.Attribute.ВидЦен</name>
 		<right>
 			<name>Edit</name>
@@ -947,29 +623,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.Attribute.ЕстьКиЗГИСМ</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -1058,50 +712,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.СерииНоменклатуры.Attribute.Серия</name>
 		<right>
 			<name>Edit</name>
@@ -1112,18 +722,25 @@
 		<name>Catalog.ПересортицаЗапасовПрисоединенныеФайлы</name>
 		<right>
 			<name>Read</name>
-			<value>false</value>
+			<value>true</value>
 			<restrictionByCondition>
 				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
 #ДляОбъекта("ВладелецФайла")
 #Иначе
-#ПоЗначениям( "Справочник.ПересортицаЗапасовПрисоединенныеФайлы","","",
+#ПоЗначениям( "Справочник.ПересортицаЗапасовПрисоединенныеФайлы","Чтение","",
 "Организации","ВладелецФайла.Организация",
-"ГруппыКонтрагентов","ВладелецФайла.Контрагент",
- "Склады","ВладелецФайла.СтруктурнаяЕдиница",
- "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
+"Склады","ВладелецФайла.СтруктурнаяЕдиница",
+"","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","")
 #КонецЕсли</condition>
 			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1233,17 +850,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.СерииНоменклатурыОприходование.Attribute.Серия</name>
 		<right>
 			<name>Edit</name>
@@ -1258,28 +864,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.Запасы.Attribute.Цена</name>
 		<right>
 			<name>Edit</name>
@@ -1288,17 +872,6 @@
 	</object>
 	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.Запасы</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -1356,17 +929,6 @@
 	</object>
 	<object>
 		<name>Document.ПересортицаЗапасов.TabularSection.Запасы.Attribute.КлючСвязи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -1469,17 +1031,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПересортицаЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
 		<right>
 			<name>View</name>
@@ -1514,50 +1065,6 @@
 	</object>
 	<object>
 		<name>Document.ПересортицаЗапасов.Attribute.АктСписанияЕГАИС</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ИнвентаризацияЗапасовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>

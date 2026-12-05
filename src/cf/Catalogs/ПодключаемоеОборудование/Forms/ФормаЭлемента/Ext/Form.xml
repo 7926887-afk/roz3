@@ -50,6 +50,34 @@
 				<CommandName>Form.Command.ОперацииСОборудованием</CommandName>
 				<ExtendedTooltip name="ФормаОперацииСОборудованиемРасширеннаяПодсказка" id="220"/>
 			</Button>
+			<Popup name="ДополнительноПИОТ" id="714">
+				<Visible>false</Visible>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content> ТС ПИоТ</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Дополнительно ПИОТ</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ДополнительноПИОТРасширеннаяПодсказка" id="715"/>
+				<ChildItems>
+					<Button name="ФормаСобытияЭксплуатацииТСПИоТ" id="716">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.СобытияЭксплуатацииТСПИоТ</CommandName>
+						<ExtendedTooltip name="ФормаСобытияЭксплуатацииТСПИоТРасширеннаяПодсказка" id="717"/>
+					</Button>
+					<Button name="ФормаАутентификацияПользователяТСПИоТ" id="718">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.АутентификацияПользователяТСПИоТ</CommandName>
+						<ExtendedTooltip name="ФормаАутентификацияПользователяТСПИоТРасширеннаяПодсказка" id="719"/>
+					</Button>
+				</ChildItems>
+			</Popup>
 		</ChildItems>
 	</AutoCommandBar>
 	<Events>
@@ -162,6 +190,13 @@
 								<Event name="Clearing">ДрайверОборудованияОчистка</Event>
 								<Event name="ChoiceProcessing">ДрайверОборудованияОбработкаВыбора</Event>
 							</Events>
+						</InputField>
+						<InputField name="ШаблонДисплеяПокупателя" id="469">
+							<DataPath>Объект.ШаблонДисплеяПокупателя</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ШаблонДисплеяПокупателяКонтекстноеМеню" id="470"/>
+							<ExtendedTooltip name="ШаблонДисплеяПокупателяРасширеннаяПодсказка" id="471"/>
 						</InputField>
 						<InputField name="Организация" id="76">
 							<DataPath>Объект.Организация</DataPath>
@@ -1044,6 +1079,36 @@
 				</v8:item>
 			</Title>
 			<Action>ПодключитьТСПИоТ</Action>
+		</Command>
+		<Command name="СобытияЭксплуатацииТСПИоТ" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>События эксплуатации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>События эксплуатации ТСПИо Т</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СобытияЭксплуатацииТСПИоТ</Action>
+		</Command>
+		<Command name="АутентификацияПользователяТСПИоТ" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аутентификации пользователя</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аутентификация пользователя ТСПИо Т</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>АутентификацияПользователяТСПИоТ</Action>
 		</Command>
 	</Commands>
 </Form>

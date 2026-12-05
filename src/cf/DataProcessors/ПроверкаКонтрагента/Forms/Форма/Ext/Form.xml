@@ -640,45 +640,72 @@
 																	<v8:content>Группа должность руководителя</v8:content>
 																</v8:item>
 															</Title>
-															<Group>AlwaysHorizontal</Group>
+															<Group>Vertical</Group>
 															<HorizontalSpacing>Half</HorizontalSpacing>
+															<VerticalSpacing>None</VerticalSpacing>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
 															<ExtendedTooltip name="ГруппаДолжностьРуководителяРасширеннаяПодсказка" id="3888"/>
 															<ChildItems>
-																<LabelDecoration name="ДекорацияДолжностьРуководителя" id="160">
-																	<Font ref="style:TitleLevel3" kind="StyleItem"/>
+																<UsualGroup name="ГруппаДолжностьРуководителяЗаголовок" id="6207">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа должность руководителя заголовок</v8:content>
+																		</v8:item>
+																	</Title>
+																	<Group>AlwaysHorizontal</Group>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаДолжностьРуководителяЗаголовокРасширеннаяПодсказка" id="6208"/>
+																	<ChildItems>
+																		<LabelDecoration name="ДекорацияДолжностьРуководителя" id="160">
+																			<Font ref="style:TitleLevel3" kind="StyleItem"/>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Руководитель</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ContextMenu name="ДекорацияДолжностьРуководителяКонтекстноеМеню" id="161"/>
+																			<ExtendedTooltip name="ДекорацияДолжностьРуководителяРасширеннаяПодсказка" id="162"/>
+																		</LabelDecoration>
+																		<PictureDecoration name="ДекорацияИсторияРуководителя" id="3879">
+																			<Font ref="style:TextLevel3" kind="StyleItem"/>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Показать историю изменений</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<Hyperlink>true</Hyperlink>
+																			<PictureSize>ByFontSize</PictureSize>
+																			<Picture>
+																				<xr:Ref>StdPicture.History</xr:Ref>
+																				<xr:LoadTransparent>true</xr:LoadTransparent>
+																			</Picture>
+																			<ContextMenu name="ДекорацияИсторияРуководителяКонтекстноеМеню" id="3880"/>
+																			<ExtendedTooltip name="ДекорацияИсторияРуководителяРасширеннаяПодсказка" id="3881"/>
+																			<Events>
+																				<Event name="Click">ДекорацияИсторияРуководителяНажатие</Event>
+																			</Events>
+																		</PictureDecoration>
+																	</ChildItems>
+																</UsualGroup>
+																<LabelDecoration name="ДекорацияРуководителиВидПолномочий" id="6215">
+																	<TextColor>style:ЦветТекстаНекорректногоКонтрагента</TextColor>
+																	<Font ref="style:TextLevel3" kind="StyleItem"/>
 																	<Title formatted="false">
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Руководитель</v8:content>
+																			<v8:content>&lt;вид полномочий&gt;</v8:content>
 																		</v8:item>
 																	</Title>
-																	<ContextMenu name="ДекорацияДолжностьРуководителяКонтекстноеМеню" id="161"/>
-																	<ExtendedTooltip name="ДекорацияДолжностьРуководителяРасширеннаяПодсказка" id="162"/>
+																	<ContextMenu name="ДекорацияРуководителиВидПолномочийКонтекстноеМеню" id="6216"/>
+																	<ExtendedTooltip name="ДекорацияРуководителиВидПолномочийРасширеннаяПодсказка" id="6217"/>
 																</LabelDecoration>
-																<PictureDecoration name="ДекорацияИсторияРуководителя" id="3879">
-																	<Font ref="style:TextLevel3" kind="StyleItem"/>
-																	<ToolTip>
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>Показать историю изменений</v8:content>
-																		</v8:item>
-																	</ToolTip>
-																	<ToolTipRepresentation>Balloon</ToolTipRepresentation>
-																	<GroupVerticalAlign>Center</GroupVerticalAlign>
-																	<Hyperlink>true</Hyperlink>
-																	<PictureSize>ByFontSize</PictureSize>
-																	<Picture>
-																		<xr:Ref>StdPicture.History</xr:Ref>
-																		<xr:LoadTransparent>true</xr:LoadTransparent>
-																	</Picture>
-																	<ContextMenu name="ДекорацияИсторияРуководителяКонтекстноеМеню" id="3880"/>
-																	<ExtendedTooltip name="ДекорацияИсторияРуководителяРасширеннаяПодсказка" id="3881"/>
-																	<Events>
-																		<Event name="Click">ДекорацияИсторияРуководителяНажатие</Event>
-																	</Events>
-																</PictureDecoration>
 															</ChildItems>
 														</UsualGroup>
 														<UsualGroup name="ГруппаРуководитель0" id="166">
@@ -846,6 +873,35 @@
 															<Font ref="style:TextLevel3" kind="StyleItem" scale="100"/>
 															<ContextMenu name="ДекорацияАдрес4КонтекстноеМеню" id="5019"/>
 															<ExtendedTooltip name="ДекорацияАдрес4РасширеннаяПодсказка" id="5020"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="ГруппаКонтактнаяИнформация" id="6218">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа контактная информация</v8:content>
+														</v8:item>
+													</Title>
+													<Group>AlwaysHorizontal</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаКонтактнаяИнформацияРасширеннаяПодсказка" id="6219"/>
+													<ChildItems>
+														<LabelDecoration name="ДекорацияEmail" id="6220">
+															<Font ref="style:TextLevel3" kind="StyleItem"/>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>&lt;email&gt;</v8:content>
+																</v8:item>
+															</Title>
+															<Hyperlink>true</Hyperlink>
+															<ContextMenu name="ДекорацияEmailКонтекстноеМеню" id="6221"/>
+															<ExtendedTooltip name="ДекорацияEmailРасширеннаяПодсказка" id="6222"/>
+															<Events>
+																<Event name="Click">ДекорацияEmailНажатие</Event>
+															</Events>
 														</LabelDecoration>
 													</ChildItems>
 												</UsualGroup>
@@ -1083,6 +1139,140 @@
 													<ExtendedTooltip name="ДекорацияВсеВидыДеятельностиРасширеннаяПодсказка" id="627"/>
 													<Events>
 														<Event name="Click">ДекорацияВсеВидыДеятельностиНажатие</Event>
+													</Events>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаПравопреемники" id="6278">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Правопреемники</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Vertical</Group>
+											<VerticalSpacing>Half</VerticalSpacing>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ShowAsCard>true</ShowAsCard>
+											<ExtendedTooltip name="ГруппаПравопреемникиРасширеннаяПодсказка" id="6279"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияПравопреемники" id="6280">
+													<Font ref="style:TitleLevel3" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Правопреемник</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияПравопреемникиКонтекстноеМеню" id="6281"/>
+													<ExtendedTooltip name="ДекорацияПравопреемникиРасширеннаяПодсказка" id="6282"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияПравопреемникиОписание" id="6283">
+													<Font ref="style:TextLevel3" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;Описание&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияПравопреемникиОписаниеКонтекстноеМеню" id="6284"/>
+													<ExtendedTooltip name="ДекорацияПравопреемникиОписаниеРасширеннаяПодсказка" id="6285"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияПравопреемник0" id="6286">
+													<Font ref="style:TextLevel3" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;Правопреемник&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияПравопреемник0КонтекстноеМеню" id="6287"/>
+													<ExtendedTooltip name="ДекорацияПравопреемник0РасширеннаяПодсказка" id="6288"/>
+													<Events>
+														<Event name="URLProcessing">ДекорацияПравопреемник0ОбработкаНавигационнойСсылки</Event>
+													</Events>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияВсеПравопреемники" id="6289">
+													<Font ref="style:SubtitleLevel1" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Все правопреемники (░░)</v8:content>
+														</v8:item>
+													</Title>
+													<Hyperlink>true</Hyperlink>
+													<ContextMenu name="ДекорацияВсеПравопреемникиКонтекстноеМеню" id="6290"/>
+													<ExtendedTooltip name="ДекорацияВсеПравопреемникиРасширеннаяПодсказка" id="6291"/>
+													<Events>
+														<Event name="Click">ДекорацияВсеПравопреемникиВсеНажатие</Event>
+													</Events>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаПравопредшественники" id="6264">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Правопредшественники</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Vertical</Group>
+											<VerticalSpacing>Half</VerticalSpacing>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ShowAsCard>true</ShowAsCard>
+											<ExtendedTooltip name="ГруппаПравопредшественникиРасширеннаяПодсказка" id="6265"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияПравопредшественники" id="6266">
+													<Font ref="style:TitleLevel3" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Правопредшественник</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияПравопредшественникиКонтекстноеМеню" id="6267"/>
+													<ExtendedTooltip name="ДекорацияПравопредшественникиРасширеннаяПодсказка" id="6268"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияПравопредшественникиОписание" id="6269">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;Описание&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияПравопредшественникиОписаниеКонтекстноеМеню" id="6270"/>
+													<ExtendedTooltip name="ДекорацияПравопредшественникиОписаниеРасширеннаяПодсказка" id="6271"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияПравопредшественник0" id="6272">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;Правопредшественник&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияПравопредшественник0КонтекстноеМеню" id="6273"/>
+													<ExtendedTooltip name="ДекорацияПравопредшественник0РасширеннаяПодсказка" id="6274"/>
+													<Events>
+														<Event name="URLProcessing">ДекорацияПравопредшественник0ОбработкаНавигационнойСсылки</Event>
+													</Events>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияВсеПравопредшественники" id="6275">
+													<Font ref="style:SubtitleLevel1" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Все правопредшественники (░░)</v8:content>
+														</v8:item>
+													</Title>
+													<Hyperlink>true</Hyperlink>
+													<ContextMenu name="ДекорацияВсеПравопредшественникиКонтекстноеМеню" id="6276"/>
+													<ExtendedTooltip name="ДекорацияВсеПравопредшественникиРасширеннаяПодсказка" id="6277"/>
+													<Events>
+														<Event name="Click">ДекорацияВсеПравопредшественникиВсеНажатие</Event>
 													</Events>
 												</LabelDecoration>
 											</ChildItems>

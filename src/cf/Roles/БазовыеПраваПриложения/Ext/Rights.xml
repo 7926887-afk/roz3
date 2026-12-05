@@ -11,17 +11,14 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
+		<name>Constant.АрхивироватьЧекиККМПоРасписанию</name>
 		<right>
-			<name>Edit</name>
-			<value>false</value>
+			<name>Read</name>
+			<value>true</value>
 		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
 		<right>
-			<name>Edit</name>
-			<value>false</value>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -88,28 +85,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияУчетЦенКонтрагентов</name>
 		<right>
 			<name>Read</name>
@@ -121,20 +96,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьРасчетФинансовогоРезультата</name>
 		<right>
 			<name>Read</name>
@@ -143,13 +104,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -175,13 +129,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ОсновныеПодписиПисем</name>
 		<right>
 			<name>Read</name>
@@ -193,24 +140,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>FilterCriterion.ДокументыПоЗаказуПоставщику</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -279,34 +212,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonCommand.ДополнительныеОбработкиПроизводство</name>
 		<right>
 			<name>View</name>
@@ -346,29 +251,6 @@
 		<name>Constant.ПереносАдресатовЗавершен</name>
 		<right>
 			<name>Read</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.ПлатежноеПоручениеПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -429,13 +311,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -508,38 +383,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаПодбораАвансовПоставщикам</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -584,20 +431,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -659,13 +492,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ШаблоныНомеровСерий</name>
 		<right>
 			<name>Read</name>
@@ -678,13 +504,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -717,28 +536,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.КонтактЦентрВходящее.Dimension.Источник</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -799,34 +597,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
 		<right>
 			<name>Edit</name>
@@ -848,21 +618,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.КонтактЦентрВходящее.Resource.ЭтоОбсуждениеМессенджера</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -902,13 +658,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
 		<right>
 			<name>Edit</name>
@@ -916,21 +665,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.НастройкиУчетаСтраховыхВзносовИП_ПФР_ФФОМС.Resource.ПлательщикСтраховыхВзносовПФР_ФФОМС</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -945,13 +680,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1003,28 +731,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.УчетныеЗаписиПользователя.Dimension.Пользователь</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -1078,20 +785,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьКорректировкиПоступлений</name>
 		<right>
 			<name>Read</name>
@@ -1114,53 +807,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonCommand.ВсеФайлы</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1179,13 +829,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ПервоначальнаяНастройкаЗаполненыСведенияОбОрганизации</name>
 		<right>
 			<name>Read</name>
@@ -1194,13 +837,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1230,13 +866,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1277,13 +906,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПунктыВыдачиЗаказа</name>
 		<right>
 			<name>Read</name>
@@ -1296,13 +918,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1321,13 +936,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.НастройкиЧатботов</name>
 		<right>
 			<name>Read</name>
@@ -1343,29 +951,6 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПеремещениеДСПланПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.ПеремещениеДСПланПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1422,20 +1007,6 @@
 		<right>
 			<name>Edit</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1561,13 +1132,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonCommand.ДополнительныеОбработкиКомпания</name>
 		<right>
 			<name>View</name>
@@ -1598,20 +1162,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>AccumulationRegister.ЗапасыВРазрезеГТД</name>
 		<right>
 			<name>Read</name>
@@ -1632,13 +1182,6 @@
 	</object>
 	<object>
 		<name>Catalog.СоответствиеПолейЗагрузкиДанныхИзВнешнегоИсточника.TabularSection.ПорядокПоиска.Attribute.ПолеПоиска</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -1685,20 +1228,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>FilterCriterion.СвязанныеДокументы</name>
 		<right>
 			<name>View</name>
@@ -1707,20 +1236,6 @@
 	</object>
 	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -1745,24 +1260,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonCommand.ОткрытьШаблоныСообщений</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1781,20 +1282,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1817,13 +1304,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -1873,20 +1353,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.Календари</name>
 		<right>
 			<name>Read</name>
@@ -1909,13 +1375,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ОтображатьПереходКСпискуНоменклатурыВГлавном</name>
 		<right>
 			<name>Read</name>
@@ -1927,13 +1386,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ЗаказыПокупателейССайта</name>
 		<right>
 			<name>Read</name>
@@ -1942,20 +1394,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -2079,27 +1517,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ВидыЗаказНарядов.Attribute.Комментарий</name>
 		<right>
 			<name>Edit</name>
@@ -2126,13 +1543,6 @@
 	</object>
 	<object>
 		<name>Catalog.ВидыЗаказовПокупателей.Attribute.СостояниеОжидаетОтгрузки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -2191,13 +1601,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ТекущийРежимЗапускаУНФ</name>
 		<right>
 			<name>Read</name>
@@ -2206,13 +1609,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -2273,20 +1669,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьЧастичноеПогашениеСертификатов</name>
 		<right>
 			<name>Read</name>
@@ -2303,13 +1685,6 @@
 			<name>View</name>
 			<value>false</value>
 		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -2334,20 +1709,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьАвансовыеОтчеты</name>
 		<right>
 			<name>Read</name>
@@ -2366,13 +1727,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьВидыЗаказовПокупателей</name>
 		<right>
 			<name>Read</name>
@@ -2384,42 +1738,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -2448,20 +1767,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.Компания</name>
 		<right>
 			<name>Read</name>
@@ -2481,13 +1786,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -2528,13 +1826,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ОтображатьМусорнуюКорзину</name>
 		<right>
 			<name>Read</name>
@@ -2564,13 +1855,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.НДФЛРазмерВычетов</name>
 		<right>
 			<name>Read</name>
@@ -2593,13 +1877,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияПереработкаДавальческогоСырья</name>
 		<right>
 			<name>Read</name>
@@ -2608,20 +1885,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -2637,34 +1900,6 @@
 	</object>
 	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Том</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -2722,13 +1957,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.ОбратнаяСвязь</name>
 		<right>
 			<name>Use</name>
@@ -2754,21 +1982,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ИерархияНоменклатуры.Dimension.Номенклатура</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -2831,13 +2045,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ДанныеСайта</name>
 		<right>
 			<name>Read</name>
@@ -2846,41 +2053,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -2913,21 +2085,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ОсновныеПодписиПисем.Dimension.УчетнаяЗапись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -2945,13 +2103,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.НДФЛСтандартныеВычетыНаДетей</name>
 		<right>
 			<name>Read</name>
@@ -2960,20 +2111,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -2995,20 +2132,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.КлючевыеРесурсы</name>
 		<right>
 			<name>Read</name>
@@ -3021,13 +2144,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -3064,13 +2180,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ОбщиеНастройкиТелефонии</name>
 		<right>
 			<name>Read</name>
@@ -3082,28 +2191,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ФИОФизическихЛиц.Resource.Фамилия</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -3118,13 +2206,6 @@
 	</object>
 	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Том</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -3149,24 +2230,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.АссистентУправления.Command.ОткрытьЗадачиАссистентаУправления</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -3238,27 +2305,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ОстаткиТоваров</name>
 		<right>
 			<name>Read</name>
@@ -3275,13 +2321,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -3304,21 +2343,6 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -3362,10 +2386,14 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
+		<name>Constant.ФункциональнаяОпцияОтображатьПереходККассамСамообслуживания</name>
 		<right>
-			<name>Edit</name>
-			<value>false</value>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -3380,13 +2408,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -3441,24 +2462,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ВыборКодаОперацииПрослеживаемости</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -3498,13 +2505,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ЯндексДоставка.Resource.ИдентификаторЗаказа</name>
 		<right>
 			<name>Edit</name>
@@ -3527,20 +2527,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ОтображатьСчетаУчета</name>
 		<right>
 			<name>Read</name>
@@ -3552,70 +2538,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.КалендариСотрудников.Attribute.ВладелецКалендаря</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениямРасширенный("Справочник.АвансовыйОтчетПрисоединенныеФайлы","","",
-"ЛЕВОЕ СОЕДИНЕНИЕ Документ.АвансовыйОтчет.Оплаты КАК Т1
-ПО Т.ВладелецФайла = Т1.Ссылка",
-"",
-"Организации","Т.ВладелецФайла.Организация","И",
-"ГруппыКонтрагентов","ЕстьNull(Т1.Контрагент, Значение(Перечисление.ДополнительныеЗначенияДоступа.ДоступРазрешен))","",
-"","","", "","","", "","","", "","","", "","","", "","","", "","","", "","","", "","","", "","","", "","","", "","","", "","","", "","","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -3627,6 +2550,13 @@
 			<name>Read</name>
 			<value>true</value>
 		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>CommonForm.НапарникФормаОбработкиДанныхВОбсуждениях</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -3708,27 +2638,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ТребуетсяКонтрольДоговоровКонтрагентовВДенежныхДокументах</name>
 		<right>
 			<name>Read</name>
@@ -3769,20 +2678,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ПараметрыПроксиСервера</name>
 		<right>
 			<name>View</name>
@@ -3816,13 +2711,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьМинимальныеЦены</name>
 		<right>
 			<name>Read</name>
@@ -3841,20 +2729,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаПодключенияКассовогоQRКодаСБП</name>
 		<right>
 			<name>View</name>
@@ -3862,31 +2736,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ВестиРасчетыПоДоговорам</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4102,20 +2955,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьЭтапыПроизводства</name>
 		<right>
 			<name>Read</name>
@@ -4160,27 +2999,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ВидыДокументовФизическихЛиц</name>
 		<right>
 			<name>Read</name>
@@ -4196,21 +3014,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ВариантыДополнительныхОтчетов.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Редактирует</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -4229,20 +3033,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4279,20 +3069,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.НастройкиЗагрузкиПисем.Command.НастройкиЗагрузкиПисем</name>
 		<right>
 			<name>View</name>
@@ -4301,13 +3077,6 @@
 	</object>
 	<object>
 		<name>Catalog.УдалитьПодписиПисем.Attribute.УчетнаяЗапись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -4354,20 +3123,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.КлассификаторЗанятийУНФ</name>
 		<right>
 			<name>Read</name>
@@ -4383,55 +3138,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ДатаОбновленияНаРелиз_1_2_1</name>
 		<right>
 			<name>Read</name>
@@ -4443,13 +3149,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияСуммовойУчетВРознице</name>
 		<right>
 			<name>Read</name>
@@ -4458,13 +3157,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4483,20 +3175,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4547,28 +3225,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -4648,24 +3305,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаПредпросмотраОтчета</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4680,34 +3323,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияУчетРозничныхПродаж</name>
 		<right>
 			<name>Read</name>
@@ -4715,21 +3330,6 @@
 		</right>
 		<right>
 			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -4756,31 +3356,9 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ИзменитьВыделенные</name>
 		<right>
 			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -4793,13 +3371,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4862,13 +3433,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ИзмененныеФО</name>
 		<right>
 			<name>Read</name>
@@ -4884,13 +3448,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -4960,13 +3517,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ЗаписиКалендаряПодготовкиОтчетности.Command.КалендарьНалоговИОтчетности</name>
 		<right>
 			<name>View</name>
@@ -4978,27 +3528,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5031,13 +3560,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ВидыЦен</name>
 		<right>
 			<name>Read</name>
@@ -5061,51 +3583,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.КалендариСотрудников.Attribute.colorId</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.ДополнительныеРасходыПрисоединенныеФайлы", "", "",
-"Организации", "ВладелецФайла.Организация",
-"ГруппыКонтрагентов", "ВладелецФайла.Контрагент",
-"Склады", "ВладелецФайла.СтруктурнаяЕдиница",
-"Условие", "ВладелецФайла.ПоложениеСклада &lt;&gt; ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)",
-"", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "")
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -5131,13 +3612,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.СервисМассовыхРассылок</name>
 		<right>
 			<name>Read</name>
@@ -5146,13 +3620,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5167,42 +3634,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ТранспортныеСредства.Attribute.ДействующаяЛицензионнаяКарточка</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -5224,13 +3656,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ВидыТарифовСтраховыхВзносовУНФ</name>
 		<right>
 			<name>Read</name>
@@ -5243,13 +3668,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5275,45 +3693,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаПодбораАвансовИДолговПокупателей</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5328,20 +3711,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ПредставлениеКодовВПечатныхФормах</name>
 		<right>
 			<name>Read</name>
@@ -5350,27 +3719,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5440,13 +3788,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ТарифыСтраховыхВзносовУНФ</name>
 		<right>
 			<name>Read</name>
@@ -5473,13 +3814,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5553,20 +3887,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьКассы</name>
 		<right>
 			<name>Read</name>
@@ -5575,13 +3895,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5654,20 +3967,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.СостоянияЗаказовПоставщикам</name>
 		<right>
 			<name>Read</name>
@@ -5680,13 +3979,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5715,20 +4007,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
 		<right>
 			<name>Edit</name>
@@ -5737,13 +4015,6 @@
 	</object>
 	<object>
 		<name>InformationRegister.КонтактЦентрВходящее.Resource.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Изменил</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -5790,13 +4061,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.КонтролироватьОстаткиПриПробитииЧековККМ</name>
 		<right>
 			<name>Read</name>
@@ -5837,34 +4101,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.Организации</name>
 		<right>
 			<name>Read</name>
@@ -5888,28 +4124,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ВидыДокументовФизическихЛиц.Attribute.КодМВД</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Автор</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -5932,13 +4147,6 @@
 		<right>
 			<name>Edit</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -5969,13 +4177,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6027,13 +4228,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.ПодборСерийНоменклатуры</name>
 		<right>
 			<name>Use</name>
@@ -6052,43 +4246,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.РекламныеБлокиПечатныхФормПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -6117,21 +4275,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.РасходыНаИсточникиПривлечения</name>
 		<right>
 			<name>Read</name>
@@ -6140,13 +4283,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6165,13 +4301,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6205,20 +4334,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6262,17 +4377,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.УдалитьКодыТоваровПодключаемогоОборудованияOffline</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ТегиОтчетов</name>
 		<right>
 			<name>Read</name>
@@ -6297,27 +4401,6 @@
 	</object>
 	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -6364,13 +4447,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ЗначенияКБК</name>
 		<right>
 			<name>Read</name>
@@ -6389,13 +4465,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятия</name>
 		<right>
 			<name>Read</name>
@@ -6404,13 +4473,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6436,13 +4498,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.МенеджерПодсказок.Command.ТиповыеСхемыУчета_Розница</name>
 		<right>
 			<name>View</name>
@@ -6458,13 +4513,6 @@
 	</object>
 	<object>
 		<name>Catalog.ВидыЗаказовПокупателей.Attribute.СостояниеОтгружен</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -6493,13 +4541,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьСчетаФактуры</name>
 		<right>
 			<name>Read</name>
@@ -6512,13 +4553,6 @@
 	</object>
 	<object>
 		<name>Catalog.ВидыЗаказовПокупателей.TabularSection.ПорядокСостояний</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -6565,13 +4599,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользуетсяОСНО</name>
 		<right>
 			<name>Read</name>
@@ -6584,27 +4611,6 @@
 	</object>
 	<object>
 		<name>InformationRegister.ИерархияНоменклатуры.Resource.ПометкаУдаленияГруппы</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -6648,20 +4654,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6712,13 +4704,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ВидБизнесаОрганизации</name>
 		<right>
 			<name>Read</name>
@@ -6727,20 +4712,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -6798,34 +4769,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Subsystem.Настройки</name>
 		<right>
 			<name>View</name>
@@ -6874,13 +4817,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.СохранениеВариантаОтчетаУНФ</name>
 		<right>
 			<name>View</name>
@@ -6902,21 +4838,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ОбъектыИнтеграцииCRM.Resource.ТекстОшибки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -6970,13 +4892,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.СостоянияЗаказНарядов</name>
 		<right>
 			<name>Read</name>
@@ -6992,41 +4907,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.УменьшениеНалогаНаВзносыПодлежащиеУплате</name>
 		<right>
 			<name>Read</name>
@@ -7038,20 +4918,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Служебный</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьСверкиВзаиморасчетов</name>
 		<right>
 			<name>Read</name>
@@ -7060,13 +4926,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -7222,13 +5081,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияПлатежныйКалендарь</name>
 		<right>
 			<name>Read</name>
@@ -7298,13 +5150,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьПолныеВозможностиБанковскихСчетов</name>
 		<right>
 			<name>Read</name>
@@ -7313,13 +5158,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -7363,13 +5201,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.КонтрольОстатковСерийНоменклатуры</name>
 		<right>
 			<name>Read</name>
@@ -7406,35 +5237,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаПодбораДолговПоставщикам</name>
 		<right>
 			<name>View</name>
@@ -7450,13 +5252,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -7575,20 +5370,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ИсторияОткрытийЗадачПользователями</name>
 		<right>
 			<name>Read</name>
@@ -7604,20 +5385,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -7738,20 +5505,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>ExchangePlan.ИнтеграцияСИнтернетМагазиномЗаказы</name>
 		<right>
 			<name>Read</name>
@@ -7789,28 +5542,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПричиныОтменыЗаказа.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -7842,13 +5574,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.БанковскиеСчета.Command.БанковскиеСчета</name>
 		<right>
 			<name>View</name>
@@ -7867,64 +5592,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.РасходИзКассыПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ПредложитьЗаполнитьПоставляемыеШаблоныДоговоровКонтрагентов</name>
 		<right>
 			<name>Read</name>
@@ -7933,20 +5600,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -7961,21 +5614,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -8038,20 +5677,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ИДФайлаЭлектронногоПисьма</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьРаспределениеЗатрат</name>
 		<right>
 			<name>Read</name>
@@ -8060,20 +5685,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8124,24 +5735,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СоответствиеНастроекИнтеграцииУНФ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8157,20 +5754,6 @@
 	</object>
 	<object>
 		<name>Catalog.ТранспортныеСредства.Attribute.ВидТранспортногоСредства</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Размер</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -8203,13 +5786,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.КалендариСотрудников.Attribute.summary</name>
 		<right>
 			<name>Edit</name>
@@ -8225,20 +5801,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8264,13 +5826,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ВыборЗначенияКонтактнойИнформации</name>
 		<right>
 			<name>View</name>
@@ -8282,13 +5837,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8314,20 +5862,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьОтчетность</name>
 		<right>
 			<name>Read</name>
@@ -8339,20 +5873,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СостоянияУспешныхОбменовССайтами</name>
 		<right>
 			<name>Read</name>
@@ -8361,13 +5881,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8460,21 +5973,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -8532,27 +6031,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьСовместительство</name>
 		<right>
 			<name>Read</name>
@@ -8561,34 +6039,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8628,36 +6078,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.СчетНаОплатуПоставщикаПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьФормуИнформационногоЦентра</name>
 		<right>
 			<name>Read</name>
@@ -8684,13 +6104,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаПодбораАвансовПокупателей</name>
 		<right>
 			<name>View</name>
@@ -8699,20 +6112,6 @@
 	</object>
 	<object>
 		<name>InformationRegister.КонтактЦентрВходящее.Dimension.Ответственный</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -8733,20 +6132,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаВыбораДисконтнойКартыПоВладельцу</name>
 		<right>
 			<name>View</name>
@@ -8754,10 +6139,14 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
+		<name>Constant.ДатаНачалаАрхивацииЧековККМ</name>
 		<right>
-			<name>Edit</name>
-			<value>false</value>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -8769,27 +6158,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8812,20 +6180,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8868,13 +6222,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПодписиПисем</name>
 		<right>
 			<name>Read</name>
@@ -8890,13 +6237,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияУчетПоНесколькимНаправлениямДеятельности</name>
 		<right>
 			<name>Read</name>
@@ -8905,13 +6245,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8927,13 +6260,6 @@
 	</object>
 	<object>
 		<name>InformationRegister.ЯндексДоставка.Resource.СкладСлужбыДоставки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -8958,24 +6284,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаВыбораКода</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -8994,13 +6306,6 @@
 	</object>
 	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Зашифрован</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -9032,31 +6337,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.ПерсональныеНастройки.Command.ВариантИнтерфейса</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9068,13 +6352,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9111,28 +6388,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -9191,20 +6447,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ЗапретитьОтправкуОбратнойСвязи</name>
 		<right>
 			<name>Read</name>
@@ -9242,13 +6484,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ЛицензионныеКарточкиТранспортныхСредств.Attribute.РегистрационныйНомерВГосударственномОргане</name>
 		<right>
 			<name>Edit</name>
@@ -9263,13 +6498,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ПрефиксВнутреннегоШтрихкодаШтучногоТовара</name>
 		<right>
 			<name>Read</name>
@@ -9278,13 +6506,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9303,34 +6524,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9360,49 +6553,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ТранспортныеСредства.Attribute.ГрузоподъемностьВТоннах</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -9420,21 +6571,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -9467,10 +6604,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
+		<name>CommonForm.ПредпросмотрКартинки</name>
 		<right>
-			<name>Edit</name>
-			<value>false</value>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -9482,20 +6619,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9521,28 +6644,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ТранспортныеСредства.TabularSection.ДополнительныеРеквизиты.Attribute.Свойство</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -9557,27 +6659,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9597,13 +6678,6 @@
 	</object>
 	<object>
 		<name>Catalog.УдалитьПодписиПисем.Attribute.ВладелецПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Изменил</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -9650,13 +6724,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьКорректировкиДолга</name>
 		<right>
 			<name>Read</name>
@@ -9665,20 +6732,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9790,13 +6843,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ТекущиеКадровыеДанныеСотрудниковУНФ.Resource.ДатаПриема</name>
 		<right>
 			<name>View</name>
@@ -9808,29 +6854,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.АктВыполненныхРаботПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияПередачаЗапасовНаОтветХранение</name>
 		<right>
 			<name>Read</name>
@@ -9839,13 +6862,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9883,20 +6899,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -9946,13 +6948,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьРучноеРаспределениеМатериаловПоУмолчанию</name>
 		<right>
 			<name>Read</name>
@@ -9975,13 +6970,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ИерархияНоменклатуры.Resource.КартинкаГруппы</name>
 		<right>
 			<name>Edit</name>
@@ -9997,13 +6985,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -10037,13 +7018,6 @@
 	</object>
 	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -10103,13 +7077,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьУстановкуЦен</name>
 		<right>
 			<name>Read</name>
@@ -10118,13 +7085,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -10150,49 +7110,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ФИОФизическихЛиц.Resource.Отчество</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -10210,21 +7128,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ФИОФизическихЛиц.Resource.Имя</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -10245,24 +7149,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.УчетныеЗаписиПользователя.Command.НастроитьУчетныеЗаписи</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -10317,13 +7207,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.КлассификаторТНВЭД.Attribute.НаименованиеПолное</name>
 		<right>
 			<name>Edit</name>
@@ -10371,27 +7254,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.НастройкаПередачиТоваровМеждуОрганизациями</name>
 		<right>
 			<name>Read</name>
@@ -10436,13 +7298,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -10502,13 +7357,6 @@
 	</object>
 	<object>
 		<name>InformationRegister.ВидыМинимальныхЦенСтруктурныхЕдиниц.Resource.ВидМинимальныхЦен</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -10578,41 +7426,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -10704,34 +7517,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СчетчикДляОткрытияФормыОценкиМобильногоКлиента</name>
 		<right>
 			<name>Read</name>
@@ -10787,20 +7572,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
 		<right>
 			<name>Edit</name>
@@ -10848,13 +7619,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьРучныеСкидкиНаценкиПродажи</name>
 		<right>
 			<name>Read</name>
@@ -10895,13 +7659,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяУчетВалютныхОпераций</name>
 		<right>
 			<name>Read</name>
@@ -10910,13 +7667,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -10942,17 +7692,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
+		<name>CommonCommand.ОтражениеДОППВДекларации</name>
 		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -11000,72 +7743,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.ПоступлениеНаСчетПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -11091,13 +7769,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -11144,13 +7815,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаВыбораДанныхПоискаПоШтрихкоду</name>
 		<right>
 			<name>View</name>
@@ -11165,20 +7829,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ПрефиксШтрихкодовУзлаРИБ</name>
 		<right>
 			<name>Read</name>
@@ -11187,20 +7837,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -11219,13 +7855,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -11259,20 +7888,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияУчетГТД</name>
 		<right>
 			<name>Read</name>
@@ -11284,20 +7899,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьСтруктурныеЕдиницы</name>
 		<right>
 			<name>Read</name>
@@ -11306,13 +7907,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -11385,21 +7979,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ОбъектыИнтеграцииCRM.Dimension.Объект</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -11478,34 +8058,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ПримененияЕНВД</name>
 		<right>
 			<name>Read</name>
@@ -11518,13 +8070,6 @@
 	</object>
 	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -11546,21 +8091,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -11586,20 +8117,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -11668,34 +8185,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СвойстваРНПТ</name>
 		<right>
 			<name>Read</name>
@@ -11736,27 +8225,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ФормаВалюта</name>
 		<right>
 			<name>View</name>
@@ -11771,35 +8239,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -11886,20 +8326,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Subsystem.Настройки.Subsystem.Настройки</name>
 		<right>
 			<name>View</name>
@@ -11958,13 +8384,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.СоответствиеПолейЗагрузкиДанныхИзВнешнегоИсточника.TabularSection.СоответствияПолей.Attribute.ДополнительныйРеквизит</name>
 		<right>
 			<name>Edit</name>
@@ -11980,13 +8399,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12009,13 +8421,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12044,38 +8449,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonCommand.ДополнительныеОбработкиАнализ</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12087,13 +8464,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12134,13 +8504,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.УдалитьОбновленаИнформацияПоЦенамИзбранныеТовары</name>
 		<right>
 			<name>Read</name>
@@ -12149,20 +8512,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12200,13 +8549,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ТипХраненияФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12280,13 +8622,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.УчетныеЗаписиПользователя</name>
 		<right>
 			<name>Read</name>
@@ -12316,20 +8651,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.НастройкиВидовКонтактнойИнформации.Dimension.Вид</name>
 		<right>
 			<name>Edit</name>
@@ -12349,20 +8670,6 @@
 	</object>
 	<object>
 		<name>Catalog.ПроектыПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.Attribute.Редактирует</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -12391,20 +8698,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьНаборы</name>
 		<right>
 			<name>Read</name>
@@ -12413,13 +8706,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12452,35 +8738,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ОрганизацииПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Размер</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -12495,13 +8753,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12601,31 +8852,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.ПерсональныеНастройки.Command.ПочтаSMS</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12637,13 +8867,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12691,20 +8914,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПроверкиПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.КонтактЦентрВходящее</name>
 		<right>
 			<name>Read</name>
@@ -12723,13 +8932,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Сертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ФИОФизическихЛиц</name>
 		<right>
 			<name>Read</name>
@@ -12738,13 +8940,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12778,27 +8973,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Комментарий</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -12842,36 +9016,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.Зашифрован</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеВКассуПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.ПоступлениеВКассуПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.Файлы</name>
 		<right>
 			<name>Read</name>
@@ -12911,20 +9055,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Подпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Описание</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.КлючевыеРесурсыПрисоединенныеФайлы</name>
 		<right>
 			<name>Read</name>
@@ -12948,20 +9078,6 @@
 	</object>
 	<object>
 		<name>Catalog.ВидыЗаказНарядов.TabularSection.ПорядокСостояний</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -12994,20 +9110,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ФайлХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ДатаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ЗаказыСервисовДоставки</name>
 		<right>
 			<name>Read</name>
@@ -13034,13 +9136,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ЕстьАвтоматическиеСкидки</name>
 		<right>
 			<name>Read</name>
@@ -13052,13 +9147,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.УстановившийПодпись</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Subsystem.Деньги.Subsystem.Банк.Subsystem.ВыплатыСамозанятым</name>
 		<right>
 			<name>View</name>
@@ -13066,24 +9154,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ПодготовкаНовогоSMS</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -13095,34 +9169,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АвансовыйОтчетПрисоединенныеФайлы.Attribute.ДатаСоздания</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -13263,20 +9309,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СпецификацииПрисоединенныеФайлы.Attribute.Размер</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ФункциональнаяОпцияИспользоватьОплатуКартамиВОптовойТорговле</name>
 		<right>
 			<name>Read</name>
@@ -13307,13 +9339,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -13399,10 +9424,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
+		<name>CommonForm.ВводСтрокиУНФ</name>
 		<right>
-			<name>Edit</name>
-			<value>false</value>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -13424,13 +9449,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.Редактирует</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ВыводитьСуммуБезСкидки</name>
 		<right>
 			<name>Read</name>
@@ -13439,27 +9457,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ДатаМодификацииУниверсальная</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ИмяФайлаПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -13481,21 +9478,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ЛицензииПоставщиковАлкогольнойПродукции.Attribute.ВидЛицензии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -13509,28 +9492,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.КомуВыданСертификат</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СоответствиеНаименованияКолонокПолямЗагрузки.Resource.Поле</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -13549,20 +9511,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ИндексКартинки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -13694,27 +9642,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ИспользоватьПоследовательностьПартийКУДиР</name>
 		<right>
 			<name>Read</name>
@@ -13723,13 +9650,6 @@
 		<right>
 			<name>Update</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходДСПланПрисоединенныеФайлы.Attribute.ТекстХранилище</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -13788,13 +9708,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.НастройкиПользователейТелефонии</name>
 		<right>
 			<name>Read</name>
@@ -13824,37 +9737,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеДСПланПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляОбъекта("ВладелецФайла")
-#Иначе
-#ПоЗначениям( "Справочник.ПоступлениеДСПланПрисоединенныеФайлы","Чтение","",
-"Организации","ВладелецФайла.Организация", "ГруппыКонтрагентов","ВладелецФайла.Контрагент", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","", "","" )
-#КонецЕсли</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СоответствиеНаименованияКолонокПолямЗагрузки.Dimension.ОбъектЗагрузки</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -13883,20 +9766,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.ПодписьВерна</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СчетчикОшибокРегламентногоЗаданияИнтернетМагазина</name>
 		<right>
 			<name>Read</name>
@@ -13916,13 +9785,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.РасходИзКассыПрисоединенныеФайлы.Attribute.Том</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -13956,13 +9818,6 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.Автор</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -14003,45 +9858,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПоступлениеНаСчетПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>SessionParameter.ОбластьДанныхЗначение</name>
 		<right>
 			<name>Get</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗадачаСотрудникаПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования.Attribute.Представление</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.Attribute.Расширение</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ЗаданиеНаРаботуПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи.Attribute.Отпечаток</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -14064,34 +9884,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.ПутьКФайлу</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СчетФактураПрисоединенныеФайлы.Attribute.ПодписанЭП</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.АктВыполненныхРаботПрисоединенныеФайлы.Attribute.ХранитьВерсии</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.TabularSection.УдалитьСертификатыШифрования</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -14172,20 +9964,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПлатежноеПоручениеПрисоединенныеФайлы.Attribute.ДатаЗаема</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СверкаВзаиморасчетовПрисоединенныеФайлы.TabularSection.УдалитьЭлектронныеПодписи</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ПричиныНеуспешногоЗавершенияРаботыСЛидом</name>
 		<right>
 			<name>Read</name>
@@ -14223,21 +10001,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетФактураПолученныйПрисоединенныеФайлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ЗоныТарифыДоставки</name>
 		<right>
 			<name>Read</name>
@@ -14264,24 +10027,10 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СчетНаОплатуПрисоединенныеФайлы.Attribute.Изменил</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.НовостиИИнформационныйЦентр</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СобытиеПрисоединенныеФайлы.Attribute.ВладелецФайла</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -14315,13 +10064,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ДополнительныеРасходыПрисоединенныеФайлы.Attribute.СтатусИзвлеченияТекста</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>

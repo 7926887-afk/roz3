@@ -46,6 +46,23 @@
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
+		<UsualGroup name="ГруппаВажныеСообщения" id="360">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа важные сообщения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа важные сообщения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВажныеСообщенияРасширеннаяПодсказка" id="361"/>
+		</UsualGroup>
 		<CommandBar name="КоманднаяПанельУпрощенно" id="203">
 			<Visible>false</Visible>
 			<Title>
@@ -278,8 +295,10 @@
 									<DataPath>Объект.НомерСчета</DataPath>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 									<EditMode>EnterOnInput</EditMode>
+									<MarkRequiredComplete>true</MarkRequiredComplete>
 									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<EditTextUpdate>OnValueChange</EditTextUpdate>
 									<ContextMenu name="НомерСчетаКонтекстноеМеню" id="10"/>
 									<ExtendedTooltip name="НомерСчетаРасширеннаяПодсказка" id="103"/>
@@ -370,6 +389,9 @@
 									<ChoiceListButton>true</ChoiceListButton>
 									<ContextMenu name="ВидСчетаКонтекстноеМеню" id="18"/>
 									<ExtendedTooltip name="ВидСчетаРасширеннаяПодсказка" id="104"/>
+									<Events>
+										<Event name="OnChange">ВидСчетаПриИзменении</Event>
+									</Events>
 								</InputField>
 								<InputField name="ВалютаДенежныхСредств" id="7" DisplayImportance="VeryHigh">
 									<DataPath>Объект.ВалютаДенежныхСредств</DataPath>
@@ -405,6 +427,42 @@
 										<Event name="StartChoice">ВалютаДляВключенияОпцииНачалоВыбора</Event>
 									</Events>
 								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОтражениеВУчете" id="284">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отражение в учете</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОтражениеВУчетеРасширеннаяПодсказка" id="285"/>
+							<ChildItems>
+								<CheckBoxField name="ВыпискаЗагружаетсяПоДепозитномуСчету" id="296">
+									<DataPath>Объект.ВыпискаЗагружаетсяПоДепозитномуСчету</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>По счету депозита загружается выписка</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<ContextMenu name="ВыпискаЗагружаетсяПоДепозитномуСчетуКонтекстноеМеню" id="297"/>
+									<ExtendedTooltip name="ВыпискаЗагружаетсяПоДепозитномуСчетуРасширеннаяПодсказка" id="298">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Если выписка загружается по депозитному счету, то движения по закрытию депозита отражаются документом "Расход со счета" по счету депозита.
+
+Если выписка по депозитному счету не загружается, то движения по закрытию депозита отражаются документом "Поступление на счет" по расчетному счету, на который выводится сумма депозита.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+								</CheckBoxField>
 							</ChildItems>
 						</UsualGroup>
 					</ChildItems>
@@ -1139,6 +1197,11 @@
 				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
 				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
 				<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="БанковскийСчетОрганизации">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Parameter>
 	</Parameters>

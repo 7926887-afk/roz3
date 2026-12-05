@@ -153,6 +153,9 @@
 					<VerticalStretch>true</VerticalStretch>
 					<PagesRepresentation>None</PagesRepresentation>
 					<ExtendedTooltip name="ПанельОсновнаяРасширеннаяПодсказка" id="103"/>
+					<Events>
+						<Event name="OnCurrentPageChange">ПанельОсновнаяПриСменеСтраницы</Event>
+					</Events>
 					<ChildItems>
 						<Page name="СтраницаОдин" id="10">
 							<Title>

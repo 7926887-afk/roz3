@@ -11,6 +11,7 @@
 	<Group>Vertical</Group>
 	<CommandBarLocation>None</CommandBarLocation>
 	<ShowCloseButton>false</ShowCloseButton>
+	<CollapseItemsByImportanceVariant>DontUse</CollapseItemsByImportanceVariant>
 	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -222,6 +223,19 @@
 											<ShowTitle>false</ShowTitle>
 											<ExtendedTooltip name="ГруппаСуммыДоплатыРасширеннаяПодсказка" id="87"/>
 											<ChildItems>
+												<InputField name="СуммаСкидкиФСС" id="96">
+													<DataPath>СуммаСкидкиФСС</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Скидка ФСС</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="СуммаСкидкиФССКонтекстноеМеню" id="97"/>
+													<ExtendedTooltip name="СуммаСкидкиФССРасширеннаяПодсказка" id="98"/>
+												</InputField>
 												<InputField name="СуммаПК" id="74">
 													<DataPath>СуммаПК</DataPath>
 													<HorizontalAlign>Right</HorizontalAlign>
@@ -603,6 +617,38 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
+				<Column name="ЦенаСоСкидкойФСС" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цена со скидкой ФСС</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СуммаСоСкидкойФСС" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма со скидкой ФСС</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
 				<AdditionalColumns table="ТоварыФСС.Сертификаты">
 					<Column name="Идентификатор" id="1">
 						<Title>
@@ -629,7 +675,7 @@
 						<Type>
 							<v8:Type>xs:decimal</v8:Type>
 							<v8:NumberQualifiers>
-								<v8:Digits>4</v8:Digits>
+								<v8:Digits>15</v8:Digits>
 								<v8:FractionDigits>0</v8:FractionDigits>
 								<v8:AllowedSign>Nonnegative</v8:AllowedSign>
 							</v8:NumberQualifiers>
@@ -645,7 +691,7 @@
 						<Type>
 							<v8:Type>xs:decimal</v8:Type>
 							<v8:NumberQualifiers>
-								<v8:Digits>10</v8:Digits>
+								<v8:Digits>15</v8:Digits>
 								<v8:FractionDigits>2</v8:FractionDigits>
 								<v8:AllowedSign>Nonnegative</v8:AllowedSign>
 							</v8:NumberQualifiers>
@@ -661,7 +707,7 @@
 						<Type>
 							<v8:Type>xs:decimal</v8:Type>
 							<v8:NumberQualifiers>
-								<v8:Digits>10</v8:Digits>
+								<v8:Digits>15</v8:Digits>
 								<v8:FractionDigits>2</v8:FractionDigits>
 								<v8:AllowedSign>Nonnegative</v8:AllowedSign>
 							</v8:NumberQualifiers>
@@ -848,6 +894,38 @@
 			</Title>
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СуммаСкидкиФСС" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма скидки ФСС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СуммаЧекаБезСкидки" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма чека без скидки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
 	</Attributes>

@@ -39,7 +39,8 @@
 			<MultiLine>true</MultiLine>
 			<ContextMenu name="ОписаниеОшибкиКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="ОписаниеОшибкиРасширеннаяПодсказка" id="3">
-				<Width>50</Width>
+				<AutoMaxWidth>false</AutoMaxWidth>
+				<HorizontalStretch>true</HorizontalStretch>
 			</ExtendedTooltip>
 		</InputField>
 	</ChildItems>
@@ -80,6 +81,11 @@
 					<v8:Length>0</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="Операция">
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыОперацийИСМП</v8:Type>
 			</Type>
 		</Parameter>
 	</Parameters>

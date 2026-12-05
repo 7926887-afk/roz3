@@ -1198,6 +1198,17 @@
 											<ContextMenu name="ТоварыСрокГодностиКонтекстноеМеню" id="527"/>
 											<ExtendedTooltip name="ТоварыСрокГодностиРасширеннаяПодсказка" id="528"/>
 										</InputField>
+										<InputField name="ТоварыНомерПартии" id="624">
+											<DataPath>Объект.Товары.НомерПартии</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="625"/>
+											<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="626"/>
+											<Events>
+												<Event name="StartChoice">ТоварыНомерПартииНачалоВыбора</Event>
+												<Event name="ChoiceProcessing">ТоварыНомерПартииОбработкаВыбора</Event>
+											</Events>
+										</InputField>
 										<InputField name="ТоварыКоличествоПотребительскихУпаковок" id="483">
 											<DataPath>Объект.Товары.КоличествоПотребительскихУпаковок</DataPath>
 											<EditMode>EnterOnInput</EditMode>

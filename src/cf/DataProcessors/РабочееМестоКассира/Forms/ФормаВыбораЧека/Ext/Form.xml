@@ -20,6 +20,7 @@
 		<ExcludedCommand>SaveValues</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
+	<CollapseItemsByImportanceVariant>DontUse</CollapseItemsByImportanceVariant>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 		<ChildItems>
@@ -290,7 +291,9 @@
 												<ExcludedCommand>CancelSearch</ExcludedCommand>
 												<ExcludedCommand>Choose</ExcludedCommand>
 												<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+												<ExcludedCommand>DeselectAll</ExcludedCommand>
 												<ExcludedCommand>DynamicListStandardSettings</ExcludedCommand>
+												<ExcludedCommand>EditList</ExcludedCommand>
 												<ExcludedCommand>Find</ExcludedCommand>
 												<ExcludedCommand>FindByCurrentValue</ExcludedCommand>
 												<ExcludedCommand>ListSettings</ExcludedCommand>
@@ -300,10 +303,12 @@
 												<ExcludedCommand>SaveDynamicListSettings</ExcludedCommand>
 												<ExcludedCommand>SearchEverywhere</ExcludedCommand>
 												<ExcludedCommand>SearchHistory</ExcludedCommand>
+												<ExcludedCommand>SelectAll</ExcludedCommand>
 											</CommandSet>
 											<SearchStringLocation>Top</SearchStringLocation>
 											<ViewStatusLocation>None</ViewStatusLocation>
 											<SearchControlLocation>None</SearchControlLocation>
+											<CurrentRowUse>SelectionPresentation</CurrentRowUse>
 											<HierarchyPanelLocation>None</HierarchyPanelLocation>
 											<AutoRefresh>false</AutoRefresh>
 											<AutoRefreshPeriod>60</AutoRefreshPeriod>
@@ -400,7 +405,7 @@
 																			</Title>
 																			<HorizontalAlign>Left</HorizontalAlign>
 																			<AutoWidthInTable>None</AutoWidthInTable>
-																			<Width>5</Width>
+																			<Width>11</Width>
 																			<MaxWidth>7</MaxWidth>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаЧековККМНомерКонтекстноеМеню" id="271"/>
@@ -417,7 +422,7 @@
 																			<TitleLocation>None</TitleLocation>
 																			<ShowInHeader>false</ShowInHeader>
 																			<AutoWidthInTable>None</AutoWidthInTable>
-																			<Width>5</Width>
+																			<Width>11</Width>
 																			<MaxWidth>10</MaxWidth>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаЧековККМНомерККМКонтекстноеМеню" id="275"/>
@@ -533,6 +538,7 @@
 											<SearchStringLocation>None</SearchStringLocation>
 											<ViewStatusLocation>None</ViewStatusLocation>
 											<SearchControlLocation>None</SearchControlLocation>
+											<CurrentRowUse>SelectionPresentation</CurrentRowUse>
 											<HierarchyPanelLocation>None</HierarchyPanelLocation>
 											<RowFilter xsi:nil="true"/>
 											<ContextMenu name="ТаблицаЧековККМДляПроверкиКонтекстноеМеню" id="74"/>
@@ -695,6 +701,7 @@
 													<CommandSet>
 														<ExcludedCommand>CancelSearch</ExcludedCommand>
 														<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+														<ExcludedCommand>DeselectAll</ExcludedCommand>
 														<ExcludedCommand>DynamicListStandardSettings</ExcludedCommand>
 														<ExcludedCommand>Find</ExcludedCommand>
 														<ExcludedCommand>FindByCurrentValue</ExcludedCommand>
@@ -705,6 +712,7 @@
 														<ExcludedCommand>SaveDynamicListSettings</ExcludedCommand>
 														<ExcludedCommand>SearchEverywhere</ExcludedCommand>
 														<ExcludedCommand>SearchHistory</ExcludedCommand>
+														<ExcludedCommand>SelectAll</ExcludedCommand>
 													</CommandSet>
 													<SearchStringLocation>CommandBar</SearchStringLocation>
 													<ViewStatusLocation>None</ViewStatusLocation>

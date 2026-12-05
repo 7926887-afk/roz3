@@ -8,7 +8,6 @@
 		<ExcludedCommand>Delete</ExcludedCommand>
 		<ExcludedCommand>SetDeletionMark</ExcludedCommand>
 	</CommandSet>
-	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -91,107 +90,77 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СсылкаКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="18"/>
 				</LabelField>
 				<LabelField name="Дата" id="19">
 					<DataPath>Список.Date</DataPath>
 					<DefaultItem>true</DefaultItem>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДатаКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="21"/>
 				</LabelField>
 				<LabelField name="Номер" id="22">
 					<DataPath>Список.Number</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="НомерКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="24"/>
 				</LabelField>
 				<LabelField name="ИдентификаторЗаявки" id="31">
 					<DataPath>Список.ИдентификаторЗаявки</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ИдентификаторЗаявкиКонтекстноеМеню" id="32"/>
 					<ExtendedTooltip name="ИдентификаторЗаявкиРасширеннаяПодсказка" id="33"/>
 				</LabelField>
 				<LabelField name="ИдентификаторЭлектронногоДокумента" id="34">
 					<DataPath>Список.ИдентификаторЭлектронногоДокумента</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ИдентификаторЭлектронногоДокументаКонтекстноеМеню" id="35"/>
 					<ExtendedTooltip name="ИдентификаторЭлектронногоДокументаРасширеннаяПодсказка" id="36"/>
 				</LabelField>
 				<LabelField name="Задание" id="37">
 					<DataPath>Список.Задание</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЗаданиеКонтекстноеМеню" id="38"/>
 					<ExtendedTooltip name="ЗаданиеРасширеннаяПодсказка" id="39"/>
 				</LabelField>
 				<LabelField name="ТипЗаявки" id="40">
 					<DataPath>Список.ТипЗаявки</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТипЗаявкиКонтекстноеМеню" id="41"/>
 					<ExtendedTooltip name="ТипЗаявкиРасширеннаяПодсказка" id="42"/>
 				</LabelField>
 				<LabelField name="Организация" id="43">
 					<DataPath>Список.Организация</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="44"/>
 					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="45"/>
 				</LabelField>
 				<LabelField name="Сотрудник" id="46">
 					<DataPath>Список.Сотрудник</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СотрудникКонтекстноеМеню" id="47"/>
 					<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="48"/>
 				</LabelField>
 				<LabelField name="ФизическоеЛицо" id="49">
 					<DataPath>Список.ФизическоеЛицо</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="50"/>
 					<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="51"/>
 				</LabelField>
 				<LabelField name="ДатаСоздания" id="52">
 					<DataPath>Список.ДатаСоздания</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДатаСозданияКонтекстноеМеню" id="53"/>
 					<ExtendedTooltip name="ДатаСозданияРасширеннаяПодсказка" id="54"/>
 				</LabelField>
 				<LabelField name="СрокИсполнения" id="55">
 					<DataPath>Список.СрокИсполнения</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СрокИсполненияКонтекстноеМеню" id="56"/>
 					<ExtendedTooltip name="СрокИсполненияРасширеннаяПодсказка" id="57"/>
 				</LabelField>
 				<LabelField name="РезультатВыполнения" id="58">
 					<DataPath>Список.РезультатВыполнения</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="РезультатВыполненияКонтекстноеМеню" id="59"/>
 					<ExtendedTooltip name="РезультатВыполненияРасширеннаяПодсказка" id="60"/>
 				</LabelField>
 				<CheckBoxField name="Выполнена" id="61">
 					<DataPath>Список.Выполнена</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ВыполненаКонтекстноеМеню" id="62"/>
 					<ExtendedTooltip name="ВыполненаРасширеннаяПодсказка" id="63"/>
 				</CheckBoxField>
 				<LabelField name="Комментарий" id="64">
 					<DataPath>Список.Комментарий</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="65"/>
 					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="66"/>
 				</LabelField>

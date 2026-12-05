@@ -23,13 +23,13 @@
 				<GroupHorizontalAlign>Left</GroupHorizontalAlign>
 				<CommandName>Form.Command.ОК</CommandName>
 				<ButtonImportance>Main</ButtonImportance>
-				<ExtendedTooltip name="ОКExtendedTooltip" id="15"/>
+				<ExtendedTooltip name="ОКРасширеннаяПодсказка" id="15"/>
 			</Button>
 			<Button name="Отмена" id="5">
 				<Type>CommandBarButton</Type>
 				<GroupHorizontalAlign>Left</GroupHorizontalAlign>
 				<CommandName>Form.Command.Отмена</CommandName>
-				<ExtendedTooltip name="ОтменаExtendedTooltip" id="16"/>
+				<ExtendedTooltip name="ОтменаРасширеннаяПодсказка" id="16"/>
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
@@ -73,7 +73,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаВариантПравилаExtendedTooltip" id="18"/>
+			<ExtendedTooltip name="ГруппаВариантПравилаРасширеннаяПодсказка" id="18"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаВариант" id="57">
 					<Width>26</Width>
@@ -163,7 +163,7 @@
 					<VerticalSpacing>Half</VerticalSpacing>
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
-					<ExtendedTooltip name="ГруппаПравилаExtendedTooltip" id="20"/>
+					<ExtendedTooltip name="ГруппаПравилаРасширеннаяПодсказка" id="20"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаИзРеквизита" id="32">
 							<Title>
@@ -225,7 +225,7 @@
 								<xr:LoadTransparent>true</xr:LoadTransparent>
 							</ChoiceButtonPicture>
 							<ContextMenu name="ВычисляемоеВыражениеКонтекстноеМеню" id="14"/>
-							<ExtendedTooltip name="ВычисляемоеВыражениеExtendedTooltip" id="23"/>
+							<ExtendedTooltip name="ВычисляемоеВыражениеРасширеннаяПодсказка" id="23"/>
 							<Events>
 								<Event name="StartChoice">ВычисляемоеВыражениеНачалоВыбора</Event>
 							</Events>

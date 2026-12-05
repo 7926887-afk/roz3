@@ -95,6 +95,7 @@
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -288,7 +289,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ПараметрыПоложенияОПремированииРасширеннаяПодсказка" id="61"/>
 					<ChildItems>
 						<InputField name="ВариантИспользованияПоложенияДляМагазина" id="64">
@@ -338,7 +339,7 @@
 										<Table name="Магазины" id="17">
 											<Representation>List</Representation>
 											<DefaultItem>true</DefaultItem>
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>51</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -469,7 +470,7 @@
 									<ChildItems>
 										<Table name="ПравилаРасчетаПремий" id="38">
 											<Representation>List</Representation>
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>51</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>

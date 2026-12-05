@@ -167,6 +167,7 @@
 		<Event name="BeforeWrite">ПередЗаписью</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="URLProcessing">ОбработкаНавигационнойСсылки</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
@@ -715,9 +716,11 @@
 						<Table name="Запасы" id="18">
 							<Representation>List</Representation>
 							<SkipOnInput>false</SkipOnInput>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<InitialRowActivation>Activate</InitialRowActivation>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -817,6 +820,7 @@
 									</Popup>
 									<Button name="ЗапасыРежимГТД" id="679">
 										<Type>CommandBarButton</Type>
+										<Visible>false</Visible>
 										<CommandName>Form.Command.РежимГТД</CommandName>
 										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 										<ExtendedTooltip name="ЗапасыРежимГТДРасширеннаяПодсказка" id="680"/>
@@ -1487,26 +1491,66 @@
 									<ContextMenu name="ЗапасыЕстьВДокументеРеализацииКонтекстноеМеню" id="526"/>
 									<ExtendedTooltip name="ЗапасыЕстьВДокументеРеализацииРасширеннаяПодсказка" id="527"/>
 								</CheckBoxField>
-								<InputField name="ЗапасыСтранаПроисхождения" id="673">
-									<DataPath>Объект.Запасы.СтранаПроисхождения</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
-									<ContextMenu name="ЗапасыСтранаПроисхожденияКонтекстноеМеню" id="674"/>
-									<ExtendedTooltip name="ЗапасыСтранаПроисхожденияРасширеннаяПодсказка" id="675"/>
-									<Events>
-										<Event name="OnChange">ЗапасыСтранаПроисхожденияПриИзменении</Event>
-									</Events>
-								</InputField>
-								<InputField name="ЗапасыНомерГТД" id="822">
-									<DataPath>Объект.Запасы.НомерГТД</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
-									<ContextMenu name="ЗапасыНомерГТДКонтекстноеМеню" id="823"/>
-									<ExtendedTooltip name="ЗапасыНомерГТДРасширеннаяПодсказка" id="824"/>
-									<Events>
-										<Event name="OnChange">ЗапасыНомерГТДПриИзменении</Event>
-									</Events>
-								</InputField>
+								<ColumnGroup name="ЗапасыГруппаСтранаПроисхождения" id="1850">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа колонок "Страна происхождения"</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ЗапасыГруппаСтранаПроисхожденияРасширеннаяПодсказка" id="1851"/>
+									<ChildItems>
+										<InputField name="ЗапасыСтранаПроисхожденияДоИзменения" id="1852">
+											<DataPath>Объект.Запасы.СтранаПроисхожденияДоИзменения</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ShowInHeader>false</ShowInHeader>
+											<ShowInFooter>false</ShowInFooter>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ЗапасыСтранаПроисхожденияДоИзмененияКонтекстноеМеню" id="1853"/>
+											<ExtendedTooltip name="ЗапасыСтранаПроисхожденияДоИзмененияРасширеннаяПодсказка" id="1854"/>
+										</InputField>
+										<InputField name="ЗапасыСтранаПроисхождения" id="673">
+											<DataPath>Объект.Запасы.СтранаПроисхождения</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ЗапасыСтранаПроисхожденияКонтекстноеМеню" id="674"/>
+											<ExtendedTooltip name="ЗапасыСтранаПроисхожденияРасширеннаяПодсказка" id="675"/>
+											<Events>
+												<Event name="OnChange">ЗапасыСтранаПроисхожденияПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ЗапасыГруппаГТД" id="1844">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа колонок "ГТД"</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ЗапасыГруппаГТДРасширеннаяПодсказка" id="1845"/>
+									<ChildItems>
+										<InputField name="ЗапасыНомерГТДДоИзменения" id="1846">
+											<DataPath>Объект.Запасы.НомерГТДДоИзменения</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ShowInHeader>false</ShowInHeader>
+											<ShowInFooter>false</ShowInFooter>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ЗапасыНомерГТДДоИзмененияКонтекстноеМеню" id="1847"/>
+											<ExtendedTooltip name="ЗапасыНомерГТДДоИзмененияРасширеннаяПодсказка" id="1848"/>
+										</InputField>
+										<InputField name="ЗапасыНомерГТД" id="822">
+											<DataPath>Объект.Запасы.НомерГТД</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ЗапасыНомерГТДКонтекстноеМеню" id="823"/>
+											<ExtendedTooltip name="ЗапасыНомерГТДРасширеннаяПодсказка" id="824"/>
+											<Events>
+												<Event name="OnChange">ЗапасыНомерГТДПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
 								<ColumnGroup name="ЗапасыГруппаРНПТ" id="775">
 									<Title>
 										<v8:item>
@@ -1571,6 +1615,7 @@
 													<Events>
 														<Event name="StartChoice">ЗапасыРНПТНачалоВыбора</Event>
 														<Event name="Clearing">ЗапасыРНПТОчистка</Event>
+														<Event name="ChoiceProcessing">ЗапасыРНПТКорректировкаОбработкаВыбора</Event>
 													</Events>
 												</InputField>
 											</ChildItems>
@@ -2076,6 +2121,7 @@
 						</UsualGroup>
 						<Table name="Предоплата" id="243">
 							<Enabled>false</Enabled>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2385,6 +2431,7 @@
 					<ExtendedTooltip name="ГруппаПлатежныйКалендарьРасширеннаяПодсказка" id="562"/>
 					<ChildItems>
 						<Table name="ПлатежныйКалендарь" id="563">
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2779,7 +2826,7 @@
 					<HorizontalSpacing>OneAndHalf</HorizontalSpacing>
 					<VerticalSpacing>OneAndHalf</VerticalSpacing>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>false</ScrollOnCompress>
+					<ScrollOnCompress>true</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="193"/>
 					<ChildItems>
 						<UsualGroup name="Дополнительно" id="291">

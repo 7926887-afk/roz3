@@ -10,7 +10,6 @@
 		<ExcludedCommand>ExecuteAndClose</ExcludedCommand>
 		<ExcludedCommand>SetDeletionMark</ExcludedCommand>
 	</CommandSet>
-	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 		<ChildItems>
@@ -40,14 +39,14 @@
 				<Type>CommandBarButton</Type>
 				<SkipOnInput>false</SkipOnInput>
 				<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
-				<ExtendedTooltip name="ЗаписатьИЗакрытьРасширеннаяПодсказка" id="166"/>
+				<ExtendedTooltip name="ЗаписатьИЗакрытьExtendedTooltip" id="166"/>
 			</Button>
 			<Button name="Дополнительно" id="148">
 				<Type>CommandBarButton</Type>
 				<SkipOnInput>false</SkipOnInput>
 				<CommandName>Form.Command.Дополнительно</CommandName>
 				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-				<ExtendedTooltip name="ДополнительноРасширеннаяПодсказка" id="170"/>
+				<ExtendedTooltip name="ДополнительноExtendedTooltip" id="170"/>
 			</Button>
 			<Button name="ФормаПринятьКИсполнению" id="240">
 				<Type>CommandBarButton</Type>
@@ -63,7 +62,7 @@
 				<Type>CommandBarButton</Type>
 				<SkipOnInput>false</SkipOnInput>
 				<CommandName>Form.StandardCommand.Help</CommandName>
-				<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="171"/>
+				<ExtendedTooltip name="СправкаExtendedTooltip" id="171"/>
 			</Button>
 			<Button name="ИзменитьФорму" id="238">
 				<Type>CommandBarButton</Type>
@@ -130,16 +129,12 @@
 											<v8:content>Дата</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="249"/>
 									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="250"/>
 								</InputField>
 								<InputField name="Номер" id="251">
 									<DataPath>Объект.Number</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="252"/>
@@ -160,9 +155,7 @@
 											<v8:content>Срок исполнения</v8:content>
 										</v8:item>
 									</ToolTip>
-									<EditMode>EnterOnInput</EditMode>
 									<FooterHorizontalAlign>Left</FooterHorizontalAlign>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="СрокИсполненияКонтекстноеМеню" id="255"/>
 									<ExtendedTooltip name="СрокИсполненияРасширеннаяПодсказка" id="256"/>
@@ -220,14 +213,11 @@
 											<Group>HorizontalIfPossible</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаФизическоеЛицоРасширеннаяПодсказка" id="362"/>
 											<ChildItems>
 												<LabelField name="ЗаданиеФизическоеЛицо" id="352">
 													<DataPath>Задание.ФизическоеЛицо</DataPath>
 													<TitleLocation>None</TitleLocation>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Hiperlink>true</Hiperlink>
 													<ContextMenu name="ЗаданиеФизическоеЛицоКонтекстноеМеню" id="353"/>
 													<ExtendedTooltip name="ЗаданиеФизическоеЛицоРасширеннаяПодсказка" id="354"/>
@@ -244,27 +234,20 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаФИОРасширеннаяПодсказка" id="332"/>
 											<ChildItems>
 												<LabelField name="ЗаданиеФамилия" id="319">
 													<DataPath>Задание.Фамилия</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеФамилияКонтекстноеМеню" id="320"/>
 													<ExtendedTooltip name="ЗаданиеФамилияРасширеннаяПодсказка" id="321"/>
 												</LabelField>
 												<LabelField name="ЗаданиеИмя" id="322">
 													<DataPath>Задание.Имя</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеИмяКонтекстноеМеню" id="323"/>
 													<ExtendedTooltip name="ЗаданиеИмяРасширеннаяПодсказка" id="324"/>
 												</LabelField>
 												<LabelField name="ЗаданиеОтчество" id="325">
 													<DataPath>Задание.Отчество</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеОтчествоКонтекстноеМеню" id="326"/>
 													<ExtendedTooltip name="ЗаданиеОтчествоРасширеннаяПодсказка" id="327"/>
 												</LabelField>
@@ -280,7 +263,6 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаДокументРасширеннаяПодсказка" id="343"/>
 											<ChildItems>
 												<LabelField name="ЗаданиеВидДокумента" id="333">
@@ -291,8 +273,6 @@
 															<v8:content>Вид документа</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеВидДокументаКонтекстноеМеню" id="334"/>
 													<ExtendedTooltip name="ЗаданиеВидДокументаРасширеннаяПодсказка" id="335"/>
 												</LabelField>
@@ -304,8 +284,6 @@
 															<v8:content>Серия</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеСерияДокументаКонтекстноеМеню" id="337"/>
 													<ExtendedTooltip name="ЗаданиеСерияДокументаРасширеннаяПодсказка" id="338"/>
 												</LabelField>
@@ -317,8 +295,6 @@
 															<v8:content>Номер</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеНомерДокументаКонтекстноеМеню" id="340"/>
 													<ExtendedTooltip name="ЗаданиеНомерДокументаРасширеннаяПодсказка" id="341"/>
 												</LabelField>
@@ -330,8 +306,6 @@
 															<v8:content>Кем выдан</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеКемВыданКонтекстноеМеню" id="345"/>
 													<ExtendedTooltip name="ЗаданиеКемВыданРасширеннаяПодсказка" id="346"/>
 												</LabelField>
@@ -343,8 +317,6 @@
 															<v8:content>Код подразделения</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеКодПодразделенияКонтекстноеМеню" id="356"/>
 													<ExtendedTooltip name="ЗаданиеКодПодразделенияРасширеннаяПодсказка" id="357"/>
 												</LabelField>
@@ -356,8 +328,6 @@
 															<v8:content>Дата выдачи</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеДокументДатаВыдачиКонтекстноеМеню" id="387"/>
 													<ExtendedTooltip name="ЗаданиеДокументДатаВыдачиРасширеннаяПодсказка" id="388"/>
 												</LabelField>
@@ -373,27 +343,20 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаКонтактыРасширеннаяПодсказка" id="348"/>
 											<ChildItems>
 												<LabelField name="ЗаданиеНомерМобильногоТелефона" id="328">
 													<DataPath>Задание.НомерМобильногоТелефона</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеНомерМобильногоТелефонаКонтекстноеМеню" id="329"/>
 													<ExtendedTooltip name="ЗаданиеНомерМобильногоТелефонаРасширеннаяПодсказка" id="330"/>
 												</LabelField>
 												<LabelField name="ЗаданиеEmail" id="396">
 													<DataPath>Задание.Email</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеEmailКонтекстноеМеню" id="397"/>
 													<ExtendedTooltip name="ЗаданиеEmailРасширеннаяПодсказка" id="398"/>
 												</LabelField>
 												<LabelField name="ЗаданиеАдрес" id="349">
 													<DataPath>Задание.АдресРегистрации</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>true</HorizontalStretch>
 													<VerticalStretch>false</VerticalStretch>
 													<ContextMenu name="ЗаданиеАдресКонтекстноеМеню" id="350"/>
@@ -401,8 +364,6 @@
 												</LabelField>
 												<LabelField name="ЗаданиеАдресМестаПроживания" id="375">
 													<DataPath>Задание.АдресМестаПроживания</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>true</HorizontalStretch>
 													<VerticalStretch>false</VerticalStretch>
 													<ContextMenu name="ЗаданиеАдресМестаПроживанияКонтекстноеМеню" id="376"/>
@@ -420,7 +381,6 @@
 											<Group>HorizontalIfPossible</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаКомментарийСотрудникаРасширеннаяПодсказка" id="364"/>
 											<ChildItems>
 												<LabelDecoration name="КомментарийСотрудника" id="372">
@@ -445,14 +405,11 @@
 											<Group>HorizontalIfPossible</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаИННРасширеннаяПодсказка" id="400"/>
 											<ChildItems>
 												<LabelField name="ЗаданиеИНН" id="401">
 													<DataPath>Задание.ИНН</DataPath>
 													<TitleLocation>None</TitleLocation>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеИННКонтекстноеМеню" id="402"/>
 													<ExtendedTooltip name="ЗаданиеИННРасширеннаяПодсказка" id="403"/>
 												</LabelField>
@@ -468,14 +425,11 @@
 											<Group>HorizontalIfPossible</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаСНИЛСРасширеннаяПодсказка" id="405"/>
 											<ChildItems>
 												<LabelField name="ЗаданиеСНИЛС" id="406">
 													<DataPath>Задание.СНИЛС</DataPath>
 													<TitleLocation>None</TitleLocation>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаданиеСНИЛСКонтекстноеМеню" id="407"/>
 													<ExtendedTooltip name="ЗаданиеСНИЛСРасширеннаяПодсказка" id="408"/>
 												</LabelField>
@@ -491,7 +445,6 @@
 											<Group>AlwaysHorizontal</Group>
 											<VerticalAlign>Bottom</VerticalAlign>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаФотографияРасширеннаяПодсказка" id="410"/>
 											<ChildItems>
 												<PictureField name="АдресНовойФотографии" id="417">
@@ -503,8 +456,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>None</TitleLocation>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<Height>4</Height>
 													<HorizontalStretch>false</HorizontalStretch>
@@ -574,7 +525,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>WeakSeparation</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ThroughAlign>Use</ThroughAlign>
 									<ExtendedTooltip name="ГруппаФайлыРасширеннаяПодсказка" id="266"/>
 								</UsualGroup>
@@ -610,7 +560,6 @@
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>WeakSeparation</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаОтветРасширеннаяПодсказка" id="284"/>
 							<ChildItems>
 								<UsualGroup name="ГруппаШаблонОтвета" id="389">
@@ -634,8 +583,6 @@
 													<v8:content>Типовой ответ</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<QuickChoice>true</QuickChoice>
 											<ChoiceParameterLinks>
 												<xr:Link>
@@ -668,8 +615,6 @@
 								<InputField name="Комментарий" id="288">
 									<DataPath>Задание.ОтветПоЗаявке</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<AutoMaxHeight>false</AutoMaxHeight>
 									<MaxHeight>5</MaxHeight>
@@ -719,8 +664,6 @@
 										<LabelField name="ПредставлениеФайлаОтвета" id="298">
 											<DataPath>ПредставлениеФайлаОтвета</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПредставлениеФайлаОтветаКонтекстноеМеню" id="299"/>
 											<ExtendedTooltip name="ПредставлениеФайлаОтветаРасширеннаяПодсказка" id="300"/>
 											<Events>
@@ -760,8 +703,6 @@
 							<ChildItems>
 								<InputField name="ЗаданиеКомментарий" id="311">
 									<DataPath>Задание.Комментарий</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗаданиеКомментарийКонтекстноеМеню" id="312"/>
 									<ExtendedTooltip name="ЗаданиеКомментарийРасширеннаяПодсказка" id="313"/>
 								</InputField>
@@ -774,9 +715,7 @@
 											<v8:content>Исполнитель</v8:content>
 										</v8:item>
 									</ToolTip>
-									<EditMode>EnterOnInput</EditMode>
 									<FooterHorizontalAlign>Left</FooterHorizontalAlign>
-									<AutoEditMode>true</AutoEditMode>
 									<DropListButton>false</DropListButton>
 									<ChoiceButton>true</ChoiceButton>
 									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
@@ -811,7 +750,6 @@
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
 							<Representation>WeakSeparation</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаИсторияЗаявкиРасширеннаяПодсказка" id="381"/>
 						</UsualGroup>
 					</ChildItems>

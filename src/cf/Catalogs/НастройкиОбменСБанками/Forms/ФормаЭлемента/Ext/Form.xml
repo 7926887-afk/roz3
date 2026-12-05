@@ -187,6 +187,9 @@
 							<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 							<ContextMenu name="ДействуетКонтекстноеМеню" id="949"/>
 							<ExtendedTooltip name="ДействуетРасширеннаяПодсказка" id="950"/>
+							<Events>
+								<Event name="OnChange">ДействуетПриИзменении</Event>
+							</Events>
 						</CheckBoxField>
 					</ChildItems>
 				</UsualGroup>
@@ -1488,6 +1491,100 @@
 						</Table>
 					</ChildItems>
 				</Page>
+				<Page name="СтраницаДополнительныеБанки" id="1416">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные банки</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаДополнительныеБанкиРасширеннаяПодсказка" id="1417"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияОписаниеСпискаДополнительныхБанков" id="1418">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список банков, по которым доступна загрузка банковских выписок через текущую настройку</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияОписаниеСпискаДополнительныхБанковКонтекстноеМеню" id="1419"/>
+							<ExtendedTooltip name="ДекорацияОписаниеСпискаДополнительныхБанковРасширеннаяПодсказка" id="1420"/>
+						</LabelDecoration>
+						<Table name="ДополнительныеБанки" id="1421">
+							<ReadOnly>true</ReadOnly>
+							<SelectionMode>SingleRow</SelectionMode>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<RowActionsShowType>DontShow</RowActionsShowType>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ДополнительныеБанки</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДополнительныеБанкиКонтекстноеМеню" id="1422"/>
+							<AutoCommandBar name="ДополнительныеБанкиКоманднаяПанель" id="1423">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ДополнительныеБанкиДобавитьБанк" id="1450">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ДобавитьБанк</CommandName>
+										<ExtendedTooltip name="ДополнительныеБанкиДобавитьБанкРасширеннаяПодсказка" id="1451"/>
+									</Button>
+									<Button name="ДополнительныеБанкиУдалитьБанк" id="1452">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УдалитьБанк</CommandName>
+										<ExtendedTooltip name="ДополнительныеБанкиУдалитьБанкРасширеннаяПодсказка" id="1453"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ДополнительныеБанкиРасширеннаяПодсказка" id="1424"/>
+							<SearchStringAddition name="ДополнительныеБанкиСтрокаПоиска" id="1425">
+								<AdditionSource>
+									<Item>ДополнительныеБанки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДополнительныеБанкиСтрокаПоискаКонтекстноеМеню" id="1426"/>
+								<ExtendedTooltip name="ДополнительныеБанкиСтрокаПоискаРасширеннаяПодсказка" id="1427"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДополнительныеБанкиСостояниеПросмотра" id="1428">
+								<AdditionSource>
+									<Item>ДополнительныеБанки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДополнительныеБанкиСостояниеПросмотраКонтекстноеМеню" id="1429"/>
+								<ExtendedTooltip name="ДополнительныеБанкиСостояниеПросмотраРасширеннаяПодсказка" id="1430"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДополнительныеБанкиУправлениеПоиском" id="1431">
+								<AdditionSource>
+									<Item>ДополнительныеБанки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДополнительныеБанкиУправлениеПоискомКонтекстноеМеню" id="1432"/>
+								<ExtendedTooltip name="ДополнительныеБанкиУправлениеПоискомРасширеннаяПодсказка" id="1433"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДополнительныеБанкиНомерСтроки" id="1442">
+									<DataPath>Объект.ДополнительныеБанки.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="ДополнительныеБанкиНомерСтрокиКонтекстноеМеню" id="1443"/>
+									<ExtendedTooltip name="ДополнительныеБанкиНомерСтрокиРасширеннаяПодсказка" id="1444"/>
+								</LabelField>
+								<InputField name="ДополнительныеБанкиБанк" id="1446">
+									<DataPath>Объект.ДополнительныеБанки.Банк</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ДополнительныеБанкиБанкКонтекстноеМеню" id="1447"/>
+									<ExtendedTooltip name="ДополнительныеБанкиБанкРасширеннаяПодсказка" id="1448"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
 			</ChildItems>
 		</Pages>
 		<InputField name="Комментарий" id="136">
@@ -1778,6 +1875,29 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
+		<Attribute name="ДоступноПолучениеВыписокИзДругихБанков" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступно получение выписок из других банков</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="БанкиДляЗагрузкиВыписки" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Банки для загрузки выписки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ЗагрузитьСертификат" id="3">
@@ -1888,6 +2008,30 @@
 				</v8:item>
 			</Title>
 			<Action>УдалитьСохраненныйПароль</Action>
+		</Command>
+		<Command name="ДобавитьБанк" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДобавитьБанк</Action>
+		</Command>
+		<Command name="УдалитьБанк" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить банк</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УдалитьБанк</Action>
 		</Command>
 	</Commands>
 </Form>

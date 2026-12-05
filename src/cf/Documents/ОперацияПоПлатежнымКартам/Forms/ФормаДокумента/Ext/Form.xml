@@ -176,6 +176,7 @@
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -274,6 +275,12 @@
 											<AutoEditMode>true</AutoEditMode>
 											<ChoiceParameters>
 												<app:item name="Отбор.ДляОплатыСБП">
+													<app:value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xs:boolean">false</Value>
+													</app:value>
+												</app:item>
+												<app:item name="Отбор.Недействителен">
 													<app:value xsi:type="FormChoiceListDesTimeValue">
 														<Presentation/>
 														<Value xsi:type="xs:boolean">false</Value>
@@ -940,7 +947,7 @@
 						<Table name="РасшифровкаПлатежа" id="38">
 							<Representation>List</Representation>
 							<SkipOnInput>false</SkipOnInput>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>

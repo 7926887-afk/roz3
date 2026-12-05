@@ -34,6 +34,7 @@
 					<v8:content>Группа1</v8:content>
 				</v8:item>
 			</Title>
+			<Group>Vertical</Group>
 			<VerticalSpacing>Double</VerticalSpacing>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
@@ -46,6 +47,7 @@
 							<v8:content>Группа осовное</v8:content>
 						</v8:item>
 					</Title>
+					<Group>Vertical</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
 					<ExtendedTooltip name="ГруппаОсовноеРасширеннаяПодсказка" id="34"/>
@@ -223,6 +225,24 @@
 							<ContextMenu name="СуммаАкцизаКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="СуммаАкцизаРасширеннаяПодсказка" id="18"/>
 						</InputField>
+						<CheckBoxField name="МаркируемаяПродукцияЗаявлениеОВвозе" id="37">
+							<DataPath>МаркируемаяПродукция</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Продукция, маркируемая федеральными и учетно-контрольными марками</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="МаркируемаяПродукцияЗаявлениеОВвозеКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="МаркируемаяПродукцияЗаявлениеОВвозеРасширеннаяПодсказка" id="39">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Сумма акциза по товарам, маркируемым федеральными и учетно-контрольными специальными марками (ФСМ и УКСФ), уплачивается в ФТС (п. 1 ст. 186 НК РФ, п. 27 Протокола № 18 к Договору о ЕАЭС)</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</CheckBoxField>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаДОПП" id="22">
@@ -262,6 +282,12 @@
 						</InputField>
 						<CheckBoxField name="МаркируемаяПродукция" id="30">
 							<DataPath>МаркируемаяПродукция</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Маркируемая продукция (в т.ч. федеральными и учетно-контрольными марками)</v8:content>
+								</v8:item>
+							</Title>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
 							<ContextMenu name="МаркируемаяПродукцияКонтекстноеМеню" id="31"/>
@@ -269,7 +295,7 @@
 								<Title formatted="false">
 									<v8:item>
 										<v8:lang>ru</v8:lang>
-										<v8:content>По маркируемой продукции сумма акциза уплачивается в ФТС и не включается в сумму обеспечительного платежа.</v8:content>
+										<v8:content>Сумма акциза по маркируемым товарам не входит в состав обеспечительного платежа (ОП) (пп. 4 п. 1 ст. 3 Закона от 17.04.2026 № 101-ФЗ)</v8:content>
 									</v8:item>
 								</Title>
 							</ExtendedTooltip>

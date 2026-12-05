@@ -535,13 +535,13 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="295"/>
 					<ChildItems>
 						<Table name="Запасы" id="40">
 							<Representation>List</Representation>
 							<SkipOnInput>false</SkipOnInput>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -568,6 +568,11 @@
 							</ContextMenu>
 							<AutoCommandBar name="ЗапасыКоманднаяПанель" id="42">
 								<ChildItems>
+									<Button name="Добавить" id="440">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="441"/>
+									</Button>
 									<ButtonGroup name="ЗапасыФлажки" id="833">
 										<Title>
 											<v8:item>
@@ -581,6 +586,7 @@
 												<v8:content>Запасы флажки</v8:content>
 											</v8:item>
 										</ToolTip>
+										<Representation>Compact</Representation>
 										<ExtendedTooltip name="ЗапасыФлажкиРасширеннаяПодсказка" id="834"/>
 										<ChildItems>
 											<Button name="ЗапасыУстановитьФлажки" id="835">
@@ -599,7 +605,7 @@
 												<Title>
 													<v8:item>
 														<v8:lang>ru</v8:lang>
-														<v8:content>Изменить выделенные</v8:content>
+														<v8:content>Изменить</v8:content>
 													</v8:item>
 												</Title>
 												<ToolTip>
@@ -612,11 +618,6 @@
 											</Popup>
 										</ChildItems>
 									</ButtonGroup>
-									<Button name="Добавить" id="440">
-										<Type>CommandBarButton</Type>
-										<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
-										<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="441"/>
-									</Button>
 									<ButtonGroup name="Группа2" id="454">
 										<Representation>Compact</Representation>
 										<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="455"/>
@@ -1008,7 +1009,7 @@
 					<HorizontalSpacing>Double</HorizontalSpacing>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>ЗаголовокСтраницыПлатежныйКалендарь</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаПлатежныйКалендарьРасширеннаяПодсказка" id="631"/>
 					<ChildItems>
 						<UsualGroup name="ПлатежныйКалендарьШапка" id="997">
@@ -1436,7 +1437,7 @@
 							</ChildItems>
 						</UsualGroup>
 						<Table name="СписокПлатежныйКалендарь" id="666">
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3087,7 +3088,7 @@
 				<Index>3</Index>
 			</Item>
 			<Item>
-				<Command>Document.ЗаявлениеОВвозеТоваров.Command.ДокументОПредстоящейПоставке</Command>
+				<Command>Document.ЗаявлениеОВвозеТоваров.StandardCommand.CreateBasedOn</Command>
 				<Type>Auto</Type>
 				<DefaultVisible>false</DefaultVisible>
 				<Visible>

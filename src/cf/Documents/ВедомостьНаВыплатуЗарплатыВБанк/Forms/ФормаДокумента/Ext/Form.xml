@@ -479,6 +479,13 @@
 											<ContextMenu name="СоставФизическоеЛицоКонтекстноеМеню" id="232"/>
 											<ExtendedTooltip name="СоставФизическоеЛицоРасширеннаяПодсказка" id="233"/>
 										</InputField>
+										<InputField name="СоставИНН" id="448">
+											<DataPath>Объект.Состав.ИНН</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="СоставИННКонтекстноеМеню" id="449"/>
+											<ExtendedTooltip name="СоставИННРасширеннаяПодсказка" id="450"/>
+										</InputField>
 										<ColumnGroup name="СпособЗачисленияГруппа" id="299">
 											<Title>
 												<v8:item>
@@ -544,6 +551,15 @@
 															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="СоставСНИЛСКонтекстноеМеню" id="310"/>
 															<ExtendedTooltip name="СоставСНИЛСРасширеннаяПодсказка" id="311"/>
+														</InputField>
+														<InputField name="СоставНомерЛицевогоСчетаЦР" id="451">
+															<DataPath>Объект.Состав.НомерЛицевогоСчетаЦР</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<ShowInFooter>false</ShowInFooter>
+															<AutoEditMode>true</AutoEditMode>
+															<ContextMenu name="СоставНомерЛицевогоСчетаЦРКонтекстноеМеню" id="452"/>
+															<ExtendedTooltip name="СоставНомерЛицевогоСчетаЦРРасширеннаяПодсказка" id="453"/>
 														</InputField>
 														<ColumnGroup name="ТелефонГруппа" id="312">
 															<Title>
@@ -989,6 +1005,17 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Используется электронный обмен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗарплатныйПроектПоддерживаетВыгрузкуИНН" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зарплатный проект поддерживает выгрузку ИНН</v8:content>
 				</v8:item>
 			</Title>
 			<Type>

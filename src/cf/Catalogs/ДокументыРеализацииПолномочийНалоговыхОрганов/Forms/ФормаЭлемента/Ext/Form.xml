@@ -609,80 +609,199 @@
 							<ExtendedTooltip name="ГруппаКвитанцияОПрисвоенииРНПТРасширеннаяПодсказка" id="291"/>
 							<ChildItems>
 								<LabelField name="ВидУведомления" id="292">
-									<DataPath>Объект.ВидУведомления</DataPath>
+									<DataPath>ВидУведомления</DataPath>
 									<AutoMaxWidth>false</AutoMaxWidth>
-									<Height>2</Height>
 									<VerticalStretch>false</VerticalStretch>
 									<ContextMenu name="ВидУведомленияКонтекстноеМеню" id="293"/>
 									<ExtendedTooltip name="ВидУведомленияРасширеннаяПодсказка" id="294"/>
 								</LabelField>
-								<LabelField name="НомерУведомления" id="295">
-									<DataPath>Объект.НомерУведомления</DataPath>
-									<ContextMenu name="НомерУведомленияКонтекстноеМеню" id="296"/>
-									<ExtendedTooltip name="НомерУведомленияРасширеннаяПодсказка" id="297"/>
-								</LabelField>
-								<LabelField name="ДатаУведомления" id="298">
-									<DataPath>Объект.ДатаУведомления</DataPath>
-									<ContextMenu name="ДатаУведомленияКонтекстноеМеню" id="299"/>
-									<ExtendedTooltip name="ДатаУведомленияРасширеннаяПодсказка" id="300"/>
+								<UsualGroup name="ГруппаНомерДатаУведомления" id="1239">
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаНомерДатаУведомленияРасширеннаяПодсказка" id="1240"/>
+									<ChildItems>
+										<LabelField name="НомерУведомления" id="295">
+											<DataPath>Объект.НомерУведомления</DataPath>
+											<ContextMenu name="НомерУведомленияКонтекстноеМеню" id="296"/>
+											<ExtendedTooltip name="НомерУведомленияРасширеннаяПодсказка" id="297"/>
+										</LabelField>
+										<LabelField name="ДатаУведомления" id="298">
+											<DataPath>Объект.ДатаУведомления</DataPath>
+											<ContextMenu name="ДатаУведомленияКонтекстноеМеню" id="299"/>
+											<ExtendedTooltip name="ДатаУведомленияРасширеннаяПодсказка" id="300"/>
+										</LabelField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаНомерДатаСопроводительногоДокумента" id="1241">
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа номер дата сопроводительного документа</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаНомерДатаСопроводительногоДокументаРасширеннаяПодсказка" id="1242"/>
+									<ChildItems>
+										<LabelField name="НомерСопроводительногоДокумента" id="1243">
+											<DataPath>Объект.НомерСопроводительногоДокумента</DataPath>
+											<ContextMenu name="НомерСопроводительногоДокументаКонтекстноеМеню" id="1244"/>
+											<ExtendedTooltip name="НомерСопроводительногоДокументаРасширеннаяПодсказка" id="1245"/>
+										</LabelField>
+										<LabelField name="ДатаСопроводительногоДокумента" id="1247">
+											<DataPath>Объект.ДатаСопроводительногоДокумента</DataPath>
+											<ContextMenu name="ДатаСопроводительногоДокументаКонтекстноеМеню" id="1248"/>
+											<ExtendedTooltip name="ДатаСопроводительногоДокументаРасширеннаяПодсказка" id="1249"/>
+										</LabelField>
+									</ChildItems>
+								</UsualGroup>
+								<LabelField name="ИдентификаторСопроводительногоДокумента" id="1251">
+									<DataPath>Объект.ИдентификаторСопроводительногоДокумента</DataPath>
+									<ContextMenu name="ИдентификаторСопроводительногоДокументаКонтекстноеМеню" id="1252"/>
+									<ExtendedTooltip name="ИдентификаторСопроводительногоДокументаРасширеннаяПодсказка" id="1253"/>
 								</LabelField>
 								<LabelField name="РНПТ" id="301">
 									<DataPath>Объект.РНПТ</DataPath>
 									<ContextMenu name="РНПТКонтекстноеМеню" id="302"/>
 									<ExtendedTooltip name="РНПТРасширеннаяПодсказка" id="303"/>
 								</LabelField>
-								<UsualGroup name="ГруппаРеквизитыСобственникаТовараЮЛ" id="304">
-									<Group>Vertical</Group>
-									<Behavior>Usual</Behavior>
-									<Representation>None</Representation>
-									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаРеквизитыСобственникаТовараЮЛРасширеннаяПодсказка" id="305"/>
+								<LabelField name="Собственник" id="1255">
+									<DataPath>Собственник</DataPath>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="СобственникКонтекстноеМеню" id="1256"/>
+									<ExtendedTooltip name="СобственникРасширеннаяПодсказка" id="1257"/>
+								</LabelField>
+								<Table name="СписокРНПТ" id="1259">
+									<Representation>List</Representation>
+									<CommandBarLocation>None</CommandBarLocation>
+									<ReadOnly>true</ReadOnly>
+									<SelectionMode>SingleRow</SelectionMode>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<DataPath>СписокРНПТ</DataPath>
+									<RowPictureDataPath>~СписокРНПТ.DefaultPicture</RowPictureDataPath>
+									<CommandSet>
+										<ExcludedCommand>CancelSearch</ExcludedCommand>
+										<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+										<ExcludedCommand>Find</ExcludedCommand>
+										<ExcludedCommand>FindByCurrentValue</ExcludedCommand>
+										<ExcludedCommand>SearchEverywhere</ExcludedCommand>
+										<ExcludedCommand>SelectAll</ExcludedCommand>
+									</CommandSet>
+									<ShowCommandBar>false</ShowCommandBar>
+									<AutoRefresh>false</AutoRefresh>
+									<AutoRefreshPeriod>60</AutoRefreshPeriod>
+									<Period>
+										<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+										<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+										<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+									</Period>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<RestoreCurrentRow>false</RestoreCurrentRow>
+									<TopLevelParent xsi:nil="true"/>
+									<ShowRoot>true</ShowRoot>
+									<AllowRootChoice>false</AllowRootChoice>
+									<UpdateOnDataChange>Auto</UpdateOnDataChange>
+									<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+									<ContextMenu name="СписокРНПТКонтекстноеМеню" id="1260"/>
+									<AutoCommandBar name="СписокРНПТКоманднаяПанель" id="1261"/>
+									<ExtendedTooltip name="СписокРНПТРасширеннаяПодсказка" id="1262"/>
+									<SearchStringAddition name="СписокРНПТСтрокаПоиска" id="1263">
+										<AdditionSource>
+											<Item>СписокРНПТ</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокРНПТСтрокаПоискаКонтекстноеМеню" id="1264"/>
+										<ExtendedTooltip name="СписокРНПТСтрокаПоискаРасширеннаяПодсказка" id="1265"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="СписокРНПТСостояниеПросмотра" id="1266">
+										<AdditionSource>
+											<Item>СписокРНПТ</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокРНПТСостояниеПросмотраКонтекстноеМеню" id="1267"/>
+										<ExtendedTooltip name="СписокРНПТСостояниеПросмотраРасширеннаяПодсказка" id="1268"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="СписокРНПТУправлениеПоиском" id="1269">
+										<AdditionSource>
+											<Item>СписокРНПТ</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокРНПТУправлениеПоискомКонтекстноеМеню" id="1270"/>
+										<ExtendedTooltip name="СписокРНПТУправлениеПоискомРасширеннаяПодсказка" id="1271"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="Selection">СписокРНПТВыбор</Event>
+									</Events>
 									<ChildItems>
-										<LabelField name="НаименованиеСобственника" id="306">
-											<DataPath>Объект.НаименованиеСобственника</DataPath>
-											<AutoMaxWidth>false</AutoMaxWidth>
-											<ContextMenu name="НаименованиеСобственникаКонтекстноеМеню" id="307"/>
-											<ExtendedTooltip name="НаименованиеСобственникаРасширеннаяПодсказка" id="308"/>
+										<LabelField name="СписокРНПТРНПТ" id="1300">
+											<DataPath>СписокРНПТ.РНПТ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="СписокРНПТРНПТКонтекстноеМеню" id="1301"/>
+											<ExtendedTooltip name="СписокРНПТРНПТРасширеннаяПодсказка" id="1302"/>
 										</LabelField>
-										<LabelField name="ИННСобственника" id="309">
-											<DataPath>Объект.ИННСобственника</DataPath>
-											<ContextMenu name="ИННСобственникаКонтекстноеМеню" id="310"/>
-											<ExtendedTooltip name="ИННСобственникаРасширеннаяПодсказка" id="311"/>
+										<LabelField name="СписокРНПТТНВЭД" id="1308">
+											<DataPath>СписокРНПТ.ТНВЭД</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="СписокРНПТТНВЭДКонтекстноеМеню" id="1309"/>
+											<ExtendedTooltip name="СписокРНПТТНВЭДРасширеннаяПодсказка" id="1310"/>
 										</LabelField>
-										<LabelField name="КППСобственника" id="312">
-											<DataPath>Объект.КППСобственника</DataPath>
-											<ContextMenu name="КППСобственникаКонтекстноеМеню" id="313"/>
-											<ExtendedTooltip name="КППСобственникаРасширеннаяПодсказка" id="314"/>
+										<LabelField name="СписокРНПТНаименованиеТовара" id="1284">
+											<DataPath>СписокРНПТ.НаименованиеТовара</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="СписокРНПТНаименованиеТовараКонтекстноеМеню" id="1285"/>
+											<ExtendedTooltip name="СписокРНПТНаименованиеТовараРасширеннаяПодсказка" id="1286"/>
 										</LabelField>
-									</ChildItems>
-								</UsualGroup>
-								<UsualGroup name="ГруппаРеквизитыСобственникаТовараФЛ" id="315">
-									<Group>Vertical</Group>
-									<Behavior>Usual</Behavior>
-									<Representation>None</Representation>
-									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаРеквизитыСобственникаТовараФЛРасширеннаяПодсказка" id="316"/>
-									<ChildItems>
-										<LabelField name="ФИОСобственника" id="317">
-											<DataPath>Объект.ФИОСобственника</DataPath>
+										<LabelField name="СписокРНПТНомерДоговора" id="1288">
+											<DataPath>СписокРНПТ.НомерДоговора</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="СписокРНПТНомерДоговораКонтекстноеМеню" id="1289"/>
+											<ExtendedTooltip name="СписокРНПТНомерДоговораРасширеннаяПодсказка" id="1290"/>
+										</LabelField>
+										<LabelField name="СписокРНПТНомерСпецификации" id="1292">
+											<DataPath>СписокРНПТ.НомерСпецификации</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="СписокРНПТНомерСпецификацииКонтекстноеМеню" id="1293"/>
+											<ExtendedTooltip name="СписокРНПТНомерСпецификацииРасширеннаяПодсказка" id="1294"/>
+										</LabelField>
+										<LabelField name="СписокРНПТНомерТовара" id="1296">
+											<DataPath>СписокРНПТ.НомерТовара</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="СписокРНПТНомерТовараКонтекстноеМеню" id="1297"/>
+											<ExtendedTooltip name="СписокРНПТНомерТовараРасширеннаяПодсказка" id="1298"/>
+										</LabelField>
+										<LabelField name="СписокРНПТТекстКоличестваОшибок" id="1304">
+											<DataPath>СписокРНПТ.ТекстКоличестваОшибок</DataPath>
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>Фамилия, имя, отчество собственника</v8:content>
+													<v8:content>Ошибки</v8:content>
 												</v8:item>
 											</Title>
-											<AutoMaxWidth>false</AutoMaxWidth>
-											<ContextMenu name="ФИОСобственникаКонтекстноеМеню" id="318"/>
-											<ExtendedTooltip name="ФИОСобственникаРасширеннаяПодсказка" id="319"/>
-										</LabelField>
-										<LabelField name="ИННФЛСобственника" id="320">
-											<DataPath>Объект.ИННСобственника</DataPath>
-											<ContextMenu name="ИННФЛСобственникаКонтекстноеМеню" id="321"/>
-											<ExtendedTooltip name="ИННФЛСобственникаРасширеннаяПодсказка" id="322"/>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<Font ref="style:TextLevel3" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
+											<ContextMenu name="СписокРНПТТекстКоличестваОшибокКонтекстноеМеню" id="1305"/>
+											<ExtendedTooltip name="СписокРНПТТекстКоличестваОшибокРасширеннаяПодсказка" id="1306"/>
 										</LabelField>
 									</ChildItems>
-								</UsualGroup>
+								</Table>
 								<Table name="ОшибкиНСП" id="323">
+									<Representation>List</Representation>
+									<CommandBarLocation>None</CommandBarLocation>
 									<ReadOnly>true</ReadOnly>
 									<SelectionMode>SingleRow</SelectionMode>
 									<RowSelectionMode>Cell</RowSelectionMode>
@@ -709,6 +828,7 @@
 										<ExcludedCommand>SortListAsc</ExcludedCommand>
 										<ExcludedCommand>SortListDesc</ExcludedCommand>
 									</CommandSet>
+									<ShowCommandBar>false</ShowCommandBar>
 									<RowFilter xsi:nil="true"/>
 									<ContextMenu name="ОшибкиНСПКонтекстноеМеню" id="324"/>
 									<AutoCommandBar name="ОшибкиНСПКоманднаяПанель" id="325"/>
@@ -799,82 +919,45 @@
 										<Event name="Click">СсылкаНаQRКодНажатие</Event>
 									</Events>
 								</LabelField>
-								<LabelField name="НомерДОПП" id="872">
-									<DataPath>Объект.НомерУведомления</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Номер ДОПП</v8:content>
-										</v8:item>
-									</Title>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<ContextMenu name="НомерДОППКонтекстноеМеню" id="873"/>
-									<ExtendedTooltip name="НомерДОППРасширеннаяПодсказка" id="874"/>
-								</LabelField>
-								<LabelField name="ДатаДОПП" id="876">
-									<DataPath>Объект.ДатаУведомления</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Дата ДОПП</v8:content>
-										</v8:item>
-									</Title>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<ContextMenu name="ДатаДОППКонтекстноеМеню" id="877"/>
-									<ExtendedTooltip name="ДатаДОППРасширеннаяПодсказка" id="878"/>
-								</LabelField>
-								<UsualGroup name="ГруппаРеквизитыНалогоплательщикаЮЛ" id="880">
-									<Group>Vertical</Group>
+								<UsualGroup name="ГруппаНомерДатаДОПП" id="1312">
+									<Group>AlwaysHorizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаРеквизитыНалогоплательщикаЮЛРасширеннаяПодсказка" id="881"/>
+									<ExtendedTooltip name="ГруппаНомерДатаДОППРасширеннаяПодсказка" id="1313"/>
 									<ChildItems>
-										<LabelField name="НаименованиеНалогоплательщика" id="882">
-											<DataPath>Объект.НаименованиеСобственника</DataPath>
-											<AutoMaxWidth>false</AutoMaxWidth>
-											<ContextMenu name="НаименованиеНалогоплательщикаКонтекстноеМеню" id="883"/>
-											<ExtendedTooltip name="НаименованиеНалогоплательщикаРасширеннаяПодсказка" id="884"/>
-										</LabelField>
-										<LabelField name="ИНННалогоплательщика" id="886">
-											<DataPath>Объект.ИННСобственника</DataPath>
-											<ContextMenu name="ИНННалогоплательщикаКонтекстноеМеню" id="887"/>
-											<ExtendedTooltip name="ИНННалогоплательщикаРасширеннаяПодсказка" id="888"/>
-										</LabelField>
-										<LabelField name="КППНалогоплательщика" id="890">
-											<DataPath>Объект.КППСобственника</DataPath>
-											<ContextMenu name="КППНалогоплательщикаКонтекстноеМеню" id="891"/>
-											<ExtendedTooltip name="КППНалогоплательщикаРасширеннаяПодсказка" id="892"/>
-										</LabelField>
-									</ChildItems>
-								</UsualGroup>
-								<UsualGroup name="ГруппаРеквизитыНалогоплательщикаФЛ" id="894">
-									<Group>Vertical</Group>
-									<Behavior>Usual</Behavior>
-									<Representation>None</Representation>
-									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаРеквизитыНалогоплательщикаФЛРасширеннаяПодсказка" id="895"/>
-									<ChildItems>
-										<LabelField name="ФИОНалогоплательщика" id="896">
-											<DataPath>Объект.ФИОСобственника</DataPath>
+										<LabelField name="НомерДОПП" id="872">
+											<DataPath>Объект.НомерУведомления</DataPath>
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>Фамилия, имя, отчество налогоплательщика</v8:content>
+													<v8:content>Номер ДОПП</v8:content>
 												</v8:item>
 											</Title>
-											<AutoMaxWidth>false</AutoMaxWidth>
-											<ContextMenu name="ФИОНалогоплательщикаКонтекстноеМеню" id="897"/>
-											<ExtendedTooltip name="ФИОНалогоплательщикаРасширеннаяПодсказка" id="898"/>
+											<ContextMenu name="НомерДОППКонтекстноеМеню" id="873"/>
+											<ExtendedTooltip name="НомерДОППРасширеннаяПодсказка" id="874"/>
 										</LabelField>
-										<LabelField name="ИННФЛНалогоплательщика" id="900">
-											<DataPath>Объект.ИННСобственника</DataPath>
-											<ContextMenu name="ИННФЛНалогоплательщикаКонтекстноеМеню" id="901"/>
-											<ExtendedTooltip name="ИННФЛНалогоплательщикаРасширеннаяПодсказка" id="902"/>
+										<LabelField name="ДатаДОПП" id="876">
+											<DataPath>Объект.ДатаУведомления</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата ДОПП</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДатаДОППКонтекстноеМеню" id="877"/>
+											<ExtendedTooltip name="ДатаДОППРасширеннаяПодсказка" id="878"/>
 										</LabelField>
 									</ChildItems>
 								</UsualGroup>
+								<LabelField name="Налогоплательщик" id="1314">
+									<DataPath>Собственник</DataPath>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="НалогоплательщикКонтекстноеМеню" id="1315"/>
+									<ExtendedTooltip name="НалогоплательщикРасширеннаяПодсказка" id="1316"/>
+								</LabelField>
 								<Table name="ОшибкиКО" id="904">
+									<Representation>List</Representation>
 									<CommandBarLocation>None</CommandBarLocation>
 									<ReadOnly>true</ReadOnly>
 									<SelectionMode>SingleRow</SelectionMode>
@@ -1816,18 +1899,6 @@
 				<v8:Type>cfg:CatalogRef.ОписиВходящихДокументовИзНалоговыхОрганов</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="Вложения" id="2">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Вложения</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>v8:ValueListType</v8:Type>
-			</Type>
-			<Settings xsi:type="v8:TypeDescription"/>
-		</Attribute>
 		<Attribute name="КритическиеОшибки" id="5">
 			<Type>
 				<v8:Type>v8ui:FormattedString</v8:Type>
@@ -2308,6 +2379,233 @@
 			</Title>
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьСведенияРНПТ" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть сведения РНПТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоКвитанцияОПрисвоенииРНПТСПоддержкойДОПП" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это квитанция о присвоении РНПТ с поддержкой ДОПП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокРНПТ" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список РНПТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>СписокРНПТ.КоличествоОшибок</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ОшибкиНСП.РНПТ КАК РНПТ,
+	Количество(ОшибкиНСП.Ссылка) КАК КоличествоОшибок
+ПОМЕСТИТЬ ВТ_ОшибкиНСП
+ИЗ
+	Справочник.ДокументыРеализацииПолномочийНалоговыхОрганов.ОшибкиНСП КАК ОшибкиНСП
+ГДЕ
+	ОшибкиНСП.Ссылка = &amp;Ссылка
+	И ОшибкиНСП.РНПТ &lt;&gt; ""
+СГРУППИРОВАТЬ ПО
+	ОшибкиНСП.РНПТ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	СписокРНПТ.РНПТ КАК РНПТ,
+	СписокРНПТ.ТНВЭД КАК ТНВЭД,
+	СписокРНПТ.НаименованиеТовара КАК НаименованиеТовара,
+	СписокРНПТ.НомерДоговора КАК НомерДоговора,
+	СписокРНПТ.НомерСпецификации КАК НомерСпецификации,
+	СписокРНПТ.НомерТовара КАК НомерТовара,
+	ВТ_ОшибкиНСП.КоличествоОшибок КАК КоличествоОшибок,
+	ВЫБОР
+		КОГДА ВТ_ОшибкиНСП.КоличествоОшибок ЕСТЬ NULL ИЛИ ВТ_ОшибкиНСП.КоличествоОшибок = 0
+			ТОГДА ""
+		КОГДА ВТ_ОшибкиНСП.КоличествоОшибок - ЦЕЛ(ВТ_ОшибкиНСП.КоличествоОшибок / 100) * 100 &gt; 10
+			И ВТ_ОшибкиНСП.КоличествоОшибок - ЦЕЛ(ВТ_ОшибкиНСП.КоличествоОшибок / 100) * 100 &lt; 20
+			ТОГДА СТРОКА(ВТ_ОшибкиНСП.КоличествоОшибок) + " " + "ошибок"
+		КОГДА ВТ_ОшибкиНСП.КоличествоОшибок - ЦЕЛ(ВТ_ОшибкиНСП.КоличествоОшибок / 10) * 10 &gt; 1
+			И ВТ_ОшибкиНСП.КоличествоОшибок - ЦЕЛ(ВТ_ОшибкиНСП.КоличествоОшибок / 10) * 10 &lt; 5
+			ТОГДА СТРОКА(ВТ_ОшибкиНСП.КоличествоОшибок) + " " + "ошибки"
+		КОГДА ВТ_ОшибкиНСП.КоличествоОшибок - ЦЕЛ(ВТ_ОшибкиНСП.КоличествоОшибок / 10) * 10 = 1
+			ТОГДА СТРОКА(ВТ_ОшибкиНСП.КоличествоОшибок) + " " + "ошибка"
+		ИНАЧЕ СТРОКА(ВТ_ОшибкиНСП.КоличествоОшибок) + " " + "ошибок"
+	КОНЕЦ КАК ТекстКоличестваОшибок
+ИЗ
+	Справочник.ДокументыРеализацииПолномочийНалоговыхОрганов.СписокРНПТ КАК СписокРНПТ
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ОшибкиНСП КАК ВТ_ОшибкиНСП
+		ПО ВТ_ОшибкиНСП.РНПТ = СписокРНПТ.РНПТ
+ГДЕ
+	СписокРНПТ.Ссылка = &amp;Ссылка
+УПОРЯДОЧИТЬ ПО
+	СписокРНПТ.НомерДоговора,
+	СписокРНПТ.НомерСпецификации,
+	СписокРНПТ.НомерТовара</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РНПТ</dcssch:dataPath>
+					<dcssch:field>РНПТ</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерТовара</dcssch:dataPath>
+					<dcssch:field>НомерТовара</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТНВЭД</dcssch:dataPath>
+					<dcssch:field>ТНВЭД</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерСпецификации</dcssch:dataPath>
+					<dcssch:field>НомерСпецификации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерДоговора</dcssch:dataPath>
+					<dcssch:field>НомерДоговора</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеТовара</dcssch:dataPath>
+					<dcssch:field>НаименованиеТовара</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КоличествоОшибок</dcssch:dataPath>
+					<dcssch:field>КоличествоОшибок</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество ошибок</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТекстКоличестваОшибок</dcssch:dataPath>
+					<dcssch:field>ТекстКоличестваОшибок</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст количества ошибок</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Parameter>
+					<dcssch:name>Ссылка</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ссылка</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>cfg:CatalogRef.ДокументыРеализацииПолномочийНалоговыхОрганов</v8:Type>
+					</dcssch:valueType>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>РНПТ</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>ТНВЭД</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>НаименованиеТовара</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>НомерДоговора</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>НомерСпецификации</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>НомерТовара</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>ТекстКоличестваОшибок</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter>
+								<dcsset:item xsi:type="dcsset:FilterItemComparison">
+									<dcsset:left xsi:type="dcscor:Field">КоличествоОшибок</dcsset:left>
+									<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+									<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+								</dcsset:item>
+							</dcsset:filter>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>ЦветТекста</dcscor:parameter>
+									<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Собственник" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Собственник</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидУведомления" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид уведомления</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
 	</Attributes>

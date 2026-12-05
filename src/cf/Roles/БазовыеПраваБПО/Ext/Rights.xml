@@ -47,10 +47,36 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.СобытияЭксплуатацииТСПИоТ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ОчередьЭлектронныхЧековКОтправке.Attribute.ОписаниеОшибки</name>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.ШаблоныДисплеяПокупателя</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -173,6 +199,17 @@
 	</object>
 	<object>
 		<name>CommonForm.КодВидаНоменклатурнойКлассификации</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -532,6 +569,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииПроверкиКМ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.ПечатьЭтикетокИЦенниковБПО.Command.ПечатьЭтикетокИЦенников</name>
 		<right>
 			<name>View</name>
@@ -567,6 +615,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.КассоваяСмена</name>
 		<right>
 			<name>Read</name>
@@ -589,6 +648,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.АрхивЛоговДрайверовОборудования</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.ПанельАдминистрированияБПО.Command.ПоддержкаОборудования</name>
 		<right>
 			<name>View</name>
@@ -597,6 +667,17 @@
 	</object>
 	<object>
 		<name>InformationRegister.ОчередьСообщенийОбменаСОфлайнОборудованием</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.АутентификацияПользователяПИоТ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -819,6 +900,21 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.НастройкиАвторизацииМакс</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>

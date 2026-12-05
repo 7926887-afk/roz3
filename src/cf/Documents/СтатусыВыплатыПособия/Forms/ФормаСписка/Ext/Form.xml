@@ -6,7 +6,6 @@
 		<ExcludedCommand>Copy</ExcludedCommand>
 		<ExcludedCommand>Create</ExcludedCommand>
 	</CommandSet>
-	<ShowTitle>true</ShowTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -58,30 +57,19 @@
 							<Type>CommandBarButton</Type>
 							<Representation>PictureAndText</Representation>
 							<CommandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьНовыеСообщенияСЭДОФСС</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Получить из ФСС</v8:content>
-								</v8:item>
-							</Title>
 							<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
 							<ExtendedTooltip name="ПолучитьНовыеСообщенияСЭДОРасширеннаяПодсказка" id="225"/>
 						</Button>
 						<Button name="ПолучитьСообщенияСЭДОЗаПериод" id="226">
 							<Type>CommandBarButton</Type>
 							<CommandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьСообщенияСЭДОФССЗаПериод</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Получить сообщения за период</v8:content>
-								</v8:item>
-							</Title>
 							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 							<ExtendedTooltip name="ПолучитьСообщенияСЭДОЗаПериодРасширеннаяПодсказка" id="227"/>
 						</Button>
 						<Button name="ПовторноПолучитьИзФСС" id="228">
 							<Type>CommandBarButton</Type>
 							<CommandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПовторноПолучитьИзФСС</CommandName>
+							<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
 							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 							<ExtendedTooltip name="ПовторноПолучитьИзФССРасширеннаяПодсказка" id="229"/>
 						</Button>
@@ -183,51 +171,37 @@
 				<LabelField name="Дата" id="16">
 					<DataPath>Список.Дата</DataPath>
 					<DefaultItem>true</DefaultItem>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>9</Width>
 					<ContextMenu name="ДатаКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="18"/>
 				</LabelField>
 				<LabelField name="Номер" id="199">
 					<DataPath>Список.Номер</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="НомерКонтекстноеМеню" id="200"/>
 					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="201"/>
 				</LabelField>
 				<LabelField name="ФизическоеЛицо" id="63">
 					<DataPath>Список.ФизическоеЛицо</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="64"/>
 					<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="65"/>
 				</LabelField>
 				<LabelField name="Страхователь" id="178">
 					<DataPath>Список.Страхователь</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СтраховательКонтекстноеМеню" id="179"/>
 					<ExtendedTooltip name="СтраховательРасширеннаяПодсказка" id="180"/>
 				</LabelField>
 				<LabelField name="ИдентификаторСтрокиРеестра" id="242">
 					<DataPath>Список.ИдентификаторСтрокиРеестра</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ИдентификаторСтрокиРеестраКонтекстноеМеню" id="243"/>
 					<ExtendedTooltip name="ИдентификаторСтрокиРеестраРасширеннаяПодсказка" id="244"/>
 				</LabelField>
 				<LabelField name="ИсходящийДокумент" id="236">
 					<DataPath>Список.ИсходящийДокумент</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ИсходящийДокументКонтекстноеМеню" id="237"/>
 					<ExtendedTooltip name="ИсходящийДокументРасширеннаяПодсказка" id="238"/>
 				</LabelField>
 				<LabelField name="ГоловнаяОрганизация" id="181">
 					<DataPath>Список.ГоловнаяОрганизация</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ГоловнаяОрганизацияКонтекстноеМеню" id="182"/>
 					<ExtendedTooltip name="ГоловнаяОрганизацияРасширеннаяПодсказка" id="183"/>
 				</LabelField>
@@ -245,7 +219,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Horizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="СлужебныеПоляРасширеннаяПодсказка" id="221"/>
 					<ChildItems>
 						<LabelField name="Ссылка" id="211">
@@ -253,8 +226,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СсылкаКонтекстноеМеню" id="212"/>
 							<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="213"/>
 						</LabelField>
@@ -263,8 +234,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТекстОшибкиКонтекстноеМеню" id="218"/>
 							<ExtendedTooltip name="ТекстОшибкиРасширеннаяПодсказка" id="219"/>
 						</LabelField>
@@ -273,8 +242,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПроведенКонтекстноеМеню" id="206"/>
 							<ExtendedTooltip name="ПроведенРасширеннаяПодсказка" id="207"/>
 						</CheckBoxField>
@@ -283,8 +250,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПометкаУдаленияКонтекстноеМеню" id="203"/>
 							<ExtendedTooltip name="ПометкаУдаленияРасширеннаяПодсказка" id="204"/>
 						</CheckBoxField>
@@ -293,8 +258,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="197"/>
 							<ExtendedTooltip name="ИдентификаторСообщенияРасширеннаяПодсказка" id="198"/>
 						</LabelField>
@@ -303,8 +266,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДатаСозданияКонтекстноеМеню" id="188"/>
 							<ExtendedTooltip name="ДатаСозданияРасширеннаяПодсказка" id="189"/>
 						</LabelField>
@@ -313,8 +274,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДатаСообщенияКонтекстноеМеню" id="231"/>
 							<ExtendedTooltip name="ДатаСообщенияРасширеннаяПодсказка" id="232"/>
 						</LabelField>
@@ -323,8 +282,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗагруженКонтекстноеМеню" id="234"/>
 							<ExtendedTooltip name="ЗагруженРасширеннаяПодсказка" id="235"/>
 						</CheckBoxField>
@@ -333,8 +290,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИдентификаторРеестраКонтекстноеМеню" id="240"/>
 							<ExtendedTooltip name="ИдентификаторРеестраРасширеннаяПодсказка" id="241"/>
 						</LabelField>
@@ -343,8 +298,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="КомментарийКонтекстноеМеню" id="246"/>
 							<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="247"/>
 						</LabelField>
@@ -353,8 +306,6 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="249"/>
 							<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="250"/>
 						</LabelField>

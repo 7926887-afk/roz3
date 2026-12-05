@@ -115,7 +115,16 @@
 					<UpdateOnDataChange>Auto</UpdateOnDataChange>
 					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
 					<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
-					<AutoCommandBar name="СписокКоманднаяПанель" id="3"/>
+					<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+						<ChildItems>
+							<Button name="ПоказыватьНедействительные" id="238">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПоказыватьНедействительные</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ПоказыватьНедействительныеРасширеннаяПодсказка" id="239"/>
+							</Button>
+						</ChildItems>
+					</AutoCommandBar>
 					<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="8"/>
 					<SearchStringAddition name="СписокСтрокаПоиска" id="9">
 						<AdditionSource>
@@ -430,7 +439,7 @@
 															<InputHint>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Банк-эквайрер, ИНН, телефон</v8:content>
+																	<v8:content>Банк-эквайер, ИНН, телефон</v8:content>
 																</v8:item>
 															</InputHint>
 															<ContextMenu name="ОтборЭквайрерКонтекстноеМеню" id="152"/>
@@ -522,6 +531,32 @@
 																			</v8:item>
 																		</Presentation>
 																		<Value xsi:type="xr:DesignTimeRef">Enum.ТипыСпособовОплат.EnumValue.СБП</Value>
+																	</xr:Value>
+																</xr:Item>
+																<xr:Item>
+																	<xr:Presentation/>
+																	<xr:CheckState>0</xr:CheckState>
+																	<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																		<Presentation>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Цифровой рубль</v8:content>
+																			</v8:item>
+																		</Presentation>
+																		<Value xsi:type="xr:DesignTimeRef">Enum.ТипыСпособовОплат.EnumValue.ЦифровойРубль</Value>
+																	</xr:Value>
+																</xr:Item>
+																<xr:Item>
+																	<xr:Presentation/>
+																	<xr:CheckState>0</xr:CheckState>
+																	<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																		<Presentation>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Яндекс Пэй</v8:content>
+																			</v8:item>
+																		</Presentation>
+																		<Value xsi:type="xr:DesignTimeRef">Enum.ТипыСпособовОплат.EnumValue.ЯндексПэй</Value>
 																	</xr:Value>
 																</xr:Item>
 																<xr:Item>
@@ -630,6 +665,7 @@
 			<MainAttribute>true</MainAttribute>
 			<UseAlways>
 				<Field>Список.Ref</Field>
+				<Field>Список.Недействителен</Field>
 			</UseAlways>
 			<Settings xsi:type="DynamicList">
 				<ManualQuery>false</ManualQuery>
@@ -973,6 +1009,16 @@
 			</Picture>
 			<Action>СвернутьПравуюПанель</Action>
 			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ПоказыватьНедействительные" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать недействительные</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПоказыватьНедействительные</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
 	</Commands>
 	<Parameters>

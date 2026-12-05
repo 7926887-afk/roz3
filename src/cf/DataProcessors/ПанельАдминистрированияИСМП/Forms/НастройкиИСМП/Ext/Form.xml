@@ -216,6 +216,18 @@
 														<Event name="OnChange">МаркируемаяПродукцияДатаНачалаВыводаИзОборотаПриИзменении</Event>
 													</Events>
 												</InputField>
+												<InputField name="МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументов" id="555">
+													<DataPath>МаркируемаяПродукция.ДатаНачалаКонтроляРазрешительныхДокументов</DataPath>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+													</UserVisible>
+													<TextSize>Enlarged</TextSize>
+													<ContextMenu name="МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументовКонтекстноеМеню" id="556"/>
+													<ExtendedTooltip name="МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументовРасширеннаяПодсказка" id="557"/>
+													<Events>
+														<Event name="OnChange">МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументовПриИзменении</Event>
+													</Events>
+												</InputField>
 												<InputField name="МаркируемаяПродукцияДатаНачалаЗапретаПродажБезМарок" id="537">
 													<DataPath>МаркируемаяПродукция.ДатаНачалаЗапретаПродажБезМарок</DataPath>
 													<UserVisible>
@@ -250,49 +262,6 @@
 														<Event name="OnChange">МаркируемаяПродукцияДатаНачалаПрослеживаемостиПеремещенияМеждуМОДПриИзменении</Event>
 													</Events>
 												</InputField>
-												<ColumnGroup name="МаркируемаяПродукцияГруппаОптоваяТорговля" id="233">
-													<UserVisible>
-														<xr:Common>false</xr:Common>
-													</UserVisible>
-													<Title>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Оптовая торговля</v8:content>
-														</v8:item>
-													</Title>
-													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
-													<ShowInHeader>true</ShowInHeader>
-													<ExtendedTooltip name="МаркируемаяПродукцияГруппаОптоваяТорговляРасширеннаяПодсказка" id="234"/>
-													<ChildItems>
-														<InputField name="МаркируемаяПродукцияДатаНачалаОформленияУПДОСУ" id="218">
-															<DataPath>МаркируемаяПродукция.ДатаНачалаОформленияУПДОСУ</DataPath>
-															<UserVisible>
-																<xr:Common>false</xr:Common>
-															</UserVisible>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
-															<ContextMenu name="МаркируемаяПродукцияДатаНачалаОформленияУПДОСУКонтекстноеМеню" id="219"/>
-															<ExtendedTooltip name="МаркируемаяПродукцияДатаНачалаОформленияУПДОСУРасширеннаяПодсказка" id="220"/>
-															<Events>
-																<Event name="OnChange">МаркируемаяПродукцияДатаНачалаОформленияУПДОСУПриИзменении</Event>
-															</Events>
-														</InputField>
-														<InputField name="МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучно" id="221">
-															<DataPath>МаркируемаяПродукция.ДатаНачалаОформленияУПДПоштучно</DataPath>
-															<UserVisible>
-																<xr:Common>false</xr:Common>
-															</UserVisible>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
-															<ContextMenu name="МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучноКонтекстноеМеню" id="222"/>
-															<ExtendedTooltip name="МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучноРасширеннаяПодсказка" id="223"/>
-															<Events>
-																<Event name="OnChange">МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучноПриИзменении</Event>
-															</Events>
-														</InputField>
-													</ChildItems>
-												</ColumnGroup>
 												<ColumnGroup name="МаркируемаяПродукцияГруппаРозничнаяТорговля" id="235">
 													<UserVisible>
 														<xr:Common>false</xr:Common>
@@ -349,18 +318,64 @@
 														</InputField>
 													</ChildItems>
 												</ColumnGroup>
-												<InputField name="МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументов" id="555">
-													<DataPath>МаркируемаяПродукция.ДатаНачалаКонтроляРазрешительныхДокументов</DataPath>
+												<ColumnGroup name="МаркируемаяПродукцияГруппаОптоваяТорговля" id="233">
 													<UserVisible>
 														<xr:Common>false</xr:Common>
 													</UserVisible>
-													<TextSize>Enlarged</TextSize>
-													<ContextMenu name="МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументовКонтекстноеМеню" id="556"/>
-													<ExtendedTooltip name="МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументовРасширеннаяПодсказка" id="557"/>
-													<Events>
-														<Event name="OnChange">МаркируемаяПродукцияДатаНачалаКонтроляРазрешительныхДокументовПриИзменении</Event>
-													</Events>
-												</InputField>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Оптовая торговля</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<ShowTitle>true</ShowTitle>
+													<ShowInHeader>true</ShowInHeader>
+													<ExtendedTooltip name="МаркируемаяПродукцияГруппаОптоваяТорговляРасширеннаяПодсказка" id="234"/>
+													<ChildItems>
+														<InputField name="МаркируемаяПродукцияДатаНачалаОформленияУПДОСУ" id="218">
+															<DataPath>МаркируемаяПродукция.ДатаНачалаОформленияУПДОСУ</DataPath>
+															<UserVisible>
+																<xr:Common>false</xr:Common>
+															</UserVisible>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ContextMenu name="МаркируемаяПродукцияДатаНачалаОформленияУПДОСУКонтекстноеМеню" id="219"/>
+															<ExtendedTooltip name="МаркируемаяПродукцияДатаНачалаОформленияУПДОСУРасширеннаяПодсказка" id="220"/>
+															<Events>
+																<Event name="OnChange">МаркируемаяПродукцияДатаНачалаОформленияУПДОСУПриИзменении</Event>
+															</Events>
+														</InputField>
+														<InputField name="МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучно" id="221">
+															<DataPath>МаркируемаяПродукция.ДатаНачалаОформленияУПДПоштучно</DataPath>
+															<UserVisible>
+																<xr:Common>false</xr:Common>
+															</UserVisible>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ContextMenu name="МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучноКонтекстноеМеню" id="222"/>
+															<ExtendedTooltip name="МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучноРасширеннаяПодсказка" id="223"/>
+															<Events>
+																<Event name="OnChange">МаркируемаяПродукцияДатаНачалаОформленияУПДПоштучноПриИзменении</Event>
+															</Events>
+														</InputField>
+														<InputField name="МаркируемаяПродукцияДатаНачалаПартионногоУчета" id="580">
+															<DataPath>МаркируемаяПродукция.ДатаНачалаПартионногоУчета</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Партионный учет</v8:content>
+																</v8:item>
+															</Title>
+															<TextSize>Enlarged</TextSize>
+															<ContextMenu name="МаркируемаяПродукцияДатаНачалаПартионногоУчетаКонтекстноеМеню" id="581"/>
+															<ExtendedTooltip name="МаркируемаяПродукцияДатаНачалаПартионногоУчетаРасширеннаяПодсказка" id="582"/>
+															<Events>
+																<Event name="OnChange">МаркируемаяПродукцияДатаНачалаПартионногоУчетаПриИзменении</Event>
+															</Events>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
 											</ChildItems>
 										</Table>
 									</ChildItems>
@@ -556,6 +571,19 @@
 													<ExtendedTooltip name="ДекорацияМаркируемаяПродукцияДатаНачалаОформленияУПДОСУРасширеннаяПодсказка" id="699"/>
 													<Events>
 														<Event name="URLProcessing">ДекорацияМаркируемаяПродукцияДатаНачалаОформленияУПДОСУОбработкаНавигационнойСсылки</Event>
+													</Events>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияМаркируемаяПродукцияДатаНачалаПартионногоУчета" id="738">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Оптовая торговля, партионный ОСУ</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияМаркируемаяПродукцияДатаНачалаПартионногоУчетаКонтекстноеМеню" id="739"/>
+													<ExtendedTooltip name="ДекорацияМаркируемаяПродукцияДатаНачалаПартионногоУчетаРасширеннаяПодсказка" id="740"/>
+													<Events>
+														<Event name="URLProcessing">ДекорацияМаркируемаяПродукцияДатаНачалаОформленияУПДПартионныйОСУОбработкаНавигационнойСсылки</Event>
 													</Events>
 												</LabelDecoration>
 												<LabelDecoration name="ДекорацияМаркируемаяПродукцияДатаНачалаОформленияУПДПоштучно" id="700">
@@ -778,7 +806,7 @@
 											<v8:item>
 												<v8:lang>ru</v8:lang>
 												<v8:content>С 1 марта 2026 года в ГИС МТ запланирован переход на токены авторизации в формате UUID.
-Возможность включения нового формата токенов, реализована с целью тестирования и предварительного ознакомления.</v8:content>
+Возможность включения нового формата токенов, реализована с целью тестирования и предварительного ознакомления..</v8:content>
 											</v8:item>
 										</Title>
 									</ExtendedTooltip>
@@ -1858,7 +1886,7 @@
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
 																			<v8:content>Не рекомендуется настраивать меньше чем 1,5 секунды.
-Настройка не используется при работе через ТС ПИоТ.</v8:content>
+При использовании ТС ПИоТ настройка не используется, если данные возвращаются из ТС ПИоТ.</v8:content>
 																		</v8:item>
 																	</ToolTip>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
@@ -2635,6 +2663,56 @@
 										</CheckBoxField>
 									</ChildItems>
 								</UsualGroup>
+								<UsualGroup name="ГруппаНастройкиРегламентногоЗаданияУдаленияНомеровПартий" id="583">
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<Group>HorizontalIfPossible</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаНастройкиРегламентногоЗаданияУдаленияНомеровПартийРасширеннаяПодсказка" id="584">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Из регистра "Номера партий" будут удаляться записи:
+ * без серий;
+ * с нулевым остатком по серии;</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+									<ChildItems>
+										<CheckBoxField name="УдалятьНомераПартийГИСМТ" id="593">
+											<DataPath>УдалятьНомераПартийГИСМТ</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<ContextMenu name="УдалятьНомераПартийГИСМТКонтекстноеМеню" id="594"/>
+											<ExtendedTooltip name="УдалятьНомераПартийГИСМТРасширеннаяПодсказка" id="595"/>
+											<Events>
+												<Event name="OnChange">УдалятьНомераПартийПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="СрокХраненияНомеровПартийГИСМТ" id="588">
+											<DataPath>НаборКонстант.СрокХраненияНомеровПартийГИСМТ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>дней</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<TextSize>Enlarged</TextSize>
+											<ContextMenu name="СрокХраненияНомеровПартийГИСМТКонтекстноеМеню" id="589"/>
+											<ExtendedTooltip name="СрокХраненияНомеровПартийГИСМТРасширеннаяПодсказка" id="590"/>
+											<Events>
+												<Event name="OnChange">СрокХраненияНомеровПартийГИСМТПриИзменении</Event>
+											</Events>
+										</InputField>
+										<Button name="УдалениеНомеровПартийГИСМТ" id="591">
+											<Type>Hyperlink</Type>
+											<DefaultButton>true</DefaultButton>
+											<CommandName>Form.Command.НастроитьУдалениеНомеровПартий</CommandName>
+											<ButtonImportance>Main</ButtonImportance>
+											<ExtendedTooltip name="УдалениеНомеровПартийГИСМТРасширеннаяПодсказка" id="592"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="ГруппаНастройкаСертификатовДляАвтоматическогоОбменаИС" id="132">
@@ -2785,6 +2863,63 @@
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
+						<UsualGroup name="ГруппаЕдиницаИзмеренияМетр" id="736">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа единица измерения метр</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЕдиницаИзмеренияМетрРасширеннаяПодсказка" id="737">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<MaxWidth>60</MaxWidth>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Единица измерения, имеющая код по ОКЕИ 006.
+Используется для пересчета всех единиц измерения длины в метры, для обмена с ГИС МТ.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<ChildItems>
+								<InputField name="ЕдиницаИзмеренияМетрИС" id="573">
+									<DataPath>НаборКонстант.ЕдиницаИзмеренияМетрИС</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Метр</v8:content>
+										</v8:item>
+									</Title>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>8</MaxWidth>
+									<TextSize>Enlarged</TextSize>
+									<ContextMenu name="ЕдиницаИзмеренияМетрИСКонтекстноеМеню" id="574"/>
+									<ExtendedTooltip name="ЕдиницаИзмеренияМетрИСРасширеннаяПодсказка" id="575"/>
+									<Events>
+										<Event name="OnChange">ЕдиницаИзмеренияМетрИСПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="734">
+							<Type>Hyperlink</Type>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<CommandName>Form.Command.УстановитьСтандартныеНастройкиКлассификатораВидовПродукции</CommandName>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ExtendedTooltip name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукцииРасширеннаяПодсказка" id="735">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройки ведения учета по товарным категориям (например, даты начала учета, контроль статусов и владельцев кодов маркировки) будут приведены к стандартным значениям классификатора видов продукции.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</Button>
 						<UsualGroup name="ГруппаЕдиницаИзмеренияКилограмм" id="176">
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 							<Group>Vertical</Group>
@@ -2797,7 +2932,8 @@
 								<Title formatted="false">
 									<v8:item>
 										<v8:lang>ru</v8:lang>
-										<v8:content>Единица измерения, имеющая код по ОКЕИ 166. Используется для пересчета всех единиц измерения веса в килограммы, для обмена с ГИС МТ.</v8:content>
+										<v8:content>Единица измерения, имеющая код по ОКЕИ 166.
+Используется для пересчета всех единиц измерения веса в килограммы, для обмена с ГИС МТ.</v8:content>
 									</v8:item>
 								</Title>
 							</ExtendedTooltip>
@@ -3165,6 +3301,20 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Разрешительные
 документы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаНачалаПартионногоУчета" id="66">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Партионный учет</v8:content>
 						</v8:item>
 					</Title>
 					<Type>
@@ -3657,6 +3807,48 @@
 				<v8:Type>cfg:CatalogRef.ВидыПродукцииИС</v8:Type>
 			</Type>
 		</Attribute>
+		<Attribute name="УдалятьНомераПартийГИСМТ" id="67">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалять номера партий через</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РедактированиеСрокаХраненияНомеровПартий" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Редактирование срока хранения номеров партий</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РасписаниеУдаленияНомеровПартийГИСМТ" id="69">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расписание удаления номеров партий ГИСМТ</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="РазделениеВключено" id="70">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разделение включено</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="НастройкаСертификатовДляАвтоматическогоОбменаИС" id="1">
@@ -3981,6 +4173,15 @@
 			</ToolTip>
 			<Action>ОткрытьНастройкуНоменклатурыПоТНВЭДиОКПД2</Action>
 		</Command>
+		<Command name="УстановитьСтандартныеНастройкиКлассификатораВидовПродукции" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить стандартные настройки классификатора видов продукции</v8:content>
+				</v8:item>
+			</Title>
+			<Action>УстановитьСтандартныеНастройкиКлассификатораВидовПродукции</Action>
+		</Command>
 		<Command name="ОткрытьКлассификаторСырьяГИСМТ" id="34">
 			<Title>
 				<v8:item>
@@ -3999,6 +4200,17 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ОткрытьСписокМОД</Action>
+			<SelectedRowsUse>Use</SelectedRowsUse>
+		</Command>
+		<Command name="НастроитьУдалениеНомеровПартий" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить расписание</v8:content>
+				</v8:item>
+			</Title>
+			<Action>НастроитьУдалениеНомеровПартий</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
 			<SelectedRowsUse>Use</SelectedRowsUse>
 		</Command>
 	</Commands>

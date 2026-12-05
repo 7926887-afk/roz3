@@ -393,6 +393,109 @@
 						</LabelDecoration>
 					</ChildItems>
 				</UsualGroup>
+				<UsualGroup name="ГруппаСФРИспользованиеКлюча1СО" id="8755">
+					<Visible>false</Visible>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<BackColor>style:ЦветФонаОшибкиОтправки</BackColor>
+					<ExtendedTooltip name="ГруппаСФРИспользованиеКлюча1СОРасширеннаяПодсказка" id="8756"/>
+					<ChildItems>
+						<PictureDecoration name="ВниманиеСФРИспользованиеКлюча1СО" id="8757">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Внимание</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.КрасныйВосклицательныйЗнак</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</Picture>
+							<ContextMenu name="ВниманиеСФРИспользованиеКлюча1СОКонтекстноеМеню" id="8758"/>
+							<ExtendedTooltip name="ВниманиеСФРИспользованиеКлюча1СОРасширеннаяПодсказка" id="8759"/>
+						</PictureDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлюча1СО" id="8760">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификаты 1С-Отчетности&lt;/&gt; не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлюча1СОКонтекстноеМеню" id="8761"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлюча1СОРасширеннаяПодсказка" id="8762"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлючаСрокНаступил1СО" id="8763">
+							<Visible>false</Visible>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификаты 1С-Отчетности&lt;/&gt; не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлючаСрокНаступил1СОКонтекстноеМеню" id="8764"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлючаСрокНаступил1СОРасширеннаяПодсказка" id="8765"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлючаОднаОрганизация1СО" id="8766">
+							<Visible>false</Visible>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификат 1С-Отчетности&lt;/&gt; не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлючаОднаОрганизация1СОКонтекстноеМеню" id="8767"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлючаОднаОрганизация1СОРасширеннаяПодсказка" id="8768"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил1СО" id="8769">
+							<Visible>false</Visible>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификат 1С-Отчетности&lt;/&gt; не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил1СОКонтекстноеМеню" id="8770"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил1СОРасширеннаяПодсказка" id="8771"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ЗакрытьПанельСФРИспользованиеКлюча1СО" id="8772">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Закрыть</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="ЗакрытьПанельСФРИспользованиеКлюча1СОКонтекстноеМеню" id="8773"/>
+							<ExtendedTooltip name="ЗакрытьПанельСФРИспользованиеКлюча1СОРасширеннаяПодсказка" id="8774"/>
+							<Events>
+								<Event name="Click">ЗакрытьПанельСФРИспользованиеКлючаНажатие</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ИнформационныеПанели" id="2718">
@@ -472,6 +575,109 @@
 							<ExtendedTooltip name="ЗакрытьПанельГОСТ34122018ДляФНСРасширеннаяПодсказка" id="6711"/>
 							<Events>
 								<Event name="Click">ЗакрытьПанельГОСТ34122018ДляФНСНажатие</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаСФРИспользованиеКлюча" id="8775">
+					<Visible>false</Visible>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<BackColor>style:ЦветФонаОшибкиОтправки</BackColor>
+					<ExtendedTooltip name="ГруппаСФРИспользованиеКлючаРасширеннаяПодсказка" id="8776"/>
+					<ChildItems>
+						<PictureDecoration name="ВниманиеСФРИспользованиеКлюча" id="8777">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Внимание</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.КрасныйВосклицательныйЗнак</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</Picture>
+							<ContextMenu name="ВниманиеСФРИспользованиеКлючаКонтекстноеМеню" id="8778"/>
+							<ExtendedTooltip name="ВниманиеСФРИспользованиеКлючаРасширеннаяПодсказка" id="8779"/>
+						</PictureDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлюча" id="8780">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификаты 1С-Отчетности&lt;/&gt; не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлючаКонтекстноеМеню" id="8781"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлючаРасширеннаяПодсказка" id="8782"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлючаСрокНаступил" id="8783">
+							<Visible>false</Visible>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификаты 1С-Отчетности&lt;/&gt; не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлючаСрокНаступилКонтекстноеМеню" id="8784"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлючаСрокНаступилРасширеннаяПодсказка" id="8785"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлючаОднаОрганизация" id="8786">
+							<Visible>false</Visible>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификат 1С-Отчетности&lt;/&gt; не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлючаОднаОрганизацияКонтекстноеМеню" id="8787"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлючаОднаОрганизацияРасширеннаяПодсказка" id="8788"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил" id="8789">
+							<Visible>false</Visible>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления&gt;сертификат 1С-Отчетности&lt;/&gt; не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/&gt;Подробнее&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступилКонтекстноеМеню" id="8790"/>
+							<ExtendedTooltip name="ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступилРасширеннаяПодсказка" id="8791"/>
+							<Events>
+								<Event name="URLProcessing">ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+						<LabelDecoration name="ЗакрытьПанельСФРИспользованиеКлюча" id="8792">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Закрыть</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="ЗакрытьПанельСФРИспользованиеКлючаКонтекстноеМеню" id="8793"/>
+							<ExtendedTooltip name="ЗакрытьПанельСФРИспользованиеКлючаРасширеннаяПодсказка" id="8794"/>
+							<Events>
+								<Event name="Click">ЗакрытьПанельСФРИспользованиеКлючаНажатие</Event>
 							</Events>
 						</LabelDecoration>
 					</ChildItems>
@@ -8676,6 +8882,37 @@
 												</LabelDecoration>
 											</ChildItems>
 										</UsualGroup>
+										<UsualGroup name="ГруппаНастройкиОбменаСОтчетность24" id="9375">
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа индексирования</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ExtendedTooltip name="ГруппаНастройкиОбменаСОтчетность24РасширеннаяПодсказка" id="9376"/>
+											<Events>
+												<Event name="Click">ПодключенияКОтчетность24Нажатие</Event>
+											</Events>
+											<ChildItems>
+												<LabelDecoration name="ПодключенияКОтчетность24" id="9377">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Подключения к приложению "1С:Отчетность 24"</v8:content>
+														</v8:item>
+													</Title>
+													<Hyperlink>true</Hyperlink>
+													<ContextMenu name="ПодключенияКОтчетность24КонтекстноеМеню" id="9378"/>
+													<ExtendedTooltip name="ПодключенияКОтчетность24РасширеннаяПодсказка" id="9379"/>
+													<Events>
+														<Event name="Click">ПодключенияКОтчетность24Нажатие</Event>
+													</Events>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
 										<UsualGroup name="ГруппаИндексирования" id="1267">
 											<ToolTip>
 												<v8:item>
@@ -12199,7 +12436,14 @@
 						</v8:item>
 					</Title>
 					<Type>
+						<v8:Type>cfg:EnumRef.ВидыДокументовВЖурнале</v8:Type>
+						<v8:Type>cfg:EnumRef.СтраницыЖурналаОтчетность</v8:Type>
 						<v8:Type>cfg:EnumRef.ГруппыНовыхСобытийДокументооборотаСКонтролирующимиОрганами</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
 					</Type>
 				</Column>
 				<Column name="ЕстьКритическиеОшибкиОтправки" id="18">
@@ -12211,6 +12455,32 @@
 					</Title>
 					<Type>
 						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ИсходнаяГруппа" id="19">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исходная группа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.ГруппыНовыхСобытийДокументооборотаСКонтролирующимиОрганами</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПредставлениеПериода" id="20">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
 					</Type>
 				</Column>
 			</Columns>
@@ -12884,7 +13154,29 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="ДоступнаОтправкаРегламентированногоОтчета" id="75">
+		<Attribute name="НовыеСобытияПоСтраницамЖурнала" id="75">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новые события по страницам журнала</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользуетсяОднаОрганизация" id="76">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Используется одна организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДоступнаОтправкаРегламентированногоОтчета" id="77">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -12892,11 +13184,7 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>0</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
 		<ConditionalAppearance>
@@ -14899,7 +15187,7 @@
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Выплаты и пособия регистр сведений сведения об ЭЛНОткрыть список</v8:content>
+					<v8:content>Сведения о больничных листах по заболеваниям, травмам и по беременности и родам</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Action>ВыплатыИПособияРегистрСведенийСведенияОбЭЛНОткрытьСписок</Action>

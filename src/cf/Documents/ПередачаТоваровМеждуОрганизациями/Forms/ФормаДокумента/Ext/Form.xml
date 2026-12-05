@@ -905,7 +905,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЗапасыРасширеннаяПодсказка" id="169"/>
 					<ChildItems>
 						<UsualGroup name="ЗапасыОтбор" id="910">
@@ -945,7 +945,7 @@
 						<Table name="Запасы" id="946">
 							<Representation>List</Representation>
 							<SkipOnInput>false</SkipOnInput>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1011,6 +1011,11 @@
 										</Title>
 										<ExtendedTooltip name="ГруппаЗапасыКоманднаяПанельРасширеннаяПодсказка" id="413"/>
 										<ChildItems>
+											<Button name="Добавить" id="418">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
+												<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="419"/>
+											</Button>
 											<ButtonGroup name="ЗапасыФлажки" id="1630">
 												<Title>
 													<v8:item>
@@ -1024,6 +1029,7 @@
 														<v8:content>Запасы флажки</v8:content>
 													</v8:item>
 												</ToolTip>
+												<Representation>Compact</Representation>
 												<ExtendedTooltip name="ЗапасыФлажкиРасширеннаяПодсказка" id="1631"/>
 												<ChildItems>
 													<Button name="ЗапасыУстановитьФлажки" id="474">
@@ -1042,7 +1048,7 @@
 														<Title>
 															<v8:item>
 																<v8:lang>ru</v8:lang>
-																<v8:content>Изменить выделенные</v8:content>
+																<v8:content>Изменить</v8:content>
 															</v8:item>
 														</Title>
 														<ToolTip>
@@ -1055,11 +1061,6 @@
 													</Popup>
 												</ChildItems>
 											</ButtonGroup>
-											<Button name="Добавить" id="418">
-												<Type>CommandBarButton</Type>
-												<CommandName>Form.Item.Запасы.StandardCommand.Add</CommandName>
-												<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="419"/>
-											</Button>
 											<ButtonGroup name="ЗапасыГруппаПеремещение" id="1628">
 												<Title>
 													<v8:item>
@@ -1642,7 +1643,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПредоплатаРасширеннаяПодсказка" id="242"/>
 					<ChildItems>
 						<Pages name="СтраницыРасчетовСКонтрагентом" id="812">
@@ -1798,7 +1799,7 @@
 													<Type>CommandBarButton</Type>
 													<Representation>Text</Representation>
 													<CommandName>Form.Command.ОткрытьОтчетВзаиморасчетыСКонтрагентом</CommandName>
-													<TextColor>style:FieldSelectionBackColor</TextColor>
+													<TextColor>style:ЦветГиперссылки</TextColor>
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -1838,7 +1839,7 @@
 									<ExtendedTooltip name="СтраницаРедактированиеРасширеннаяПодсказка" id="820"/>
 									<ChildItems>
 										<Table name="Предоплата" id="243" DisplayImportance="Usual">
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1973,7 +1974,7 @@
 																<Type>CommandBarButton</Type>
 																<Representation>Text</Representation>
 																<CommandName>Form.Command.ОткрытьОтчетВзаиморасчетыСКонтрагентом</CommandName>
-																<TextColor>style:ГиперссылкаЦвет</TextColor>
+																<TextColor>style:ЦветГиперссылки</TextColor>
 																<Title>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
@@ -2124,7 +2125,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПредоплатаПолучательРасширеннаяПодсказка" id="1264"/>
 					<ChildItems>
 						<Pages name="СтраницыРасчетовСКонтрагентомПолучатель" id="1294">
@@ -2286,7 +2287,7 @@
 													<Type>CommandBarButton</Type>
 													<Representation>Text</Representation>
 													<CommandName>Form.Command.ОткрытьОтчетВзаиморасчетыСКонтрагентомПолучатель</CommandName>
-													<TextColor>style:FieldSelectionBackColor</TextColor>
+													<TextColor>style:ЦветГиперссылки</TextColor>
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -2326,7 +2327,7 @@
 									<ExtendedTooltip name="СтраницаРедактированиеПолучательРасширеннаяПодсказка" id="1302"/>
 									<ChildItems>
 										<Table name="ПредоплатаПолучатель" id="1303" DisplayImportance="Usual">
-											<HeightInTableRows>1</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2473,7 +2474,7 @@
 																<Type>CommandBarButton</Type>
 																<Representation>Text</Representation>
 																<CommandName>Form.Command.ОткрытьОтчетВзаиморасчетыСКонтрагентомПолучатель</CommandName>
-																<TextColor>style:ГиперссылкаЦвет</TextColor>
+																<TextColor>style:ЦветГиперссылки</TextColor>
 																<Title>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
@@ -2624,7 +2625,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСостояниеЭДОРасширеннаяПодсказка" id="535"/>
 					<ChildItems>
 						<UsualGroup name="СведенияОПеревозочныхДокументах" id="1483">

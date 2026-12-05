@@ -1114,6 +1114,12 @@
 																	<ContextMenu name="ТоварыНомерПартииКонтекстноеМеню" id="86"/>
 																	<ExtendedTooltip name="ТоварыНомерПартииРасширеннаяПодсказка" id="87"/>
 																</InputField>
+																<InputField name="ТоварыКрепость" id="714">
+																	<DataPath>Объект.Товары.Крепость</DataPath>
+																	<TextSize>Enlarged</TextSize>
+																	<ContextMenu name="ТоварыКрепостьКонтекстноеМеню" id="715"/>
+																	<ExtendedTooltip name="ТоварыКрепостьРасширеннаяПодсказка" id="716"/>
+																</InputField>
 																<InputField name="ТоварыПредставлениеКрепости" id="411">
 																	<DataPath>Объект.Товары.ПредставлениеКрепости</DataPath>
 																	<ChoiceButton>true</ChoiceButton>
@@ -1215,6 +1221,12 @@
 													<TextSize>Enlarged</TextSize>
 													<ContextMenu name="ШапкаНомерПартииКонтекстноеМеню" id="611"/>
 													<ExtendedTooltip name="ШапкаНомерПартииРасширеннаяПодсказка" id="612"/>
+												</InputField>
+												<InputField name="ШапкаКрепость" id="717">
+													<DataPath>Items.Товары.CurrentData.Крепость</DataPath>
+													<TextSize>Enlarged</TextSize>
+													<ContextMenu name="ШапкаКрепостьКонтекстноеМеню" id="718"/>
+													<ExtendedTooltip name="ШапкаКрепостьРасширеннаяПодсказка" id="719"/>
 												</InputField>
 												<InputField name="ШапкаПредставлениеКрепости" id="613">
 													<DataPath>Items.Товары.CurrentData.ПредставлениеКрепости</DataPath>
@@ -1437,12 +1449,18 @@
 													<TextSize>Enlarged</TextSize>
 													<ContextMenu name="СырьеАлкогольнаяПродукцияКонтекстноеМеню" id="376"/>
 													<ExtendedTooltip name="СырьеАлкогольнаяПродукцияРасширеннаяПодсказка" id="377"/>
+													<Events>
+														<Event name="OnChange">СырьеАлкогольнаяПродукцияПриИзменении</Event>
+													</Events>
 												</InputField>
 												<InputField name="СырьеСправка2" id="396">
 													<DataPath>Объект.Сырье.Справка2</DataPath>
 													<TextSize>Enlarged</TextSize>
 													<ContextMenu name="СырьеСправка2КонтекстноеМеню" id="397"/>
 													<ExtendedTooltip name="СырьеСправка2РасширеннаяПодсказка" id="398"/>
+													<Events>
+														<Event name="OnChange">СырьеСправка2ПриИзменении</Event>
+													</Events>
 												</InputField>
 												<InputField name="СырьеНоменклатура" id="390">
 													<DataPath>Объект.Сырье.Номенклатура</DataPath>
@@ -2186,6 +2204,42 @@
 							</v8:NumberQualifiers>
 						</Type>
 					</Column>
+					<Column name="ИННПроизводителя" id="68">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ИНН производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+						</Type>
+					</Column>
+					<Column name="КПППроизводителя" id="69">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>КПП производителя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+						</Type>
+					</Column>
+					<Column name="ДатаПроизводства" id="70">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дата производства</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:dateTime</v8:Type>
+							<v8:DateQualifiers>
+								<v8:DateFractions>DateTime</v8:DateFractions>
+							</v8:DateQualifiers>
+						</Type>
+					</Column>
 				</AdditionalColumns>
 				<AdditionalColumns table="Объект.Товары">
 					<Column name="МаркируемаяПродукция" id="2">
@@ -2676,6 +2730,28 @@
 			</Title>
 			<Type>
 				<v8:Type>cfg:EnumRef.СтатусыПроверкиИПодбораИС</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПП</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ИННПроизводителя" id="67">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИНН</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 			</Type>
 		</Attribute>
 	</Attributes>

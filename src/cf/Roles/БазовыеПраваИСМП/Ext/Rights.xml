@@ -44,6 +44,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Constant.ЕдиницаИзмеренияЛитрИС</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ВидыПродукцииИС</name>
 		<right>
 			<name>Read</name>
@@ -60,6 +75,17 @@
 	</object>
 	<object>
 		<name>CommonForm.ФормаПросмотраЛогаЗапросовИС</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ЗначенияДополнительныхСвойствНоменклатурыИС</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -152,6 +178,13 @@
 		</right>
 	</object>
 	<object>
+		<name>CommonForm.ФормаПроверкиСтатусовГотовностиТСПИоТ</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>CommonForm.ФормаВыбораСпискаОрганизацийИСМП</name>
 		<right>
 			<name>View</name>
@@ -229,6 +262,20 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.НомераПартийГИСМТ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
+#ДляРегистра("ИдентификаторыОбъектовМетаданных.РегистрСведенийНомераПартийГИСМТ", "", "", "", "", "")
+#Иначе
+ГДЕ  ЛОЖЬ
+#КонецЕсли</condition>
+			</restrictionByCondition>
 		</right>
 	</object>
 	<object>
@@ -356,6 +403,13 @@
 		</right>
 	</object>
 	<object>
+		<name>CommonForm.ОстаткиВиртуальногоСкладаГИСМТ</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.КэшОписанияОстатковИСМП.Attribute.СпособВводаВОборот</name>
 		<right>
 			<name>Edit</name>
@@ -395,7 +449,7 @@
 		</right>
 	</object>
 	<object>
-		<name>CommonForm.ФормаОшибкиАвторизацииРазрешительногоРежима</name>
+		<name>CommonForm.ФормаОшибкиРазрешительногоРежима</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -649,6 +703,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Constant.ЕдиницаИзмеренияМетрИС</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ЗначенияПользователяЭлементовКонструктораВидовПродукцииИС</name>
 		<right>
 			<name>Read</name>
@@ -666,7 +735,7 @@
 			<value>true</value>
 			<restrictionByCondition>
 				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
-#ДляРегистра("ИдентификаторыОбъектовМетаданных.РегистрСведенийСинхронизацияДанныхИСМП", "", "", "", "", "")
+#ДляРегистра("ИдентификаторыОбъектовМетаданных.РегистрСведенийСинхронизацияДанныхИСМП", "Организация", "", "", "", "")
 #Иначе
 #ПоЗначениям( "РегистрСведений.СинхронизацияДанныхИСМП","Чтение","",
 "Организации","Организация",
@@ -1299,6 +1368,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.НастройкиДополнительныхСвойствНоменклатурыИС</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ОчередьСообщенийИСМП.Resource.ПротоколОбмена</name>
 		<right>
 			<name>Edit</name>
@@ -1485,6 +1565,17 @@
 		<name>DataProcessor.ВиртуальнаяАгрегацияУпаковокИСМП</name>
 		<right>
 			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Constant.СрокХраненияНомеровПартийГИСМТ</name>
+		<right>
+			<name>Read</name>
 			<value>true</value>
 		</right>
 		<right>

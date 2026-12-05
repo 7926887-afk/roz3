@@ -1,37 +1,17 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<CommandsVisibility>
-		<Command name="Catalog.Контрагенты.Command.Поставщики">
-			<Visibility>
-				<xr:Common>false</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="Catalog.Контрагенты.Command.ПрочиеКонтрагенты">
-			<Visibility>
-				<xr:Common>false</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="Document.Событие.StandardCommand.OpenList">
+		<Command name="Document.ЗаданиеНаРаботу.StandardCommand.OpenList">
 			<Visibility>
 				<xr:Common>true</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="Document.МассоваяРассылка.Command.ОткрытьСписокРассылок">
+		<Command name="InformationRegister.НапоминанияПользователя.Command.МоиНапоминания">
 			<Visibility>
-				<xr:Common>false</xr:Common>
+				<xr:Common>true</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="Catalog.Теги.StandardCommand.OpenList">
-			<Visibility>
-				<xr:Common>false</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="Catalog.СегментыКонтрагентов.StandardCommand.OpenList">
-			<Visibility>
-				<xr:Common>false</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="CommonCommand.СчетаВыставлениеСчетов">
+		<Command name="Catalog.ЗаписиКалендаряСотрудника.Command.Календарь">
 			<Visibility>
 				<xr:Common>true</xr:Common>
 			</Visibility>
@@ -62,41 +42,6 @@
 			</Visibility>
 		</Command>
 		<Command name="DocumentJournal.ДокументыПоЗарплате.Command.ОткрытьЖурналЗарплатаРазделГлавное">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="Document.ЗаданиеНаРаботу.StandardCommand.OpenList">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="InformationRegister.НапоминанияПользователя.Command.МоиНапоминания">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="Catalog.ЗаписиКалендаряСотрудника.Command.Календарь">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="CommonCommand.НастройкаПочтыВыставлениеСчетов">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="CommonCommand.ПодключитьСБПВыставлениеСчетов">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="CommonCommand.ПодключитьОнлайнЗаказыВыставлениеСчетов">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
-		<Command name="CommonCommand.УдалениеПомеченныхОбъектовВыставлениеСчетов">
 			<Visibility>
 				<xr:Common>true</xr:Common>
 			</Visibility>
@@ -170,7 +115,6 @@
 				<xr:Value name="Role.ДобавлениеИзменениеЛичныхВариантовОтчетов">false</xr:Value>
 				<xr:Value name="Role.ИспользованиеГлобальныхДополнительныхОтчетовИОбработок">false</xr:Value>
 				<xr:Value name="Role.ЧтениеДополнительныхОтчетовИОбработок">false</xr:Value>
-				<xr:Value name="Role.ПросмотрОтчетаДосьеКонтрагента">false</xr:Value>
 				<xr:Value name="Role.ИспользованиеЗагрузкиДанныхИзВнешнегоИсточника">false</xr:Value>
 				<xr:Value name="Role.ИспользованиеМонитораПортала1СИТС">false</xr:Value>
 				<xr:Value name="Role.ДобавлениеИзменениеНапоминаний">false</xr:Value>
@@ -242,6 +186,61 @@
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
+		<Command name="Catalog.Контрагенты.Command.Поставщики">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.Контрагенты.Command.ПрочиеКонтрагенты">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Document.Событие.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Document.МассоваяРассылка.Command.ОткрытьСписокРассылок">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.Теги.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.СегментыКонтрагентов.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.СчетаВыставлениеСчетов">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.НастройкаПочтыВыставлениеСчетов">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.ПодключитьСБПВыставлениеСчетов">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.ПодключитьОнлайнЗаказыВыставлениеСчетов">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.УдалениеПомеченныхОбъектовВыставлениеСчетов">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
 		<Command name="CommonCommand.ПоискКонтрагентов">
 			<Visibility>
 				<xr:Common>true</xr:Common>
@@ -253,6 +252,11 @@
 			</Visibility>
 		</Command>
 		<Command name="CommonCommand.ОплатаСервиса">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.НастройкаШаблоновОфисныхДокументов">
 			<Visibility>
 				<xr:Common>true</xr:Common>
 			</Visibility>
@@ -349,6 +353,66 @@
 		</Command>
 	</CommandsVisibility>
 	<CommandsPlacement>
+		<Command name="Document.ЗаданиеНаРаботу.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.Задания</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="InformationRegister.НапоминанияПользователя.Command.МоиНапоминания">
+			<CommandGroup>CommandGroup.Задания</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="Catalog.ЗаписиКалендаряСотрудника.Command.Календарь">
+			<CommandGroup>CommandGroup.Задания</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоПродажам.Command.ОткрытьЖурналПродажРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоЗакупкам.Command.ОткрытьЖурналЗакупокРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоСкладу.Command.ОткрытьЖурналСкладРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоПроизводству.Command.ОткрытьЖурналПроизводствоРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="DataProcessor.БанкИКасса.Command.ОткрытьЖурналБанкИКассаРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоЗарплате.Command.ОткрытьЖурналЗарплатаРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="Catalog.Организации.Command.РеквизитыОрганизации">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="Catalog.Организации.Command.Организации">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="Catalog.Контрагенты.Command.Покупатели">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="Catalog.Номенклатура.Command.ОткрытьНоменклатураРазделГлавное">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="CommonCommand.ВсеСправочники">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="Catalog.Номенклатура.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ТоварыИУслуги</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
 		<Command name="Catalog.Контрагенты.Command.Поставщики">
 			<CommandGroup>CommandGroup.CRM</CommandGroup>
 			<Placement>Manual</Placement>
@@ -377,42 +441,6 @@
 			<CommandGroup>CommandGroup.ВыставлениеСчетов</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
-		<Command name="DocumentJournal.ДокументыПоПродажам.Command.ОткрытьЖурналПродажРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоЗакупкам.Command.ОткрытьЖурналЗакупокРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоСкладу.Command.ОткрытьЖурналСкладРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоПроизводству.Command.ОткрытьЖурналПроизводствоРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="DataProcessor.БанкИКасса.Command.ОткрытьЖурналБанкИКассаРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоЗарплате.Command.ОткрытьЖурналЗарплатаРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="Document.ЗаданиеНаРаботу.StandardCommand.OpenList">
-			<CommandGroup>CommandGroup.Задания</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="InformationRegister.НапоминанияПользователя.Command.МоиНапоминания">
-			<CommandGroup>CommandGroup.Задания</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="Catalog.ЗаписиКалендаряСотрудника.Command.Календарь">
-			<CommandGroup>CommandGroup.Задания</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
 		<Command name="CommonCommand.НастройкаПочтыВыставлениеСчетов">
 			<CommandGroup>CommandGroup.НастройкиВыставлениеСчетов</CommandGroup>
 			<Placement>Manual</Placement>
@@ -429,30 +457,6 @@
 			<CommandGroup>CommandGroup.НастройкиВыставлениеСчетов</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
-		<Command name="Catalog.Организации.Command.РеквизитыОрганизации">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="Catalog.Организации.Command.Организации">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="Catalog.Контрагенты.Command.Покупатели">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="Catalog.Номенклатура.Command.ОткрытьНоменклатураРазделГлавное">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="CommonCommand.ВсеСправочники">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
-		<Command name="Catalog.Номенклатура.StandardCommand.OpenList">
-			<CommandGroup>CommandGroup.ТоварыИУслуги</CommandGroup>
-			<Placement>Manual</Placement>
-		</Command>
 		<Command name="CommonCommand.ПоискКонтрагентов">
 			<CommandGroup>ActionsPanelTools</CommandGroup>
 			<Placement>Manual</Placement>
@@ -462,6 +466,10 @@
 			<Placement>Manual</Placement>
 		</Command>
 		<Command name="CommonCommand.ОплатаСервиса">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="CommonCommand.НастройкаШаблоновОфисныхДокументов">
 			<CommandGroup>ActionsPanelTools</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
@@ -539,6 +547,51 @@
 		</Command>
 	</CommandsPlacement>
 	<CommandsOrder>
+		<Command name="Document.ЗаданиеНаРаботу.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.Задания</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.НапоминанияПользователя.Command.МоиНапоминания">
+			<CommandGroup>CommandGroup.Задания</CommandGroup>
+		</Command>
+		<Command name="Catalog.ЗаписиКалендаряСотрудника.Command.Календарь">
+			<CommandGroup>CommandGroup.Задания</CommandGroup>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоПродажам.Command.ОткрытьЖурналПродажРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоЗакупкам.Command.ОткрытьЖурналЗакупокРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоСкладу.Command.ОткрытьЖурналСкладРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоПроизводству.Command.ОткрытьЖурналПроизводствоРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+		</Command>
+		<Command name="DataProcessor.БанкИКасса.Command.ОткрытьЖурналБанкИКассаРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоЗарплате.Command.ОткрытьЖурналЗарплатаРазделГлавное">
+			<CommandGroup>CommandGroup.Документы</CommandGroup>
+		</Command>
+		<Command name="Catalog.Организации.Command.РеквизитыОрганизации">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+		</Command>
+		<Command name="Catalog.Организации.Command.Организации">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+		</Command>
+		<Command name="Catalog.Контрагенты.Command.Покупатели">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+		</Command>
+		<Command name="Catalog.Номенклатура.Command.ОткрытьНоменклатураРазделГлавное">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.ВсеСправочники">
+			<CommandGroup>CommandGroup.Справочники</CommandGroup>
+		</Command>
+		<Command name="Catalog.Номенклатура.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ТоварыИУслуги</CommandGroup>
+		</Command>
 		<Command name="Catalog.Контрагенты.Command.Поставщики">
 			<CommandGroup>CommandGroup.CRM</CommandGroup>
 		</Command>
@@ -560,33 +613,6 @@
 		<Command name="CommonCommand.СчетаВыставлениеСчетов">
 			<CommandGroup>CommandGroup.ВыставлениеСчетов</CommandGroup>
 		</Command>
-		<Command name="DocumentJournal.ДокументыПоПродажам.Command.ОткрытьЖурналПродажРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоЗакупкам.Command.ОткрытьЖурналЗакупокРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоСкладу.Command.ОткрытьЖурналСкладРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоПроизводству.Command.ОткрытьЖурналПроизводствоРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-		</Command>
-		<Command name="DataProcessor.БанкИКасса.Command.ОткрытьЖурналБанкИКассаРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-		</Command>
-		<Command name="DocumentJournal.ДокументыПоЗарплате.Command.ОткрытьЖурналЗарплатаРазделГлавное">
-			<CommandGroup>CommandGroup.Документы</CommandGroup>
-		</Command>
-		<Command name="Document.ЗаданиеНаРаботу.StandardCommand.OpenList">
-			<CommandGroup>CommandGroup.Задания</CommandGroup>
-		</Command>
-		<Command name="InformationRegister.НапоминанияПользователя.Command.МоиНапоминания">
-			<CommandGroup>CommandGroup.Задания</CommandGroup>
-		</Command>
-		<Command name="Catalog.ЗаписиКалендаряСотрудника.Command.Календарь">
-			<CommandGroup>CommandGroup.Задания</CommandGroup>
-		</Command>
 		<Command name="CommonCommand.НастройкаПочтыВыставлениеСчетов">
 			<CommandGroup>CommandGroup.НастройкиВыставлениеСчетов</CommandGroup>
 		</Command>
@@ -599,24 +625,6 @@
 		<Command name="CommonCommand.УдалениеПомеченныхОбъектовВыставлениеСчетов">
 			<CommandGroup>CommandGroup.НастройкиВыставлениеСчетов</CommandGroup>
 		</Command>
-		<Command name="Catalog.Организации.Command.РеквизитыОрганизации">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-		</Command>
-		<Command name="Catalog.Организации.Command.Организации">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-		</Command>
-		<Command name="Catalog.Контрагенты.Command.Покупатели">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-		</Command>
-		<Command name="Catalog.Номенклатура.Command.ОткрытьНоменклатураРазделГлавное">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-		</Command>
-		<Command name="CommonCommand.ВсеСправочники">
-			<CommandGroup>CommandGroup.Справочники</CommandGroup>
-		</Command>
-		<Command name="Catalog.Номенклатура.StandardCommand.OpenList">
-			<CommandGroup>CommandGroup.ТоварыИУслуги</CommandGroup>
-		</Command>
 		<Command name="CommonCommand.ПоискКонтрагентов">
 			<CommandGroup>ActionsPanelTools</CommandGroup>
 		</Command>
@@ -624,6 +632,9 @@
 			<CommandGroup>ActionsPanelTools</CommandGroup>
 		</Command>
 		<Command name="CommonCommand.ОплатаСервиса">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.НастройкаШаблоновОфисныхДокументов">
 			<CommandGroup>ActionsPanelTools</CommandGroup>
 		</Command>
 		<Command name="CommonCommand.СтраницаЧтоНовогоВВерсииВидео">
@@ -679,13 +690,13 @@
 		</Command>
 	</CommandsOrder>
 	<GroupsOrder>
-		<Group>CommandGroup.CRM</Group>
-		<Group>CommandGroup.ВыставлениеСчетов</Group>
-		<Group>CommandGroup.Документы</Group>
 		<Group>CommandGroup.Задания</Group>
-		<Group>CommandGroup.НастройкиВыставлениеСчетов</Group>
+		<Group>CommandGroup.Документы</Group>
 		<Group>CommandGroup.Справочники</Group>
 		<Group>CommandGroup.ТоварыИУслуги</Group>
+		<Group>CommandGroup.CRM</Group>
+		<Group>CommandGroup.ВыставлениеСчетов</Group>
+		<Group>CommandGroup.НастройкиВыставлениеСчетов</Group>
 		<Group>ActionsPanelTools</Group>
 		<Group>CommandGroup.Информация</Group>
 		<Group>CommandGroup.пр_ОбращениеВТехническуюПоддержку</Group>

@@ -287,6 +287,88 @@
 						</Button>
 					</ChildItems>
 				</UsualGroup>
+				<UsualGroup name="РазделКабинетСотрудника" id="291">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кабинет сотрудника</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<VerticalSpacing>Single</VerticalSpacing>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>true</ShowTitle>
+					<ExtendedTooltip name="РазделКабинетСотрудникаРасширеннаяПодсказка" id="292"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПредупреждениеИнтерфейс" id="317">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа предупреждение интерфейс</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПредупреждениеИнтерфейсРасширеннаяПодсказка" id="318"/>
+							<ChildItems>
+								<PictureDecoration name="ПредупреждениеРекомендуемыйИнтерфейс" id="319">
+									<Font ref="style:SubtitleLevel1" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Предупреждение рекомендуемый интерфейс</v8:content>
+										</v8:item>
+									</Title>
+									<PictureSize>ByFontSize</PictureSize>
+									<Picture>
+										<xr:Ref>CommonPicture.ПредупреждениеБаннерЦветной</xr:Ref>
+										<xr:LoadTransparent>false</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="ПредупреждениеРекомендуемыйИнтерфейсКонтекстноеМеню" id="320"/>
+									<ExtendedTooltip name="ПредупреждениеРекомендуемыйИнтерфейсРасширеннаяПодсказка" id="321"/>
+								</PictureDecoration>
+								<LabelDecoration name="ТекстПредупреждениеИнтерфейс" id="322">
+									<Font ref="style:SubtitleLevel1" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Рекомендуется использовать в интерфейсе Такси</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ТекстПредупреждениеИнтерфейсКонтекстноеМеню" id="323"/>
+									<ExtendedTooltip name="ТекстПредупреждениеИнтерфейсРасширеннаяПодсказка" id="324"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="ИнтеграцияКабинетСотрудника" id="293">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.ИнтеграцияКабинетСотрудника</CommandName>
+							<ExtendedTooltip name="ИнтеграцияКабинетСотрудникаРасширеннаяПодсказка" id="294"/>
+						</Button>
+						<Button name="ПубликацияРасчетныхЛистков" id="295">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.ПубликацияРасчетныхЛистков</CommandName>
+							<ExtendedTooltip name="ПубликацияРасчетныхЛистковРасширеннаяПодсказка" id="296"/>
+						</Button>
+						<Button name="ДокументыЭДОБЗК" id="325">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.ДокументыЭДОБЗК</CommandName>
+							<ExtendedTooltip name="ДокументыЭДОБЗКРасширеннаяПодсказка" id="326"/>
+						</Button>
+						<Button name="РасчетныеЛисткиКабинетСотрудника" id="327">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.РасчетныеЛисткиКабинетСотрудника</CommandName>
+							<ExtendedTooltip name="РасчетныеЛисткиКабинетСотрудникаРасширеннаяПодсказка" id="328"/>
+						</Button>
+						<Button name="ЗаявкиКабинетСотрудника" id="297">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.ЗаявкиКабинетСотрудника</CommandName>
+							<ExtendedTooltip name="ЗаявкиКабинетСотрудникаРасширеннаяПодсказка" id="298"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
 				<UsualGroup name="РазделСервис" id="271">
 					<Title>
 						<v8:item>
@@ -542,6 +624,63 @@
 				</v8:item>
 			</ToolTip>
 			<Action>УточнениеНДФЛ_РКСН</Action>
+		</Command>
+		<Command name="ИнтеграцияКабинетСотрудника" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>1С:Кабинет сотрудника</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СервисКабинетСотрудника</Action>
+		</Command>
+		<Command name="ПубликацияРасчетныхЛистков" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Публикация расчетных листков</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПубликацияРасчетныхЛистков</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользуетсяСервисКабинетСотрудника</Item>
+			</FunctionalOptions>
+		</Command>
+		<Command name="ЗаявкиКабинетСотрудника" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заявки 1С:Кабинет сотрудника</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗаявкиКабинетСотрудника</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользуетсяСервисКабинетСотрудника</Item>
+			</FunctionalOptions>
+		</Command>
+		<Command name="ДокументыЭДОБЗК" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы кадрового ЭДО</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ДокументыЭДОБЗК</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользуетсяЭДОБЗККабинетСотрудника</Item>
+			</FunctionalOptions>
+		</Command>
+		<Command name="РасчетныеЛисткиКабинетСотрудника" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контроль ознакомления с расчетными листками</v8:content>
+				</v8:item>
+			</Title>
+			<Action>РасчетныеЛисткиКабинетСотрудника</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.КонтролироватьОзнакомлениеСРасчетнымиЛистками</Item>
+			</FunctionalOptions>
 		</Command>
 	</Commands>
 </Form>

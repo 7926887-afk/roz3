@@ -113,6 +113,18 @@
 						</Page>
 					</ChildItems>
 				</Pages>
+				<LabelField name="ЛентаНовостей" id="188">
+					<DataPath>Объект.ЛентаНовостей</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<Hiperlink>true</Hiperlink>
+					<ContextMenu name="ЛентаНовостейКонтекстноеМеню" id="189"/>
+					<ExtendedTooltip name="ЛентаНовостейРасширеннаяПодсказка" id="190"/>
+					<Events>
+						<Event name="Click">ЛентаНовостейНажатие</Event>
+					</Events>
+				</LabelField>
 				<PictureField name="ПрочитатьПозже" id="149">
 					<DataPath>ПрочитатьПозже</DataPath>
 					<TitleLocation>None</TitleLocation>

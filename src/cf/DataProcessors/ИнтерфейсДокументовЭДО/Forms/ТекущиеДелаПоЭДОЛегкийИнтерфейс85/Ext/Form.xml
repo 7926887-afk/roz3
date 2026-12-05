@@ -816,6 +816,12 @@
 																	<Button name="ВходящиеЭлектронныеДокументыКонтекстноеМенюВходящиеЗапроситьУточнениеПакет" id="3698">
 																		<Type>CommandBarButton</Type>
 																		<CommandName>Form.Command.ВходящиеЗапроситьУточнение</CommandName>
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Запросить уточнение по пакету</v8:content>
+																			</v8:item>
+																		</Title>
 																		<ExtendedTooltip name="ВходящиеЭлектронныеДокументыКонтекстноеМенюВходящиеЗапроситьУточнениеПакетРасширеннаяПодсказка" id="3699"/>
 																	</Button>
 																	<Button name="ВходящиеЭлектронныеДокументыКонтекстноеМенюВходящиеЗапроситьУточнение" id="3696">
@@ -896,6 +902,11 @@
 																			</Popup>
 																		</ChildItems>
 																	</ButtonGroup>
+																	<Button name="ВходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственного" id="4073">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.ВходящиеСменитьОтветственного</CommandName>
+																		<ExtendedTooltip name="ВходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственногоРасширеннаяПодсказка" id="4074"/>
+																	</Button>
 																	<Button name="ВходящиеЭлектронныеДокументыКонтекстноеМенюПолучитьСсылку" id="2665" DisplayImportance="Low">
 																		<Type>CommandBarButton</Type>
 																		<CommandName>Form.Item.ВходящиеЭлектронныеДокументы.StandardCommand.GetURL</CommandName>
@@ -1210,7 +1221,7 @@
 																			</Button>
 																			<Button name="ВходящиеЭлектронныеДокументыВходящиеЗапроситьУточнениеПакет" id="3860" DisplayImportance="Usual">
 																				<Type>CommandBarButton</Type>
-																				<CommandName>Form.Command.ВходящиеЗапроситьУточнение</CommandName>
+																				<CommandName>Form.Command.ВходящиеЗапроситьУточнениеПакет</CommandName>
 																				<Title>
 																					<v8:item>
 																						<v8:lang>ru</v8:lang>
@@ -1241,7 +1252,7 @@
 																			</Button>
 																			<Button name="ВходящиеЭлектронныеДокументыВходящиеЗакрытьПринудительноПакет" id="2681" DisplayImportance="Usual">
 																				<Type>CommandBarButton</Type>
-																				<CommandName>Form.Command.ВходящиеЗакрытьПринудительно</CommandName>
+																				<CommandName>Form.Command.ВходящиеЗакрытьПринудительноПакет</CommandName>
 																				<Title>
 																					<v8:item>
 																						<v8:lang>ru</v8:lang>
@@ -1259,6 +1270,12 @@
 																		<CommandName>Form.Command.ОткрытьПользовательскиеОтборы</CommandName>
 																		<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 																		<ExtendedTooltip name="ВходящиеЭлектронныеДокументыОткрытьПользовательскиеОтборыРасширеннаяПодсказка" id="3513"/>
+																	</Button>
+																	<Button name="ВходящиеЭлектронныеДокументыСменитьОтветственного" id="4069">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.ВходящиеСменитьОтветственного</CommandName>
+																		<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+																		<ExtendedTooltip name="ВходящиеЭлектронныеДокументыСменитьОтветственногоРасширеннаяПодсказка" id="4070"/>
 																	</Button>
 																	<Button name="ВходящиеЭлектронныеДокументыПолучитьСсылку" id="2968" DisplayImportance="Low">
 																		<Type>CommandBarButton</Type>
@@ -1837,6 +1854,11 @@
 																			</Popup>
 																		</ChildItems>
 																	</ButtonGroup>
+																	<Button name="ИсходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственного" id="4075">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.ИсходящиеСменитьОтветственного</CommandName>
+																		<ExtendedTooltip name="ИсходящиеЭлектронныеДокументыКонтекстноеМенюСменитьОтветственногоРасширеннаяПодсказка" id="4076"/>
+																	</Button>
 																	<Button name="ИсходящиеЭлектронныеДокументыКонтекстноеМенюПолучитьСсылку" id="2919">
 																		<Type>CommandBarButton</Type>
 																		<CommandName>Form.Item.ИсходящиеЭлектронныеДокументы.StandardCommand.GetURL</CommandName>
@@ -2175,7 +2197,7 @@
 																			</Button>
 																			<Button name="ИсходящиеЭлектронныеДокументыИсходящиеЗакрытьПринудительноПакет" id="2855" DisplayImportance="Usual">
 																				<Type>CommandBarButton</Type>
-																				<CommandName>Form.Command.ИсходящиеЗакрытьПринудительно</CommandName>
+																				<CommandName>Form.Command.ИсходящиеЗакрытьПринудительноПакет</CommandName>
 																				<Title>
 																					<v8:item>
 																						<v8:lang>ru</v8:lang>
@@ -2187,6 +2209,12 @@
 																			</Button>
 																		</ChildItems>
 																	</ButtonGroup>
+																	<Button name="ИсходящиеЭлектронныеДокументыСменитьОтветственного" id="4071">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.ИсходящиеСменитьОтветственного</CommandName>
+																		<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+																		<ExtendedTooltip name="ИсходящиеЭлектронныеДокументыСменитьОтветственногоРасширеннаяПодсказка" id="4072"/>
+																	</Button>
 																	<Button name="ИсходящиеЭлектронныеДокументыПолучитьСсылку" id="2970" DisplayImportance="Low">
 																		<Type>CommandBarButton</Type>
 																		<CommandName>Form.Item.ИсходящиеЭлектронныеДокументы.StandardCommand.GetURL</CommandName>
@@ -7225,9 +7253,6 @@
 			<Type>
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
-			<Save>
-				<Field>ИспользоватьРежимМножественногоВыделенияВСписках</Field>
-			</Save>
 		</Attribute>
 		<Attribute name="ЕстьПравоАдминистрирования" id="30">
 			<Title>
@@ -7731,7 +7756,7 @@
 			</Picture>
 			<Action>ОткрытьПользовательскиеОтборы</Action>
 		</Command>
-		<Command name="СменитьОтветственного" id="53">
+		<Command name="ВходящиеСменитьОтветственного" id="53">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -7742,11 +7767,12 @@
 				<xr:Ref>CommonPicture.СменитьОтветственногоБЭД</xr:Ref>
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
-			<Action>СменитьОтветственного</Action>
+			<Action>ВходящиеСменитьОтветственного</Action>
 			<FunctionalOptions>
 				<Item>FunctionalOption.ИспользоватьРазделениеДокументовПоОтветственнымЭДО</Item>
 			</FunctionalOptions>
 			<Representation>TextPicture</Representation>
+			<AssociatedTableElementId xsi:type="xs:string">ВходящиеЭлектронныеДокументы</AssociatedTableElementId>
 		</Command>
 		<Command name="ОткрытьФайл" id="54">
 			<Title>
@@ -8304,5 +8330,106 @@
 			<Representation>TextPicture</Representation>
 			<AssociatedTableElementId xsi:type="xs:string">ВходящиеЭлектронныеДокументы</AssociatedTableElementId>
 		</Command>
+		<Command name="ИсходящиеСменитьОтветственного" id="77">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сменить ответственного</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>CommonPicture.СменитьОтветственногоБЭД</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ИсходящиеСменитьОтветственного</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьРазделениеДокументовПоОтветственнымЭДО</Item>
+			</FunctionalOptions>
+			<Representation>TextPicture</Representation>
+			<AssociatedTableElementId xsi:type="xs:string">ИсходящиеЭлектронныеДокументы</AssociatedTableElementId>
+		</Command>
+		<Command name="ВходящиеЗапроситьУточнениеПакет" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить уточнение пакет</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Входящие запросить уточнение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ВопросительныйЗнакБЭД</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗапроситьУточнение</Action>
+			<Representation>TextPicture</Representation>
+			<AssociatedTableElementId xsi:type="xs:string">ВходящиеЭлектронныеДокументы</AssociatedTableElementId>
+		</Command>
+		<Command name="ВходящиеЗакрытьПринудительноПакет" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть принудительно пакет</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть принудительно электронный документ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗакрытьПринудительноБЭД</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗакрытьПринудительно</Action>
+			<Representation>TextPicture</Representation>
+			<AssociatedTableElementId xsi:type="xs:string">ВходящиеЭлектронныеДокументы</AssociatedTableElementId>
+		</Command>
+		<Command name="ИсходящиеЗакрытьПринудительноПакет" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть принудительно пакет</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть принудительно</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗакрытьПринудительноБЭД</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗакрытьПринудительно</Action>
+			<Representation>TextPicture</Representation>
+			<AssociatedTableElementId xsi:type="xs:string">ИсходящиеЭлектронныеДокументы</AssociatedTableElementId>
+		</Command>
 	</Commands>
+	<Parameters>
+		<Parameter name="Раздел">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ОтборВходящихДокументов">
+			<Type/>
+		</Parameter>
+		<Parameter name="ОтборИсходящихДокументов">
+			<Type/>
+		</Parameter>
+		<Parameter name="ОтборУчетныхДокументов">
+			<Type/>
+		</Parameter>
+	</Parameters>
 </Form>

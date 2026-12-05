@@ -934,7 +934,7 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Файлы к загрузке (Ozon)</v8:content>
+											<v8:content>Файлы к загрузке (Ozon / WB)</v8:content>
 										</v8:item>
 									</Title>
 									<Group>Vertical</Group>
@@ -1175,6 +1175,19 @@
 												<Event name="BeforeRowChange">СозданныеДокументыПередНачаломИзменения</Event>
 											</Events>
 											<ChildItems>
+												<InputField name="СозданныеДокументыСсылка" id="941">
+													<DataPath>СозданныеДокументы.Ссылка</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Документ</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="СозданныеДокументыСсылкаКонтекстноеМеню" id="942"/>
+													<ExtendedTooltip name="СозданныеДокументыСсылкаРасширеннаяПодсказка" id="943"/>
+												</InputField>
 												<InputField name="СозданныеДокументыОписание" id="229">
 													<DataPath>СозданныеДокументы.Описание</DataPath>
 													<EditMode>EnterOnInput</EditMode>
@@ -4053,6 +4066,21 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Вид операции ozon</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидОперацииWB" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции WB</v8:content>
 				</v8:item>
 			</Title>
 			<Type>

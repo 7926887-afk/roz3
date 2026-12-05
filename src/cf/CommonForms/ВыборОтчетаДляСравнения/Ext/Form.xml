@@ -6,7 +6,6 @@
 			<v8:content>Выбор регламентированного отчета для сравнения</v8:content>
 		</v8:item>
 	</Title>
-	<Height>24</Height>
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<Group>Vertical</Group>
@@ -53,7 +52,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ОтборПоПериодуРасширеннаяПодсказка" id="34"/>
+			<ExtendedTooltip name="ОтборПоПериодуExtendedTooltip" id="34"/>
 			<ChildItems>
 				<CheckBoxField name="ОтборПериод" id="35">
 					<DataPath>ОтборПериод</DataPath>
@@ -65,7 +64,7 @@
 					</Title>
 					<TitleLocation>Right</TitleLocation>
 					<ContextMenu name="ОтборПериодКонтекстноеМеню" id="36"/>
-					<ExtendedTooltip name="ОтборПериодРасширеннаяПодсказка" id="37"/>
+					<ExtendedTooltip name="ОтборПериодExtendedTooltip" id="37"/>
 					<Events>
 						<Event name="OnChange">ОтборПериодПриИзменении</Event>
 					</Events>
@@ -89,7 +88,7 @@
 					<Representation>None</Representation>
 					<United>false</United>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ВидОтбораРасширеннаяПодсказка" id="39"/>
+					<ExtendedTooltip name="ВидОтбораExtendedTooltip" id="39"/>
 					<ChildItems>
 						<RadioButtonField name="Периодичность" id="40">
 							<DataPath>Периодичность</DataPath>
@@ -138,7 +137,7 @@
 								</xr:Item>
 							</ChoiceList>
 							<ContextMenu name="ПериодичностьКонтекстноеМеню" id="41"/>
-							<ExtendedTooltip name="ПериодичностьРасширеннаяПодсказка" id="42"/>
+							<ExtendedTooltip name="ПериодичностьExtendedTooltip" id="42"/>
 							<Events>
 								<Event name="OnChange">ПериодичностьПриИзменении</Event>
 							</Events>
@@ -161,7 +160,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ПериодыРасширеннаяПодсказка" id="44"/>
+							<ExtendedTooltip name="ПериодыExtendedTooltip" id="44"/>
 							<ChildItems>
 								<UsualGroup name="СтандартныйПериод" id="45">
 									<Title>
@@ -180,7 +179,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="СтандартныйПериодРасширеннаяПодсказка" id="46"/>
+									<ExtendedTooltip name="СтандартныйПериодExtendedTooltip" id="46"/>
 									<ChildItems>
 										<InputField name="Год" id="47">
 											<DataPath>Год</DataPath>
@@ -204,7 +203,7 @@
 											<ContextMenu name="ГодКонтекстноеМеню" id="48">
 												<Autofill>false</Autofill>
 											</ContextMenu>
-											<ExtendedTooltip name="ГодРасширеннаяПодсказка" id="49"/>
+											<ExtendedTooltip name="ГодExtendedTooltip" id="49"/>
 											<Events>
 												<Event name="OnChange">ГодПриИзменении</Event>
 											</Events>
@@ -382,7 +381,7 @@
 											<ContextMenu name="ПериодКонтекстноеМеню" id="51">
 												<Autofill>false</Autofill>
 											</ContextMenu>
-											<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="52"/>
+											<ExtendedTooltip name="ПериодExtendedTooltip" id="52"/>
 											<Events>
 												<Event name="OnChange">ПериодПриИзменении</Event>
 											</Events>
@@ -406,7 +405,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ПроизвольныйПериодРасширеннаяПодсказка" id="54"/>
+									<ExtendedTooltip name="ПроизвольныйПериодExtendedTooltip" id="54"/>
 									<ChildItems>
 										<InputField name="ДатаНачалаПериодаОтчета" id="55">
 											<DataPath>ДатаНачалаПериодаОтчета</DataPath>
@@ -419,7 +418,7 @@
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
 											<ContextMenu name="ДатаНачалаПериодаОтчетаКонтекстноеМеню" id="56"/>
-											<ExtendedTooltip name="ДатаНачалаПериодаОтчетаРасширеннаяПодсказка" id="57"/>
+											<ExtendedTooltip name="ДатаНачалаПериодаОтчетаExtendedTooltip" id="57"/>
 											<Events>
 												<Event name="OnChange">ДатаНачалаПериодаОтчетаПриИзменении</Event>
 											</Events>
@@ -435,7 +434,7 @@
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
 											<ContextMenu name="ДатаКонцаПериодаОтчетаКонтекстноеМеню" id="59"/>
-											<ExtendedTooltip name="ДатаКонцаПериодаОтчетаРасширеннаяПодсказка" id="60"/>
+											<ExtendedTooltip name="ДатаКонцаПериодаОтчетаExtendedTooltip" id="60"/>
 											<Events>
 												<Event name="OnChange">ДатаКонцаПериодаОтчетаПриИзменении</Event>
 											</Events>
@@ -443,7 +442,7 @@
 										<Button name="ВыбратьПроизвольныйПериод" id="61">
 											<Type>UsualButton</Type>
 											<CommandName>Form.Command.ВыбратьПроизвольныйПериод</CommandName>
-											<ExtendedTooltip name="ВыбратьПроизвольныйПериодРасширеннаяПодсказка" id="62"/>
+											<ExtendedTooltip name="ВыбратьПроизвольныйПериодExtendedTooltip" id="62"/>
 										</Button>
 									</ChildItems>
 								</UsualGroup>
@@ -484,6 +483,8 @@
 					<SkipOnInput>false</SkipOnInput>
 					<ChangeRowSet>false</ChangeRowSet>
 					<ChangeRowOrder>false</ChangeRowOrder>
+					<AutoMaxHeight>false</AutoMaxHeight>
+					<MaxHeight>4</MaxHeight>
 					<SelectionMode>SingleRow</SelectionMode>
 					<RowSelectionMode>Cell</RowSelectionMode>
 					<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -498,9 +499,8 @@
 						<ExcludedCommand>OutputList</ExcludedCommand>
 						<ExcludedCommand>SearchHistory</ExcludedCommand>
 					</CommandSet>
-					<SearchStringLocation>None</SearchStringLocation>
+					<SearchStringLocation>Top</SearchStringLocation>
 					<ViewStatusLocation>None</ViewStatusLocation>
-					<SearchControlLocation>None</SearchControlLocation>
 					<ShowCommandBar>false</ShowCommandBar>
 					<AutoRefresh>false</AutoRefresh>
 					<AutoRefreshPeriod>60</AutoRefreshPeriod>

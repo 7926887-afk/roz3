@@ -249,6 +249,12 @@
 												<Representation>Picture</Representation>
 												<ExtendedTooltip name="ПлатежныеСистемыРасширеннаяПодсказка" id="223"/>
 											</Popup>
+											<Button name="ЗагрузитьСтатусыОплаты" id="467">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗагрузитьСтатусыОплаты</CommandName>
+												<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+												<ExtendedTooltip name="ЗагрузитьСтатусыОплатыРасширеннаяПодсказка" id="468"/>
+											</Button>
 										</ChildItems>
 									</ButtonGroup>
 									<Popup name="СписокКонтекстноеМенюГруппаУстановитьСостояниеПодменю" id="463">
@@ -2125,6 +2131,25 @@
 			</Picture>
 			<Action>СвернутьПравуюПанель</Action>
 			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ЗагрузитьСтатусыОплаты" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить статусы оплаты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить статусы оплаты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.СтатусСинхронизацииВыполняетсяСинхронизацияТорговыеПредложения</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗагрузитьСтатусыОплаты</Action>
 		</Command>
 	</Commands>
 	<CommandInterface>

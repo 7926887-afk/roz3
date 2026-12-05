@@ -3,7 +3,7 @@
 	<Width>110</Width>
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<Group>Vertical</Group>
-	<VerticalScroll>use</VerticalScroll>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<ScaleVariant>Compact</ScaleVariant>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -22,6 +22,7 @@
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -166,6 +167,7 @@
 										<Table name="Строки" id="10">
 											<Width>110</Width>
 											<Height>9</Height>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<Footer>true</Footer>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -436,6 +438,7 @@
 									<ChildItems>
 										<Table name="ГрафикПоОС" id="53">
 											<Height>2</Height>
+											<HeightInTableRows>5</HeightInTableRows>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>

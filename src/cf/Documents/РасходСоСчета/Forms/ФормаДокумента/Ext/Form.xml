@@ -171,6 +171,7 @@
 		<Event name="BeforeWrite">ПередЗаписью</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -180,6 +181,23 @@
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаШапкаСтаницыПодвалРасширеннаяПодсказка" id="5841"/>
 			<ChildItems>
+				<UsualGroup name="ГруппаВажныеСообщения" id="7172">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа важные сообщения</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа важные сообщения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВажныеСообщенияРасширеннаяПодсказка" id="7173"/>
+				</UsualGroup>
 				<UsualGroup name="Шапка" id="2607">
 					<Title>
 						<v8:item>
@@ -465,6 +483,9 @@
 											</ChoiceParameterLinks>
 											<ContextMenu name="СчетПолучателяКонтекстноеМеню" id="1999"/>
 											<ExtendedTooltip name="СчетПолучателяРасширеннаяПодсказка" id="2000"/>
+											<Events>
+												<Event name="OnChange">СчетПолучателяПриИзменении</Event>
+											</Events>
 										</InputField>
 										<InputField name="Касса" id="2001">
 											<DataPath>Объект.Касса</DataPath>
@@ -1279,7 +1300,7 @@
 							<ExtendedTooltip name="РасчетыПрочиеРасширеннаяПодсказка" id="773"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаПрочиеРасчеты" id="1044">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1333,7 +1354,7 @@
 											<Button name="КомандаУдалить1" id="2732">
 												<Type>CommandBarButton</Type>
 												<Representation>Picture</Representation>
-												<CommandName>0</CommandName>
+												<CommandName>Form.Item.РасшифровкаПлатежаПрочиеРасчеты.StandardCommand.Delete</CommandName>
 												<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 												<ExtendedTooltip name="КомандаУдалить1РасширеннаяПодсказка" id="2733"/>
 											</Button>
@@ -1532,7 +1553,7 @@
 							<ChildItems>
 								<Table name="ВыплатаЗаработнойПлаты" id="181">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1580,7 +1601,7 @@
 											<Button name="КомандаУдалить2" id="2740">
 												<Type>CommandBarButton</Type>
 												<Representation>Picture</Representation>
-												<CommandName>0</CommandName>
+												<CommandName>Form.Item.ВыплатаЗаработнойПлаты.StandardCommand.Delete</CommandName>
 												<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 												<ExtendedTooltip name="КомандаУдалить2РасширеннаяПодсказка" id="2741"/>
 											</Button>
@@ -1640,6 +1661,19 @@
 												<Event name="OnChange">ВыплатаЗаработнойПлатыВедомостьПриИзменении</Event>
 											</Events>
 										</InputField>
+										<InputField name="ВыплатаЗаработнойПлатыСтатьяДДС" id="7174">
+											<DataPath>Объект.ВыплатаЗаработнойПлаты.СтатьяДДС</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статья</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ContextMenu name="ВыплатаЗаработнойПлатыСтатьяДДСКонтекстноеМеню" id="7175"/>
+											<ExtendedTooltip name="ВыплатаЗаработнойПлатыСтатьяДДСРасширеннаяПодсказка" id="7176"/>
+										</InputField>
 										<InputField name="ВыплатаЗаработнойПлатыПодразделение" id="2253">
 											<DataPath>Объект.ВыплатаЗаработнойПлаты.Подразделение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
@@ -1696,7 +1730,7 @@
 							<ExtendedTooltip name="ВыплатыРегламентированнойЗаработнойПлатыРасширеннаяПодсказка" id="2312"/>
 							<ChildItems>
 								<Table name="ВыплатаРегламентированнойЗаработнойПлаты" id="2313">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1743,7 +1777,7 @@
 											<Button name="КомандаУдалить3" id="2748">
 												<Type>CommandBarButton</Type>
 												<Representation>Picture</Representation>
-												<CommandName>0</CommandName>
+												<CommandName>Form.Item.ВыплатаРегламентированнойЗаработнойПлаты.StandardCommand.Delete</CommandName>
 												<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 												<ExtendedTooltip name="КомандаУдалить3РасширеннаяПодсказка" id="2749"/>
 											</Button>
@@ -1822,7 +1856,7 @@
 							<ExtendedTooltip name="РасчетыПоКредитамРасширеннаяПодсказка" id="1085"/>
 							<ChildItems>
 								<Table name="РасшифровкаПлатежаРасчетыПоКредитам" id="1094">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1870,7 +1904,7 @@
 											<Button name="КомандаУдалить4" id="2756">
 												<Type>CommandBarButton</Type>
 												<Representation>Picture</Representation>
-												<CommandName>0</CommandName>
+												<CommandName>Form.Item.РасшифровкаПлатежаРасчетыПоКредитам.StandardCommand.Delete</CommandName>
 												<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 												<ExtendedTooltip name="КомандаУдалить4РасширеннаяПодсказка" id="2757"/>
 											</Button>
@@ -2052,7 +2086,7 @@
 							<ExtendedTooltip name="РасчетыПоЭквайрингуРасширеннаяПодсказка" id="935"/>
 							<ChildItems>
 								<Table name="ЭквайринговыеОперации" id="936">
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -2100,7 +2134,7 @@
 											<Button name="КомандаУдалить5" id="2764">
 												<Type>CommandBarButton</Type>
 												<Representation>Picture</Representation>
-												<CommandName>0</CommandName>
+												<CommandName>Form.Item.ЭквайринговыеОперации.StandardCommand.Delete</CommandName>
 												<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 												<ExtendedTooltip name="КомандаУдалить5РасширеннаяПодсказка" id="2765"/>
 											</Button>
@@ -2584,7 +2618,7 @@
 													<Representation>List</Representation>
 													<CommandBarLocation>Top</CommandBarLocation>
 													<SkipOnInput>false</SkipOnInput>
-													<HeightInTableRows>1</HeightInTableRows>
+													<HeightInTableRows>5</HeightInTableRows>
 													<RowSelectionMode>Cell</RowSelectionMode>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
 													<InitialRowActivation>Activate</InitialRowActivation>
@@ -2670,7 +2704,7 @@
 																	<Button name="КомандаУдалить6" id="2793">
 																		<Type>CommandBarButton</Type>
 																		<Representation>Picture</Representation>
-																		<CommandName>0</CommandName>
+																		<CommandName>Form.Item.РасшифровкаПлатежа.StandardCommand.Delete</CommandName>
 																		<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 																		<ExtendedTooltip name="КомандаУдалить6РасширеннаяПодсказка" id="2794"/>
 																	</Button>
@@ -3274,7 +3308,7 @@
 							<ChildItems>
 								<Table name="ДокументыПланированияРасшифровкаПлатежа" id="389">
 									<SkipOnInput>false</SkipOnInput>
-									<HeightInTableRows>1</HeightInTableRows>
+									<HeightInTableRows>5</HeightInTableRows>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -3328,7 +3362,7 @@
 											<Button name="КомандаУдалить7" id="2801">
 												<Type>CommandBarButton</Type>
 												<Representation>Picture</Representation>
-												<CommandName>0</CommandName>
+												<CommandName>Form.Item.ДокументыПланированияРасшифровкаПлатежа.StandardCommand.Delete</CommandName>
 												<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 												<ExtendedTooltip name="КомандаУдалить7РасширеннаяПодсказка" id="2802"/>
 											</Button>
@@ -5917,6 +5951,17 @@
 					<v8:Length>0</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидОперацииДепозит" id="84">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции депозит</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыОперацийРасходСоСчета</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

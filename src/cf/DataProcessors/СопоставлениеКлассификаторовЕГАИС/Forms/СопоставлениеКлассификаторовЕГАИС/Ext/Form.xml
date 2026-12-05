@@ -512,6 +512,7 @@
 											<Events>
 												<Event name="OnChange">ТоварыСерияПриИзменении</Event>
 												<Event name="StartChoice">ТоварыСерияНачалоВыбора</Event>
+												<Event name="Creating">ТоварыСерияСоздание</Event>
 											</Events>
 										</InputField>
 									</ChildItems>
@@ -693,11 +694,7 @@
 							</v8:item>
 						</Title>
 						<Type>
-							<v8:Type>xs:string</v8:Type>
-							<v8:StringQualifiers>
-								<v8:Length>0</v8:Length>
-								<v8:AllowedLength>Variable</v8:AllowedLength>
-							</v8:StringQualifiers>
+							<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
 						</Type>
 					</Column>
 					<Column name="КПП" id="4">
@@ -708,11 +705,7 @@
 							</v8:item>
 						</Title>
 						<Type>
-							<v8:Type>xs:string</v8:Type>
-							<v8:StringQualifiers>
-								<v8:Length>0</v8:Length>
-								<v8:AllowedLength>Variable</v8:AllowedLength>
-							</v8:StringQualifiers>
+							<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
 						</Type>
 					</Column>
 					<Column name="Наименование" id="5">

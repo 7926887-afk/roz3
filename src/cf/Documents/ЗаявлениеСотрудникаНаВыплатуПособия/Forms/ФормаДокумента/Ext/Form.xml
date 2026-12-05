@@ -3,7 +3,6 @@
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<Group>Vertical</Group>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowTitle>true</ShowTitle>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -88,8 +87,6 @@
 							<ChildItems>
 								<InputField name="Организация" id="176">
 									<DataPath>Объект.Организация</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>30</MaxWidth>
 									<ContextMenu name="ОрганизацияКонтекстноеМеню" id="177"/>
@@ -100,8 +97,6 @@
 								</InputField>
 								<InputField name="Сотрудник" id="178">
 									<DataPath>Объект.Сотрудник</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>30</MaxWidth>
 									<ContextMenu name="СотрудникКонтекстноеМеню" id="179"/>
@@ -170,8 +165,6 @@
 											<v8:content>Включено в</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<Hiperlink>true</Hiperlink>
 									<ContextMenu name="РеестрКонтекстноеМеню" id="769"/>
@@ -264,8 +257,6 @@
 									<v8:content>Ребенок, за которым осуществляется уход</v8:content>
 								</v8:item>
 							</ToolTip>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>27</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ChoiceButton>true</ChoiceButton>
@@ -301,15 +292,12 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаСведенияОПолучателеПособияРасширеннаяПодсказка" id="538"/>
 					<ChildItems>
 						<CheckBoxField name="ИзмененыСведенияОЗастрахованномЛице" id="1090">
 							<DataPath>Объект.ИзмененыСведенияОЗастрахованномЛице</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИзмененыСведенияОЗастрахованномЛицеКонтекстноеМеню" id="1091"/>
 							<ExtendedTooltip name="ИзмененыСведенияОЗастрахованномЛицеРасширеннаяПодсказка" id="1092"/>
 						</CheckBoxField>
@@ -517,8 +505,6 @@
 															<v8:content>Статус</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="СтатусНалогоплательщикаПолучателяКонтекстноеМеню" id="396"/>
 													<ExtendedTooltip name="СтатусНалогоплательщикаПолучателяРасширеннаяПодсказка" id="551"/>
@@ -531,8 +517,6 @@
 															<v8:content>Гражданство</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ГражданствоКонтекстноеМеню" id="501"/>
 													<ExtendedTooltip name="ГражданствоРасширеннаяПодсказка" id="550"/>
@@ -557,7 +541,6 @@
 							<Behavior>Collapsible</Behavior>
 							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>None</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ThroughAlign>DontUse</ThroughAlign>
 							<ExtendedTooltip name="ГруппаДокументыПолучателяПособияРасширеннаяПодсказка" id="555"/>
 							<ChildItems>
@@ -582,8 +565,7 @@
 													<v8:content>Вид документа</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<MarkRequiredComplete>false</MarkRequiredComplete>
 											<HorizontalStretch>false</HorizontalStretch>
 											<AutoMarkIncomplete>false</AutoMarkIncomplete>
 											<ContextMenu name="ВидДокументаУдостоверяющегоЛичностьПолучателяКонтекстноеМеню" id="199"/>
@@ -598,8 +580,6 @@
 												</v8:item>
 											</Title>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СерияДокументаУдостоверяющегоЛичностьПолучателяКонтекстноеМеню" id="202"/>
@@ -617,8 +597,6 @@
 												</v8:item>
 											</Title>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НомерДокументаУдостоверяющегоЛичностьПолучателяКонтекстноеМеню" id="209"/>
@@ -635,8 +613,6 @@
 													<v8:content>Срок действия</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаДействияДокументаУдостоверяющегоЛичностьПолучателяКонтекстноеМеню" id="220"/>
 											<ExtendedTooltip name="ДатаДействияДокументаУдостоверяющегоЛичностьПолучателяРасширеннаяПодсказка" id="568"/>
 										</InputField>
@@ -663,8 +639,6 @@
 													<v8:content>Дата выдачи</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<ContextMenu name="ДатаВыдачиДокументаУдостоверяющегоЛичностьПолучателяКонтекстноеМеню" id="218"/>
@@ -678,8 +652,6 @@
 													<v8:content>Кем выдан</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>57</MaxWidth>
 											<ContextMenu name="КемВыданДокументУдостоверяющийЛичностьПолучателяКонтекстноеМеню" id="215"/>
@@ -700,7 +672,6 @@
 							<Behavior>Collapsible</Behavior>
 							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>None</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаДокументНаПроживаниеРасширеннаяПодсказка" id="570"/>
 							<ChildItems>
 								<UsualGroup name="ГруппаДокументНаПроживаниеСерияНомер" id="232">
@@ -805,8 +776,6 @@
 													<v8:content>Кем выдан</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>57</MaxWidth>
 											<ContextMenu name="КемВыданДокументНаПроживаниеКонтекстноеМеню" id="1016"/>
@@ -858,8 +827,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>50</MaxWidth>
 											<ChoiceButton>true</ChoiceButton>
@@ -879,8 +847,6 @@
 													<v8:content>Телефон</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -914,8 +880,7 @@
 													<v8:content>Идентификатор ФИАС</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>27</MaxWidth>
@@ -931,8 +896,6 @@
 													<v8:content>Код КЛАДР</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>5</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>15</MaxWidth>
@@ -964,8 +927,6 @@
 											<v8:content>Льгота</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ChooseType>false</ChooseType>
 									<ChoiceList>
@@ -1016,14 +977,11 @@
 									<Behavior>Usual</Behavior>
 									<Collapsed>true</Collapsed>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="ГруппаОтношениеКОсобойЗонеРасширеннаяПодсказка" id="837"/>
 									<ChildItems>
 										<RadioButtonField name="ОтношениеКОсобойЗоне" id="838">
 											<DataPath>Объект.ОтношениеКОсобойЗоне</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<RadioButtonType>RadioButtons</RadioButtonType>
 											<ColumnsCount>1</ColumnsCount>
 											<ChoiceList>
@@ -1061,8 +1019,6 @@
 										<RadioButtonField name="ВидОсобойЗоныПроживанияРаботы" id="841">
 											<DataPath>Объект.ВидОсобойЗоныПроживанияРаботы</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<RadioButtonType>RadioButtons</RadioButtonType>
 											<ColumnsCount>1</ColumnsCount>
 											<ChoiceList>
@@ -1130,8 +1086,6 @@
 							<DataPath>Объект.ПолучательНеЯвляетсяЗаявителем</DataPath>
 							<Visible>false</Visible>
 							<TitleLocation>Right</TitleLocation>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПолучательНеЯвляетсяЗаявителемКонтекстноеМеню" id="421"/>
 							<ExtendedTooltip name="ПолучательНеЯвляетсяЗаявителемРасширеннаяПодсказка" id="584"/>
 							<Events>
@@ -1148,7 +1102,6 @@
 						</v8:item>
 					</Title>
 					<Group>Horizontal</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаСведенияОЗаявителеРасширеннаяПодсказка" id="585"/>
 					<ChildItems>
@@ -1162,7 +1115,6 @@
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаФИОЗаявителяРасширеннаяПодсказка" id="586"/>
 							<ChildItems>
 								<InputField name="ФамилияЗаявителя" id="7">
@@ -1219,7 +1171,6 @@
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаУдостоверениеЛичностиЗаявителяРасширеннаяПодсказка" id="590"/>
 							<ChildItems>
 								<InputField name="ВидДокументаУдостоверяющегоЛичностьЗаявителя" id="410">
@@ -1230,8 +1181,6 @@
 											<v8:content>Вид документа</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ВидДокументаУдостоверяющегоЛичностьЗаявителяКонтекстноеМеню" id="411"/>
 									<ExtendedTooltip name="ВидДокументаУдостоверяющегоЛичностьЗаявителяРасширеннаяПодсказка" id="591"/>
@@ -1244,8 +1193,6 @@
 											<v8:content>Серия</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="СерияДокументаУдостоверяющегоЛичностьЗаявителяКонтекстноеМеню" id="413"/>
 									<ExtendedTooltip name="СерияДокументаУдостоверяющегоЛичностьЗаявителяРасширеннаяПодсказка" id="592"/>
@@ -1258,8 +1205,6 @@
 											<v8:content>Номер</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерДокументаУдостоверяющегоЛичностьЗаявителяКонтекстноеМеню" id="415"/>
@@ -1273,8 +1218,6 @@
 											<v8:content>Дата выдачи</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДатаВыдачиДокументаУдостоверяющегоЛичностьЗаявителяКонтекстноеМеню" id="417"/>
 									<ExtendedTooltip name="ДатаВыдачиДокументаУдостоверяющегоЛичностьЗаявителяРасширеннаяПодсказка" id="594"/>
 								</InputField>
@@ -1286,8 +1229,6 @@
 											<v8:content>Кем выдан</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КемВыданДокументУдостоверяющийЛичностьЗаявителяКонтекстноеМеню" id="419"/>
 									<ExtendedTooltip name="КемВыданДокументУдостоверяющийЛичностьЗаявителяРасширеннаяПодсказка" id="595"/>
@@ -1304,7 +1245,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаВыплатаПособияРасширеннаяПодсказка" id="523"/>
 					<ChildItems>
@@ -1405,8 +1345,6 @@
 									<ChildItems>
 										<InputField name="КартаМИР" id="1010">
 											<DataPath>Объект.КартаМИР</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КартаМИРКонтекстноеМеню" id="1011"/>
 											<ExtendedTooltip name="КартаМИРРасширеннаяПодсказка" id="1012"/>
 											<Events>
@@ -1473,8 +1411,6 @@
 															<v8:content>Корр. счет</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>20</MaxWidth>
 													<ContextMenu name="КоррСчетБанкаКонтекстноеМеню" id="1038"/>
@@ -1543,8 +1479,7 @@
 													<v8:content>Вид адреса</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="ВидАдресаПочтовогоПереводаКонтекстноеМеню" id="1070"/>
 											<ExtendedTooltip name="ВидАдресаПочтовогоПереводаРасширеннаяПодсказка" id="1071"/>
@@ -1562,8 +1497,7 @@
 											</Title>
 											<TitleLocation>Left</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>50</MaxWidth>
 											<Height>2</Height>
@@ -1599,8 +1533,7 @@
 															<v8:content>Идентификатор ФИАС</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<MarkRequiredComplete>true</MarkRequiredComplete>
 													<Width>10</Width>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>27</MaxWidth>
@@ -1616,8 +1549,6 @@
 															<v8:content>Код КЛАДР</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>5</Width>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>15</MaxWidth>
@@ -1646,7 +1577,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаДокументыПрилагаемыеДляНазначенияРасширеннаяПодсказка" id="596"/>
 					<ChildItems>
@@ -1668,7 +1598,6 @@
 										</v8:item>
 									</Title>
 									<Group>Vertical</Group>
-									<ShowTitle>true</ShowTitle>
 									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаПособиеПоВременнойНетрудоспособностиРасширеннаяПодсказка" id="598"/>
 									<ChildItems>
@@ -1845,8 +1774,7 @@
 													</Title>
 													<TitleLocation>Left</TitleLocation>
 													<TitleHeight>3</TitleHeight>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<MarkRequiredComplete>true</MarkRequiredComplete>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ДатаСправкиОПостановкеНаУчетВРанниеСрокиБеременностиКонтекстноеМеню" id="385"/>
 													<ExtendedTooltip name="ДатаСправкиОПостановкеНаУчетВРанниеСрокиБеременностиРасширеннаяПодсказка" id="608"/>
@@ -1860,8 +1788,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Left</TitleLocation>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<MarkRequiredComplete>true</MarkRequiredComplete>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>20</MaxWidth>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1880,7 +1807,6 @@
 										</v8:item>
 									</Title>
 									<Group>Vertical</Group>
-									<ShowTitle>true</ShowTitle>
 									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаЕдиновременноеПособиеПриРожденииРасширеннаяПодсказка" id="612"/>
 									<ChildItems>
@@ -2054,8 +1980,6 @@
 										</UsualGroup>
 										<InputField name="СНИЛСРебенкаЕдиновременноеПособиеПриРождении" id="1217">
 											<DataPath>Объект.СНИЛСРебенка</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<MaxWidth>20</MaxWidth>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СНИЛСРебенкаЕдиновременноеПособиеПриРожденииКонтекстноеМеню" id="1218"/>
@@ -2196,7 +2120,6 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>None</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаСправкаОтДругогоРодителяРасширеннаяПодсказка" id="634"/>
 											<ChildItems>
 												<RadioButtonField name="СправкаОНеполученииПособия" id="298">
@@ -2208,8 +2131,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>None</TitleLocation>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<RadioButtonType>Tumbler</RadioButtonType>
 													<ChoiceList>
 														<xr:Item>
@@ -2263,7 +2184,6 @@
 																</v8:item>
 															</Title>
 															<Group>Horizontal</Group>
-															<ShowTitle>true</ShowTitle>
 															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="СтраницаСправкаОтОтцаОНеполученииПособияРасширеннаяПодсказка" id="637"/>
 															<ChildItems>
@@ -2304,7 +2224,6 @@
 																</v8:item>
 															</Title>
 															<Group>Horizontal</Group>
-															<ShowTitle>true</ShowTitle>
 															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="СтраницаСправкаОтМатериОНеполученииПособияРасширеннаяПодсказка" id="640"/>
 															<ChildItems>
@@ -2351,7 +2270,6 @@
 										</v8:item>
 									</Title>
 									<Group>Vertical</Group>
-									<ShowTitle>true</ShowTitle>
 									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаЕжемесячноеПособиеПоУходуРасширеннаяПодсказка" id="649"/>
 									<ChildItems>
@@ -2611,8 +2529,6 @@
 										</UsualGroup>
 										<InputField name="СНИЛСРебенкаЕжемесячноеПособиеПоУходу" id="1220">
 											<DataPath>Объект.СНИЛСРебенка</DataPath>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<MaxWidth>20</MaxWidth>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СНИЛСРебенкаЕжемесячноеПособиеПоУходуКонтекстноеМеню" id="1221"/>
@@ -2735,7 +2651,6 @@
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
 													<Representation>None</Representation>
-													<ShowTitle>true</ShowTitle>
 													<ExtendedTooltip name="ГруппаСправкаОтДругогоРодителяЕжемесячноеПособиеРасширеннаяПодсказка" id="674"/>
 													<ChildItems>
 														<RadioButtonField name="СправкаОНеполученииПособияЕжемесячноеПособие" id="309">
@@ -2747,8 +2662,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>None</TitleLocation>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<RadioButtonType>Tumbler</RadioButtonType>
 															<ChoiceList>
 																<xr:Item>
@@ -2815,7 +2728,6 @@
 																		</v8:item>
 																	</Title>
 																	<Group>Horizontal</Group>
-																	<ShowTitle>true</ShowTitle>
 																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="СтраницаСправкаОтМатериОНеполученииПособияЕжемесячноеПособиеРасширеннаяПодсказка" id="677"/>
 																	<ChildItems>
@@ -2856,7 +2768,6 @@
 																		</v8:item>
 																	</Title>
 																	<Group>Horizontal</Group>
-																	<ShowTitle>true</ShowTitle>
 																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="СтраницаСправкаОтОтцаОНеполученииПособияЕжемесячноеПособиеРасширеннаяПодсказка" id="680"/>
 																	<ChildItems>
@@ -2897,7 +2808,6 @@
 																		</v8:item>
 																	</Title>
 																	<Group>Vertical</Group>
-																	<ShowTitle>true</ShowTitle>
 																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="СтраницаСправкаОтОбоихОНеполученииПособияЕжемесячноеПособиеРасширеннаяПодсказка" id="683"/>
 																	<ChildItems>
@@ -3009,7 +2919,6 @@
 										</v8:item>
 									</ToolTip>
 									<Group>Vertical</Group>
-									<ShowTitle>true</ShowTitle>
 									<ScrollOnCompress>false</ScrollOnCompress>
 									<ExtendedTooltip name="СтраницаОтпускНаПериодЛеченияРасширеннаяПодсказка" id="1136"/>
 									<ChildItems>
@@ -3131,7 +3040,6 @@
 						</v8:item>
 					</ToolTip>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаСведенияОРаботодателеРасширеннаяПодсказка" id="696"/>
 					<ChildItems>
@@ -3192,8 +3100,6 @@
 								<InputField name="ДополнительныйКодФСС" id="1132">
 									<DataPath>Объект.ДополнительныйКодФСС</DataPath>
 									<TitleLocation>None</TitleLocation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДополнительныйКодФССКонтекстноеМеню" id="1133"/>
 									<ExtendedTooltip name="ДополнительныйКодФССРасширеннаяПодсказка" id="1134"/>
 								</InputField>
@@ -3205,8 +3111,6 @@
 											<v8:content>Код подчиненности</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КодПодчиненностиФССКонтекстноеМеню" id="1122"/>
 									<ExtendedTooltip name="КодПодчиненностиФССРасширеннаяПодсказка" id="1123"/>
 								</InputField>
@@ -3314,8 +3218,6 @@
 								<InputField name="АдресЭлектроннойПочтыСтрахователя" id="1093">
 									<DataPath>Объект.АдресЭлектроннойПочтыСтрахователя</DataPath>
 									<TitleLocation>Top</TitleLocation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="АдресЭлектроннойПочтыСтрахователяКонтекстноеМеню" id="1094"/>
 									<ExtendedTooltip name="АдресЭлектроннойПочтыСтрахователяРасширеннаяПодсказка" id="1095"/>
 								</InputField>
@@ -3369,7 +3271,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаРасчетПособияРасширеннаяПодсказка" id="702"/>
 					<ChildItems>
@@ -3423,8 +3324,6 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПерерасчетКонтекстноеМеню" id="975"/>
 											<ExtendedTooltip name="ПерерасчетРасширеннаяПодсказка" id="976"/>
 											<Events>
@@ -3435,8 +3334,6 @@
 											<DataPath>Объект.КодПричиныПерерасчета</DataPath>
 											<TitleLocation>None</TitleLocation>
 											<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<MaxWidth>5</MaxWidth>
 											<HorizontalStretch>false</HorizontalStretch>
 											<DropListButton>true</DropListButton>
@@ -3486,8 +3383,7 @@
 										<InputField name="ОписаниеПричиныПерерасчета" id="1096">
 											<DataPath>Объект.ОписаниеПричиныПерерасчета</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>60</MaxWidth>
 											<Height>2</Height>
@@ -3527,8 +3423,6 @@
 							<ChildItems>
 								<RadioButtonField name="ПорядокРасчетаСреднегоЗаработка" id="445">
 									<DataPath>Объект.ПорядокРасчетаСреднегоЗаработка</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<RadioButtonType>Tumbler</RadioButtonType>
 									<ChoiceList>
 										<xr:Item>
@@ -3749,8 +3643,6 @@
 																	<v8:content>Сумма выплат</v8:content>
 																</v8:item>
 															</Title>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ИтогоСуммаВыплатКонтекстноеМеню" id="1185"/>
 															<ExtendedTooltip name="ИтогоСуммаВыплатРасширеннаяПодсказка" id="1186"/>
 														</InputField>
@@ -3762,8 +3654,6 @@
 																	<v8:content>Календарных дней</v8:content>
 																</v8:item>
 															</Title>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>12</MaxWidth>
 															<ContextMenu name="ИтогоКалендарныхДнейКонтекстноеМеню" id="1188"/>
@@ -3779,8 +3669,6 @@
 															<v8:content>Премия (с учетом отработанного времени), всего</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПремияВсегоКонтекстноеМеню" id="1191"/>
 													<ExtendedTooltip name="ПремияВсегоРасширеннаяПодсказка" id="1192"/>
 												</InputField>
@@ -3792,15 +3680,11 @@
 															<v8:content>Сумма заработка всего (включая премию)</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаработокВключаяПремиюКонтекстноеМеню" id="1194"/>
 													<ExtendedTooltip name="ЗаработокВключаяПремиюРасширеннаяПодсказка" id="1195"/>
 												</InputField>
 												<InputField name="КоличествоДнейОтпуска" id="1196">
 													<DataPath>Объект.КоличествоДнейОтпуска</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="КоличествоДнейОтпускаКонтекстноеМеню" id="1197"/>
 													<ExtendedTooltip name="КоличествоДнейОтпускаРасширеннаяПодсказка" id="1198"/>
 												</InputField>
@@ -3812,8 +3696,6 @@
 															<v8:content>Сумма, подлежащая выплате за отпуск</v8:content>
 														</v8:item>
 													</Title>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СуммаКВыплатеЗаОтпускКонтекстноеМеню" id="1200"/>
 													<ExtendedTooltip name="СуммаКВыплатеЗаОтпускРасширеннаяПодсказка" id="1201"/>
 												</InputField>
@@ -3854,8 +3736,6 @@
 								<InputField name="СреднийДневнойЗаработок" id="1074">
 									<DataPath>Объект.СреднийДневнойЗаработок</DataPath>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СреднийДневнойЗаработокКонтекстноеМеню" id="1075"/>
 									<ExtendedTooltip name="СреднийДневнойЗаработокРасширеннаяПодсказка" id="1076"/>
 								</InputField>
@@ -3877,7 +3757,6 @@
 												</v8:item>
 											</Title>
 											<Group>Vertical</Group>
-											<ShowTitle>true</ShowTitle>
 											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаСреднийЗаработокРасширеннаяПодсказка" id="708"/>
 											<ChildItems>
@@ -3890,8 +3769,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СчитатьПоПравилам2010ГодаКонтекстноеМеню" id="340"/>
 													<ExtendedTooltip name="СчитатьПоПравилам2010ГодаРасширеннаяПодсказка" id="709"/>
 													<Events>
@@ -3916,7 +3793,6 @@
 																</v8:item>
 															</Title>
 															<Group>Vertical</Group>
-															<ShowTitle>true</ShowTitle>
 															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="СтраницаПоПравилам2011РасширеннаяПодсказка" id="711"/>
 															<ChildItems>
@@ -3955,7 +3831,6 @@
 																				</v8:item>
 																			</Title>
 																			<Group>Vertical</Group>
-																			<ShowTitle>true</ShowTitle>
 																			<ScrollOnCompress>false</ScrollOnCompress>
 																			<ExtendedTooltip name="СтраницаКалендарныеГодыЗамененыРасширеннаяПодсказка" id="714"/>
 																			<ChildItems>
@@ -4008,8 +3883,6 @@
 																									<v8:content>заработок за первый год</v8:content>
 																								</v8:item>
 																							</Title>
-																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ЗаработокПервыйГодРасчетаКонтекстноеМеню" id="452"/>
 																							<ExtendedTooltip name="ЗаработокПервыйГодРасчетаРасширеннаяПодсказка" id="717"/>
 																						</InputField>
@@ -4070,8 +3943,6 @@
 																									<v8:content>заработок за второй год</v8:content>
 																								</v8:item>
 																							</Title>
-																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ЗаработокВторойГодРасчетаКонтекстноеМеню" id="454"/>
 																							<ExtendedTooltip name="ЗаработокВторойГодРасчетаРасширеннаяПодсказка" id="721"/>
 																						</InputField>
@@ -4087,7 +3958,6 @@
 																				</v8:item>
 																			</Title>
 																			<Group>Vertical</Group>
-																			<ShowTitle>true</ShowTitle>
 																			<ScrollOnCompress>false</ScrollOnCompress>
 																			<ExtendedTooltip name="СтраницаКалендарныеГодыНеЗамененыРасширеннаяПодсказка" id="722"/>
 																			<ChildItems>
@@ -4125,8 +3995,6 @@
 																									<v8:content>заработок</v8:content>
 																								</v8:item>
 																							</Title>
-																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ЗаработокПервыйГодРасчетаБезЗаменыКонтекстноеМеню" id="461"/>
 																							<ExtendedTooltip name="ЗаработокПервыйГодРасчетаБезЗаменыРасширеннаяПодсказка" id="724"/>
 																						</InputField>
@@ -4166,8 +4034,6 @@
 																									<v8:content>заработок</v8:content>
 																								</v8:item>
 																							</Title>
-																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ЗаработокВторойГодРасчетаБезЗаменыКонтекстноеМеню" id="467"/>
 																							<ExtendedTooltip name="ЗаработокВторойГодРасчетаБезЗаменыРасширеннаяПодсказка" id="727"/>
 																						</InputField>
@@ -4187,7 +4053,6 @@
 																</v8:item>
 															</Title>
 															<Group>Horizontal</Group>
-															<ShowTitle>true</ShowTitle>
 															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="СтраницаПоПравилам2010РасширеннаяПодсказка" id="728"/>
 															<ChildItems>
@@ -4260,7 +4125,6 @@
 												</v8:item>
 											</Title>
 											<Group>Vertical</Group>
-											<ShowTitle>true</ShowTitle>
 											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаТарифнаяСтавкаРасширеннаяПодсказка" id="733"/>
 											<ChildItems>
@@ -4302,14 +4166,11 @@
 												</v8:item>
 											</Title>
 											<Group>Vertical</Group>
-											<ShowTitle>true</ShowTitle>
 											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаМРОТРасширеннаяПодсказка" id="739"/>
 											<ChildItems>
 												<InputField name="МРОТ" id="468">
 													<DataPath>Объект.МРОТ</DataPath>
-													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="МРОТКонтекстноеМеню" id="469"/>
 													<ExtendedTooltip name="МРОТРасширеннаяПодсказка" id="740"/>
 												</InputField>
@@ -4347,7 +4208,6 @@
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
 											<Representation>None</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаНеоплачиваемыеПериодыРасширеннаяПодсказка" id="745"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаНеоплачиваемыйПериод1" id="362">
@@ -4404,7 +4264,6 @@
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
 											<Representation>None</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГруппаПериодыПростояРасширеннаяПодсказка" id="752"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаПериодПростоя1" id="348">
@@ -4462,8 +4321,6 @@
  работником в период простоя</v8:content>
 																</v8:item>
 															</ToolTip>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ПериодПростоя1СреднийЗаработокКонтекстноеМеню" id="350"/>
 															<ExtendedTooltip name="ПериодПростоя1СреднийЗаработокРасширеннаяПодсказка" id="756"/>
@@ -4517,8 +4374,6 @@
 																	<v8:content>Средний заработок</v8:content>
 																</v8:item>
 															</Title>
-															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПериодПростоя2СреднийЗаработокКонтекстноеМеню" id="353"/>
 															<ExtendedTooltip name="ПериодПростоя2СреднийЗаработокРасширеннаяПодсказка" id="760"/>
 														</InputField>
@@ -4558,8 +4413,6 @@
 											<v8:content>Иная информация, влияющая на право получения пособия</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<Height>2</Height>
 									<MultiLine>true</MultiLine>
@@ -4583,7 +4436,6 @@
 					</Title>
 					<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СведенияДляЭлектронногоРеестраРасширеннаяПодсказка" id="816">
 						<AutoMaxWidth>false</AutoMaxWidth>
@@ -4615,8 +4467,7 @@
 							<ChildItems>
 								<InputField name="ДатаПредставленияПакетаДокументов" id="854">
 									<DataPath>Объект.ДатаПредставленияПакетаДокументов</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<MarkRequiredComplete>true</MarkRequiredComplete>
 									<Width>10</Width>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<ContextMenu name="ДатаПредставленияПакетаДокументовКонтекстноеМеню" id="855"/>
@@ -4632,8 +4483,6 @@
 									<v8:content>Районный коэффициент организации</v8:content>
 								</v8:item>
 							</Title>
-							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="РайонныйКоэффициентКонтекстноеМеню" id="423"/>
 							<ExtendedTooltip name="РайонныйКоэффициентРасширеннаяПодсказка" id="706"/>
 						</InputField>
@@ -4658,8 +4507,6 @@
 											<v8:content>Срок действия трудового договора с</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаНачалаТрудовогоДоговораПолучателяКонтекстноеМеню" id="427"/>
 									<ExtendedTooltip name="ДатаНачалаТрудовогоДоговораПолучателяРасширеннаяПодсказка" id="742"/>
@@ -4672,8 +4519,6 @@
 											<v8:content>по</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаОкончанияТрудовогоДоговораПолучателяКонтекстноеМеню" id="429"/>
 									<ExtendedTooltip name="ДатаОкончанияТрудовогоДоговораПолучателяРасширеннаяПодсказка" id="743"/>
@@ -4701,8 +4546,6 @@
 											<v8:content>Приказ о замене послеродового отпуска от</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаПриказаОЗаменеПослеродовогоОтпускаКонтекстноеМеню" id="405"/>
 									<ExtendedTooltip name="ДатаПриказаОЗаменеПослеродовогоОтпускаРасширеннаяПодсказка" id="694"/>
@@ -4715,8 +4558,6 @@
 											<v8:content>№</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НомерПриказаОЗаменеПослеродовогоОтпускаКонтекстноеМеню" id="407"/>
 									<ExtendedTooltip name="НомерПриказаОЗаменеПослеродовогоОтпускаРасширеннаяПодсказка" id="695"/>
 								</InputField>
@@ -4744,8 +4585,6 @@
 							<ChildItems>
 								<InputField name="КоличествоОплаченныхДнейНетрудоспособностиИнвалида" id="828">
 									<DataPath>Объект.КоличествоОплаченныхДнейНетрудоспособностиИнвалида</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КоличествоОплаченныхДнейНетрудоспособностиИнвалидаКонтекстноеМеню" id="829"/>
 									<ExtendedTooltip name="КоличествоОплаченныхДнейНетрудоспособностиИнвалидаРасширеннаяПодсказка" id="830"/>
 								</InputField>
@@ -4762,7 +4601,6 @@
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>NormalSeparation</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ThroughAlign>DontUse</ThroughAlign>
 							<ExtendedTooltip name="ГруппаСведенияОРебенкеДляРеестраРасширеннаяПодсказка" id="792"/>
 							<ChildItems>
@@ -4787,8 +4625,6 @@
 													<v8:content>Фамилия</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>30</MaxWidth>
@@ -4803,8 +4639,6 @@
 													<v8:content>Имя</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>30</MaxWidth>
@@ -4819,8 +4653,6 @@
 													<v8:content>Отчество</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>30</MaxWidth>
@@ -4844,8 +4676,6 @@
 													<v8:content>Дата рождения</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ДатаРожденияРебенкаКонтекстноеМеню" id="805"/>
 											<ExtendedTooltip name="ДатаРожденияРебенкаРасширеннаяПодсказка" id="806"/>
@@ -4858,8 +4688,6 @@
 													<v8:content>СНИЛС</v8:content>
 												</v8:item>
 											</Title>
-											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<MaxWidth>20</MaxWidth>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СНИЛСРебенкаКонтекстноеМеню" id="1119"/>
@@ -4881,7 +4709,6 @@
 							<Group>Horizontal</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>NormalSeparation</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ThroughAlign>DontUse</ThroughAlign>
 							<ExtendedTooltip name="ГруппаИзвещениеИзФССРасширеннаяПодсказка" id="858"/>
 							<ChildItems>
@@ -4893,8 +4720,6 @@
 											<v8:content>Номер</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ИзвещениеИзФССНомерКонтекстноеМеню" id="860"/>
 									<ExtendedTooltip name="ИзвещениеИзФССНомерРасширеннаяПодсказка" id="861"/>
@@ -4907,8 +4732,6 @@
 											<v8:content>Дата</v8:content>
 										</v8:item>
 									</Title>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ИзвещениеИзФССДатаКонтекстноеМеню" id="863"/>
 									<ExtendedTooltip name="ИзвещениеИзФССДатаРасширеннаяПодсказка" id="864"/>
@@ -4933,7 +4756,6 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="980"/>
 		</UsualGroup>
 		<UsualGroup name="ГруппаИсправление" id="1020">
@@ -4966,8 +4788,6 @@
 				<InputField name="Комментарий" id="249">
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<VerticalStretch>false</VerticalStretch>
 					<ExtendedEdit>true</ExtendedEdit>
@@ -4980,8 +4800,6 @@
 				</InputField>
 				<InputField name="Ответственный" id="182">
 					<DataPath>Объект.Ответственный</DataPath>
-					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="183"/>
 					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="513"/>

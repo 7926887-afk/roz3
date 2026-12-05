@@ -54,13 +54,13 @@
 						<CommandName>Form.Command.СохранитьОтчет</CommandName>
 						<ToolTipRepresentation>None</ToolTipRepresentation>
 						<ButtonImportance>Main</ButtonImportance>
-						<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="93560"/>
+						<ExtendedTooltip name="СохранитьExtendedTooltip" id="93560"/>
 					</Button>
 					<Button name="Заполнить" id="93609">
 						<Type>CommandBarButton</Type>
 						<CommandName>Form.Command.Заполнить</CommandName>
 						<ToolTipRepresentation>None</ToolTipRepresentation>
-						<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="93610"/>
+						<ExtendedTooltip name="ЗаполнитьExtendedTooltip" id="93610"/>
 					</Button>
 					<Popup name="ПодменюОчистить" id="93563">
 						<Title>
@@ -193,7 +193,7 @@
 						<SkipOnInput>false</SkipOnInput>
 						<CommandName>Form.Command.Загрузить</CommandName>
 						<ToolTipRepresentation>None</ToolTipRepresentation>
-						<ExtendedTooltip name="ЗагрузитьРасширеннаяПодсказка" id="13"/>
+						<ExtendedTooltip name="ЗагрузитьExtendedTooltip" id="13"/>
 					</Button>
 					<Button name="Печать" id="93626">
 						<Type>CommandBarButton</Type>
@@ -268,7 +268,7 @@
 								<CommandName>Form.Command.Обновить</CommandName>
 								<ToolTipRepresentation>None</ToolTipRepresentation>
 								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-								<ExtendedTooltip name="ОбновитьРасширеннаяПодсказка" id="93590"/>
+								<ExtendedTooltip name="ОбновитьExtendedTooltip" id="93590"/>
 							</Button>
 							<Button name="ОткрытьФормуНастроек" id="93591">
 								<Type>CommandBarButton</Type>
@@ -276,7 +276,7 @@
 								<CommandName>Form.Command.ОткрытьФормуНастроек</CommandName>
 								<ToolTipRepresentation>None</ToolTipRepresentation>
 								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-								<ExtendedTooltip name="ОткрытьФормуНастроекРасширеннаяПодсказка" id="93592"/>
+								<ExtendedTooltip name="ОткрытьФормуНастроекExtendedTooltip" id="93592"/>
 							</Button>
 						</ChildItems>
 					</ButtonGroup>
@@ -314,7 +314,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаПанельОтправкиРасширеннаяПодсказка" id="12153"/>
+			<ExtendedTooltip name="ГруппаПанельОтправкиExtendedTooltip" id="12153"/>
 			<ChildItems>
 				<UsualGroup name="БлокСостоянияОтправки" id="12180">
 					<Title>
@@ -558,7 +558,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ОтчетРасширеннаяПодсказка" id="132"/>
+			<ExtendedTooltip name="ОтчетExtendedTooltip" id="132"/>
 			<ChildItems>
 				<Table name="РазделыОтчета" id="27">
 					<Representation>Tree</Representation>
@@ -599,7 +599,7 @@
 						</ChildItems>
 					</ContextMenu>
 					<AutoCommandBar name="РазделыОтчетаКоманднаяПанель" id="29"/>
-					<ExtendedTooltip name="РазделыОтчетаРасширеннаяПодсказка" id="133"/>
+					<ExtendedTooltip name="РазделыОтчетаExtendedTooltip" id="133"/>
 					<SearchStringAddition name="РазделыОтчетаСтрокаПоиска" id="93611">
 						<AdditionSource>
 							<Item>РазделыОтчета</Item>
@@ -633,7 +633,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="РазделыОтчетаКолонкаРазделыОтчетаКонтекстноеМеню" id="62"/>
-							<ExtendedTooltip name="РазделыОтчетаКолонкаРазделыОтчетаРасширеннаяПодсказка" id="134"/>
+							<ExtendedTooltip name="РазделыОтчетаКолонкаРазделыОтчетаExtendedTooltip" id="134"/>
 						</InputField>
 					</ChildItems>
 				</Table>
@@ -654,7 +654,7 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="СтраницаОтчетаРасширеннаяПодсказка" id="135"/>
+					<ExtendedTooltip name="СтраницаОтчетаExtendedTooltip" id="135"/>
 					<ChildItems>
 						<SpreadSheetDocumentField name="ТабличныйДокумент" id="81">
 							<DataPath>ТабличныйДокумент</DataPath>
@@ -683,7 +683,7 @@
 									</ButtonGroup>
 								</ChildItems>
 							</ContextMenu>
-							<ExtendedTooltip name="ТабличныйДокументРасширеннаяПодсказка" id="136"/>
+							<ExtendedTooltip name="ТабличныйДокументExtendedTooltip" id="136"/>
 							<Events>
 								<Event name="OnActivate">ТабличныйДокументПриАктивизации</Event>
 								<Event name="Selection">ОбработкаВыбораВПолеТабличногоДокумента</Event>
@@ -711,14 +711,14 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ПодвалРасширеннаяПодсказка" id="146"/>
+			<ExtendedTooltip name="ПодвалExtendedTooltip" id="146"/>
 			<ChildItems>
 				<InputField name="Комментарий" id="59">
 					<DataPath>Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="60"/>
-					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="147"/>
+					<ExtendedTooltip name="КомментарийExtendedTooltip" id="147"/>
 					<Events>
 						<Event name="OnChange">КомментарийПриИзменении</Event>
 					</Events>

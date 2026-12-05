@@ -98,7 +98,6 @@
 				<xr:Value name="Role.ПросмотрЖурналаРегистрации">false</xr:Value>
 				<xr:Value name="Role.ПросмотрИнформацииОДоступныхОбновленияхПрограммы">false</xr:Value>
 				<xr:Value name="Role.ПросмотрОписанияИзмененийПрограммы">false</xr:Value>
-				<xr:Value name="Role.ПросмотрОтчетаДосьеКонтрагента">false</xr:Value>
 				<xr:Value name="Role.ПросмотрПротоколовОтправкиВКонтролирующиеОрганы">false</xr:Value>
 				<xr:Value name="Role.ПросмотрСвязанныеДокументы">false</xr:Value>
 				<xr:Value name="Role.ДобавлениеИзменениеПапокИФайлов">false</xr:Value>
@@ -194,6 +193,9 @@
 			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="Document.Табель.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.СозданиеВыплатЗарплатыСотрудникам">
 			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="CommonCommand.ГрафикиРаботы_Сотрудники">

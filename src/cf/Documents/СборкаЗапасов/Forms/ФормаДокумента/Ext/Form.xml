@@ -632,7 +632,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Продукция.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ТЧПродукцияРасширеннаяПодсказка" id="179"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаШапкаПродукция" id="904">
@@ -1431,7 +1431,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Запасы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ТЧЗапасыРасширеннаяПодсказка" id="196"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаЗапасыСпособРаспределения" id="409">
@@ -1797,13 +1797,7 @@
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ЗапасыОтборРасширеннаяПодсказка" id="740"/>
 						</UsualGroup>
-						<UsualGroup name="ГруппаВажноеСообщениеМатериалы" id="653">
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Предупреждения запасы</v8:content>
-								</v8:item>
-							</Title>
+						<UsualGroup name="ГруппаВажноеСообщениеМатериалы" id="1390">
 							<ToolTip>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -1814,7 +1808,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаВажноеСообщениеМатериалыРасширеннаяПодсказка" id="654"/>
+							<ExtendedTooltip name="ГруппаВажноеСообщениеМатериалыРасширеннаяПодсказка" id="1391"/>
 						</UsualGroup>
 						<Table name="Запасы" id="28">
 							<Representation>List</Representation>
@@ -2191,6 +2185,7 @@
 									<Events>
 										<Event name="AutoComplete">ЗапасыЭтапАвтоПодбор</Event>
 										<Event name="StartChoice">ЗапасыЭтапНачалоВыбора</Event>
+										<Event name="ChoiceProcessing">ЗапасыЭтапОбработкаВыбора</Event>
 									</Events>
 								</InputField>
 								<ColumnGroup name="ЗапасыГруппаНоменклатура" id="836">
@@ -2755,7 +2750,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.РаспределениеЗапасов.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ТЧРаспределениеЗапасовРасширеннаяПодсказка" id="420"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаРаспределениеГоризонтально" id="421">
@@ -2810,7 +2805,7 @@
 											<ChangeRowOrder>false</ChangeRowOrder>
 											<Width>25</Width>
 											<MaxWidth>25</MaxWidth>
-											<HeightInTableRows>3</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<SelectionMode>SingleRow</SelectionMode>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<Header>false</Header>
@@ -2887,7 +2882,7 @@
 										<Table name="РаспределениеЗапасов" id="481">
 											<Representation>List</Representation>
 											<ChangeRowOrder>false</ChangeRowOrder>
-											<HeightInTableRows>4</HeightInTableRows>
+											<HeightInTableRows>5</HeightInTableRows>
 											<SelectionMode>SingleRow</SelectionMode>
 											<RowSelectionMode>Cell</RowSelectionMode>
 											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -3051,6 +3046,7 @@
 													<Events>
 														<Event name="AutoComplete">РаспределениеЗапасовЭтапАвтоПодбор</Event>
 														<Event name="StartChoice">РаспределениеЗапасовЭтапНачалоВыбора</Event>
+														<Event name="ChoiceProcessing">РаспределениеЗапасовЭтапОбработкаВыбора</Event>
 													</Events>
 												</InputField>
 												<InputField name="РаспределениеЗапасовНоменклатура" id="553">
@@ -3278,7 +3274,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<TitleDataPath>Объект.Отходы.RowsCount</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ТЧОтходыРасширеннаяПодсказка" id="221"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаСкладОтходы" id="106">

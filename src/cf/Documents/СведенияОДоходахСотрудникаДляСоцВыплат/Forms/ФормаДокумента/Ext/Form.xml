@@ -3,7 +3,6 @@
 	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<Group>Vertical</Group>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowTitle>true</ShowTitle>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -21,12 +20,12 @@
 					<Button name="ФормаПроверить" id="871">
 						<Type>CommandBarButton</Type>
 						<CommandName>Form.Command.Проверить</CommandName>
-						<ExtendedTooltip name="ФормаПроверитьРасширеннаяПодсказка" id="872"/>
+						<ExtendedTooltip name="ФормаПроверитьExtendedTooltip" id="872"/>
 					</Button>
 					<Button name="ПроверитьВИнтернете" id="2107">
 						<Type>CommandBarButton</Type>
 						<CommandName>Form.Command.ПроверитьВИнтернете</CommandName>
-						<ExtendedTooltip name="ПроверитьВИнтернетеРасширеннаяПодсказка" id="2108"/>
+						<ExtendedTooltip name="ПроверитьВИнтернетеExtendedTooltip" id="2108"/>
 					</Button>
 				</ChildItems>
 			</Popup>
@@ -39,7 +38,7 @@
 						<v8:content>Отправить</v8:content>
 					</v8:item>
 				</Title>
-				<ExtendedTooltip name="ОтправитьВКонтролирующийОрганРасширеннаяПодсказка" id="2094"/>
+				<ExtendedTooltip name="ОтправитьВКонтролирующийОрганExtendedTooltip" id="2094"/>
 			</Button>
 			<Button name="ЗаписатьНаДиск" id="2059">
 				<Type>CommandBarButton</Type>
@@ -50,7 +49,7 @@
 						<v8:content>Выгрузить</v8:content>
 					</v8:item>
 				</Title>
-				<ExtendedTooltip name="ЗаписатьНаДискРасширеннаяПодсказка" id="2060"/>
+				<ExtendedTooltip name="ЗаписатьНаДискExtendedTooltip" id="2060"/>
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
@@ -80,7 +79,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаПанельОтправкиРасширеннаяПодсказка" id="2110"/>
+			<ExtendedTooltip name="ГруппаПанельОтправкиExtendedTooltip" id="2110"/>
 			<ChildItems>
 				<UsualGroup name="ИнформационнаяПанельБРО" id="2111">
 					<Title>
@@ -332,7 +331,7 @@
 			<Representation>None</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="873"/>
+			<ExtendedTooltip name="ШапкаExtendedTooltip" id="873"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаШапкиЛевая" id="866">
 					<Title>
@@ -359,7 +358,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаШапкаЛеваяРасширеннаяПодсказка" id="876"/>
+							<ExtendedTooltip name="ГруппаШапкаЛеваяExtendedTooltip" id="876"/>
 							<ChildItems>
 								<UsualGroup name="ОрганизацияГод" id="861">
 									<Title>
@@ -372,7 +371,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ОрганизацияГодРасширеннаяПодсказка" id="877"/>
+									<ExtendedTooltip name="ОрганизацияГодExtendedTooltip" id="877"/>
 									<ChildItems>
 										<InputField name="НалоговыйПериод" id="804">
 											<DataPath>Объект.НалоговыйПериод</DataPath>
@@ -394,7 +393,7 @@
 												</v8:item>
 											</EditFormat>
 											<ContextMenu name="НалоговыйПериодКонтекстноеМеню" id="805"/>
-											<ExtendedTooltip name="НалоговыйПериодРасширеннаяПодсказка" id="880"/>
+											<ExtendedTooltip name="НалоговыйПериодExtendedTooltip" id="880"/>
 											<Events>
 												<Event name="OnChange">НалоговыйПериодПриИзменении</Event>
 											</Events>
@@ -404,7 +403,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОрганизацияКонтекстноеМеню" id="808"/>
-											<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="878"/>
+											<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="878"/>
 											<Events>
 												<Event name="OnChange">ОрганизацияПриИзменении</Event>
 											</Events>
@@ -415,7 +414,7 @@
 									<DataPath>Объект.Сотрудник</DataPath>
 									<Width>50</Width>
 									<ContextMenu name="СотрудникКонтекстноеМеню" id="833"/>
-									<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="879"/>
+									<ExtendedTooltip name="СотрудникExtendedTooltip" id="879"/>
 									<Events>
 										<Event name="OnChange">СотрудникПриИзменении</Event>
 									</Events>
@@ -426,7 +425,7 @@
 							<Type>UsualButton</Type>
 							<CommandName>Form.Command.ОбновитьНалоги</CommandName>
 							<Font ref="style:LargeTextFont" kind="StyleItem"/>
-							<ExtendedTooltip name="ОбновитьНалогиРасширеннаяПодсказка" id="990"/>
+							<ExtendedTooltip name="ОбновитьНалогиExtendedTooltip" id="990"/>
 						</Button>
 					</ChildItems>
 				</UsualGroup>
@@ -470,7 +469,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаШапкаСредняяРасширеннаяПодсказка" id="881"/>
+									<ExtendedTooltip name="ГруппаШапкаСредняяExtendedTooltip" id="881"/>
 									<ChildItems>
 										<UsualGroup name="ГруппаИФНС" id="2085">
 											<Title>
@@ -496,7 +495,7 @@
 													<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
 													<Width>4</Width>
 													<ContextMenu name="КодИФНСКонтекстноеМеню" id="813"/>
-													<ExtendedTooltip name="КодИФНСРасширеннаяПодсказка" id="884"/>
+													<ExtendedTooltip name="КодИФНСExtendedTooltip" id="884"/>
 													<Events>
 														<Event name="OnChange">КодИФНСПриИзменении</Event>
 													</Events>
@@ -531,7 +530,7 @@
 												</v8:item>
 											</Title>
 											<ContextMenu name="СпособФормированияКонтекстноеМеню" id="815"/>
-											<ExtendedTooltip name="СпособФормированияРасширеннаяПодсказка" id="882"/>
+											<ExtendedTooltip name="СпособФормированияExtendedTooltip" id="882"/>
 										</InputField>
 										<InputField name="РегистрацияВНалоговомОргане" id="810">
 											<DataPath>РегистрацияВНОПредставление</DataPath>
@@ -542,11 +541,12 @@
 												</v8:item>
 											</Title>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<Width>1</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="РегистрацияВНалоговомОрганеКонтекстноеМеню" id="811"/>
-											<ExtendedTooltip name="РегистрацияВНалоговомОрганеРасширеннаяПодсказка" id="883"/>
+											<ExtendedTooltip name="РегистрацияВНалоговомОрганеExtendedTooltip" id="883"/>
 											<Events>
 												<Event name="AutoComplete">РегистрацияВНалоговомОрганеАвтоПодбор</Event>
 												<Event name="StartChoice">РегистрацияВНалоговомОрганеНачалоВыбора</Event>
@@ -567,7 +567,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ДатаНомерРасширеннаяПодсказка" id="888"/>
+									<ExtendedTooltip name="ДатаНомерExtendedTooltip" id="888"/>
 									<ChildItems>
 										<InputField name="Дата" id="818">
 											<DataPath>Объект.Date</DataPath>
@@ -581,7 +581,7 @@
 												</v8:item>
 											</EditFormat>
 											<ContextMenu name="ДатаКонтекстноеМеню" id="819"/>
-											<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="889"/>
+											<ExtendedTooltip name="ДатаExtendedTooltip" id="889"/>
 											<Events>
 												<Event name="OnChange">ДатаПриИзменении</Event>
 											</Events>
@@ -592,7 +592,7 @@
 											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НомерКонтекстноеМеню" id="821"/>
-											<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="890"/>
+											<ExtendedTooltip name="НомерExtendedTooltip" id="890"/>
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
@@ -641,7 +641,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка13РасширеннаяПодсказка" id="1096"/>
 					<ChildItems>
@@ -656,7 +655,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="НалогиВычетыГруппаРасширеннаяПодсказка" id="929"/>
+							<ExtendedTooltip name="НалогиВычетыГруппаExtendedTooltip" id="929"/>
 							<ChildItems>
 								<UsualGroup name="СведенияОДоходахПоСтавке13Группа" id="205">
 									<Title>
@@ -669,7 +668,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="СведенияОДоходахПоСтавке13ГруппаРасширеннаяПодсказка" id="930"/>
+									<ExtendedTooltip name="СведенияОДоходахПоСтавке13ГруппаExtendedTooltip" id="930"/>
 									<ChildItems>
 										<Table name="СведенияОДоходахПоСтавке13" id="188">
 											<Height>1</Height>
@@ -752,7 +751,6 @@
 														</v8:item>
 													</Title>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке13ДоходГруппаРасширеннаяПодсказка" id="1044"/>
 													<ChildItems>
@@ -805,7 +803,6 @@
 														</v8:item>
 													</Title>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке13ВычетГруппаРасширеннаяПодсказка" id="1046"/>
 													<ChildItems>
@@ -939,7 +936,7 @@
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
 													<ContextMenu name="СведенияОВычетахКодВычетаКонтекстноеМеню" id="783"/>
-													<ExtendedTooltip name="СведенияОВычетахКодВычетаРасширеннаяПодсказка" id="939"/>
+													<ExtendedTooltip name="СведенияОВычетахКодВычетаExtendedTooltip" id="939"/>
 												</InputField>
 												<InputField name="СведенияОВычетахСуммаВычета" id="784">
 													<DataPath>Объект.СведенияОВычетах.СуммаВычета</DataPath>
@@ -952,7 +949,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СведенияОВычетахСуммаВычетаКонтекстноеМеню" id="785"/>
-													<ExtendedTooltip name="СведенияОВычетахСуммаВычетаРасширеннаяПодсказка" id="940"/>
+													<ExtendedTooltip name="СведенияОВычетахСуммаВычетаExtendedTooltip" id="940"/>
 													<Events>
 														<Event name="OnChange">СведенияОВычетахСуммаВычетаПриИзменении</Event>
 													</Events>
@@ -970,8 +967,7 @@
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
 											<Representation>None</Representation>
-											<ShowTitle>true</ShowTitle>
-											<ExtendedTooltip name="УведомлениеГруппаРасширеннаяПодсказка" id="1459"/>
+											<ExtendedTooltip name="УведомлениеГруппаExtendedTooltip" id="1459"/>
 											<ChildItems>
 												<Table name="УведомленияНОоПравеНаВычеты" id="1430">
 													<HeightInTableRows>2</HeightInTableRows>
@@ -1091,7 +1087,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппаРасширеннаяПодсказка" id="1108"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий13" id="1119">
@@ -1150,7 +1145,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппаРасширеннаяПодсказка" id="1113"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая" id="1134">
@@ -1281,7 +1275,6 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="КЗачетуПоДивидендамРасширеннаяПодсказка" id="2164"/>
 									<ChildItems>
 										<InputField name="НалогНаПрибыльДляДивидендовПоСтавке13" id="2165">
@@ -1320,7 +1313,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка30РасширеннаяПодсказка" id="1098"/>
 					<ChildItems>
@@ -1424,7 +1416,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке30ДоходГруппаРасширеннаяПодсказка" id="1163"/>
 											<ChildItems>
@@ -1483,7 +1474,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке30ВычетГруппаРасширеннаяПодсказка" id="1171"/>
 											<ChildItems>
@@ -1561,7 +1551,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа30РасширеннаяПодсказка" id="1283"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий30" id="1284">
@@ -1620,7 +1609,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа30РасширеннаяПодсказка" id="1291"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая30" id="1292">
@@ -1754,7 +1742,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка35РасширеннаяПодсказка" id="1100"/>
 					<ChildItems>
@@ -1858,7 +1845,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке35ДоходГруппаРасширеннаяПодсказка" id="1197"/>
 											<ChildItems>
@@ -1925,7 +1911,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке35ВычетГруппаРасширеннаяПодсказка" id="1205"/>
 											<ChildItems>
@@ -1997,7 +1982,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа35РасширеннаяПодсказка" id="1314"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий35" id="1315">
@@ -2056,7 +2040,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа35РасширеннаяПодсказка" id="1322"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая35" id="1323">
@@ -2190,7 +2173,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка15РасширеннаяПодсказка" id="1102"/>
 					<ChildItems>
@@ -2307,7 +2289,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке15ДоходГруппаРасширеннаяПодсказка" id="1231"/>
 													<ChildItems>
@@ -2366,7 +2347,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке15ВычетГруппаРасширеннаяПодсказка" id="1239"/>
 													<ChildItems>
@@ -2547,7 +2527,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа15РасширеннаяПодсказка" id="1345"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий15" id="1346">
@@ -2606,7 +2585,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа15РасширеннаяПодсказка" id="1353"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая15" id="1354">
@@ -2737,7 +2715,6 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="КЗачетуПоДивидендам15РасширеннаяПодсказка" id="2172"/>
 									<ChildItems>
 										<InputField name="НалогНаПрибыльДляДивидендовПоСтавке15" id="2173">
@@ -2776,7 +2753,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка18РасширеннаяПодсказка" id="2397"/>
 					<ChildItems>
@@ -2893,7 +2869,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке18ДоходГруппаРасширеннаяПодсказка" id="2419"/>
 													<ChildItems>
@@ -2952,7 +2927,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке18ВычетГруппаРасширеннаяПодсказка" id="2427"/>
 													<ChildItems>
@@ -3133,7 +3107,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа18РасширеннаяПодсказка" id="2458"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий18" id="2459">
@@ -3192,7 +3165,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа18РасширеннаяПодсказка" id="2469"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая18" id="2470">
@@ -3326,7 +3298,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка20РасширеннаяПодсказка" id="2605"/>
 					<ChildItems>
@@ -3443,7 +3414,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке20ДоходГруппаРасширеннаяПодсказка" id="2627"/>
 													<ChildItems>
@@ -3502,7 +3472,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке20ВычетГруппаРасширеннаяПодсказка" id="2635"/>
 													<ChildItems>
@@ -3683,7 +3652,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа20РасширеннаяПодсказка" id="2666"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий20" id="2667">
@@ -3742,7 +3710,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа20РасширеннаяПодсказка" id="2677"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая20" id="2678">
@@ -3876,7 +3843,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка22РасширеннаяПодсказка" id="2813"/>
 					<ChildItems>
@@ -3993,7 +3959,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке22ДоходГруппаРасширеннаяПодсказка" id="2835"/>
 													<ChildItems>
@@ -4052,7 +4017,6 @@
 														</v8:item>
 													</ToolTip>
 													<Group>Horizontal</Group>
-													<ShowTitle>true</ShowTitle>
 													<ShowInHeader>true</ShowInHeader>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке22ВычетГруппаРасширеннаяПодсказка" id="2843"/>
 													<ChildItems>
@@ -4233,7 +4197,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа22РасширеннаяПодсказка" id="2874"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий22" id="2875">
@@ -4292,7 +4255,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа22РасширеннаяПодсказка" id="2885"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая22" id="2886">
@@ -4426,7 +4388,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка09РасширеннаяПодсказка" id="1104"/>
 					<ChildItems>
@@ -4530,7 +4491,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке09ДоходГруппаРасширеннаяПодсказка" id="1265"/>
 											<ChildItems>
@@ -4589,7 +4549,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке09ВычетГруппаРасширеннаяПодсказка" id="1273"/>
 											<ChildItems>
@@ -4667,7 +4626,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа09РасширеннаяПодсказка" id="1376"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий09" id="1377">
@@ -4726,7 +4684,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа09РасширеннаяПодсказка" id="1384"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая09" id="1385">
@@ -4860,7 +4817,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка10РасширеннаяПодсказка" id="1471"/>
 					<ChildItems>
@@ -4964,7 +4920,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке10ДоходГруппаРасширеннаяПодсказка" id="1491"/>
 											<ChildItems>
@@ -5023,7 +4978,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке10ВычетГруппаРасширеннаяПодсказка" id="1499"/>
 											<ChildItems>
@@ -5095,7 +5049,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа10РасширеннаяПодсказка" id="1509"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий10" id="1510">
@@ -5154,7 +5107,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа10РасширеннаяПодсказка" id="1517"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая10" id="1518">
@@ -5299,7 +5251,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка05РасширеннаяПодсказка" id="1541"/>
 					<ChildItems>
@@ -5409,7 +5360,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке05ДоходГруппаРасширеннаяПодсказка" id="1561"/>
 											<ChildItems>
@@ -5468,7 +5418,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке05ВычетГруппаРасширеннаяПодсказка" id="1569"/>
 											<ChildItems>
@@ -5540,7 +5489,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа05РасширеннаяПодсказка" id="1579"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий05" id="1580">
@@ -5599,7 +5547,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа05РасширеннаяПодсказка" id="1587"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая05" id="1588">
@@ -5744,7 +5691,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка03РасширеннаяПодсказка" id="1611"/>
 					<ChildItems>
@@ -5854,7 +5800,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке03ДоходГруппаРасширеннаяПодсказка" id="1631"/>
 											<ChildItems>
@@ -5913,7 +5858,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке03ВычетГруппаРасширеннаяПодсказка" id="1639"/>
 											<ChildItems>
@@ -5991,7 +5935,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа03РасширеннаяПодсказка" id="1649"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий03" id="1650">
@@ -6050,7 +5993,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа03РасширеннаяПодсказка" id="1657"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая03" id="1658">
@@ -6184,7 +6126,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка06РасширеннаяПодсказка" id="1681"/>
 					<ChildItems>
@@ -6288,7 +6229,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке06ДоходГруппаРасширеннаяПодсказка" id="1701"/>
 											<ChildItems>
@@ -6347,7 +6287,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке06ВычетГруппаРасширеннаяПодсказка" id="1709"/>
 											<ChildItems>
@@ -6419,7 +6358,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа06РасширеннаяПодсказка" id="1719"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий06" id="1720">
@@ -6478,7 +6416,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа06РасширеннаяПодсказка" id="1727"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая06" id="1728">
@@ -6612,7 +6549,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка07РасширеннаяПодсказка" id="1751"/>
 					<ChildItems>
@@ -6716,7 +6652,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке07ДоходГруппаРасширеннаяПодсказка" id="1771"/>
 											<ChildItems>
@@ -6775,7 +6710,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке07ВычетГруппаРасширеннаяПодсказка" id="1779"/>
 											<ChildItems>
@@ -6847,7 +6781,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа07РасширеннаяПодсказка" id="1789"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий07" id="1790">
@@ -6906,7 +6839,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа07РасширеннаяПодсказка" id="1797"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая07" id="1798">
@@ -7040,7 +6972,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаСтавка12РасширеннаяПодсказка" id="1891"/>
 					<ChildItems>
@@ -7144,7 +7075,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке12ДоходГруппаРасширеннаяПодсказка" id="1911"/>
 											<ChildItems>
@@ -7203,7 +7133,6 @@
 												</v8:item>
 											</ToolTip>
 											<Group>Horizontal</Group>
-											<ShowTitle>true</ShowTitle>
 											<ShowInHeader>true</ShowInHeader>
 											<ExtendedTooltip name="СведенияОДоходахПоСтавке12ВычетГруппаРасширеннаяПодсказка" id="1919"/>
 											<ChildItems>
@@ -7275,7 +7204,6 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыДоходаГруппа12РасширеннаяПодсказка" id="1929"/>
 									<ChildItems>
 										<InputField name="ИтогОбщий12" id="1930">
@@ -7334,7 +7262,6 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
-									<ShowTitle>true</ShowTitle>
 									<ExtendedTooltip name="СуммыНалогаГруппа12РасширеннаяПодсказка" id="1937"/>
 									<ChildItems>
 										<UsualGroup name="СуммыНалогаГруппаЛевая12" id="1938">
@@ -7480,7 +7407,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ДоходыНалогиВычетыСтраницаРасширеннаяПодсказка" id="1002"/>
 					<ChildItems>
@@ -7495,7 +7421,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ДанныеСправкиРасширеннаяПодсказка" id="896"/>
+							<ExtendedTooltip name="ДанныеСправкиExtendedTooltip" id="896"/>
 							<ChildItems>
 								<Table name="ДоходыНалоги" id="1015">
 									<Representation>List</Representation>
@@ -7776,7 +7702,6 @@
 					</Title>
 					<ToolTipRepresentation>Balloon</ToolTipRepresentation>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ЛичныеДанныеСтраницаРасширеннаяПодсказка" id="1004"/>
 					<ChildItems>
@@ -7834,9 +7759,10 @@
 															<v8:content>Фамилия заполняется автоматически. Если вы хотите исправить фамилию, нажмите "Нет" и затем используйте ссылку "Редактировать карточку сотрудника". Если вы хотите изменить фамилию только в этом документе, нажмите "Да" и продолжите редактирование</v8:content>
 														</v8:item>
 													</WarningOnEdit>
+													<MarkRequiredComplete>true</MarkRequiredComplete>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ФамилияКонтекстноеМеню" id="433"/>
-													<ExtendedTooltip name="ФамилияРасширеннаяПодсказка" id="901"/>
+													<ExtendedTooltip name="ФамилияExtendedTooltip" id="901"/>
 													<Events>
 														<Event name="OnChange">ФамилияПриИзменении</Event>
 													</Events>
@@ -7851,9 +7777,10 @@
 															<v8:content>Имя заполняется автоматически. Если вы хотите исправить имя, нажмите "Нет" и затем используйте ссылку "Редактировать карточку сотрудника". Если вы хотите изменить имя только в этом документе, нажмите "Да" и продолжите редактирование</v8:content>
 														</v8:item>
 													</WarningOnEdit>
+													<MarkRequiredComplete>true</MarkRequiredComplete>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ИмяКонтекстноеМеню" id="449"/>
-													<ExtendedTooltip name="ИмяРасширеннаяПодсказка" id="902"/>
+													<ExtendedTooltip name="ИмяExtendedTooltip" id="902"/>
 													<Events>
 														<Event name="OnChange">ИмяПриИзменении</Event>
 													</Events>
@@ -7869,7 +7796,7 @@
 														</v8:item>
 													</WarningOnEdit>
 													<ContextMenu name="ОтчествоКонтекстноеМеню" id="451"/>
-													<ExtendedTooltip name="ОтчествоРасширеннаяПодсказка" id="903"/>
+													<ExtendedTooltip name="ОтчествоExtendedTooltip" id="903"/>
 													<Events>
 														<Event name="OnChange">ОтчествоПриИзменении</Event>
 													</Events>
@@ -7900,7 +7827,7 @@
 													</WarningOnEdit>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ИННКонтекстноеМеню" id="435"/>
-													<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="904"/>
+													<ExtendedTooltip name="ИННExtendedTooltip" id="904"/>
 													<Events>
 														<Event name="OnChange">ИННПриИзменении</Event>
 													</Events>
@@ -7914,10 +7841,11 @@
 															<v8:content>Дата рождения заполняется автоматически. Если вы хотите исправить данные, нажмите "Нет" и затем используйте ссылку "Редактировать карточку сотрудника". Если вы хотите изменить дату рождения только в этом документе, нажмите "Да" и продолжите редактирование</v8:content>
 														</v8:item>
 													</WarningOnEdit>
+													<MarkRequiredComplete>true</MarkRequiredComplete>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ДатаРожденияКонтекстноеМеню" id="465"/>
-													<ExtendedTooltip name="ДатаРожденияРасширеннаяПодсказка" id="907"/>
+													<ExtendedTooltip name="ДатаРожденияExtendedTooltip" id="907"/>
 													<Events>
 														<Event name="OnChange">ДатаРожденияПриИзменении</Event>
 													</Events>
@@ -7978,11 +7906,12 @@
 																			<v8:content>Удоств. личности заполняется автоматически. Если вы хотите исправить данные, используйте ссылку "Редактировать карточку сотрудника". Если вы хотите изменить удоств. личности только в этом документе, нажмите "Да" и продолжите редактирование</v8:content>
 																		</v8:item>
 																	</WarningOnEdit>
+																	<MarkRequiredComplete>true</MarkRequiredComplete>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<OpenButton>false</OpenButton>
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="ВидДокументаКонтекстноеМеню" id="441"/>
-																	<ExtendedTooltip name="ВидДокументаРасширеннаяПодсказка" id="910"/>
+																	<ExtendedTooltip name="ВидДокументаExtendedTooltip" id="910"/>
 																	<Events>
 																		<Event name="OnChange">ВидДокументаПриИзменении</Event>
 																	</Events>
@@ -8026,7 +7955,7 @@
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="СерияДокументаКонтекстноеМеню" id="471"/>
-																	<ExtendedTooltip name="СерияДокументаРасширеннаяПодсказка" id="912"/>
+																	<ExtendedTooltip name="СерияДокументаExtendedTooltip" id="912"/>
 																	<Events>
 																		<Event name="OnChange">СерияДокументаПриИзменении</Event>
 																	</Events>
@@ -8043,7 +7972,7 @@
 																	<Width>12</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="НомерДокументаКонтекстноеМеню" id="469"/>
-																	<ExtendedTooltip name="НомерДокументаРасширеннаяПодсказка" id="913"/>
+																	<ExtendedTooltip name="НомерДокументаExtendedTooltip" id="913"/>
 																	<Events>
 																		<Event name="OnChange">НомерДокументаПриИзменении</Event>
 																	</Events>
@@ -8063,7 +7992,7 @@
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ДанныеСотрудникаСредняяКолонкаРасширеннаяПодсказка" id="914"/>
+													<ExtendedTooltip name="ДанныеСотрудникаСредняяКолонкаExtendedTooltip" id="914"/>
 												</UsualGroup>
 											</ChildItems>
 										</UsualGroup>
@@ -8097,11 +8026,12 @@
 													<v8:content>Статус заполняется автоматически. Если вы хотите исправить статус, нажмите "Нет" и затем используйте ссылку "Редактировать карточку сотрудника". Если вы хотите изменить статус только в этом документе, нажмите "Да" и продолжите редактирование</v8:content>
 												</v8:item>
 											</WarningOnEdit>
+											<MarkRequiredComplete>true</MarkRequiredComplete>
 											<HorizontalStretch>false</HorizontalStretch>
 											<OpenButton>false</OpenButton>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="СтатусНалогоплательщикаКонтекстноеМеню" id="439"/>
-											<ExtendedTooltip name="СтатусНалогоплательщикаРасширеннаяПодсказка" id="908"/>
+											<ExtendedTooltip name="СтатусНалогоплательщикаExtendedTooltip" id="908"/>
 											<Events>
 												<Event name="OnChange">СтатусНалогоплательщикаПриИзменении</Event>
 											</Events>
@@ -8116,7 +8046,6 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Representation>WeakSeparation</Representation>
-											<ShowTitle>true</ShowTitle>
 											<ExtendedTooltip name="ГражданствоГруппаРасширеннаяПодсказка" id="1067"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаГражданинСтраны" id="1468">
@@ -8178,7 +8107,7 @@
 															<HorizontalStretch>false</HorizontalStretch>
 															<OpenButton>false</OpenButton>
 															<ContextMenu name="ГражданствоКонтекстноеМеню" id="467"/>
-															<ExtendedTooltip name="ГражданствоРасширеннаяПодсказка" id="918"/>
+															<ExtendedTooltip name="ГражданствоExtendedTooltip" id="918"/>
 															<Events>
 																<Event name="OnChange">ГражданствоПриИзменении</Event>
 															</Events>
@@ -8213,7 +8142,7 @@
 														</xr:Item>
 													</ChoiceList>
 													<ContextMenu name="ЛицоБезГражданстваКонтекстноеМеню" id="870"/>
-													<ExtendedTooltip name="ЛицоБезГражданстваРасширеннаяПодсказка" id="919"/>
+													<ExtendedTooltip name="ЛицоБезГражданстваExtendedTooltip" id="919"/>
 													<Events>
 														<Event name="OnChange">ЛицоБезГражданстваПриИзменении</Event>
 													</Events>
@@ -8263,7 +8192,7 @@
 										</v8:item>
 									</Title>
 									<ContextMenu name="АдресКонтекстноеМеню" id="346"/>
-									<ExtendedTooltip name="АдресРасширеннаяПодсказка" id="921"/>
+									<ExtendedTooltip name="АдресExtendedTooltip" id="921"/>
 								</InputField>
 								<InputField name="АдресЗарубежом" id="347">
 									<DataPath>АдресЗарубежомПредставление</DataPath>
@@ -8276,7 +8205,7 @@
 									</Title>
 									<VerticalStretch>false</VerticalStretch>
 									<ContextMenu name="АдресЗарубежомКонтекстноеМеню" id="348"/>
-									<ExtendedTooltip name="АдресЗарубежомРасширеннаяПодсказка" id="922"/>
+									<ExtendedTooltip name="АдресЗарубежомExtendedTooltip" id="922"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
@@ -8291,7 +8220,6 @@
 							<Group>Horizontal</Group>
 							<Behavior>Usual</Behavior>
 							<Representation>WeakSeparation</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="АвансовыеПлатежиУведомлениеГруппаРасширеннаяПодсказка" id="1420"/>
 							<ChildItems>
 								<InputField name="НомерУведомленияАвансовыеПлатежи" id="1421">
@@ -8352,7 +8280,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ДанныеСотрудникаГруппаРасширеннаяПодсказка" id="897"/>
+							<ExtendedTooltip name="ДанныеСотрудникаГруппаExtendedTooltip" id="897"/>
 							<ChildItems>
 								<UsualGroup name="КнопкаОтменитьИсправление" id="863">
 									<Title>
@@ -8365,7 +8293,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="КнопкаОтменитьИсправлениеРасширеннаяПодсказка" id="925"/>
+									<ExtendedTooltip name="КнопкаОтменитьИсправлениеExtendedTooltip" id="925"/>
 									<ChildItems>
 										<Button name="РедактироватьКарточкуСотрудника" id="352">
 											<Type>Hyperlink</Type>
@@ -8378,7 +8306,7 @@
 карточку сотрудника</v8:content>
 												</v8:item>
 											</Title>
-											<ExtendedTooltip name="РедактироватьКарточкуСотрудникаРасширеннаяПодсказка" id="928"/>
+											<ExtendedTooltip name="РедактироватьКарточкуСотрудникаExtendedTooltip" id="928"/>
 										</Button>
 										<LabelField name="ИнфоНадписьИсправления" id="670">
 											<DataPath>ИнфоНадписьИсправления</DataPath>
@@ -8387,12 +8315,12 @@
 											<VerticalStretch>true</VerticalStretch>
 											<TextColor>style:ПоясняющийТекст</TextColor>
 											<ContextMenu name="ИнфоНадписьИсправленияКонтекстноеМеню" id="671"/>
-											<ExtendedTooltip name="ИнфоНадписьИсправленияРасширеннаяПодсказка" id="924"/>
+											<ExtendedTooltip name="ИнфоНадписьИсправленияExtendedTooltip" id="924"/>
 										</LabelField>
 										<Button name="ОтменитьИсправленияДанныхСотрудника" id="353">
 											<Type>UsualButton</Type>
 											<CommandName>Form.Command.ОтменитьИсправленияДанныхСотрудника</CommandName>
-											<ExtendedTooltip name="ОтменитьИсправленияДанныхСотрудникаРасширеннаяПодсказка" id="927"/>
+											<ExtendedTooltip name="ОтменитьИсправленияДанныхСотрудникаExtendedTooltip" id="927"/>
 										</Button>
 									</ChildItems>
 								</UsualGroup>
@@ -8408,7 +8336,6 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ShowTitle>true</ShowTitle>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ДополнительноСтраницаРасширеннаяПодсказка" id="2081"/>
 					<ChildItems>
@@ -8422,7 +8349,6 @@
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
 							<Representation>None</Representation>
-							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаРеорганизованнойОрганизацииРасширеннаяПодсказка" id="2065"/>
 							<ChildItems>
 								<UsualGroup name="ГруппаПервойСтроки" id="2066">
@@ -8597,10 +8523,11 @@
 						<InputField name="СправкуПодписал" id="2160">
 							<DataPath>Объект.СправкуПодписал</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<MarkRequiredComplete>true</MarkRequiredComplete>
 							<AutoEditMode>true</AutoEditMode>
 							<AutoMarkIncomplete>true</AutoMarkIncomplete>
 							<ContextMenu name="СправкуПодписалКонтекстноеМеню" id="2161"/>
-							<ExtendedTooltip name="СправкуПодписалРасширеннаяПодсказка" id="2162"/>
+							<ExtendedTooltip name="СправкуПодписалExtendedTooltip" id="2162"/>
 						</InputField>
 					</ChildItems>
 				</Page>
@@ -8617,7 +8544,6 @@
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
 			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ПодписиГруппаРасширеннаяПодсказка" id="994"/>
 		</UsualGroup>
 		<UsualGroup name="ОтветственныеЛицаГруппа" id="995">
@@ -8639,7 +8565,7 @@
 					<AutoEditMode>true</AutoEditMode>
 					<Width>8</Width>
 					<ContextMenu name="ТелефонКонтекстноеМеню" id="831"/>
-					<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="895"/>
+					<ExtendedTooltip name="ТелефонExtendedTooltip" id="895"/>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
@@ -8653,8 +8579,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="1966"/>
+			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыExtendedTooltip" id="1966"/>
 		</UsualGroup>
 		<UsualGroup name="ГруппаКомментарийОтветственный" id="845">
 			<Title>
@@ -8680,14 +8605,14 @@
 					<MultiLine>true</MultiLine>
 					<ExtendedEdit>true</ExtendedEdit>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="795"/>
-					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="992"/>
+					<ExtendedTooltip name="КомментарийExtendedTooltip" id="992"/>
 				</InputField>
 				<InputField name="Ответственный" id="846">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="847"/>
-					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="891"/>
+					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="891"/>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>

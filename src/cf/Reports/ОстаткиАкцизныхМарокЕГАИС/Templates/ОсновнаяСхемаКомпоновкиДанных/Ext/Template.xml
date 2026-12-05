@@ -46,16 +46,6 @@
 			</role>
 		</field>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>Отклонение</dataPath>
-			<field>Отклонение</field>
-			<title xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Отклонение</v8:content>
-				</v8:item>
-			</title>
-		</field>
-		<field xsi:type="DataSetFieldField">
 			<dataPath>СтатусЕГАИС</dataPath>
 			<field>СтатусЕГАИС</field>
 			<title xsi:type="v8:LocalStringType">
@@ -91,12 +81,58 @@
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Акцизная марка (ссылка)</v8:content>
+					<v8:content>Акцизная марка</v8:content>
 				</v8:item>
 			</title>
 			<role>
 				<dcscom:dimension>true</dcscom:dimension>
 			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоОстатокЕГАИС</dataPath>
+			<field>КоличествоОстатокЕГАИС</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остаток в ЕГАИС, мл.</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧН=0</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоОстатокИБ</dataPath>
+			<field>КоличествоОстатокИБ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остаток ИБ, мл.</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧН=0</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Отклонение</dataPath>
+			<field>Отклонение</field>
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
@@ -120,6 +156,8 @@
 	ОтчетЕГАИС.Ссылка КАК Ссылка,
 	ОтчетЕГАИС.ОрганизацияЕГАИС КАК ОрганизацияЕГАИС,
 	ОтчетЕГАИС.АлкогольнаяПродукция КАК АлкогольнаяПродукция,
+	ОтчетЕГАИС.ВидДокумента = ЗНАЧЕНИЕ(Перечисление.ВидыДокументовЕГАИС.ЗапросОтчетаОстаткиПоВскрытымБутылкам) КАК
+		ОстаткиЧастичногоВыбытия,
 	ОтчетЕГАИС.Справка2 КАК Справка2
 ПОМЕСТИТЬ ОтчетыЕГАИС
 ИЗ
@@ -138,9 +176,13 @@
 	АкцизныеМаркиЕГАИС.ОрганизацияЕГАИС КАК ОрганизацияЕГАИС,
 	АкцизныеМаркиЕГАИС.АкцизнаяМарка КАК АкцизнаяМаркаСсылка,
 	АкцизныеМаркиЕГАИС.АкцизнаяМарка.ЗначениеШтрихкода КАК АкцизнаяМаркаЗначение,
+	АкцизныеМаркиЕГАИС.АлкогольнаяПродукция.Объем * 1000 - АкцизныеМаркиЕГАИС.КоличествоЧастичногоВыбытия КАК
+		КоличествоОстатокИБ,
+	АкцизныеМаркиЕГАИС.КоличествоЧастичногоВыбытия КАК КоличествоЧастичногоВыбытия,
 	АкцизныеМаркиЕГАИС.АлкогольнаяПродукция КАК АлкогольнаяПродукция,
 	АкцизныеМаркиЕГАИС.Справка2 КАК Справка2,
-	АкцизныеМаркиЕГАИС.Статус КАК Статус
+	АкцизныеМаркиЕГАИС.Статус КАК Статус,
+	ОтчетыЕГАИС.ОстаткиЧастичногоВыбытия КАК ОстаткиЧастичногоВыбытия
 ПОМЕСТИТЬ ДанныеИБ
 ИЗ
 	РегистрСведений.АкцизныеМаркиЕГАИС КАК АкцизныеМаркиЕГАИС
@@ -161,9 +203,24 @@
 	АкцизныеМарки.Ссылка.ОрганизацияЕГАИС КАК ОрганизацияЕГАИС,
 	ЗНАЧЕНИЕ(Справочник.ШтрихкодыУпаковокТоваров.ПустаяСсылка) КАК АкцизнаяМаркаСсылка,
 	АкцизныеМарки.КодАкцизнойМарки КАК АкцизнаяМаркаЗначение,
+	ВЫБОР
+		КОГДА
+			АкцизныеМарки.Ссылка.ВидДокумента = ЗНАЧЕНИЕ(Перечисление.ВидыДокументовЕГАИС.ЗапросОтчетаОстаткиПоВскрытымБутылкам)
+			ТОГДА АкцизныеМарки.КоличествоОстатокЧастичногоВыбытия
+		ИНАЧЕ АкцизныеМарки.Ссылка.АлкогольнаяПродукция.Объем * 1000
+	КОНЕЦ КАК КоличествоОстатокЕГАИС,
 	АкцизныеМарки.Ссылка.АлкогольнаяПродукция КАК АлкогольнаяПродукция,
 	АкцизныеМарки.Ссылка.Справка2 КАК Справка2,
-	ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.ВНаличии) КАК Статус
+	ВЫБОР
+		КОГДА
+			АкцизныеМарки.Ссылка.ВидДокумента = ЗНАЧЕНИЕ(Перечисление.ВидыДокументовЕГАИС.ЗапросОтчетаОстаткиПоВскрытымБутылкам)
+			ТОГДА ВЫБОР
+				КОГДА АкцизныеМарки.КоличествоОстатокЧастичногоВыбытия &gt; 0
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.ВскрытаяБутылка)
+				ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.Отсутствует)
+			КОНЕЦ
+		ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.ВНаличии)
+	КОНЕЦ КАК Статус
 ПОМЕСТИТЬ ДанныеЕГАИС
 ИЗ
 	Документ.ОтчетЕГАИС.АкцизныеМарки КАК АкцизныеМарки
@@ -190,7 +247,9 @@
 		АкцизнаяМаркаСсылка,
 	ДанныеЕГАИС.АкцизнаяМаркаЗначение КАК АкцизнаяМаркаЗначение,
 	ЕСТЬNULL(ДанныеИБ.Статус, ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.Отсутствует)) КАК СтатусИБ,
-	ДанныеЕГАИС.Статус КАК СтатусЕГАИС
+	ДанныеЕГАИС.Статус КАК СтатусЕГАИС,
+	ДанныеЕГАИС.КоличествоОстатокЕГАИС КАК КоличествоОстатокЕГАИС,
+	ЕСТЬNULL(ДанныеИБ.КоличествоОстатокИБ, 0) КАК КоличествоОстатокИБ
 ПОМЕСТИТЬ ДанныеОтчета
 ИЗ
 	ДанныеЕГАИС КАК ДанныеЕГАИС
@@ -209,7 +268,9 @@
 	ДанныеИБ.АкцизнаяМаркаСсылка,
 	ДанныеИБ.АкцизнаяМаркаЗначение,
 	ДанныеИБ.Статус,
-	ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.Отсутствует)
+	ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.Отсутствует),
+	ЕСТЬNULL(ДанныеЕГАИС.КоличествоОстатокЕГАИС, 0) КАК КоличествоОстатокЕГАИС,
+	ДанныеИБ.КоличествоОстатокИБ КАК КоличествоОстатокИБ
 ИЗ
 	ДанныеИБ КАК ДанныеИБ
 		ЛЕВОЕ СОЕДИНЕНИЕ ДанныеЕГАИС КАК ДанныеЕГАИС
@@ -219,6 +280,12 @@
 		И ДанныеЕГАИС.Справка2 = ДанныеИБ.Справка2
 ГДЕ
 	ДанныеЕГАИС.ОрганизацияЕГАИС ЕСТЬ NULL
+	И ВЫБОР
+		КОГДА ДанныеИБ.ОстаткиЧастичногоВыбытия
+			ТОГДА ДанныеИБ.КоличествоЧастичногоВыбытия &gt; 0
+			ИЛИ ДанныеИБ.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.ВскрытаяБутылка)
+		ИНАЧЕ ДанныеИБ.КоличествоЧастичногоВыбытия = 0
+	КОНЕЦ
 ;
 
 ////////////////////////////////////////////////////////////////////////////////
@@ -229,11 +296,12 @@
 	ДанныеОтчета.АкцизнаяМаркаСсылка КАК АкцизнаяМаркаСсылка,
 	ДанныеОтчета.АкцизнаяМаркаЗначение КАК АкцизнаяМаркаЗначение,
 	ВЫБОР
+		КОГДА ДанныеОтчета.КоличествоОстатокЕГАИС &lt;&gt; ДанныеОтчета.КоличествоОстатокИБ
+			ТОГДА 1
 		КОГДА ДанныеОтчета.СтатусИБ = ДанныеОтчета.СтатусЕГАИС
 			ТОГДА 0
 		КОГДА ДанныеОтчета.СтатусЕГАИС = ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.Отсутствует)
-		И
-		НЕ ДанныеОтчета.СтатусИБ В (&amp;СтатусыНаличия)
+		И НЕ ДанныеОтчета.СтатусИБ В (&amp;СтатусыНаличия)
 			ТОГДА 0
 		КОГДА ДанныеОтчета.СтатусЕГАИС = ЗНАЧЕНИЕ(Перечисление.СтатусыАкцизныхМарок.ВНаличии)
 		И ДанныеОтчета.СтатусИБ В (&amp;СтатусыНаличия)
@@ -241,7 +309,9 @@
 		ИНАЧЕ 1
 	КОНЕЦ КАК Отклонение,
 	ДанныеОтчета.СтатусИБ КАК СтатусИБ,
-	ДанныеОтчета.СтатусЕГАИС КАК СтатусЕГАИС
+	ДанныеОтчета.СтатусЕГАИС КАК СтатусЕГАИС,
+	ДанныеОтчета.КоличествоОстатокЕГАИС КАК КоличествоОстатокЕГАИС,
+	ДанныеОтчета.КоличествоОстатокИБ КАК КоличествоОстатокИБ
 ПОМЕСТИТЬ ИтоговыеДанные
 ИЗ
 	ДанныеОтчета КАК ДанныеОтчета
@@ -256,7 +326,9 @@
 	ИтоговыеДанные.АкцизнаяМаркаЗначение КАК АкцизнаяМаркаЗначение,
 	ИтоговыеДанные.Отклонение КАК Отклонение,
 	ИтоговыеДанные.СтатусИБ КАК СтатусИБ,
-	ИтоговыеДанные.СтатусЕГАИС КАК СтатусЕГАИС
+	ИтоговыеДанные.СтатусЕГАИС КАК СтатусЕГАИС,
+	ИтоговыеДанные.КоличествоОстатокЕГАИС КАК КоличествоОстатокЕГАИС,
+	ИтоговыеДанные.КоличествоОстатокИБ КАК КоличествоОстатокИБ
 ИЗ
 	ИтоговыеДанные КАК ИтоговыеДанные
 ГДЕ
@@ -295,6 +367,7 @@
 					<dcscor:item>
 						<dcscor:choiceParameter>Отбор.ВидДокумента</dcscor:choiceParameter>
 						<dcscor:value xsi:type="dcscor:DesignTimeValue">Перечисление.ВидыДокументовЕГАИС.ЗапросОтчетаОстаткиВРегистре3</dcscor:value>
+						<dcscor:value xsi:type="dcscor:DesignTimeValue">Перечисление.ВидыДокументовЕГАИС.ЗапросОтчетаОстаткиПоВскрытымБутылкам</dcscor:value>
 					</dcscor:item>
 				</dcscor:value>
 			</dcscor:item>
@@ -330,6 +403,7 @@
 		<value xsi:type="dcscor:DesignTimeValue">Перечисление.СтатусыАкцизныхМарок.ВНаличии</value>
 		<value xsi:type="dcscor:DesignTimeValue">Перечисление.СтатусыАкцизныхМарок.ВРезерве</value>
 		<value xsi:type="dcscor:DesignTimeValue">Перечисление.СтатусыАкцизныхМарок.КСписанию</value>
+		<value xsi:type="dcscor:DesignTimeValue">Перечисление.СтатусыАкцизныхМарок.ВскрытаяБутылка</value>
 		<useRestriction>true</useRestriction>
 		<valueListAllowed>true</valueListAllowed>
 	</parameter>
@@ -353,10 +427,13 @@
 					<dcsset:field>СтатусИБ</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Отклонение</dcsset:field>
+					<dcsset:field>КоличествоОстатокЕГАИС</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>АкцизнаяМаркаЗначение</dcsset:field>
+					<dcsset:field>КоличествоОстатокИБ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Отклонение</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
 			<dcsset:dataParameters>
@@ -364,7 +441,7 @@
 					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ТолькоОтклонения</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
-					<dcsset:userSettingID>26236e6a-d5aa-4fed-b289-e2ad6bae56b7</dcsset:userSettingID>
+					<dcsset:userSettingID>8b82c855-8100-4a3c-98f0-a061e92bc7d6</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:order>
@@ -461,8 +538,33 @@
 					<dcsset:filter>
 						<dcsset:item xsi:type="dcsset:FilterItemComparison">
 							<dcsset:left xsi:type="dcscor:Field">СтатусЕГАИС</dcsset:left>
-							<dcsset:comparisonType>Equal</dcsset:comparisonType>
-							<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.СтатусыАкцизныхМарок.Отсутствует</dcsset:right>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:Field">СтатусИБ</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:ЦветТекстаПроблемаГосИС</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>Текст</dcscor:parameter>
+							<dcscor:value xsi:nil="true"/>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>КоличествоОстатокЕГАИС</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">КоличествоОстатокЕГАИС</dcsset:left>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:Field">КоличествоОстатокИБ</dcsset:right>
 						</dcsset:item>
 					</dcsset:filter>
 					<dcsset:appearance>
@@ -479,14 +581,6 @@
 				</dcsset:item>
 			</dcsset:conditionalAppearance>
 			<dcsset:outputParameters>
-				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-					<dcscor:parameter>ГоризонтальноеРасположениеОбщихИтогов</dcscor:parameter>
-					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
-				</dcscor:item>
-				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-					<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
-					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
-				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Заголовок</dcscor:parameter>
 					<dcscor:value xsi:type="v8:LocalStringType">
@@ -513,12 +607,6 @@
 				<dcsset:selection>
 					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 				</dcsset:selection>
-				<dcsset:outputParameters>
-					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-						<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
-						<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
-					</dcscor:item>
-				</dcsset:outputParameters>
 				<dcsset:item xsi:type="dcsset:StructureItemGroup">
 					<dcsset:groupItems>
 						<dcsset:item xsi:type="dcsset:GroupItemField">
@@ -535,12 +623,6 @@
 					<dcsset:selection>
 						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 					</dcsset:selection>
-					<dcsset:outputParameters>
-						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-							<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
-							<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
-						</dcscor:item>
-					</dcsset:outputParameters>
 					<dcsset:item xsi:type="dcsset:StructureItemGroup">
 						<dcsset:groupItems>
 							<dcsset:item xsi:type="dcsset:GroupItemField">
@@ -557,12 +639,6 @@
 						<dcsset:selection>
 							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 						</dcsset:selection>
-						<dcsset:outputParameters>
-							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-								<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
-								<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
-							</dcscor:item>
-						</dcsset:outputParameters>
 						<dcsset:item xsi:type="dcsset:StructureItemGroup">
 							<dcsset:order>
 								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
@@ -570,12 +646,6 @@
 							<dcsset:selection>
 								<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 							</dcsset:selection>
-							<dcsset:outputParameters>
-								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
-									<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
-									<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
-								</dcscor:item>
-							</dcsset:outputParameters>
 						</dcsset:item>
 					</dcsset:item>
 				</dcsset:item>
@@ -603,6 +673,12 @@
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>СтатусИБ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоОстатокЕГАИС</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоОстатокИБ</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>АлкогольнаяПродукция</dcsset:field>

@@ -947,7 +947,7 @@
 					<Group>Vertical</Group>
 					<ShowTitle>true</ShowTitle>
 					<TitleDataPath>КоличествоКонтактов</TitleDataPath>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаУчастникиРасширеннаяПодсказка" id="398"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаДанныеКонтрагента" id="586">
@@ -1066,6 +1066,7 @@
 						<Table name="Контакты" id="244">
 							<Representation>List</Representation>
 							<Height>1</Height>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>

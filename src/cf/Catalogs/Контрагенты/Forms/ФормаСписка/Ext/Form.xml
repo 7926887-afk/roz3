@@ -313,6 +313,11 @@
 														<CommandName>Form.Item.Список.StandardCommand.DynamicListStandardSettings</CommandName>
 														<ExtendedTooltip name="СписокСтандартныеНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="1237"/>
 													</Button>
+													<Button name="СписокОчиститьОформлениеОтметокТаблицы" id="1787">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="СписокОчиститьОформлениеОтметокТаблицыРасширеннаяПодсказка" id="1788"/>
+													</Button>
 												</ChildItems>
 											</Popup>
 											<Button name="СписокВывестиСписок" id="1240">
@@ -725,6 +730,48 @@
 										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 										<ExtendedTooltip name="ПоказыватьНедействительныхРасширеннаяПодсказка" id="539"/>
 									</Button>
+									<Popup name="ГруппаКомандНапарник" id="1856">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>1С:Напарник</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>1С:Напарник</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
+										<Picture>
+											<xr:Ref>CommonPicture.НапарникЛоготипУНФ</xr:Ref>
+											<xr:LoadTransparent>false</xr:LoadTransparent>
+										</Picture>
+										<ExtendedTooltip name="ГруппаКомандНапарникРасширеннаяПодсказка" id="1857"/>
+										<ChildItems>
+											<Button name="СписокСправочникКонтрагентыНапарникРаспознатьИзФайла" id="2133">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.Контрагенты.Command.НапарникРаспознатьИзФайла</CommandName>
+												<ExtendedTooltip name="СписокСправочникКонтрагентыНапарникРаспознатьИзФайлаРасширеннаяПодсказка" id="2134"/>
+											</Button>
+											<Button name="СписокСправочникКонтрагентыНапарникРаспознатьИзТекста" id="2137">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.Контрагенты.Command.НапарникРаспознатьИзТекста</CommandName>
+												<ExtendedTooltip name="СписокСправочникКонтрагентыНапарникРаспознатьИзТекстаРасширеннаяПодсказка" id="2138"/>
+											</Button>
+											<Button name="СписокСправочникКонтрагентыНапарникРаспознатьССайта" id="2135">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.Контрагенты.Command.НапарникРаспознатьССайта</CommandName>
+												<ExtendedTooltip name="СписокСправочникКонтрагентыНапарникРаспознатьССайтаРасширеннаяПодсказка" id="2136"/>
+											</Button>
+											<Button name="СписокСправочникКонтрагентыНапарникРаспознатьИзБуфера" id="2139">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.Контрагенты.Command.НапарникРаспознатьИзБуфера</CommandName>
+												<ExtendedTooltip name="СписокСправочникКонтрагентыНапарникРаспознатьИзБуфераРасширеннаяПодсказка" id="2140"/>
+											</Button>
+										</ChildItems>
+									</Popup>
 								</ChildItems>
 							</ButtonGroup>
 							<ButtonGroup name="КоманднаяПанельУпрощенно" id="1194">
@@ -834,6 +881,12 @@
 												<Visible>false</Visible>
 												<CommandName>Form.Item.Список.StandardCommand.DynamicListStandardSettings</CommandName>
 												<ExtendedTooltip name="СписокСтандартныеНастройкиДинамическогоСпискаУпрощенноРасширеннаяПодсказка" id="1205"/>
+											</Button>
+											<Button name="СписокОчиститьОформлениеОтметокТаблицыУпрощенно" id="1789">
+												<Type>CommandBarButton</Type>
+												<Visible>false</Visible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокОчиститьОформлениеОтметокТаблицыУпрощенноРасширеннаяПодсказка" id="1790"/>
 											</Button>
 										</ChildItems>
 									</ButtonGroup>

@@ -134,18 +134,6 @@
 				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 				<ExtendedTooltip name="ФормаСтандартныеУстановитьПометкуУдаленияРасширеннаяПодсказка" id="61"/>
 			</Button>
-			<Button name="ФормаУдалить" id="275">
-				<Type>CommandBarButton</Type>
-				<CommandName>Form.Command.Удалить</CommandName>
-				<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Удалить</v8:content>
-					</v8:item>
-				</Title>
-				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-				<ExtendedTooltip name="ФормаУдалитьРасширеннаяПодсказка" id="276"/>
-			</Button>
 			<ButtonGroup name="ФормаГруппаДополнительныеКоманды" id="362">
 				<Title>
 					<v8:item>
@@ -1022,12 +1010,13 @@
 					</Title>
 					<ToolTipRepresentation>None</ToolTipRepresentation>
 					<Group>Vertical</Group>
+					<TitleDataPath>ВсегоПодписей</TitleDataPath>
 					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаЭлектронныеПодписиРасширеннаяПодсказка" id="82"/>
 					<ChildItems>
 						<Table name="ЭлектронныеПодписи" id="32">
 							<Representation>List</Representation>
-							<ReadOnly>true</ReadOnly>
+							<ChangeRowOrder>false</ChangeRowOrder>
 							<HeightInTableRows>1</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
@@ -1139,7 +1128,6 @@
 									</Button>
 									<Button name="ЭлектронныеПодписиОтправитьНаПодписание" id="311">
 										<Type>CommandBarButton</Type>
-										<DefaultButton>true</DefaultButton>
 										<CommandName>Form.Command.ОтправитьНаПодписание</CommandName>
 										<Title>
 											<v8:item>
@@ -1147,7 +1135,6 @@
 												<v8:content>Отправить на подписание...</v8:content>
 											</v8:item>
 										</Title>
-										<ButtonImportance>Main</ButtonImportance>
 										<ExtendedTooltip name="ЭлектронныеПодписиОтправитьНаПодписаниеРасширеннаяПодсказка" id="312"/>
 									</Button>
 								</ChildItems>
@@ -1179,6 +1166,8 @@
 							</SearchControlAddition>
 							<Events>
 								<Event name="Selection">ЭлектронныеПодписиВыбор</Event>
+								<Event name="BeforeAddRow">ЭлектронныеПодписиПередНачаломДобавления</Event>
+								<Event name="BeforeDeleteRow">ЭлектронныеПодписиПередУдалением</Event>
 							</Events>
 							<ChildItems>
 								<InputField name="ЭлектронныеПодписиКомуВыданСертификат" id="35">
@@ -2545,26 +2534,6 @@
 			<ModifiesSavedData>true</ModifiesSavedData>
 			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
-		<Command name="Удалить" id="30">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Удалить</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Удалить данные файла</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Picture>
-				<xr:Ref>StdPicture.DeleteDirectly</xr:Ref>
-				<xr:LoadTransparent>true</xr:LoadTransparent>
-			</Picture>
-			<Action>Удалить</Action>
-			<AssociatedTableElementId xsi:type="xs:string">ФормаСтандартнаяЗаписать</AssociatedTableElementId>
-		</Command>
 		<Command name="ПродлитьДействиеПодписей" id="31">
 			<Title>
 				<v8:item>
@@ -2588,7 +2557,7 @@
 				</v8:item>
 			</Title>
 			<Action>ОтправитьНаПодписание</Action>
-			<SelectedRowsUse>Use</SelectedRowsUse>
+			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
 	</Commands>
 	<Parameters>

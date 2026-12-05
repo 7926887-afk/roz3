@@ -24,6 +24,7 @@
 		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
 		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -81,6 +82,7 @@
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
 							<AutoMarkIncomplete>true</AutoMarkIncomplete>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="9"/>
 							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="10"/>
@@ -122,6 +124,7 @@
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
 							<AutoMarkIncomplete>true</AutoMarkIncomplete>
 							<ContextMenu name="ИдентификаторКлиентаКонтекстноеМеню" id="25"/>
 							<ExtendedTooltip name="ИдентификаторКлиентаРасширеннаяПодсказка" id="26">
@@ -200,6 +203,24 @@
 												</Title>
 											</ExtendedTooltip>
 										</InputField>
+										<UsualGroup name="ГруппаБаннерКлюча" id="115">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа баннер ключа</v8:content>
+												</v8:item>
+											</Title>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаБаннерКлючаРасширеннаяПодсказка" id="116"/>
+										</UsualGroup>
+										<LabelField name="ПредставлениеСрокДействияКлюча" id="112">
+											<DataPath>ПредставлениеСрокДействияКлюча</DataPath>
+											<Width>8</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="ПредставлениеСрокДействияКлючаКонтекстноеМеню" id="113"/>
+											<ExtendedTooltip name="ПредставлениеСрокДействияКлючаРасширеннаяПодсказка" id="114"/>
+										</LabelField>
 										<UsualGroup name="Группа1" id="66">
 											<Group>AlwaysHorizontal</Group>
 											<Behavior>Usual</Behavior>
@@ -212,6 +233,7 @@
 													<Representation>Text</Representation>
 													<CommandName>Form.Command.КнопкаПодключитьOzon</CommandName>
 													<Font ref="style:NormalTextFont" kind="StyleItem"/>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
 													<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 													<ExtendedTooltip name="КнопкаПодключитьOzonРасширеннаяПодсказка" id="69"/>
 												</Button>
@@ -326,6 +348,7 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="КонтрагентДляЗаполненияВЗаказыКонтекстноеМеню" id="76"/>
 							<ExtendedTooltip name="КонтрагентДляЗаполненияВЗаказыРасширеннаяПодсказка" id="77"/>
@@ -334,6 +357,7 @@
 							<DataPath>Объект.ДоговорДляЗаполненияВЗаказы</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<AutoEditMode>true</AutoEditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="ДоговорДляЗаполненияВЗаказыКонтекстноеМеню" id="79"/>
 							<ExtendedTooltip name="ДоговорДляЗаполненияВЗаказыРасширеннаяПодсказка" id="80"/>
@@ -376,6 +400,21 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
+		<Attribute name="ПредставлениеСрокДействияКлюча" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Действует до</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="КнопкаПодключитьOzon" id="1">
@@ -388,7 +427,7 @@
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Подключить Ozon</v8:content>
+					<v8:content>Подключить Ozon и заполнить срок действия ключа</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Picture>

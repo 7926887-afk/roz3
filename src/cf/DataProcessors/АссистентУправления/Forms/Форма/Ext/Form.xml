@@ -6849,350 +6849,346 @@
 																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="ГруппаОповещениеОРегулярныхПлатежах" id="2154">
+													<Group>Vertical</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаОповещениеОРегулярныхПлатежахРасширеннаяПодсказка" id="2155"/>
+													<ChildItems>
 														<LabelDecoration name="ДекорацияОтступ19" id="2209">
 															<ContextMenu name="ДекорацияОтступ19КонтекстноеМеню" id="2210"/>
 															<ExtendedTooltip name="ДекорацияОтступ19РасширеннаяПодсказка" id="2211"/>
 														</LabelDecoration>
-														<UsualGroup name="ГруппаОповещениеОРегулярныхПлатежах" id="2154">
+														<LabelDecoration name="ЗаголовокОповещениеОРегулярныхПлатежах" id="2151">
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<Font ref="style:TitleLevel4" height="0" italic="false" kind="StyleItem"/>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>...регулярные платежи. Оповещай пользователя</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ЗаголовокОповещениеОРегулярныхПлатежахКонтекстноеМеню" id="2152"/>
+															<ExtendedTooltip name="ЗаголовокОповещениеОРегулярныхПлатежахРасширеннаяПодсказка" id="2153"/>
+														</LabelDecoration>
+														<UsualGroup name="РегулярноеОповещениеПользователяОРегулярномПлатеже" id="2134">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Оповещение клиента о регулярных платежах</v8:content>
+																</v8:item>
+															</Title>
 															<Group>Vertical</Group>
-															<Representation>None</Representation>
+															<Behavior>Usual</Behavior>
+															<Representation>WeakSeparation</Representation>
 															<ShowTitle>false</ShowTitle>
-															<ExtendedTooltip name="ГруппаОповещениеОРегулярныхПлатежахРасширеннаяПодсказка" id="2155"/>
+															<ExtendedTooltip name="РегулярноеОповещениеПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2135"/>
 															<ChildItems>
-																<LabelDecoration name="ЗаголовокОповещениеОРегулярныхПлатежах" id="2151">
-																	<AutoMaxWidth>false</AutoMaxWidth>
-																	<Font ref="style:TitleLevel4" height="0" italic="false" kind="StyleItem"/>
-																	<Title formatted="false">
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>...регулярные платежи. Оповещай пользователя</v8:content>
-																		</v8:item>
-																	</Title>
-																	<ContextMenu name="ЗаголовокОповещениеОРегулярныхПлатежахКонтекстноеМеню" id="2152"/>
-																	<ExtendedTooltip name="ЗаголовокОповещениеОРегулярныхПлатежахРасширеннаяПодсказка" id="2153"/>
-																</LabelDecoration>
-																<UsualGroup name="РегулярноеОповещениеПользователяОРегулярномПлатеже" id="2134">
+																<UsualGroup name="ГруппаРегулярноеОповещениеПользователяОРегулярномПлатеже" id="2136">
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Оповещение клиента о регулярных платежах</v8:content>
+																			<v8:content>Группа оповещение клиента о регулярном платеже</v8:content>
 																		</v8:item>
 																	</Title>
-																	<Group>Vertical</Group>
+																	<Width>20</Width>
+																	<GroupVerticalAlign>Center</GroupVerticalAlign>
+																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Usual</Behavior>
-																	<Representation>WeakSeparation</Representation>
+																	<Representation>None</Representation>
 																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="РегулярноеОповещениеПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2135"/>
+																	<BackColor>style:FormBackColor</BackColor>
+																	<ShowAsCard>true</ShowAsCard>
+																	<Hyperlink>true</Hyperlink>
+																	<ExtendedTooltip name="ГруппаРегулярноеОповещениеПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2137"/>
+																	<Events>
+																		<Event name="Click">ГруппаРегулярноеОповещениеПользователяОРегулярномПлатежеНажатие</Event>
+																	</Events>
 																	<ChildItems>
-																		<UsualGroup name="ГруппаРегулярноеОповещениеПользователяОРегулярномПлатеже" id="2136">
-																			<Title>
+																		<PictureDecoration name="КартинкаРегулярноОповещайПользователяОРегулярномПлатеже" id="2138">
+																			<Width>6</Width>
+																			<Height>3</Height>
+																			<SkipOnInput>true</SkipOnInput>
+																			<Title formatted="false">
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа оповещение клиента о регулярном платеже</v8:content>
+																					<v8:content>Картинка регулярно оповещай пользователя о регулярном платеже</v8:content>
 																				</v8:item>
 																			</Title>
-																			<Width>20</Width>
+																			<GroupHorizontalAlign>Center</GroupHorizontalAlign>
 																			<GroupVerticalAlign>Center</GroupVerticalAlign>
-																			<Group>AlwaysHorizontal</Group>
-																			<Behavior>Usual</Behavior>
-																			<Representation>None</Representation>
-																			<ShowTitle>false</ShowTitle>
-																			<BackColor>style:FormBackColor</BackColor>
-																			<ShowAsCard>true</ShowAsCard>
 																			<Hyperlink>true</Hyperlink>
-																			<ExtendedTooltip name="ГруппаРегулярноеОповещениеПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2137"/>
+																			<PictureSize>Proportionally</PictureSize>
+																			<Picture>
+																				<xr:Ref>CommonPicture.АссистентУправленияРегулярныеПлатежи85ЧБ</xr:Ref>
+																				<xr:LoadTransparent>false</xr:LoadTransparent>
+																			</Picture>
+																			<FileDragMode>AsFile</FileDragMode>
+																			<ContextMenu name="КартинкаРегулярноОповещайПользователяОРегулярномПлатежеКонтекстноеМеню" id="2139"/>
+																			<ExtendedTooltip name="КартинкаРегулярноОповещайПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2140"/>
 																			<Events>
-																				<Event name="Click">ГруппаРегулярноеОповещениеПользователяОРегулярномПлатежеНажатие</Event>
+																				<Event name="Click">КартинкаРегулярноОповещайПользователяОРегулярномПлатежеНажатие</Event>
 																			</Events>
-																			<ChildItems>
-																				<PictureDecoration name="КартинкаРегулярноОповещайПользователяОРегулярномПлатеже" id="2138">
-																					<Width>6</Width>
-																					<Height>3</Height>
-																					<SkipOnInput>true</SkipOnInput>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Картинка регулярно оповещай пользователя о регулярном платеже</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
-																					<GroupVerticalAlign>Center</GroupVerticalAlign>
-																					<Hyperlink>true</Hyperlink>
-																					<PictureSize>Proportionally</PictureSize>
-																					<Picture>
-																						<xr:Ref>CommonPicture.АссистентУправленияРегулярныеПлатежи85ЧБ</xr:Ref>
-																						<xr:LoadTransparent>false</xr:LoadTransparent>
-																					</Picture>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="КартинкаРегулярноОповещайПользователяОРегулярномПлатежеКонтекстноеМеню" id="2139"/>
-																					<ExtendedTooltip name="КартинкаРегулярноОповещайПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2140"/>
-																					<Events>
-																						<Event name="Click">КартинкаРегулярноОповещайПользователяОРегулярномПлатежеНажатие</Event>
-																					</Events>
-																				</PictureDecoration>
-																				<LabelDecoration name="ДекорацияРегулярноОповещайПользователяОРегулярномПлатеже" id="2320">
-																					<Width>12</Width>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>о предстоящих платежах</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupVerticalAlign>Center</GroupVerticalAlign>
-																					<ContextMenu name="ДекорацияРегулярноОповещайПользователяОРегулярномПлатежеКонтекстноеМеню" id="2321"/>
-																					<ExtendedTooltip name="ДекорацияРегулярноОповещайПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2322"/>
-																				</LabelDecoration>
-																				<Button name="РегулярноОповещайПользователяОРегулярномПлатеже" id="2141">
-																					<Type>Hyperlink</Type>
-																					<Visible>false</Visible>
-																					<TitleHeight>2</TitleHeight>
-																					<Representation>Text</Representation>
-																					<Width>11</Width>
-																					<GroupVerticalAlign>Center</GroupVerticalAlign>
-																					<CommandName>Form.Command.РегулярноОповещайПользователяОРегулярномПлатеже</CommandName>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>о предстоящих платежах</v8:content>
-																						</v8:item>
-																					</Title>
-																					<Shape>Oval</Shape>
-																					<ShapeRepresentation>None</ShapeRepresentation>
-																					<ButtonImportance>Supplementary</ButtonImportance>
-																					<ExtendedTooltip name="РегулярноОповещайПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2142"/>
-																				</Button>
-																			</ChildItems>
-																		</UsualGroup>
-																		<UsualGroup name="ГруппаВРаботе_29" id="2143">
+																		</PictureDecoration>
+																		<LabelDecoration name="ДекорацияРегулярноОповещайПользователяОРегулярномПлатеже" id="2320">
+																			<Width>12</Width>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>о предстоящих платежах</v8:content>
+																				</v8:item>
+																			</Title>
+																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<ContextMenu name="ДекорацияРегулярноОповещайПользователяОРегулярномПлатежеКонтекстноеМеню" id="2321"/>
+																			<ExtendedTooltip name="ДекорацияРегулярноОповещайПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2322"/>
+																		</LabelDecoration>
+																		<Button name="РегулярноОповещайПользователяОРегулярномПлатеже" id="2141">
+																			<Type>Hyperlink</Type>
 																			<Visible>false</Visible>
+																			<TitleHeight>2</TitleHeight>
+																			<Representation>Text</Representation>
+																			<Width>11</Width>
+																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<CommandName>Form.Command.РегулярноОповещайПользователяОРегулярномПлатеже</CommandName>
 																			<Title>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>В работе 23</v8:content>
+																					<v8:content>о предстоящих платежах</v8:content>
+																				</v8:item>
+																			</Title>
+																			<Shape>Oval</Shape>
+																			<ShapeRepresentation>None</ShapeRepresentation>
+																			<ButtonImportance>Supplementary</ButtonImportance>
+																			<ExtendedTooltip name="РегулярноОповещайПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2142"/>
+																		</Button>
+																	</ChildItems>
+																</UsualGroup>
+																<UsualGroup name="ГруппаВРаботе_29" id="2143">
+																	<Visible>false</Visible>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>В работе 23</v8:content>
+																		</v8:item>
+																	</Title>
+																	<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																	<Group>HorizontalIfPossible</Group>
+																	<Behavior>Usual</Behavior>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаВРаботе_29РасширеннаяПодсказка" id="2144"/>
+																	<ChildItems>
+																		<PictureDecoration name="ДекорацияОтступВРаботе_38" id="2145">
+																			<Width>2</Width>
+																			<Height>1</Height>
+																			<SkipOnInput>true</SkipOnInput>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Декорация в работе 10</v8:content>
 																				</v8:item>
 																			</Title>
 																			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-																			<Group>HorizontalIfPossible</Group>
-																			<Behavior>Usual</Behavior>
-																			<Representation>None</Representation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаВРаботе_29РасширеннаяПодсказка" id="2144"/>
-																			<ChildItems>
-																				<PictureDecoration name="ДекорацияОтступВРаботе_38" id="2145">
-																					<Width>2</Width>
-																					<Height>1</Height>
-																					<SkipOnInput>true</SkipOnInput>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Декорация в работе 10</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="ДекорацияОтступВРаботе_38КонтекстноеМеню" id="2146"/>
-																					<ExtendedTooltip name="ДекорацияОтступВРаботе_38РасширеннаяПодсказка" id="2147"/>
-																				</PictureDecoration>
-																				<PictureDecoration name="ВРаботе_ОповещениеПользователяОРегулярномПлатеже" id="2148">
-																					<Visible>false</Visible>
-																					<Width>2</Width>
-																					<Height>1</Height>
-																					<SkipOnInput>true</SkipOnInput>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>В работе оповещение пользователя о регулярном платеже</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-																					<Picture>
-																						<xr:Ref>CommonPicture.Готово_16</xr:Ref>
-																						<xr:LoadTransparent>false</xr:LoadTransparent>
-																					</Picture>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="ВРаботе_ОповещениеПользователяОРегулярномПлатежеКонтекстноеМеню" id="2149"/>
-																					<ExtendedTooltip name="ВРаботе_ОповещениеПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2150"/>
-																				</PictureDecoration>
-																			</ChildItems>
-																		</UsualGroup>
+																			<FileDragMode>AsFile</FileDragMode>
+																			<ContextMenu name="ДекорацияОтступВРаботе_38КонтекстноеМеню" id="2146"/>
+																			<ExtendedTooltip name="ДекорацияОтступВРаботе_38РасширеннаяПодсказка" id="2147"/>
+																		</PictureDecoration>
+																		<PictureDecoration name="ВРаботе_ОповещениеПользователяОРегулярномПлатеже" id="2148">
+																			<Visible>false</Visible>
+																			<Width>2</Width>
+																			<Height>1</Height>
+																			<SkipOnInput>true</SkipOnInput>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>В работе оповещение пользователя о регулярном платеже</v8:content>
+																				</v8:item>
+																			</Title>
+																			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																			<Picture>
+																				<xr:Ref>CommonPicture.Готово_16</xr:Ref>
+																				<xr:LoadTransparent>false</xr:LoadTransparent>
+																			</Picture>
+																			<FileDragMode>AsFile</FileDragMode>
+																			<ContextMenu name="ВРаботе_ОповещениеПользователяОРегулярномПлатежеКонтекстноеМеню" id="2149"/>
+																			<ExtendedTooltip name="ВРаботе_ОповещениеПользователяОРегулярномПлатежеРасширеннаяПодсказка" id="2150"/>
+																		</PictureDecoration>
 																	</ChildItems>
 																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="ГруппаОповещениеОСогласованииЗаявок" id="2335">
+													<Group>Vertical</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаОповещениеОСогласованииЗаявокРасширеннаяПодсказка" id="2336"/>
+													<ChildItems>
 														<LabelDecoration name="ДекорацияОтступ22" id="2360">
 															<ContextMenu name="ДекорацияОтступ22КонтекстноеМеню" id="2361"/>
 															<ExtendedTooltip name="ДекорацияОтступ22РасширеннаяПодсказка" id="2362"/>
 														</LabelDecoration>
-														<UsualGroup name="ГруппаОповещениеОСогласованииЗаявок" id="2335">
+														<LabelDecoration name="ЗаголовокОповещениеОСогласованииЗаявок" id="2337">
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<Font ref="style:TitleLevel4" height="0" italic="false" kind="StyleItem"/>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>...согласование заявок. Оповещай пользователя</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ЗаголовокОповещениеОСогласованииЗаявокКонтекстноеМеню" id="2338"/>
+															<ExtendedTooltip name="ЗаголовокОповещениеОСогласованииЗаявокРасширеннаяПодсказка" id="2339"/>
+														</LabelDecoration>
+														<UsualGroup name="РегулярноеОповещениеПользователяОСогласованииЗаявок" id="2340">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Оповещение клиента о согласовании заявок</v8:content>
+																</v8:item>
+															</Title>
 															<Group>Vertical</Group>
-															<Representation>None</Representation>
+															<Behavior>Usual</Behavior>
+															<Representation>WeakSeparation</Representation>
 															<ShowTitle>false</ShowTitle>
-															<ExtendedTooltip name="ГруппаОповещениеОСогласованииЗаявокРасширеннаяПодсказка" id="2336"/>
+															<ExtendedTooltip name="РегулярноеОповещениеПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2341"/>
 															<ChildItems>
-																<LabelDecoration name="ЗаголовокОповещениеОСогласованииЗаявок" id="2337">
-																	<AutoMaxWidth>false</AutoMaxWidth>
-																	<Font ref="style:TitleLevel4" height="0" italic="false" kind="StyleItem"/>
-																	<Title formatted="false">
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>...согласование заявок. Оповещай пользователя</v8:content>
-																		</v8:item>
-																	</Title>
-																	<ContextMenu name="ЗаголовокОповещениеОСогласованииЗаявокКонтекстноеМеню" id="2338"/>
-																	<ExtendedTooltip name="ЗаголовокОповещениеОСогласованииЗаявокРасширеннаяПодсказка" id="2339"/>
-																</LabelDecoration>
-																<UsualGroup name="РегулярноеОповещениеПользователяОСогласованииЗаявок" id="2340">
+																<UsualGroup name="ГруппаРегулярноеОповещениеПользователяОСогласованииЗаявок" id="2342">
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Оповещение клиента о согласовании заявок</v8:content>
+																			<v8:content>Группа оповещение клиента о согласовании заявок</v8:content>
 																		</v8:item>
 																	</Title>
-																	<Group>Vertical</Group>
+																	<Width>20</Width>
+																	<GroupVerticalAlign>Center</GroupVerticalAlign>
+																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Usual</Behavior>
-																	<Representation>WeakSeparation</Representation>
+																	<Representation>None</Representation>
 																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="РегулярноеОповещениеПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2341"/>
+																	<BackColor>style:FormBackColor</BackColor>
+																	<ShowAsCard>true</ShowAsCard>
+																	<Hyperlink>true</Hyperlink>
+																	<ExtendedTooltip name="ГруппаРегулярноеОповещениеПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2343"/>
+																	<Events>
+																		<Event name="Click">ГруппаРегулярноеОповещениеПользователяОСогласованииЗаявокНажатие</Event>
+																	</Events>
 																	<ChildItems>
-																		<UsualGroup name="ГруппаРегулярноеОповещениеПользователяОСогласованииЗаявок" id="2342">
-																			<Title>
+																		<PictureDecoration name="КартинкаРегулярноОповещайПользователяОСогласованииЗаявок" id="2344">
+																			<Width>6</Width>
+																			<Height>3</Height>
+																			<SkipOnInput>true</SkipOnInput>
+																			<Title formatted="false">
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>Группа оповещение клиента о согласовании заявок</v8:content>
+																					<v8:content>Картинка регулярно оповещай пользователя о согласовании заявок</v8:content>
 																				</v8:item>
 																			</Title>
-																			<Width>20</Width>
+																			<GroupHorizontalAlign>Center</GroupHorizontalAlign>
 																			<GroupVerticalAlign>Center</GroupVerticalAlign>
-																			<Group>AlwaysHorizontal</Group>
-																			<Behavior>Usual</Behavior>
-																			<Representation>None</Representation>
-																			<ShowTitle>false</ShowTitle>
-																			<BackColor>style:FormBackColor</BackColor>
-																			<ShowAsCard>true</ShowAsCard>
 																			<Hyperlink>true</Hyperlink>
-																			<ExtendedTooltip name="ГруппаРегулярноеОповещениеПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2343"/>
+																			<PictureSize>Proportionally</PictureSize>
+																			<Picture>
+																				<xr:Ref>CommonPicture.АссистентУправленияСогласованиеЗаявок85ЧБ</xr:Ref>
+																				<xr:LoadTransparent>false</xr:LoadTransparent>
+																			</Picture>
+																			<FileDragMode>AsFile</FileDragMode>
+																			<ContextMenu name="КартинкаРегулярноОповещайПользователяОСогласованииЗаявокКонтекстноеМеню" id="2345"/>
+																			<ExtendedTooltip name="КартинкаРегулярноОповещайПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2346"/>
 																			<Events>
-																				<Event name="Click">ГруппаРегулярноеОповещениеПользователяОСогласованииЗаявокНажатие</Event>
+																				<Event name="Click">КартинкаРегулярноОповещайПользователяОСогласованииЗаявокНажатие</Event>
 																			</Events>
-																			<ChildItems>
-																				<PictureDecoration name="КартинкаРегулярноОповещайПользователяОСогласованииЗаявок" id="2344">
-																					<Width>6</Width>
-																					<Height>3</Height>
-																					<SkipOnInput>true</SkipOnInput>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Картинка регулярно оповещай пользователя о согласовании заявок</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
-																					<GroupVerticalAlign>Center</GroupVerticalAlign>
-																					<Hyperlink>true</Hyperlink>
-																					<PictureSize>Proportionally</PictureSize>
-																					<Picture>
-																						<xr:Ref>CommonPicture.АссистентУправленияСогласованиеЗаявок85ЧБ</xr:Ref>
-																						<xr:LoadTransparent>false</xr:LoadTransparent>
-																					</Picture>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="КартинкаРегулярноОповещайПользователяОСогласованииЗаявокКонтекстноеМеню" id="2345"/>
-																					<ExtendedTooltip name="КартинкаРегулярноОповещайПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2346"/>
-																					<Events>
-																						<Event name="Click">КартинкаРегулярноОповещайПользователяОСогласованииЗаявокНажатие</Event>
-																					</Events>
-																				</PictureDecoration>
-																				<LabelDecoration name="ДекорацияРегулярноОповещайПользователяОСогласованииЗаявок" id="2347">
-																					<Width>12</Width>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>о заявках к согласованию</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupVerticalAlign>Center</GroupVerticalAlign>
-																					<ContextMenu name="ДекорацияРегулярноОповещайПользователяОСогласованииЗаявокКонтекстноеМеню" id="2348"/>
-																					<ExtendedTooltip name="ДекорацияРегулярноОповещайПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2349"/>
-																				</LabelDecoration>
-																				<Button name="РегулярноОповещайПользователяОСогласованииЗаявок" id="2350">
-																					<Type>Hyperlink</Type>
-																					<Visible>false</Visible>
-																					<TitleHeight>2</TitleHeight>
-																					<Representation>Text</Representation>
-																					<Width>11</Width>
-																					<GroupVerticalAlign>Center</GroupVerticalAlign>
-																					<CommandName>Form.Command.РегулярноОповещайПользователяОСогласованииЗаявок</CommandName>
-																					<Title>
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>о заявках к согласованию</v8:content>
-																						</v8:item>
-																					</Title>
-																					<Shape>Oval</Shape>
-																					<ShapeRepresentation>None</ShapeRepresentation>
-																					<ButtonImportance>Supplementary</ButtonImportance>
-																					<ExtendedTooltip name="РегулярноОповещайПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2351"/>
-																				</Button>
-																			</ChildItems>
-																		</UsualGroup>
-																		<UsualGroup name="ГруппаВРаботе_52" id="2352">
+																		</PictureDecoration>
+																		<LabelDecoration name="ДекорацияРегулярноОповещайПользователяОСогласованииЗаявок" id="2347">
+																			<Width>12</Width>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>о заявках к согласованию</v8:content>
+																				</v8:item>
+																			</Title>
+																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<ContextMenu name="ДекорацияРегулярноОповещайПользователяОСогласованииЗаявокКонтекстноеМеню" id="2348"/>
+																			<ExtendedTooltip name="ДекорацияРегулярноОповещайПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2349"/>
+																		</LabelDecoration>
+																		<Button name="РегулярноОповещайПользователяОСогласованииЗаявок" id="2350">
+																			<Type>Hyperlink</Type>
 																			<Visible>false</Visible>
+																			<TitleHeight>2</TitleHeight>
+																			<Representation>Text</Representation>
+																			<Width>11</Width>
+																			<GroupVerticalAlign>Center</GroupVerticalAlign>
+																			<CommandName>Form.Command.РегулярноОповещайПользователяОСогласованииЗаявок</CommandName>
 																			<Title>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>В работе 23</v8:content>
+																					<v8:content>о заявках к согласованию</v8:content>
+																				</v8:item>
+																			</Title>
+																			<Shape>Oval</Shape>
+																			<ShapeRepresentation>None</ShapeRepresentation>
+																			<ButtonImportance>Supplementary</ButtonImportance>
+																			<ExtendedTooltip name="РегулярноОповещайПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2351"/>
+																		</Button>
+																	</ChildItems>
+																</UsualGroup>
+																<UsualGroup name="ГруппаВРаботе_52" id="2352">
+																	<Visible>false</Visible>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>В работе 23</v8:content>
+																		</v8:item>
+																	</Title>
+																	<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																	<Group>HorizontalIfPossible</Group>
+																	<Behavior>Usual</Behavior>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаВРаботе_52РасширеннаяПодсказка" id="2353"/>
+																	<ChildItems>
+																		<PictureDecoration name="ДекорацияОтступВРаботе_39" id="2354">
+																			<Width>2</Width>
+																			<Height>1</Height>
+																			<SkipOnInput>true</SkipOnInput>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Декорация в работе 10</v8:content>
 																				</v8:item>
 																			</Title>
 																			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-																			<Group>HorizontalIfPossible</Group>
-																			<Behavior>Usual</Behavior>
-																			<Representation>None</Representation>
-																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="ГруппаВРаботе_52РасширеннаяПодсказка" id="2353"/>
-																			<ChildItems>
-																				<PictureDecoration name="ДекорацияОтступВРаботе_39" id="2354">
-																					<Width>2</Width>
-																					<Height>1</Height>
-																					<SkipOnInput>true</SkipOnInput>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>Декорация в работе 10</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="ДекорацияОтступВРаботе_39КонтекстноеМеню" id="2355"/>
-																					<ExtendedTooltip name="ДекорацияОтступВРаботе_39РасширеннаяПодсказка" id="2356"/>
-																				</PictureDecoration>
-																				<PictureDecoration name="ВРаботе_ОповещениеПользователяОСогласованииЗаявок" id="2357">
-																					<Visible>false</Visible>
-																					<Width>2</Width>
-																					<Height>1</Height>
-																					<SkipOnInput>true</SkipOnInput>
-																					<Title formatted="false">
-																						<v8:item>
-																							<v8:lang>ru</v8:lang>
-																							<v8:content>В работе оповещение пользователя о согласовании заявок</v8:content>
-																						</v8:item>
-																					</Title>
-																					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-																					<Picture>
-																						<xr:Ref>CommonPicture.Готово_16</xr:Ref>
-																						<xr:LoadTransparent>false</xr:LoadTransparent>
-																					</Picture>
-																					<FileDragMode>AsFile</FileDragMode>
-																					<ContextMenu name="ВРаботе_ОповещениеПользователяОСогласованииЗаявокКонтекстноеМеню" id="2358"/>
-																					<ExtendedTooltip name="ВРаботе_ОповещениеПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2359"/>
-																				</PictureDecoration>
-																			</ChildItems>
-																		</UsualGroup>
+																			<FileDragMode>AsFile</FileDragMode>
+																			<ContextMenu name="ДекорацияОтступВРаботе_39КонтекстноеМеню" id="2355"/>
+																			<ExtendedTooltip name="ДекорацияОтступВРаботе_39РасширеннаяПодсказка" id="2356"/>
+																		</PictureDecoration>
+																		<PictureDecoration name="ВРаботе_ОповещениеПользователяОСогласованииЗаявок" id="2357">
+																			<Visible>false</Visible>
+																			<Width>2</Width>
+																			<Height>1</Height>
+																			<SkipOnInput>true</SkipOnInput>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>В работе оповещение пользователя о согласовании заявок</v8:content>
+																				</v8:item>
+																			</Title>
+																			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																			<Picture>
+																				<xr:Ref>CommonPicture.Готово_16</xr:Ref>
+																				<xr:LoadTransparent>false</xr:LoadTransparent>
+																			</Picture>
+																			<FileDragMode>AsFile</FileDragMode>
+																			<ContextMenu name="ВРаботе_ОповещениеПользователяОСогласованииЗаявокКонтекстноеМеню" id="2358"/>
+																			<ExtendedTooltip name="ВРаботе_ОповещениеПользователяОСогласованииЗаявокРасширеннаяПодсказка" id="2359"/>
+																		</PictureDecoration>
 																	</ChildItems>
 																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
-														<LabelDecoration name="ДекорацияОтступ16" id="2057">
-															<ContextMenu name="ДекорацияОтступ16КонтекстноеМеню" id="2058"/>
-															<ExtendedTooltip name="ДекорацияОтступ16РасширеннаяПодсказка" id="2059"/>
-														</LabelDecoration>
 													</ChildItems>
 												</UsualGroup>
 												<UsualGroup name="ОповещениеОЗадачах" id="2158">

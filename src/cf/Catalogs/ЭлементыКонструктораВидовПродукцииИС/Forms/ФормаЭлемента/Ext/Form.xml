@@ -331,6 +331,15 @@
 									<ContextMenu name="ЗначенияВидПродукцииКонтекстноеМеню" id="182"/>
 									<ExtendedTooltip name="ЗначенияВидПродукцииРасширеннаяПодсказка" id="183"/>
 								</InputField>
+								<CheckBoxField name="ЗначенияДополнительноеСвойствоНоменклатуры" id="339">
+									<DataPath>Значения.ДополнительноеСвойствоНоменклатуры</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗначенияДополнительноеСвойствоНоменклатурыКонтекстноеМеню" id="340"/>
+									<ExtendedTooltip name="ЗначенияДополнительноеСвойствоНоменклатурыРасширеннаяПодсказка" id="341"/>
+									<Events>
+										<Event name="OnChange">ЗначенияДополнительноеСвойствоНоменклатурыПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
 								<InputField name="ЗначенияЗначение" id="184">
 									<DataPath>Значения.Значение</DataPath>
 									<ReadOnly>true</ReadOnly>
@@ -654,6 +663,91 @@
 				</Page>
 			</ChildItems>
 		</Pages>
+		<UsualGroup name="ГруппаДополнительноеСвойствоНоменклатуры" id="323">
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа дополнительное свойство номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДополнительноеСвойствоНоменклатурыРасширеннаяПодсказка" id="324"/>
+			<ChildItems>
+				<InputField name="ДСН_Наименование" id="325">
+					<DataPath>ДСН_Наименование</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Свойство номенклатуры</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование свойства отображаемое в карточке номенклатуры.</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TextSize>Enlarged</TextSize>
+					<ContextMenu name="ДСН_НаименованиеКонтекстноеМеню" id="326"/>
+					<ExtendedTooltip name="ДСН_НаименованиеРасширеннаяПодсказка" id="327"/>
+				</InputField>
+				<UsualGroup name="ГруппаДополнительноеСвойствоНоменклатурыПараметры" id="328">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительное свойство номенклатуры параметры</v8:content>
+						</v8:item>
+					</Title>
+					<Group>AlwaysHorizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДополнительноеСвойствоНоменклатурыПараметрыРасширеннаяПодсказка" id="329"/>
+					<ChildItems>
+						<CheckBoxField name="ДСН_ПроверятьПриОтключенномСвойстве" id="330">
+							<DataPath>ДСН_ПроверятьПриОтключенномСвойстве</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Проверка значения будет произведена в том случае, если свойство отключено.
+Например: Неограниченный срок годности - если свойство отключено, то нужно проверять указание срока годности.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ДСН_ПроверятьПриОтключенномСвойствеКонтекстноеМеню" id="331"/>
+							<ExtendedTooltip name="ДСН_ПроверятьПриОтключенномСвойствеРасширеннаяПодсказка" id="332"/>
+						</CheckBoxField>
+						<CheckBoxField name="ДСН_ИспользоватьПараметризуемоеЗначение" id="336">
+							<DataPath>ДСН_ИспользоватьПараметризуемоеЗначение</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>В карточке номенклатуры будет использоваться список значений, доступных по виду продукции, иначе, свойство выводится в виде флажка.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ДСН_ИспользоватьПараметризуемоеЗначениеКонтекстноеМеню" id="337"/>
+							<ExtendedTooltip name="ДСН_ИспользоватьПараметризуемоеЗначениеРасширеннаяПодсказка" id="338"/>
+						</CheckBoxField>
+						<CheckBoxField name="ДСН_ИспользоватьПриОтсутствииКлюча" id="333">
+							<DataPath>ДСН_ИспользоватьПриОтсутствииКлюча</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>В карточке номенклатуры будет доступно свойство, если не указан ключ видов продукции,
+ т.е. когда не определена принадлежность номенклатуры к ФГИС.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ДСН_ИспользоватьПриОтсутствииКлючаКонтекстноеМеню" id="334"/>
+							<ExtendedTooltip name="ДСН_ИспользоватьПриОтсутствииКлючаРасширеннаяПодсказка" id="335"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
@@ -780,6 +874,17 @@
 					</Title>
 					<Type>
 						<v8:Type>v8:TypeDescription</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДополнительноеСвойствоНоменклатуры" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Свойство номенклатуры</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
 			</Columns>
@@ -933,6 +1038,65 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>По всем видам продукции</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДополнительноеСвойствоНоменклатуры" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительное свойство номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДСН_Наименование" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДСН_ПроверятьПриОтключенномСвойстве" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять при отключенном свойстве</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДСН_ИспользоватьПараметризуемоеЗначение" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать параметризуемое значение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДСН_ИспользоватьПриОтсутствииКлюча" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать при отсутствии ключа</v8:content>
 				</v8:item>
 			</Title>
 			<Type>

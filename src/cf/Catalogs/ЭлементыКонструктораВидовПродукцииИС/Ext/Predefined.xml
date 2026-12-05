@@ -368,6 +368,12 @@
 						<Description>Ввод в оборот сырья (из ЕАЭС)</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
+					<Item id="399efe4d-4242-4c62-aefb-975c0c0453f3">
+						<Name>ТрансформацияУпаковокГИСМТ</Name>
+						<Code/>
+						<Description>Трансформация упаковок ГИС МТ</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
 				</ChildItems>
 			</Item>
 			<Item id="969f8e30-c60f-4761-b47a-041cd4d15dbe">
@@ -483,13 +489,13 @@
 					<Item id="9b56d48c-4078-40c8-9738-8a9b4da03376">
 						<Name>ВОтчетеОНанесенииИспользоватьОбъем</Name>
 						<Code/>
-						<Description>В отчете о нанесении использовать объем</Description>
+						<Description>(Не используется) В отчете о нанесении использовать объем</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 					<Item id="38a1a56d-5e00-43f4-828b-1b0d71a4c875">
 						<Name>ВОтчетеОНанесенииИспользоватьВес</Name>
 						<Code/>
-						<Description>В отчете о нанесении использовать вес</Description>
+						<Description>(Не используется) В отчете о нанесении использовать вес</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 					<Item id="8997424a-fdf4-48e0-8ef8-44d495bb1b1e">
@@ -633,13 +639,13 @@
 					<Item id="daefdeea-3ed9-449d-9fd8-3ddd570b98ba">
 						<Name>КодМаркировкиМожетВключатьОбъем</Name>
 						<Code/>
-						<Description>Код маркировки может включать объем</Description>
+						<Description>(Не используется) Код маркировки может включать объем</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 					<Item id="c4f42acf-fc26-4283-9870-79ed238a7417">
 						<Name>КодМаркировкиМожетВключатьВес</Name>
 						<Code/>
-						<Description>Код маркировки может включать вес</Description>
+						<Description>(Не используется) Код маркировки может включать вес</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 					<Item id="fcd54a3a-0254-43be-b948-894c7ed5e6b4">
@@ -792,6 +798,30 @@
 						<Description>Мера количества предмета расчета при частичном выбытии</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
+					<Item id="3cd045a8-07ec-4dd6-a0fd-30c5957cf710">
+						<Name>КодМаркировкиМожетВключатьДлину</Name>
+						<Code/>
+						<Description>(Не используется) Код маркировки может включать длину</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="6a4ba01f-6ad9-499a-8120-0bf8a482583b">
+						<Name>ВОтчетеОНанесенииИспользоватьДлину</Name>
+						<Code/>
+						<Description>(Не используется) В отчете о нанесении использовать длину</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="2ce91df2-82f1-4995-954c-80d04890c590">
+						<Name>ИспользоватьПлавающуюТочкуВКодеМаркировкиМернойПродукции</Name>
+						<Code/>
+						<Description>Использовать плавающую точку в коде маркировки мерной продукции</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="0956cc34-1022-4cf8-8038-4d6b00a688a9">
+						<Name>ИндексыТоварныхГруппБПО</Name>
+						<Code/>
+						<Description>Индексы товарных групп (БПО)</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
 					<Item id="21a054f1-3b54-44c4-96bc-464c1f65dc7d">
 						<Name>ДоступнаРегистрацияМОДВГИСМТ</Name>
 						<Code/>
@@ -856,6 +886,24 @@
 						<Name>ПриВводеВОборотПередаватьИдентификаторМОД</Name>
 						<Code/>
 						<Description>При вводе в оборот передавать идентификатор МОД</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="8dd40911-cf40-40a0-8bab-58f140236cfe">
+						<Name>ПартионныйУчет</Name>
+						<Code/>
+						<Description>Партионный учет</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="e7172ae7-fd5c-4d31-9d73-5c03aacbc600">
+						<Name>ИспользоватьПеременнуюХарактеристику</Name>
+						<Code/>
+						<Description>Использовать переменную характеристику</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="22d7dadf-88fb-4933-81e1-264f141009c8">
+						<Name>КодМаркировкиМожетВключатьПеременнуюХарактеристику</Name>
+						<Code/>
+						<Description>Код маркировки может включать переменную характеристику</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 				</ChildItems>
@@ -1235,7 +1283,7 @@
 					<Item id="c173115a-c5ee-4722-8b94-b07a226bbd79">
 						<Name>ПолеСодержаниеЭтиловогоСпирта</Name>
 						<Code/>
-						<Description>Поле содержание этилового спирта</Description>
+						<Description>Содержание этилового спирта</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 					<Item id="cdf5d8cb-0c58-468c-9084-ec4c82c6dc71">
@@ -1354,6 +1402,12 @@
 						<Description>Разрешительная документация</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
+					<Item id="ac100b13-bac5-4eea-aef8-c2ac32ee7070">
+						<Name>ДатыНачалаПартионногоУчета</Name>
+						<Code/>
+						<Description>Партионный учет</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
 				</ChildItems>
 			</Item>
 			<Item id="9d559a39-1424-4c54-8947-7d42a9019445">
@@ -1395,7 +1449,7 @@
 					<Item id="fbe98b20-12ac-496a-9128-0dfbd3509405">
 						<Name>ПроверятьЗаполнениеПоляСрокГодности</Name>
 						<Code/>
-						<Description>Срок годности?</Description>
+						<Description>Срок годности? (2.0.1)</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 					<Item id="166e426c-af6b-4fd0-afb6-17bf8f69d924">
@@ -1593,7 +1647,7 @@
 					<Item id="8e522a64-291c-4f09-bcfa-8404f3a2bd83">
 						<Name>ПроверятьЗаполнениеПоляСодержаниеЭтиловогоСпирта</Name>
 						<Code/>
-						<Description>Проверять заполнение поля содержание этилового спирта?</Description>
+						<Description>Содержание этилового спирта?</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 					<Item id="92161900-56ed-4a2e-9d7d-eb85714126db">
@@ -1612,6 +1666,18 @@
 						<Name>ПроверятьЗаполнениеПоляПринятоеРешениеКодТаможенногоОргана</Name>
 						<Code/>
 						<Description>Принятое решение, Код таможенного органа?</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="238071cf-d984-434b-9b78-03288d3008cd">
+						<Name>ПроверятьЗаполнениеПоляНомерПартии</Name>
+						<Code/>
+						<Description>Номер партии?</Description>
+						<IsFolder>false</IsFolder>
+					</Item>
+					<Item id="64ba58a3-b3cf-4f24-a964-c01858b8b730">
+						<Name>ПроверятьЗаполнениеПоляСрокГодности_v2</Name>
+						<Code/>
+						<Description>Срок годности? (2.0.10)</Description>
 						<IsFolder>false</IsFolder>
 					</Item>
 				</ChildItems>

@@ -553,7 +553,7 @@
 					<ChildItems>
 						<Table name="Дебитор" id="15">
 							<Representation>List</Representation>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -666,6 +666,9 @@
 								<ContextMenu name="ДебиторУправлениеПоискомКонтекстноеМеню" id="278"/>
 								<ExtendedTooltip name="ДебиторУправлениеПоискомРасширеннаяПодсказка" id="279"/>
 							</SearchControlAddition>
+							<Events>
+								<Event name="OnChange">ДебиторПриИзменении</Event>
+							</Events>
 							<ChildItems>
 								<InputField name="ДебиторНомерСтроки" id="18">
 									<DataPath>Объект.Дебитор.LineNumber</DataPath>
@@ -803,7 +806,7 @@
 					<ChildItems>
 						<Table name="Кредитор" id="123">
 							<SkipOnInput>false</SkipOnInput>
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -916,6 +919,9 @@
 								<ContextMenu name="КредиторУправлениеПоискомКонтекстноеМеню" id="287"/>
 								<ExtendedTooltip name="КредиторУправлениеПоискомРасширеннаяПодсказка" id="288"/>
 							</SearchControlAddition>
+							<Events>
+								<Event name="OnChange">КредиторПриИзменении</Event>
+							</Events>
 							<ChildItems>
 								<InputField name="КредиторНомерСтроки" id="126">
 									<DataPath>Объект.Кредитор.LineNumber</DataPath>
@@ -1051,7 +1057,7 @@
 					<ExtendedTooltip name="РасчетыСПрочимКонтрагентомРасширеннаяПодсказка" id="404"/>
 					<ChildItems>
 						<Table name="ПрочиеРасчеты" id="405">
-							<HeightInTableRows>1</HeightInTableRows>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -1553,10 +1559,10 @@
 						</v8:item>
 					</Title>
 					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-					<GroupVerticalAlign>Center</GroupVerticalAlign>
-					<Group>AutoScreenTypeSensitive</Group>
+					<GroupVerticalAlign>Bottom</GroupVerticalAlign>
+					<Group>Vertical</Group>
 					<HorizontalSpacing>Double</HorizontalSpacing>
-					<VerticalAlign>Center</VerticalAlign>
+					<VerticalAlign>Bottom</VerticalAlign>
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
@@ -1569,59 +1575,198 @@
 									<v8:content>Покупатель</v8:content>
 								</v8:item>
 							</Title>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Group>AutoScreenTypeSensitive</Group>
+							<HorizontalAlign>Right</HorizontalAlign>
 							<Behavior>Usual</Behavior>
-							<ShowTitle>true</ShowTitle>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ИтогиСуммаДебиторРасширеннаяПодсказка" id="363"/>
 							<ChildItems>
-								<InputField name="ДебиторСуммаРасчетовИтог" id="364">
-									<DataPath>Объект.Дебитор.TotalСуммаРасчетов</DataPath>
-									<ReadOnly>true</ReadOnly>
+								<LabelDecoration name="ИтогиСуммаДебиторДекорация" id="786">
+									<Font ref="style:TextLevel1" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Покупатель</v8:content>
+										</v8:item>
+									</Title>
+									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+									<HorizontalAlign>Right</HorizontalAlign>
+									<ContextMenu name="ИтогиСуммаДебиторДекорацияКонтекстноеМеню" id="787"/>
+									<ExtendedTooltip name="ИтогиСуммаДебиторДекорацияРасширеннаяПодсказка" id="788"/>
+								</LabelDecoration>
+								<UsualGroup name="ИтогиСуммаДебиторВзаимозачет" id="872">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Сумма расчетов</v8:content>
+											<v8:content>Покупатель</v8:content>
 										</v8:item>
 									</Title>
-									<TitleLocation>Left</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итоги сумма дебитор взаимозачет</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Group>AutoScreenTypeSensitive</Group>
 									<HorizontalAlign>Right</HorizontalAlign>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<MaxWidth>12</MaxWidth>
-									<ChoiceButton>false</ChoiceButton>
-									<ClearButton>false</ClearButton>
-									<SpinButton>false</SpinButton>
-									<OpenButton>false</OpenButton>
-									<TextEdit>false</TextEdit>
-									<ChoiceListButton>false</ChoiceListButton>
-									<ContextMenu name="ДебиторСуммаРасчетовИтогКонтекстноеМеню" id="365"/>
-									<ExtendedTooltip name="ДебиторСуммаРасчетовИтогРасширеннаяПодсказка" id="366"/>
-								</InputField>
-								<InputField name="ДебиторСуммаУчетаИтог" id="146">
-									<DataPath>Объект.Дебитор.TotalСуммаУчета</DataPath>
-									<ReadOnly>true</ReadOnly>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ИтогиСуммаДебиторВзаимозачетРасширеннаяПодсказка" id="873"/>
+									<ChildItems>
+										<InputField name="ДебиторСуммаРасчетовДолги" id="877">
+											<DataPath>ДебиторСуммаРасчетовДолги</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов (долги)</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="ДебиторСуммаРасчетовДолгиКонтекстноеМеню" id="878"/>
+											<ExtendedTooltip name="ДебиторСуммаРасчетовДолгиРасширеннаяПодсказка" id="879"/>
+										</InputField>
+										<InputField name="ДебиторСуммаРасчетовАвансы" id="881">
+											<DataPath>ДебиторСуммаРасчетовАвансы</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов (авансы)</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="ДебиторСуммаРасчетовАвансыКонтекстноеМеню" id="882"/>
+											<ExtendedTooltip name="ДебиторСуммаРасчетовАвансыРасширеннаяПодсказка" id="883"/>
+										</InputField>
+										<InputField name="ДебиторСуммаРасчетовИтого" id="885">
+											<DataPath>ДебиторСуммаРасчетовИтого</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов (итог)</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>итог</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="ДебиторСуммаРасчетовИтогоКонтекстноеМеню" id="886"/>
+											<ExtendedTooltip name="ДебиторСуммаРасчетовИтогоРасширеннаяПодсказка" id="887"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ИтогиСуммаДебиторДругое" id="893">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Сумма учета</v8:content>
+											<v8:content>Покупатель</v8:content>
 										</v8:item>
 									</Title>
-									<TitleLocation>Left</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итоги сумма дебитор другое</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Group>AutoScreenTypeSensitive</Group>
 									<HorizontalAlign>Right</HorizontalAlign>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<MaxWidth>12</MaxWidth>
-									<ChoiceButton>false</ChoiceButton>
-									<ClearButton>false</ClearButton>
-									<SpinButton>false</SpinButton>
-									<OpenButton>false</OpenButton>
-									<TextEdit>false</TextEdit>
-									<ChoiceListButton>false</ChoiceListButton>
-									<ContextMenu name="ДебиторСуммаУчетаИтогКонтекстноеМеню" id="147"/>
-									<ExtendedTooltip name="ДебиторСуммаУчетаИтогРасширеннаяПодсказка" id="264"/>
-								</InputField>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ИтогиСуммаДебиторДругоеРасширеннаяПодсказка" id="894"/>
+									<ChildItems>
+										<InputField name="ДебиторСуммаРасчетовИтог" id="364">
+											<DataPath>Объект.Дебитор.TotalСуммаРасчетов</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="ДебиторСуммаРасчетовИтогКонтекстноеМеню" id="365"/>
+											<ExtendedTooltip name="ДебиторСуммаРасчетовИтогРасширеннаяПодсказка" id="366"/>
+										</InputField>
+										<InputField name="ДебиторСуммаУчетаИтог" id="146">
+											<DataPath>Объект.Дебитор.TotalСуммаУчета</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма учета</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="ДебиторСуммаУчетаИтогКонтекстноеМеню" id="147"/>
+											<ExtendedTooltip name="ДебиторСуммаУчетаИтогРасширеннаяПодсказка" id="264"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="ИтогиСуммаКредитор" id="360">
@@ -1631,59 +1776,195 @@
 									<v8:content>Поставщик</v8:content>
 								</v8:item>
 							</Title>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Group>AutoScreenTypeSensitive</Group>
+							<HorizontalAlign>Right</HorizontalAlign>
 							<Behavior>Usual</Behavior>
-							<ShowTitle>true</ShowTitle>
+							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ИтогиСуммаКредиторРасширеннаяПодсказка" id="361"/>
 							<ChildItems>
-								<InputField name="КредиторСуммаРасчетовИтог" id="367">
-									<DataPath>Объект.Кредитор.TotalСуммаРасчетов</DataPath>
-									<ReadOnly>true</ReadOnly>
+								<LabelDecoration name="ИтогиСуммаКредиторДекорация" id="789">
+									<Font ref="style:TextLevel1" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поставщик</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ИтогиСуммаКредиторДекорацияКонтекстноеМеню" id="790"/>
+									<ExtendedTooltip name="ИтогиСуммаКредиторДекорацияРасширеннаяПодсказка" id="791"/>
+								</LabelDecoration>
+								<UsualGroup name="ИтогиСуммаКредиторВзаимозачет" id="897">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Сумма расчетов</v8:content>
+											<v8:content>Поставщик</v8:content>
 										</v8:item>
 									</Title>
-									<TitleLocation>Left</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итоги сумма кредитор взаимозачет</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Group>AutoScreenTypeSensitive</Group>
 									<HorizontalAlign>Right</HorizontalAlign>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<MaxWidth>12</MaxWidth>
-									<ChoiceButton>false</ChoiceButton>
-									<ClearButton>false</ClearButton>
-									<SpinButton>false</SpinButton>
-									<OpenButton>false</OpenButton>
-									<TextEdit>false</TextEdit>
-									<ChoiceListButton>false</ChoiceListButton>
-									<ContextMenu name="КредиторСуммаРасчетовИтогКонтекстноеМеню" id="368"/>
-									<ExtendedTooltip name="КредиторСуммаРасчетовИтогРасширеннаяПодсказка" id="369"/>
-								</InputField>
-								<InputField name="КредиторСуммаУчетаИтог" id="148">
-									<DataPath>Объект.Кредитор.TotalСуммаУчета</DataPath>
-									<ReadOnly>true</ReadOnly>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ИтогиСуммаКредиторВзаимозачетРасширеннаяПодсказка" id="898"/>
+									<ChildItems>
+										<InputField name="КредиторСуммаРасчетовДолги" id="899">
+											<DataPath>КредиторСуммаРасчетовДолги</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов (долги)</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="КредиторСуммаРасчетовДолгиКонтекстноеМеню" id="900"/>
+											<ExtendedTooltip name="КредиторСуммаРасчетовДолгиРасширеннаяПодсказка" id="901"/>
+										</InputField>
+										<InputField name="КредиторСуммаРасчетовАвансы" id="985">
+											<DataPath>КредиторСуммаРасчетовАвансы</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов (авансы)</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="КредиторСуммаРасчетовАвансыКонтекстноеМеню" id="986"/>
+											<ExtendedTooltip name="КредиторСуммаРасчетовАвансыРасширеннаяПодсказка" id="987"/>
+										</InputField>
+										<InputField name="КредиторСуммаРасчетовИтого" id="981">
+											<DataPath>КредиторСуммаРасчетовИтого</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов (итог)</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>итог</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="КредиторСуммаРасчетовИтогоКонтекстноеМеню" id="982"/>
+											<ExtendedTooltip name="КредиторСуммаРасчетовИтогоРасширеннаяПодсказка" id="983"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ИтогиСуммаКредиторДругое" id="895">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Сумма учета</v8:content>
+											<v8:content>Поставщик</v8:content>
 										</v8:item>
 									</Title>
-									<TitleLocation>Left</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итоги сумма кредитор другое</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Group>AutoScreenTypeSensitive</Group>
 									<HorizontalAlign>Right</HorizontalAlign>
-									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<MaxWidth>12</MaxWidth>
-									<ChoiceButton>false</ChoiceButton>
-									<ClearButton>false</ClearButton>
-									<SpinButton>false</SpinButton>
-									<OpenButton>false</OpenButton>
-									<TextEdit>false</TextEdit>
-									<ChoiceListButton>false</ChoiceListButton>
-									<ContextMenu name="КредиторСуммаУчетаИтогКонтекстноеМеню" id="149"/>
-									<ExtendedTooltip name="КредиторСуммаУчетаИтогРасширеннаяПодсказка" id="265"/>
-								</InputField>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ИтогиСуммаКредиторДругоеРасширеннаяПодсказка" id="896"/>
+									<ChildItems>
+										<InputField name="КредиторСуммаРасчетовИтог" id="367">
+											<DataPath>Объект.Кредитор.TotalСуммаРасчетов</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма расчетов</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="КредиторСуммаРасчетовИтогКонтекстноеМеню" id="368"/>
+											<ExtendedTooltip name="КредиторСуммаРасчетовИтогРасширеннаяПодсказка" id="369"/>
+										</InputField>
+										<InputField name="КредиторСуммаУчетаИтог" id="148">
+											<DataPath>Объект.Кредитор.TotalСуммаУчета</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма учета</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>12</MaxWidth>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<OpenButton>false</OpenButton>
+											<TextEdit>false</TextEdit>
+											<ChoiceListButton>false</ChoiceListButton>
+											<ContextMenu name="КредиторСуммаУчетаИтогКонтекстноеМеню" id="149"/>
+											<ExtendedTooltip name="КредиторСуммаУчетаИтогРасширеннаяПодсказка" id="265"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="ИтогиСуммаПрочийКонтрагент" id="439">
@@ -1693,11 +1974,24 @@
 									<v8:content>Прочий контрагент</v8:content>
 								</v8:item>
 							</Title>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Group>AutoScreenTypeSensitive</Group>
+							<HorizontalAlign>Right</HorizontalAlign>
 							<Behavior>Usual</Behavior>
-							<ShowTitle>true</ShowTitle>
+							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ИтогиСуммаПрочийКонтрагентРасширеннаяПодсказка" id="440"/>
 							<ChildItems>
+								<LabelDecoration name="ИтогиСуммаПрочийКонтрагентДекорация" id="792">
+									<Font ref="style:TextLevel1" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Прочий контрагент</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ИтогиСуммаПрочийКонтрагентДекорацияКонтекстноеМеню" id="793"/>
+									<ExtendedTooltip name="ИтогиСуммаПрочийКонтрагентДекорацияРасширеннаяПодсказка" id="794"/>
+								</LabelDecoration>
 								<InputField name="ПрочийКонтрагентСуммаРасчетовИтог" id="441">
 									<DataPath>Объект.ПрочиеРасчеты.TotalСуммаРасчетов</DataPath>
 									<ReadOnly>true</ReadOnly>
@@ -1942,6 +2236,124 @@
 				</v8:item>
 			</Title>
 			<Type/>
+		</Attribute>
+		<Attribute name="ВидОперацииПрочийВзаимозачет" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции прочий взаимозачет</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыОперацийВзаимозачет</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидОперацииВзаимозачет" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции взаимозачет</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыОперацийВзаимозачет</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДебиторСуммаРасчетовДолги" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дебитор сумма расчетов долги</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДебиторСуммаРасчетовАвансы" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дебитор сумма расчетов долги</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДебиторСуммаРасчетовИтого" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дебитор сумма расчетов долги</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КредиторСуммаРасчетовДолги" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дебитор сумма расчетов долги</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КредиторСуммаРасчетовАвансы" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дебитор сумма расчетов долги</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КредиторСуммаРасчетовИтого" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дебитор сумма расчетов долги</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
 		</Attribute>
 		<ConditionalAppearance>
 			<dcsset:item>

@@ -350,6 +350,16 @@
 					<ContextMenu name="СрокГодностиКонтекстноеМеню" id="40"/>
 					<ExtendedTooltip name="СрокГодностиРасширеннаяПодсказка" id="41"/>
 				</LabelField>
+				<LabelField name="Ссылка" id="59">
+					<DataPath>Список.Ссылка</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="61"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
@@ -360,8 +370,6 @@
 			</Type>
 			<MainAttribute>true</MainAttribute>
 			<UseAlways>
-				<Field>~Список.ВидПродукции</Field>
-				<Field>~Список.ТипПродукции</Field>
 				<Field>Список.ДатаПроизводстваКонецПериода</Field>
 				<Field>Список.ДатаПроизводстваНачалоПериода</Field>
 				<Field>Список.ДатаПроизводстваСтрока</Field>

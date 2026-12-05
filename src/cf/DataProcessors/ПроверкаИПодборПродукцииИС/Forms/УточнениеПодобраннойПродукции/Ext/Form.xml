@@ -103,7 +103,9 @@
 							<ContextMenu name="СерияКонтекстноеМеню" id="35"/>
 							<ExtendedTooltip name="СерияРасширеннаяПодсказка" id="36"/>
 							<Events>
+								<Event name="OnChange">СерияПриИзменении</Event>
 								<Event name="StartChoice">СерияНачалоВыбора</Event>
+								<Event name="Creating">СерияСоздание</Event>
 							</Events>
 						</InputField>
 					</ChildItems>
@@ -177,6 +179,15 @@
 						</InputField>
 					</ChildItems>
 				</UsualGroup>
+				<InputField name="ДатаПроизводства" id="64">
+					<DataPath>ДатаПроизводства</DataPath>
+					<TextSize>Enlarged</TextSize>
+					<ContextMenu name="ДатаПроизводстваКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="ДатаПроизводстваРасширеннаяПодсказка" id="66"/>
+					<Events>
+						<Event name="OnChange">ДатаПроизводстваПриИзменении</Event>
+					</Events>
+				</InputField>
 				<UsualGroup name="ГруппаСрокГодности" id="44">
 					<Title>
 						<v8:item>
@@ -199,6 +210,19 @@
 						</InputField>
 					</ChildItems>
 				</UsualGroup>
+				<InputField name="НомерПартии" id="67">
+					<DataPath>НомерПартии</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>32</MaxWidth>
+					<ChoiceButton>true</ChoiceButton>
+					<TextSize>Enlarged</TextSize>
+					<ContextMenu name="НомерПартииКонтекстноеМеню" id="68"/>
+					<ExtendedTooltip name="НомерПартииРасширеннаяПодсказка" id="69"/>
+					<Events>
+						<Event name="StartChoice">НомерПартииНачалоВыбора</Event>
+						<Event name="ChoiceProcessing">НомерПартииОбработкаВыбора</Event>
+					</Events>
+				</InputField>
 				<UsualGroup name="ГруппаКоличество" id="24">
 					<Title>
 						<v8:item>
@@ -767,6 +791,92 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="ИННПроизводителя" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИННПроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.ИННИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="КПППроизводителя" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>КПППроизводителя</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.КППИС</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПроизводства" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата производства</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МРЦ" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>МРЦ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="УказатьДатуПроизводства" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Указать дату производства</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УказатьНомерПартии" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Указать номер партии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НомерПартии" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер партии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DefinedType.УникальныйИдентификаторИС</v8:TypeSet>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="Готово" id="1">
@@ -955,6 +1065,51 @@
 				<v8:Type>xs:string</v8:Type>
 				<v8:StringQualifiers>
 					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ДатаПроизводства">
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="МРЦ">
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="НомерПартии">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ИННПроизводителя">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>12</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="КПППроизводителя">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>9</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>

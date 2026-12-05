@@ -1456,6 +1456,7 @@
 													<ChildItems>
 														<InputField name="Группировка" id="488">
 															<DataPath>Отчет.Группировка</DataPath>
+															<ToolTipRepresentation>Button</ToolTipRepresentation>
 															<GroupHorizontalAlign>Center</GroupHorizontalAlign>
 															<EditMode>EnterOnInput</EditMode>
 															<AutoEditMode>true</AutoEditMode>
@@ -1773,6 +1774,46 @@
 																	<ExtendedTooltip name="ОтборПодразделениеРасширеннаяПодсказка" id="500"/>
 																	<Events>
 																		<Event name="ChoiceProcessing">ОтборПодразделениеОбработкаВыбора</Event>
+																	</Events>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ГруппаОтборНаправлениеДеятельности" id="771">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа отбор Организация</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Отбор по организации</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Group>Vertical</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаОтборНаправлениеДеятельностиРасширеннаяПодсказка" id="772"/>
+															<ChildItems>
+																<InputField name="ОтборНаправлениеДеятельности" id="773">
+																	<DataPath>ОтборНаправлениеДеятельности</DataPath>
+																	<TitleLocation>None</TitleLocation>
+																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
+																	<OpenButton>false</OpenButton>
+																	<TypeDomainEnabled>false</TypeDomainEnabled>
+																	<InputHint>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Направление деятельности</v8:content>
+																		</v8:item>
+																	</InputHint>
+																	<ContextMenu name="ОтборНаправлениеДеятельностиКонтекстноеМеню" id="774"/>
+																	<ExtendedTooltip name="ОтборНаправлениеДеятельностиРасширеннаяПодсказка" id="775"/>
+																	<Events>
+																		<Event name="ChoiceProcessing">ОтборНаправлениеДеятельностиОбработкаВыбора</Event>
 																	</Events>
 																</InputField>
 															</ChildItems>
@@ -2331,6 +2372,20 @@
 				<v8:Type>v8:ValueListType</v8:Type>
 			</Type>
 			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
+		<Attribute name="ОтборНаправлениеДеятельности" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор направление деятельности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.НаправленияДеятельности</v8:Type>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.УчетПоНесколькимНаправлениямДеятельности</Item>
+			</FunctionalOptions>
 		</Attribute>
 	</Attributes>
 	<Commands>

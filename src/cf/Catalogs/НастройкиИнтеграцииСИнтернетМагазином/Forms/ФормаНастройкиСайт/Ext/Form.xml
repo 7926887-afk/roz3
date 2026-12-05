@@ -2270,6 +2270,9 @@
 																												</v8:item>
 																											</Title>
 																											<ToolTipRepresentation>Button</ToolTipRepresentation>
+																											<AutoMaxWidth>false</AutoMaxWidth>
+																											<MaxWidth>40</MaxWidth>
+																											<HorizontalStretch>true</HorizontalStretch>
 																											<ContextMenu name="ВариантОбновленияЗаказовИнтернетМагазинаКонтекстноеМеню" id="2621"/>
 																											<ExtendedTooltip name="ВариантОбновленияЗаказовИнтернетМагазинаРасширеннаяПодсказка" id="2622">
 																												<Title formatted="true">
@@ -2286,6 +2289,29 @@
 																												</Title>
 																											</ExtendedTooltip>
 																										</InputField>
+																										<InputField name="РежимОбработкиОшибокЗагрузки" id="4706">
+																											<DataPath>Объект.РежимОбработкиОшибокЗагрузки</DataPath>
+																											<ToolTipRepresentation>Button</ToolTipRepresentation>
+																											<AutoMaxWidth>false</AutoMaxWidth>
+																											<MaxWidth>40</MaxWidth>
+																											<HorizontalStretch>true</HorizontalStretch>
+																											<ContextMenu name="РежимОбработкиОшибокЗагрузкиКонтекстноеМеню" id="4707"/>
+																											<ExtendedTooltip name="РежимОбработкиОшибокЗагрузкиРасширеннаяПодсказка" id="4708">
+																												<Title formatted="true">
+																													<v8:item>
+																														<v8:lang>ru</v8:lang>
+																														<v8:content>Режим обработки ошибок при обмене с сайтом:
+&lt;b&gt;&lt;/&gt;
+&lt;b&gt;Прерывать при любых ошибках -&lt;/&gt; любая ошибка блокирует всю операцию обмена с сайтом. 
+
+&lt;b&gt;Прерывать обмен при ошибках записи -&lt;/&gt; операция обмена блокируется только при ошибках записи документов, ошибки проведения обрабатываются вручную.  Неудачно проведенные заказы можно обработать через отдельный список на вкладке 'Обслуживание'.</v8:content>
+																													</v8:item>
+																												</Title>
+																											</ExtendedTooltip>
+																											<Events>
+																												<Event name="OnChange">ПодтверждатьПакетДокументовПриНеудачномПроведенииПриИзменении</Event>
+																											</Events>
+																										</InputField>
 																										<InputField name="ВариантУстановкиСкидкиДляИнтернетМагазина" id="2626">
 																											<DataPath>Объект.ВариантУстановкиСкидкиДляИнтернетМагазина</DataPath>
 																											<Title>
@@ -2294,6 +2320,9 @@
 																													<v8:content>Источник скидок</v8:content>
 																												</v8:item>
 																											</Title>
+																											<AutoMaxWidth>false</AutoMaxWidth>
+																											<MaxWidth>40</MaxWidth>
+																											<HorizontalStretch>true</HorizontalStretch>
 																											<ContextMenu name="ВариантУстановкиСкидкиДляИнтернетМагазинаКонтекстноеМеню" id="2627"/>
 																											<ExtendedTooltip name="ВариантУстановкиСкидкиДляИнтернетМагазинаРасширеннаяПодсказка" id="2628"/>
 																										</InputField>
@@ -2658,14 +2687,14 @@
 																									</ChoiceList>
 																									<ContextMenu name="СпособИдентификацииКонтрагентовКонтекстноеМеню" id="2230"/>
 																									<ExtendedTooltip name="СпособИдентификацииКонтрагентовРасширеннаяПодсказка" id="2231">
-																										<Title formatted="false">
+																										<Title formatted="true">
 																											<v8:item>
 																												<v8:lang>ru</v8:lang>
 																												<v8:content>При загрузке заказов покупателей с сайта, контрагенты определяются соответствии с установленным способом загрузки:
-
- • Искать по реквизитам, если не найден – создавать нового. Поиск контрагента будет происходить последовательно по полям: "Уникальный идентификатор 1С", "ИНН/КПП", "Телефон", "е-mail", "Наименование". Если найдено несколько контрагентов с одинаковым значением поля, поиск будет уточнен по следующим по порядку полям.
-
- • Не искать, подставлять выбранного. Во все заказы с сайта будет подставлен выбранный в настройке контрагент. Контактная информация из заказа будет доступна в свойствах заказа при любом варианте настройки.</v8:content>
+&lt;b&gt;&lt;/&gt;
+&lt;b&gt;Искать по реквизитам, если не найден -&lt;/&gt; создавать нового. Поиск контрагента будет происходить последовательно по полям: "Уникальный идентификатор 1С", "ИНН/КПП", "Телефон", "е-mail", "Наименование". Если найдено несколько контрагентов с одинаковым значением поля, поиск будет уточнен по следующим по порядку полям.
+&lt;b&gt;&lt;/&gt;
+&lt;b&gt;Не искать, подставлять выбранного -&lt;/&gt; во все заказы с сайта будет подставлен выбранный в настройке контрагент. Контактная информация из заказа будет доступна в свойствах заказа при любом варианте настройки.</v8:content>
 																											</v8:item>
 																										</Title>
 																									</ExtendedTooltip>
@@ -2690,9 +2719,10 @@
 																											<v8:item>
 																												<v8:lang>ru</v8:lang>
 																												<v8:content>В зависимости от настройки, поиск контрагента будет выполняться:
-- Последовательно по отмеченным галочкой полям. Если подходящий контрагент найден, дальнейший поиск прекращается.
-- По совпадению всех отмеченных полей.
-Если ни один контрагент не был найден, создается новый и заполняется данными, указанными в заказе с сайта.</v8:content>
+&lt;b&gt;&lt;/&gt;
+&lt;b&gt;Последовательно по отмеченным галочкой полям -&lt;/&gt; если подходящий контрагент найден, дальнейший поиск прекращается.
+&lt;b&gt;&lt;/&gt;
+&lt;b&gt;По совпадению всех отмеченных полей -&lt;/&gt; если ни один контрагент не был найден, создается новый и заполняется данными, указанными в заказе с сайта.</v8:content>
 																											</v8:item>
 																										</Title>
 																									</ExtendedTooltip>
@@ -4897,17 +4927,20 @@
 																	<v8:content>Выгрузка на сайт</v8:content>
 																</v8:item>
 															</Title>
+															<HorizontalStretch>true</HorizontalStretch>
 															<Group>Vertical</Group>
 															<United>false</United>
 															<ExtendedTooltip name="ГруппаСостояниеОбменаВыгрузкаНаСайтРасширеннаяПодсказка" id="3825"/>
 															<ChildItems>
 																<UsualGroup name="Группа5" id="3826">
+																	<HorizontalStretch>true</HorizontalStretch>
 																	<Representation>None</Representation>
 																	<United>false</United>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="3827"/>
 																	<ChildItems>
 																		<UsualGroup name="Группа56" id="3831">
+																			<HorizontalStretch>true</HorizontalStretch>
 																			<Group>AlwaysHorizontal</Group>
 																			<VerticalAlign>Center</VerticalAlign>
 																			<Representation>None</Representation>
@@ -4955,6 +4988,8 @@
 																					<ExtendedTooltip name="СостояниеОбменаВыгрузкаНаСайтДатаРасширеннаяПодсказка" id="3842"/>
 																				</LabelDecoration>
 																				<LabelDecoration name="СостояниеОбменаВыгрузкаНаСайтСтатистика" id="3843">
+																					<AutoMaxWidth>false</AutoMaxWidth>
+																					<HorizontalStretch>true</HorizontalStretch>
 																					<Title formatted="false">
 																						<v8:item>
 																							<v8:lang>ru</v8:lang>
@@ -4994,23 +5029,33 @@
 															<ExtendedTooltip name="ГруппаСостояниеОбменаЗагрузкаССайтаРасширеннаяПодсказка" id="3859"/>
 															<ChildItems>
 																<UsualGroup name="Группа7" id="3860">
+																	<Group>Vertical</Group>
 																	<VerticalAlign>Center</VerticalAlign>
 																	<Representation>None</Representation>
 																	<United>false</United>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="3861"/>
 																	<ChildItems>
-																		<UsualGroup name="Группа58" id="3865">
+																		<UsualGroup name="ГруппаСостояниеЗагрузки" id="3865">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа состояние загрузки</v8:content>
+																				</v8:item>
+																			</Title>
 																			<Group>AlwaysHorizontal</Group>
 																			<VerticalAlign>Center</VerticalAlign>
 																			<Representation>None</Representation>
 																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="Группа58РасширеннаяПодсказка" id="3866"/>
+																			<ExtendedTooltip name="ГруппаСостояниеЗагрузкиРасширеннаяПодсказка" id="3866"/>
 																			<ChildItems>
 																				<PictureField name="СостояниеОбменаЗагрузкаССайтаНомерКартинки" id="3867">
 																					<DataPath>СостояниеОбменаЗагрузкаССайтаНомерКартинки</DataPath>
 																					<TitleLocation>None</TitleLocation>
 																					<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+																					<Width>2</Width>
+																					<Height>1</Height>
+																					<MaxHeight>1</MaxHeight>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<VerticalStretch>false</VerticalStretch>
 																					<ValuesPicture>
@@ -5024,13 +5069,16 @@
 																					<ExtendedTooltip name="СостояниеОбменаЗагрузкаССайтаНомерКартинкиРасширеннаяПодсказка" id="3869"/>
 																				</PictureField>
 																				<LabelDecoration name="СостояниеОбменаЗагрузкаССайтаОшибка" id="3871">
+																					<Height>1</Height>
+																					<MaxHeight>1</MaxHeight>
 																					<Title formatted="false">
 																						<v8:item>
 																							<v8:lang>ru</v8:lang>
-																							<v8:content>Ошибка</v8:content>
+																							<v8:content>Журнал</v8:content>
 																						</v8:item>
 																					</Title>
 																					<Hyperlink>true</Hyperlink>
+																					<TitleHeight>1</TitleHeight>
 																					<ContextMenu name="СостояниеОбменаЗагрузкаССайтаОшибкаКонтекстноеМеню" id="3872"/>
 																					<ExtendedTooltip name="СостояниеОбменаЗагрузкаССайтаОшибкаРасширеннаяПодсказка" id="3873"/>
 																					<Events>
@@ -5038,6 +5086,7 @@
 																					</Events>
 																				</LabelDecoration>
 																				<LabelDecoration name="СостояниеОбменаЗагрузкаССайтаДата" id="3874">
+																					<Height>1</Height>
 																					<Title formatted="false">
 																						<v8:item>
 																							<v8:lang>ru</v8:lang>
@@ -5048,6 +5097,9 @@
 																					<ExtendedTooltip name="СостояниеОбменаЗагрузкаССайтаДатаРасширеннаяПодсказка" id="3876"/>
 																				</LabelDecoration>
 																				<LabelDecoration name="СостояниеОбменаЗагрузкаССайтаСтатистика" id="3877">
+																					<AutoMaxWidth>false</AutoMaxWidth>
+																					<Height>1</Height>
+																					<HorizontalStretch>true</HorizontalStretch>
 																					<Title formatted="false">
 																						<v8:item>
 																							<v8:lang>ru</v8:lang>
@@ -5059,44 +5111,121 @@
 																				</LabelDecoration>
 																			</ChildItems>
 																		</UsualGroup>
-																	</ChildItems>
-																</UsualGroup>
-																<UsualGroup name="Группа8" id="3880">
-																	<Representation>None</Representation>
-																	<United>false</United>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="3881"/>
-																	<ChildItems>
-																		<UsualGroup name="Группа59" id="3885">
-																			<Group>AlwaysHorizontal</Group>
+																		<UsualGroup name="ГруппаЗаказыСОшибкойПроведения" id="4711">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа заказы с ошибкой проведения</v8:content>
+																				</v8:item>
+																			</Title>
+																			<Height>1</Height>
 																			<VerticalAlign>Center</VerticalAlign>
 																			<Representation>None</Representation>
 																			<ShowTitle>false</ShowTitle>
-																			<ExtendedTooltip name="Группа59РасширеннаяПодсказка" id="3886"/>
+																			<ExtendedTooltip name="ГруппаЗаказыСОшибкойПроведенияРасширеннаяПодсказка" id="4712"/>
 																			<ChildItems>
-																				<Button name="КнопкаЗаказыССайтаОткрыть1" id="3890">
-																					<Type>Hyperlink</Type>
-																					<CommandName>Form.Command.КнопкаЗаказыССайтаОткрыть</CommandName>
-																					<ExtendedTooltip name="КнопкаЗаказыССайтаОткрыть1РасширеннаяПодсказка" id="3891"/>
-																				</Button>
-																				<LabelDecoration name="Декорация30" id="3892">
-																					<Visible>false</Visible>
+																				<PictureField name="СостояниеОбменаПроведениеДокументовНомерКартинки" id="4713">
+																					<DataPath>СостояниеОбменаПроведениеДокументовНомерКартинки</DataPath>
+																					<TitleLocation>None</TitleLocation>
+																					<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+																					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+																					<GroupVerticalAlign>Center</GroupVerticalAlign>
 																					<Width>2</Width>
-																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<Height>1</Height>
 																					<AutoMaxHeight>false</AutoMaxHeight>
+																					<MaxHeight>1</MaxHeight>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<VerticalStretch>false</VerticalStretch>
-																					<ContextMenu name="Декорация30КонтекстноеМеню" id="3893"/>
-																					<ExtendedTooltip name="Декорация30РасширеннаяПодсказка" id="3894"/>
-																				</LabelDecoration>
-																				<Button name="КнопкаОплатыССайтаОткрыть1" id="3895">
+																					<ValuesPicture>
+																						<xr:Ref>CommonPicture.КаналыПродажСостоянияОбменаДанными</xr:Ref>
+																						<xr:LoadTransparent>false</xr:LoadTransparent>
+																					</ValuesPicture>
+																					<Border width="1">
+																						<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+																					</Border>
+																					<ContextMenu name="СостояниеОбменаПроведениеДокументовНомерКартинкиКонтекстноеМеню" id="4714"/>
+																					<ExtendedTooltip name="СостояниеОбменаПроведениеДокументовНомерКартинкиРасширеннаяПодсказка" id="4715"/>
+																				</PictureField>
+																				<Button name="КнопкаЗаказыСОшибкойПроведенияОткрыть" id="4709">
 																					<Type>Hyperlink</Type>
-																					<CommandName>Form.Command.КнопкаОплатыССайтаОткрыть</CommandName>
-																					<ExtendedTooltip name="КнопкаОплатыССайтаОткрыть1РасширеннаяПодсказка" id="3896"/>
+																					<Height>1</Height>
+																					<CommandName>Form.Command.КнопкаЗаказыСОшибкойПроведенияОткрыть</CommandName>
+																					<ExtendedTooltip name="КнопкаЗаказыСОшибкойПроведенияОткрытьРасширеннаяПодсказка" id="4710"/>
 																				</Button>
 																			</ChildItems>
 																		</UsualGroup>
+																	</ChildItems>
+																</UsualGroup>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ГруппаЗагруженныеДанные" id="4723">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа загруженные данные</v8:content>
+																</v8:item>
+															</Title>
+															<Group>Vertical</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаЗагруженныеДанныеРасширеннаяПодсказка" id="4724"/>
+															<ChildItems>
+																<UsualGroup name="ГруппаЗаказыССайта" id="4716">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа заказы с сайта</v8:content>
+																		</v8:item>
+																	</Title>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаЗаказыССайтаРасширеннаяПодсказка" id="4717"/>
+																	<ChildItems>
+																		<LabelDecoration name="Декорация30" id="3892">
+																			<Width>2</Width>
+																			<AutoMaxWidth>false</AutoMaxWidth>
+																			<Height>1</Height>
+																			<AutoMaxHeight>false</AutoMaxHeight>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<VerticalStretch>false</VerticalStretch>
+																			<ContextMenu name="Декорация30КонтекстноеМеню" id="3893"/>
+																			<ExtendedTooltip name="Декорация30РасширеннаяПодсказка" id="3894"/>
+																		</LabelDecoration>
+																		<Button name="КнопкаЗаказыССайтаОткрыть1" id="3890">
+																			<Type>Hyperlink</Type>
+																			<Height>1</Height>
+																			<CommandName>Form.Command.КнопкаЗаказыССайтаОткрыть</CommandName>
+																			<ExtendedTooltip name="КнопкаЗаказыССайтаОткрыть1РасширеннаяПодсказка" id="3891"/>
+																		</Button>
+																	</ChildItems>
+																</UsualGroup>
+																<UsualGroup name="ГруппаОплатыССайта" id="4718">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа оплаты с сайта</v8:content>
+																		</v8:item>
+																	</Title>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаОплатыССайтаРасширеннаяПодсказка" id="4719"/>
+																	<ChildItems>
+																		<LabelDecoration name="Декорация1" id="4720">
+																			<Width>2</Width>
+																			<AutoMaxWidth>false</AutoMaxWidth>
+																			<Height>1</Height>
+																			<AutoMaxHeight>false</AutoMaxHeight>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<VerticalStretch>false</VerticalStretch>
+																			<ContextMenu name="Декорация1КонтекстноеМеню" id="4721"/>
+																			<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="4722"/>
+																		</LabelDecoration>
+																		<Button name="КнопкаОплатыССайтаОткрыть1" id="3895">
+																			<Type>Hyperlink</Type>
+																			<Height>1</Height>
+																			<CommandName>Form.Command.КнопкаОплатыССайтаОткрыть</CommandName>
+																			<ExtendedTooltip name="КнопкаОплатыССайтаОткрыть1РасширеннаяПодсказка" id="3896"/>
+																		</Button>
 																	</ChildItems>
 																</UsualGroup>
 															</ChildItems>
@@ -8794,6 +8923,22 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="СостояниеОбменаПроведениеДокументовНомерКартинки" id="64">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние обмена проведение документов номер картинки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>2</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
 		<ConditionalAppearance>
 			<dcsset:item>
 				<dcsset:selection>
@@ -9671,6 +9816,15 @@
 				<xr:LoadTransparent>true</xr:LoadTransparent>
 			</Picture>
 			<Action>СоздатьНовуюИнтеграцию</Action>
+		</Command>
+		<Command name="КнопкаЗаказыСОшибкойПроведенияОткрыть" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказы с ошибкой проведения</v8:content>
+				</v8:item>
+			</Title>
+			<Action>КнопкаЗаказыСОшибкойПроведенияОткрыть</Action>
 		</Command>
 	</Commands>
 	<Parameters>

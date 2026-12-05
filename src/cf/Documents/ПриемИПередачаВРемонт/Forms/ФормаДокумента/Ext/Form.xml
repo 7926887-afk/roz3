@@ -578,7 +578,7 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ОборудованиеРасширеннаяПодсказка" id="1536"/>
 					<ChildItems>
 						<UsualGroup name="Группа3" id="1580">
@@ -903,7 +903,7 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
-					<ScrollOnCompress>true</ScrollOnCompress>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="СтраницаПланРемонтаРасширеннаяПодсказка" id="1780"/>
 					<ChildItems>
 						<UsualGroup name="ГруппаИнформация" id="1959">
@@ -1849,10 +1849,12 @@
 						</v8:item>
 					</Title>
 					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
 					<ExtendedTooltip name="ГруппаПредоплатаРасширеннаяПодсказка" id="1661"/>
 					<ChildItems>
 						<Table name="Предоплата" id="1662">
 							<Height>1</Height>
+							<HeightInTableRows>5</HeightInTableRows>
 							<RowSelectionMode>Cell</RowSelectionMode>
 							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>

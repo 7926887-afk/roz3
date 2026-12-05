@@ -110,6 +110,7 @@
 			<role>
 				<dcscom:dimension>true</dcscom:dimension>
 				<dcscom:ignoreNullValues>true</dcscom:ignoreNullValues>
+				<dcscom:required>true</dcscom:required>
 			</role>
 		</field>
 		<field xsi:type="DataSetFieldField">
@@ -379,6 +380,7 @@
 			</title>
 			<role>
 				<dcscom:dimension>true</dcscom:dimension>
+				<dcscom:required>true</dcscom:required>
 			</role>
 			<valueType>
 				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.СтруктурныеЕдиницы</v8:Type>
@@ -1670,9 +1672,6 @@
 			<field xsi:type="DataSetFieldField">
 				<dataPath>Ответственный</dataPath>
 				<field>Ответственный</field>
-				<role>
-					<dcscom:dimension>true</dcscom:dimension>
-				</role>
 			</field>
 			<field xsi:type="DataSetFieldField">
 				<dataPath>Подразделение</dataPath>
@@ -1931,13 +1930,35 @@
 		КОГДА НЕ ДокументЧекККМ.Ссылка ЕСТЬ NULL
 			ТОГДА ДокументЧекККМ.Ссылка
 		ИНАЧЕ NULL
-	КОНЕЦ КАК ЧекККМ
+	КОНЕЦ КАК ЧекККМ,
+	ВЫБОР
+		КОГДА ПродажиОбороты.Регистратор ССЫЛКА Документ.ЧекККМ
+				И ПродажиОбороты.Регистратор &lt;&gt; ЗНАЧЕНИЕ(Документ.ЧекККМ.ПустаяСсылка)
+			ТОГДА ВЫРАЗИТЬ(ПродажиОбороты.Регистратор КАК Документ.ЧекККМ).ПоложениеОтветственный = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		КОГДА НЕ ДокументЧекККМ.Ссылка ЕСТЬ NULL
+			ТОГДА ДокументЧекККМ.ПоложениеОтветственный = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		ИНАЧЕ ЛОЖЬ
+	КОНЕЦ КАК ПоложениеОтветственныйВТабличнойЧасти,
+	ВЫБОР
+		КОГДА ПродажиОбороты.Регистратор ССЫЛКА Документ.ЧекККМ
+				И ПродажиОбороты.Регистратор &lt;&gt; ЗНАЧЕНИЕ(Документ.ЧекККМ.ПустаяСсылка)
+			ТОГДА ВЫРАЗИТЬ(ПродажиОбороты.Регистратор КАК Документ.ЧекККМ).ПоложениеСклада = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		КОГДА НЕ ДокументЧекККМ.Ссылка ЕСТЬ NULL
+			ТОГДА ДокументЧекККМ.ПоложениеСклада = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		ИНАЧЕ ЛОЖЬ
+	КОНЕЦ КАК ПоложениеСкладВТабличнойЧасти
 ПОМЕСТИТЬ ПродажиПоЧекам
 ИЗ
 	РегистрНакопления.Продажи.Обороты(, , Авто, ) КАК ПродажиОбороты
 		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЧекККМ КАК ДокументЧекККМ
 		ПО ПродажиОбороты.Регистратор = ДокументЧекККМ.КассоваяСмена
 			И (ДокументЧекККМ.Проведен)
+			И (НЕ ДокументЧекККМ.ОперацияСДенежнымиСредствами)
+			И (НЕ(ДокументЧекККМ.ПоложениеОтветственный &lt;&gt; ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+					И ДокументЧекККМ.Ответственный &lt;&gt; ПродажиОбороты.Ответственный))
+			И ПродажиОбороты.Контрагент = ДокументЧекККМ.Контрагент
+			И (НЕ(ДокументЧекККМ.ПоложениеСклада &lt;&gt; ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+					И ДокументЧекККМ.СтруктурнаяЕдиница &lt;&gt; ПродажиОбороты.Склад))
 ГДЕ
 	(ПродажиОбороты.Регистратор ССЫЛКА Документ.ОтчетОРозничныхПродажах
 			ИЛИ ПродажиОбороты.Регистратор ССЫЛКА Документ.ЧекККМ)
@@ -2001,12 +2022,34 @@
 		КОГДА НЕ ДокументЧекККМВозврат.Ссылка ЕСТЬ NULL
 			ТОГДА ДокументЧекККМВозврат.Ссылка
 		ИНАЧЕ NULL
+	КОНЕЦ,
+	ВЫБОР
+		КОГДА ПродажиОбороты.Регистратор ССЫЛКА Документ.ЧекККМВозврат
+				И ПродажиОбороты.Регистратор &lt;&gt; ЗНАЧЕНИЕ(Документ.ЧекККМВозврат.ПустаяСсылка)
+			ТОГДА ВЫРАЗИТЬ(ПродажиОбороты.Регистратор КАК Документ.ЧекККМВозврат).ПоложениеОтветственный = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		КОГДА НЕ ДокументЧекККМВозврат.Ссылка ЕСТЬ NULL
+			ТОГДА ДокументЧекККМВозврат.ПоложениеОтветственный = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		ИНАЧЕ ЛОЖЬ
+	КОНЕЦ,
+	ВЫБОР
+		КОГДА ПродажиОбороты.Регистратор ССЫЛКА Документ.ЧекККМВозврат
+				И ПродажиОбороты.Регистратор &lt;&gt; ЗНАЧЕНИЕ(Документ.ЧекККМВозврат.ПустаяСсылка)
+			ТОГДА ВЫРАЗИТЬ(ПродажиОбороты.Регистратор КАК Документ.ЧекККМВозврат).ПоложениеСклада = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		КОГДА НЕ ДокументЧекККМВозврат.Ссылка ЕСТЬ NULL
+			ТОГДА ДокументЧекККМВозврат.ПоложениеСклада = ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+		ИНАЧЕ ЛОЖЬ
 	КОНЕЦ
 ИЗ
 	РегистрНакопления.Продажи.Обороты(, , Авто, ) КАК ПродажиОбороты
 		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЧекККМВозврат КАК ДокументЧекККМВозврат
 		ПО ПродажиОбороты.Регистратор = ДокументЧекККМВозврат.КассоваяСмена
 			И (ДокументЧекККМВозврат.Проведен)
+			И (НЕ ДокументЧекККМВозврат.ОперацияСДенежнымиСредствами)
+			И (НЕ(ДокументЧекККМВозврат.ПоложениеОтветственный &lt;&gt; ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+					И ДокументЧекККМВозврат.Ответственный &lt;&gt; ПродажиОбороты.Ответственный))
+			И ПродажиОбороты.Контрагент = ДокументЧекККМВозврат.Контрагент
+			И (НЕ(ДокументЧекККМВозврат.ПоложениеСклада &lt;&gt; ЗНАЧЕНИЕ(Перечисление.ПоложениеРеквизитаНаФорме.ВТабличнойЧасти)
+					И ДокументЧекККМВозврат.СтруктурнаяЕдиница &lt;&gt; ПродажиОбороты.Склад))
 ГДЕ
 	(ПродажиОбороты.Регистратор ССЫЛКА Документ.ОтчетОРозничныхПродажах
 			ИЛИ ПродажиОбороты.Регистратор ССЫЛКА Документ.ЧекККМВозврат)
@@ -2022,7 +2065,19 @@
 ////////////////////////////////////////////////////////////////////////////////
 ВЫБРАТЬ РАЗРЕШЕННЫЕ
 	ПродажиПоЧекам.ЧекККМ КАК ЧекККМ,
-	МАКСИМУМ(ЧекККМЗапасы.НомерСтроки) КАК КоличествоСтрок
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеОтветственныйВТабличнойЧасти
+				И НЕ ЧекККМЗапасы.Ответственный ЕСТЬ NULL
+			ТОГДА ЧекККМЗапасы.Ответственный
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМ).Ответственный
+	КОНЕЦ КАК Ответственный,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеСкладВТабличнойЧасти
+				И НЕ ЧекККМЗапасы.СтруктурнаяЕдиница ЕСТЬ NULL
+			ТОГДА ЧекККМЗапасы.СтруктурнаяЕдиница
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМ).СтруктурнаяЕдиница
+	КОНЕЦ КАК Склад,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ЧекККМЗапасы.НомерСтроки) КАК КоличествоСтрок
 ПОМЕСТИТЬ ЧекиКоличествоСтрок
 ИЗ
 	ПродажиПоЧекам КАК ПродажиПоЧекам
@@ -2032,13 +2087,37 @@
 	ПродажиПоЧекам.ЧекККМ ССЫЛКА Документ.ЧекККМ
 
 СГРУППИРОВАТЬ ПО
-	ПродажиПоЧекам.ЧекККМ
+	ПродажиПоЧекам.ЧекККМ,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеОтветственныйВТабличнойЧасти
+				И НЕ ЧекККМЗапасы.Ответственный ЕСТЬ NULL
+			ТОГДА ЧекККМЗапасы.Ответственный
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМ).Ответственный
+	КОНЕЦ,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеСкладВТабличнойЧасти
+				И НЕ ЧекККМЗапасы.СтруктурнаяЕдиница ЕСТЬ NULL
+			ТОГДА ЧекККМЗапасы.СтруктурнаяЕдиница
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМ).СтруктурнаяЕдиница
+	КОНЕЦ
 
 ОБЪЕДИНИТЬ ВСЕ
 
 ВЫБРАТЬ
 	ПродажиПоЧекам.ЧекККМ,
-	МАКСИМУМ(ЧекККМВозвратЗапасы.НомерСтроки)
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеОтветственныйВТабличнойЧасти
+				И НЕ ЧекККМВозвратЗапасы.Ответственный ЕСТЬ NULL
+			ТОГДА ЧекККМВозвратЗапасы.Ответственный
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМВозврат).Ответственный
+	КОНЕЦ,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеСкладВТабличнойЧасти
+				И НЕ ЧекККМВозвратЗапасы.СтруктурнаяЕдиница ЕСТЬ NULL
+			ТОГДА ЧекККМВозвратЗапасы.СтруктурнаяЕдиница
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМВозврат).СтруктурнаяЕдиница
+	КОНЕЦ,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ЧекККМВозвратЗапасы.НомерСтроки)
 ИЗ
 	ПродажиПоЧекам КАК ПродажиПоЧекам
 		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЧекККМВозврат.Запасы КАК ЧекККМВозвратЗапасы
@@ -2047,7 +2126,19 @@
 	ПродажиПоЧекам.ЧекККМ ССЫЛКА Документ.ЧекККМВозврат
 
 СГРУППИРОВАТЬ ПО
-	ПродажиПоЧекам.ЧекККМ
+	ПродажиПоЧекам.ЧекККМ,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеОтветственныйВТабличнойЧасти
+				И НЕ ЧекККМВозвратЗапасы.Ответственный ЕСТЬ NULL
+			ТОГДА ЧекККМВозвратЗапасы.Ответственный
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМВозврат).Ответственный
+	КОНЕЦ,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ПоложениеСкладВТабличнойЧасти
+				И НЕ ЧекККМВозвратЗапасы.СтруктурнаяЕдиница ЕСТЬ NULL
+			ТОГДА ЧекККМВозвратЗапасы.СтруктурнаяЕдиница
+		ИНАЧЕ ВЫРАЗИТЬ(ПродажиПоЧекам.ЧекККМ КАК Документ.ЧекККМВозврат).СтруктурнаяЕдиница
+	КОНЕЦ
 ;
 
 ////////////////////////////////////////////////////////////////////////////////
@@ -2066,8 +2157,8 @@
 	ПродажиПоЧекам.Документ КАК Документ,
 	ПродажиПоЧекам.Контрагент КАК Контрагент,
 	ПродажиПоЧекам.Подразделение КАК Подразделение,
-	ПродажиПоЧекам.Склад КАК Склад,
-	ПродажиПоЧекам.Ответственный КАК Ответственный,
+	ЧекиКоличествоСтрок.Склад КАК Склад,
+	ЧекиКоличествоСтрок.Ответственный КАК Ответственный,
 	ПродажиПоЧекам.ЧекККМ КАК ЧекККМ,
 	ВЫБОР
 		КОГДА ПродажиПоЧекам.ЧекККМ ССЫЛКА Документ.ЧекККМ
@@ -2082,8 +2173,40 @@
 	ЕСТЬNULL(ЧекиКоличествоСтрок.КоличествоСтрок, 0) КАК КоличествоСтрок
 ИЗ
 	ПродажиПоЧекам КАК ПродажиПоЧекам
-		ЛЕВОЕ СОЕДИНЕНИЕ ЧекиКоличествоСтрок КАК ЧекиКоличествоСтрок
-		ПО ПродажиПоЧекам.ЧекККМ = ЧекиКоличествоСтрок.ЧекККМ</query>
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ЧекиКоличествоСтрок КАК ЧекиКоличествоСтрок
+		ПО ПродажиПоЧекам.ЧекККМ = ЧекиКоличествоСтрок.ЧекККМ
+			И ПродажиПоЧекам.Ответственный = ЧекиКоличествоСтрок.Ответственный
+			И ПродажиПоЧекам.Склад = ЧекиКоличествоСтрок.Склад
+
+СГРУППИРОВАТЬ ПО
+	ПродажиПоЧекам.ПериодЧас,
+	ПродажиПоЧекам.Контрагент,
+	ПродажиПоЧекам.ПериодДекада,
+	ПродажиПоЧекам.ПериодНеделя,
+	ПродажиПоЧекам.Подразделение,
+	ПродажиПоЧекам.ПериодМесяц,
+	ПродажиПоЧекам.Документ,
+	ПродажиПоЧекам.ПериодДень,
+	ПродажиПоЧекам.Регистратор,
+	ПродажиПоЧекам.Организация,
+	ЧекиКоличествоСтрок.Ответственный,
+	ПродажиПоЧекам.ПериодКвартал,
+	ПродажиПоЧекам.ЧекККМ,
+	ЧекиКоличествоСтрок.Склад,
+	ПродажиПоЧекам.ПериодПолугодие,
+	ПродажиПоЧекам.ПериодГод,
+	ПродажиПоЧекам.Документ.КассаККМ,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ЧекККМ ССЫЛКА Документ.ЧекККМ
+			ТОГДА ПродажиПоЧекам.ЧекККМ
+		ИНАЧЕ NULL
+	КОНЕЦ,
+	ВЫБОР
+		КОГДА ПродажиПоЧекам.ЧекККМ ССЫЛКА Документ.ЧекККМВозврат
+			ТОГДА ПродажиПоЧекам.ЧекККМ
+		ИНАЧЕ NULL
+	КОНЕЦ,
+	ЕСТЬNULL(ЧекиКоличествоСтрок.КоличествоСтрок, 0)</query>
 		</item>
 		<item xsi:type="DataSetQuery">
 			<name>ВидыДС</name>
@@ -2586,7 +2709,7 @@
 	</calculatedField>
 	<calculatedField>
 		<dataPath>СреднееКоличествоСтрокЧека</dataPath>
-		<expression>ВЫБОР КОГДА Количество(Различные ЧекПродажа)=0 ТОГДА 0 ИНАЧЕ Сумма(КоличествоСтрок)/Количество(Различные ЧекПродажа) КОНЕЦ</expression>
+		<expression>0</expression>
 		<title xsi:type="v8:LocalStringType">
 			<v8:item>
 				<v8:lang>ru</v8:lang>
@@ -2679,11 +2802,11 @@
 	</totalField>
 	<totalField>
 		<dataPath>СреднееКоличествоСтрокЧека</dataPath>
-		<expression>ВЫБОР КОГДА Количество(Различные ЧекПродажа)=0 ТОГДА 0 ИНАЧЕ Сумма(КоличествоСтрок)/Количество(Различные ЧекПродажа) КОНЕЦ</expression>
+		<expression>ВЫБОР КОГДА Количество(Различные ЧекПродажа)=0 ТОГДА 0 ИНАЧЕ Сумма(ВычислитьВыражениеСГруппировкойМассив("КоличествоСтрок", "ЧекПродажа, Ответственный, Склад"))/Количество(Различные ЧекПродажа) КОНЕЦ</expression>
 	</totalField>
 	<totalField>
 		<dataPath>КоличествоСтрок</dataPath>
-		<expression>Сумма(КоличествоСтрок)</expression>
+		<expression>Сумма(ВычислитьВыражениеСГруппировкойМассив("КоличествоСтрок", "ЧекПродажа, Ответственный, Склад"))</expression>
 	</totalField>
 	<totalField>
 		<dataPath>Скидка</dataPath>
@@ -2819,7 +2942,6 @@
 		</valueType>
 		<value xsi:type="xs:boolean">false</value>
 		<useRestriction>false</useRestriction>
-		<use>Always</use>
 	</parameter>
 	<parameter>
 		<name>АбсолютноеОтклонение</name>
@@ -2834,7 +2956,6 @@
 		</valueType>
 		<value xsi:type="xs:boolean">false</value>
 		<useRestriction>false</useRestriction>
-		<use>Always</use>
 	</parameter>
 	<parameter>
 		<name>ОтносительноеОтклонение</name>
@@ -2849,7 +2970,6 @@
 		</valueType>
 		<value xsi:type="xs:boolean">false</value>
 		<useRestriction>false</useRestriction>
-		<use>Always</use>
 	</parameter>
 	<parameter>
 		<name>ПериодыБезДвижений</name>
@@ -2864,7 +2984,6 @@
 		</valueType>
 		<value xsi:type="xs:boolean">false</value>
 		<useRestriction>false</useRestriction>
-		<use>Always</use>
 	</parameter>
 	<settingsVariant>
 		<dcsset:name>РозничныеПродажиКонтекст</dcsset:name>
@@ -3004,28 +3123,28 @@
 					<dcsset:userSettingID>7af1cef4-e651-42ce-8dd9-2a616cd1e27a</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Сравнивать</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>f159fb99-9235-485c-9c13-33fbac09990e</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>АбсолютноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>65405b50-b49d-45ce-be94-c509866e695d</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ОтносительноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>6875e27c-c543-4482-aa96-7c557f34d782</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ПериодыБезДвижений</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>79485470-470c-420f-8c52-b68b71a8f1c5</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:outputParameters>
@@ -3252,28 +3371,28 @@
 					<dcsset:userSettingID>df43f82b-4e88-43d7-b100-b556d2c3e8b0</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Сравнивать</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>1b6d30f5-5d47-4f3f-bd55-1a0fadd72aa5</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>АбсолютноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>28425988-04ed-4de7-876e-899b8d01b01a</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ОтносительноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>25b8f704-dc80-4b71-8349-b84aacba74bb</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ПериодыБезДвижений</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>8877ce97-4a4b-4fa6-99fe-9585175775c5</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:outputParameters>
@@ -3483,28 +3602,28 @@
 					<dcsset:userSettingID>c644c6c7-c003-4646-9b6e-777c302475f0</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Сравнивать</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>e6f2258e-00c4-4b3d-be78-1dd9a84acae3</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>АбсолютноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>77658a7a-0763-49d7-81f0-91aa6d11af0e</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ОтносительноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>16f94522-b7eb-4760-abde-30b22afcca98</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ПериодыБезДвижений</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
-					<dcsset:userSettingID>65b13188-cc93-4e92-96d6-faba0bf19e3d</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:outputParameters>
@@ -3754,24 +3873,28 @@
 					<dcsset:userSettingID>c644c6c7-c003-4646-9b6e-777c302475f0</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Сравнивать</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
 					<dcsset:userSettingID>e6f2258e-00c4-4b3d-be78-1dd9a84acae3</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>АбсолютноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
 					<dcsset:userSettingID>77658a7a-0763-49d7-81f0-91aa6d11af0e</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ОтносительноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
 					<dcsset:userSettingID>16f94522-b7eb-4760-abde-30b22afcca98</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ПериодыБезДвижений</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
@@ -4025,24 +4148,28 @@
 					<dcsset:userSettingID>c644c6c7-c003-4646-9b6e-777c302475f0</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Сравнивать</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
 					<dcsset:userSettingID>e6f2258e-00c4-4b3d-be78-1dd9a84acae3</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>АбсолютноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
 					<dcsset:userSettingID>77658a7a-0763-49d7-81f0-91aa6d11af0e</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ОтносительноеОтклонение</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
 					<dcsset:userSettingID>16f94522-b7eb-4760-abde-30b22afcca98</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>ПериодыБезДвижений</dcscor:parameter>
 					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 					<dcsset:viewMode>Normal</dcsset:viewMode>
@@ -4150,6 +4277,284 @@
 						</dcsset:userSettingPresentation>
 					</dcsset:item>
 				</dcsset:item>
+			</dcsset:item>
+			<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+			<dcsset:itemsUserSettingID>131e1ab4-b4cb-46de-99cb-1ae0a179a2d3</dcsset:itemsUserSettingID>
+			<dcsset:itemsUserSettingPresentation xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строки</v8:content>
+				</v8:item>
+			</dcsset:itemsUserSettingPresentation>
+		</dcsset:settings>
+	</settingsVariant>
+	<settingsVariant>
+		<dcsset:name>СравнениеЕжемесячнойРозничнойВыручки</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Сравнение ежемесячной розничной выручки</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+					<dcsset:use>false</dcsset:use>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>Количество</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Сумма</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>Скидка</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>СуммаБезСкидки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>ВыданоСертификатами</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>ПолученоНаличными</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>ПолученоКартами</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>ПолученоСБП</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:field>ПолученоСертификатами</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество чеков</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:field>КоличествоЧеков</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Всего</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:field>КоличествоЧековПродажи</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Продажа</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:field>КоличествоЧековВозврата</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Возврат</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:placement>Horizontally</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статистика продаж</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:field>СреднийЧек</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:field>СреднееКоличествоСтрокЧека</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Horizontally</dcsset:placement>
+				</dcsset:item>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+				<dcsset:userSettingID>5ccaa993-5eda-4e33-821f-55380bb345de</dcsset:userSettingID>
+				<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Колонки</v8:content>
+					</v8:item>
+				</dcsset:userSettingPresentation>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Организация</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>6c39b249-3741-4ab1-b6d8-d94e627fbd8b</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">КассаККМ</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Номенклатура</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+				</dcsset:item>
+				<dcsset:viewMode>Normal</dcsset:viewMode>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</dcscor:value>
+					<dcsset:userSettingID>6c59fa76-fb13-4ef9-bee8-468785fd8cd7</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ЕдиницыКоличества</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">0</dcscor:value>
+					<dcsset:userSettingID>c644c6c7-c003-4646-9b6e-777c302475f0</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Сравнивать</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					<dcsset:userSettingID>a3c0205b-204c-486e-84f6-258c49378229</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>АбсолютноеОтклонение</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					<dcsset:userSettingID>b298eb1e-6d05-41e1-a0d8-9ad57243debd</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ОтносительноеОтклонение</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					<dcsset:userSettingID>4829813c-8675-463a-9011-0ce906ae5101</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПериодыБезДвижений</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					<dcsset:userSettingID>e59851b6-745a-45b9-8186-f51b13d430f3</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Основной</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>8888ddee-9075-4bce-b5f5-4b0493186419</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Розничная выручка</v8:content>
+						</v8:item>
+					</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>e5451995-a2e1-4ee2-bd62-cac8e55c8b71</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выводить заголовок при печати</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>31a11977-76cf-481d-82f9-5af5f41ad170</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>9b4d4166-cdfd-497e-a9f2-bdf6e4bd5ce1</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemTable">
+				<dcsset:column>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ПериодМесяц</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:column>
+				<dcsset:row>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>КассаККМ</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:item>
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Номенклатура</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+					</dcsset:item>
+				</dcsset:row>
 			</dcsset:item>
 			<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
 			<dcsset:itemsUserSettingID>131e1ab4-b4cb-46de-99cb-1ae0a179a2d3</dcsset:itemsUserSettingID>

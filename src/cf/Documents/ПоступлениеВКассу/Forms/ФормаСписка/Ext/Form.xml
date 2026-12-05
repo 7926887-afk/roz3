@@ -86,6 +86,7 @@
 							<ChildItems>
 								<Table name="Список" id="1">
 									<Representation>List</Representation>
+									<CommandBarLocation>Top</CommandBarLocation>
 									<DefaultItem>true</DefaultItem>
 									<RowSelectionMode>Cell</RowSelectionMode>
 									<InitialRowActivation>Activate</InitialRowActivation>
@@ -105,7 +106,7 @@
 									<SearchStringLocation>CommandBar</SearchStringLocation>
 									<ViewStatusLocation>Top</ViewStatusLocation>
 									<SearchControlLocation>CommandBar</SearchControlLocation>
-									<ShowCommandBar>auto</ShowCommandBar>
+									<ShowCommandBar>true</ShowCommandBar>
 									<AutoRefresh>false</AutoRefresh>
 									<AutoRefreshPeriod>60</AutoRefreshPeriod>
 									<Period>
@@ -287,6 +288,16 @@
 													</Button>
 												</ChildItems>
 											</Popup>
+											<Button name="ФормаИзменитьФорму" id="462">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+												<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="463"/>
+											</Button>
+											<Button name="ФормаСправка" id="464">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.StandardCommand.Help</CommandName>
+												<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="465"/>
+											</Button>
 										</ChildItems>
 									</AutoCommandBar>
 									<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="64"/>

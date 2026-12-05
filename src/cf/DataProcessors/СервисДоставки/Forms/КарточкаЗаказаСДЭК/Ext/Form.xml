@@ -2453,6 +2453,14 @@
 													<ContextMenu name="РазмещениеГрузаАртикулКонтекстноеМеню" id="2854"/>
 													<ExtendedTooltip name="РазмещениеГрузаАртикулРасширеннаяПодсказка" id="2855"/>
 												</InputField>
+												<InputField name="РазмещениеГрузаКодМаркировки" id="3100">
+													<DataPath>РазмещениеГруза.КодМаркировки</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<TextSize>Enlarged</TextSize>
+													<ContextMenu name="РазмещениеГрузаКодМаркировкиКонтекстноеМеню" id="3384"/>
+													<ExtendedTooltip name="РазмещениеГрузаКодМаркировкиРасширеннаяПодсказка" id="3083"/>
+												</InputField>
 												<ColumnGroup name="РазмещениеГрузаГруппаКолонокОписаниеКоличество" id="2722">
 													<Title>
 														<v8:item>
@@ -2697,7 +2705,7 @@
 											<ShowTitle>false</ShowTitle>
 											<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="3099"/>
 											<ChildItems>
-												<UsualGroup name="ПодвалПраво" id="3100">
+												<UsualGroup name="ПодвалПраво" id="3383">
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -7873,6 +7881,21 @@
 							<v8:FractionDigits>6</v8:FractionDigits>
 							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
 						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КодМаркировки" id="315">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код маркировки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
 					</Type>
 				</Column>
 			</Columns>

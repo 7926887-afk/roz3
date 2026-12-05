@@ -239,6 +239,7 @@
 									<Events>
 										<Event name="OnChange">СерияПриИзменении</Event>
 										<Event name="StartChoice">СерияНачалоВыбора</Event>
+										<Event name="Creating">СерияСоздание</Event>
 									</Events>
 								</InputField>
 							</ChildItems>
@@ -317,6 +318,12 @@
 								</InputField>
 								<InputField name="ОстаткиМестоХранения" id="324">
 									<DataPath>Остатки.МестоХранения</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Место хранения</v8:content>
+										</v8:item>
+									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОстаткиМестоХраненияКонтекстноеМеню" id="325"/>
@@ -324,6 +331,12 @@
 								</InputField>
 								<InputField name="ОстаткиПАТ" id="327">
 									<DataPath>Остатки.ПАТ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ПАТ</v8:content>
+										</v8:item>
+									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОстаткиПАТКонтекстноеМеню" id="328"/>
@@ -404,6 +417,12 @@
 								</InputField>
 								<InputField name="ОстаткиДатаПроизводства" id="341">
 									<DataPath>Остатки.ДатаПроизводства</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дата производства</v8:content>
+										</v8:item>
+									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОстаткиДатаПроизводстваКонтекстноеМеню" id="342"/>
@@ -411,6 +430,12 @@
 								</InputField>
 								<InputField name="ОстаткиСрокГодности" id="344">
 									<DataPath>Остатки.СрокГодности</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Срок годности</v8:content>
+										</v8:item>
+									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОстаткиСрокГодностиКонтекстноеМеню" id="345"/>
@@ -604,6 +629,12 @@
 							<ContextMenu name="ИдентификаторКонтекстноеМеню" id="53"/>
 							<ExtendedTooltip name="ИдентификаторРасширеннаяПодсказка" id="54"/>
 						</LabelField>
+						<InputField name="РодительскаяПартия" id="402">
+							<DataPath>Объект.РодительскаяПартия</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="РодительскаяПартияКонтекстноеМеню" id="403"/>
+							<ExtendedTooltip name="РодительскаяПартияРасширеннаяПодсказка" id="404"/>
+						</InputField>
 						<UsualGroup name="ГруппаТехническиеРеквизиты" id="39">
 							<Title>
 								<v8:item>

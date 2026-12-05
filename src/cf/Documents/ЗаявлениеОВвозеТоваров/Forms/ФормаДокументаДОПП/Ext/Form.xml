@@ -103,6 +103,16 @@
 								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 								<ExtendedTooltip name="ФормаОбщаяКомандаОтчетПоДвижениямРасширеннаяПодсказка" id="549"/>
 							</Button>
+							<Button name="ФормаПечатьДОПП" id="662">
+								<Type>CommandBarButton</Type>
+								<Representation>PictureAndText</Representation>
+								<CommandName>Form.Command.ПечатьДОПП</CommandName>
+								<Picture>
+									<xr:Ref>StdPicture.Print</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ExtendedTooltip name="ФормаПечатьДОППРасширеннаяПодсказка" id="663"/>
+							</Button>
 							<Button name="ОбщаяКомандаИсторияИзменений" id="287">
 								<Type>CommandBarButton</Type>
 								<CommandName>CommonCommand.ИсторияИзменений</CommandName>
@@ -415,6 +425,17 @@
 										<Event name="OnChange">ОсобыйПризнакДОПППриИзменении</Event>
 									</Events>
 								</InputField>
+								<CheckBoxField name="ПоставкаОтменена" id="667">
+									<DataPath>Объект.ПоставкаОтменена</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поставка отменена</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ПоставкаОтмененаКонтекстноеМеню" id="668"/>
+									<ExtendedTooltip name="ПоставкаОтмененаРасширеннаяПодсказка" id="669"/>
+								</CheckBoxField>
 							</ChildItems>
 						</UsualGroup>
 						<UsualGroup name="ПраваяКолонка" id="587">
@@ -939,6 +960,7 @@
 					<Events>
 						<Event name="OnEditEnd">ТоварыПриОкончанииРедактирования</Event>
 						<Event name="Selection">ТоварыВыбор</Event>
+						<Event name="BeforeDeleteRow">ТоварыПередУдалением</Event>
 						<Event name="OnStartEdit">ТоварыПриНачалеРедактирования</Event>
 						<Event name="AfterDeleteRow">ТоварыПослеУдаления</Event>
 						<Event name="OnActivateCell">ТоварыПриАктивизацииЯчейки</Event>
@@ -1137,6 +1159,9 @@
 							<TextSize>Enlarged</TextSize>
 							<ContextMenu name="ТоварыСтранаПроисхожденияКонтекстноеМеню" id="90"/>
 							<ExtendedTooltip name="ТоварыСтранаПроисхожденияРасширеннаяПодсказка" id="91"/>
+							<Events>
+								<Event name="OnChange">ТоварыСтранаПроисхожденияПриИзменении</Event>
+							</Events>
 						</InputField>
 						<InputField name="ТоварыНомерТД" id="313">
 							<DataPath>Объект.Товары.НомерТД</DataPath>
@@ -1152,15 +1177,22 @@
 							<ContextMenu name="ТоварыНомерТДКонтекстноеМеню" id="314"/>
 							<ExtendedTooltip name="ТоварыНомерТДРасширеннаяПодсказка" id="315"/>
 						</InputField>
-						<InputField name="ТоварыОтступ" id="399">
-							<DataPath>Объект.Товары.Отступ</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<TitleLocation>None</TitleLocation>
+						<InputField name="ТоварыРНПТ" id="664">
+							<DataPath>Объект.Товары.РНПТ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-							<TextSize>Enlarged</TextSize>
-							<ContextMenu name="ТоварыОтступКонтекстноеМеню" id="400"/>
-							<ExtendedTooltip name="ТоварыОтступРасширеннаяПодсказка" id="401"/>
+							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
+							<ChoiceButton>true</ChoiceButton>
+							<ClearButton>true</ClearButton>
+							<TypeDomainEnabled>false</TypeDomainEnabled>
+							<ContextMenu name="ТоварыРНПТКонтекстноеМеню" id="665"/>
+							<ExtendedTooltip name="ТоварыРНПТРасширеннаяПодсказка" id="666"/>
+							<Events>
+								<Event name="StartChoice">ТоварыРНПТНачалоВыбора</Event>
+								<Event name="Clearing">ТоварыРНПТОчистка</Event>
+							</Events>
 						</InputField>
 					</ChildItems>
 				</Table>
@@ -1396,6 +1428,36 @@
 							<v8:item>
 								<v8:lang>ru</v8:lang>
 								<v8:content>Отступ</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="РНПТ" id="31">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>РНПТ</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ПодсказкаРНПТ" id="32">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подсказка РНПТ</v8:content>
 							</v8:item>
 						</Title>
 						<Type>
@@ -1757,6 +1819,45 @@
 				</v8:DateQualifiers>
 			</Type>
 		</Attribute>
+		<Attribute name="ТаблицаУдаленныхСтрок" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица удаленных строк</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ИдентификаторСтроки" id="30">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификатор строки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ОрганизацияПодключенаК1СОтчетности" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация подключена к 1С-Отчетности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ДобавитьИзПоступления" id="1">
@@ -1877,6 +1978,16 @@
 			</Picture>
 			<Action>ОткрытьКомандыОснование</Action>
 			<Representation>Picture</Representation>
+		</Command>
+		<Command name="ПечатьДОПП" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ДОПП</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПечатьДОПП</Action>
+			<SelectedRowsUse>Use</SelectedRowsUse>
 		</Command>
 	</Commands>
 	<Parameters>

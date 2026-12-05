@@ -145,6 +145,28 @@
 			<Flag ref="ChartOfAccounts.Управленческий.AccountingFlag.Валютный">true</Flag>
 		</AccountingFlags>
 	</Item>
+	<Item id="efd0c803-1713-4274-b790-e5078170ef20">
+		<Name>ЦифровойРубль</Name>
+		<Code>53          </Code>
+		<Description>Счет цифрового рубля</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order> 53          </Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Управленческий.AccountingFlag.Валютный">false</Flag>
+		</AccountingFlags>
+	</Item>
+	<Item id="34b24e63-4550-4899-8383-437d063f2dca">
+		<Name>СпециальныеСчета</Name>
+		<Code>55          </Code>
+		<Description>Специальные счета в банках</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order> 55</Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Управленческий.AccountingFlag.Валютный">true</Flag>
+		</AccountingFlags>
+	</Item>
 	<Item id="42d57f95-6695-469b-9f08-b527025b1dc5">
 		<Name>ПереводыВПути</Name>
 		<Code>57      </Code>

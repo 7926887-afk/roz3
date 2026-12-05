@@ -685,7 +685,20 @@
 							<AllowRootChoice>false</AllowRootChoice>
 							<UpdateOnDataChange>Auto</UpdateOnDataChange>
 							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
-							<ContextMenu name="АвтоматическиеОкругленияКонтекстноеМеню" id="213"/>
+							<ContextMenu name="АвтоматическиеОкругленияКонтекстноеМеню" id="213">
+								<ChildItems>
+									<Button name="АвтоматическиеОкругленияКонтекстноеМенюОкругленияУстановитьФлагДействует" id="562">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОкругленияУстановитьФлагДействует</CommandName>
+										<ExtendedTooltip name="АвтоматическиеОкругленияКонтекстноеМенюОкругленияУстановитьФлагДействуетРасширеннаяПодсказка" id="563"/>
+									</Button>
+									<Button name="АвтоматическиеОкругленияКонтекстноеМенюОкругленияСброситьФлагДействует" id="560">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОкругленияСброситьФлагДействует</CommandName>
+										<ExtendedTooltip name="АвтоматическиеОкругленияКонтекстноеМенюОкругленияСброситьФлагДействуетРасширеннаяПодсказка" id="561"/>
+									</Button>
+								</ChildItems>
+							</ContextMenu>
 							<AutoCommandBar name="АвтоматическиеОкругленияКоманднаяПанель" id="214">
 								<ChildItems>
 									<Button name="АвтоматическиеОкругленияОкругленияУстановитьФлагДействует" id="433">
@@ -698,7 +711,7 @@
 											</v8:item>
 										</Title>
 										<RepresentationInContextMenu>AdditionalInContextMenu</RepresentationInContextMenu>
-										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 										<ExtendedTooltip name="АвтоматическиеОкругленияОкругленияУстановитьФлагДействуетРасширеннаяПодсказка" id="434"/>
 									</Button>
 									<Button name="АвтоматическиеОкругленияОкругленияСброситьФлагДействует" id="431">
@@ -711,7 +724,7 @@
 											</v8:item>
 										</Title>
 										<RepresentationInContextMenu>AdditionalInContextMenu</RepresentationInContextMenu>
-										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
 										<ExtendedTooltip name="АвтоматическиеОкругленияОкругленияСброситьФлагДействуетРасширеннаяПодсказка" id="432"/>
 									</Button>
 									<Button name="АвтоматическиеОкругленияСкрыватьНедействительные" id="558">

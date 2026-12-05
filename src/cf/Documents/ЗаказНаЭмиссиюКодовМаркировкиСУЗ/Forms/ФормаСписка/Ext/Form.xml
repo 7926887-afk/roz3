@@ -431,6 +431,16 @@
 					<ContextMenu name="ТоварнаяГруппаКонтекстноеМеню" id="26"/>
 					<ExtendedTooltip name="ТоварнаяГруппаРасширеннаяПодсказка" id="27"/>
 				</LabelField>
+				<LabelField name="Ссылка" id="67">
+					<DataPath>Список.Ref</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="68"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="69"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
